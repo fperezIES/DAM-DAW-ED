@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 872 416" width="872" height="416" role="img" aria-label="Iterative model" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Iterative model</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker></defs>
+<rect x="0" y="0" width="872" height="416" rx="12" fill="#FFFFFF"/>
+<rect x="40" y="30" width="336" height="276" rx="22" fill="#FAFAFA" stroke="#5E35B1" stroke-width="3"/>
+<text x="358" y="56" text-anchor="end" font-size="15" fill="#5E35B1" font-weight="bold">Iteration 1</text>
+<rect x="70" y="70" width="120" height="40" rx="8" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/>
+<text x="130.0" y="94.9" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Analysis</text>
+<path d="M190,90.0 H212.0 V125" fill="none" stroke="#0277BD" stroke-width="2.5" marker-end="url(#arr2)"/>
+<rect x="122" y="128" width="120" height="40" rx="8" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/>
+<text x="182.0" y="152.9" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Design</text>
+<path d="M242,148.0 H264.0 V183" fill="none" stroke="#0277BD" stroke-width="2.5" marker-end="url(#arr2)"/>
+<rect x="174" y="186" width="120" height="40" rx="8" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/>
+<text x="234.0" y="210.9" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Coding</text>
+<path d="M294,206.0 H316.0 V241" fill="none" stroke="#0277BD" stroke-width="2.5" marker-end="url(#arr2)"/>
+<rect x="226" y="244" width="120" height="40" rx="8" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/>
+<text x="286.0" y="268.9" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Testing</text>
+<line x1="208.0" y1="306" x2="208.0" y2="334" stroke="#5E35B1" stroke-width="4"/>
+<rect x="163.0" y="336" width="90" height="40" rx="8" fill="#FFF8E1" stroke="#F9A825" stroke-width="2"/>
+<text x="208.0" y="360.9" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Version 1</text>
+<rect x="466" y="30" width="336" height="276" rx="22" fill="#FAFAFA" stroke="#5E35B1" stroke-width="3"/>
+<text x="784" y="56" text-anchor="end" font-size="15" fill="#5E35B1" font-weight="bold">Iteration 2</text>
+<rect x="496" y="70" width="120" height="40" rx="8" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/>
+<text x="556.0" y="94.9" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Analysis</text>
+<path d="M616,90.0 H638.0 V125" fill="none" stroke="#0277BD" stroke-width="2.5" marker-end="url(#arr2)"/>
+<rect x="548" y="128" width="120" height="40" rx="8" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/>
+<text x="608.0" y="152.9" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Design</text>
+<path d="M668,148.0 H690.0 V183" fill="none" stroke="#0277BD" stroke-width="2.5" marker-end="url(#arr2)"/>
+<rect x="600" y="186" width="120" height="40" rx="8" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/>
+<text x="660.0" y="210.9" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Coding</text>
+<path d="M720,206.0 H742.0 V241" fill="none" stroke="#0277BD" stroke-width="2.5" marker-end="url(#arr2)"/>
+<rect x="652" y="244" width="120" height="40" rx="8" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/>
+<text x="712.0" y="268.9" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Testing</text>
+<line x1="634.0" y1="306" x2="634.0" y2="334" stroke="#5E35B1" stroke-width="4"/>
+<rect x="589.0" y="336" width="90" height="40" rx="8" fill="#FFF8E1" stroke="#F9A825" stroke-width="2"/>
+<text x="634.0" y="360.9" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Version 2</text>
+<path d="M253.0,356 H421.0 V90.0 H493" fill="none" stroke="#0277BD" stroke-width="2.5" marker-end="url(#arr2)"/>
+<text x="337.0" y="348" text-anchor="middle" font-size="13" fill="#0277BD" font-style="italic">Customer feedback</text>
+<text x="837" y="176.0" text-anchor="middle" font-size="34" fill="#757575">…</text>
+</svg>

@@ -1,0 +1,980 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/UD03/5.agile.tools.html">
+      
+      
+        <link rel="prev" href="4.scrum.and.kanban.html">
+      
+      
+      
+      <link rel="icon" href="../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>5. Agile project management tools - Development Environments</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#5-agile-project-management-tools" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../index.html" title="Development Environments" class="md-header__button md-logo" aria-label="Development Environments" data-md-component="logo">
+      
+  <img src="../img/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Development Environments
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              5. Agile project management tools
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="light-blue"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Development Environments" class="md-nav__button md-logo" aria-label="Development Environments" data-md-component="logo">
+      
+  <img src="../img/logo.svg" alt="logo">
+
+    </a>
+    Development Environments
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Development Environments
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD03
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            UD03
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1.software.life.cycle.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Software life cycle
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="2.traditional.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Traditional methodologies
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="3.agile.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. Agile methodologies
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="4.scrum.and.kanban.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Scrum and Kanban
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    5. Agile project management tools
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="5.agile.tools.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    5. Agile project management tools
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-what-do-these-tools-offer" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. What do these tools offer?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-github-projects" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. GitHub Projects
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. GitHub Projects">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-create-a-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.1. Create a project
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-add-items" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.2. Add items
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-custom-fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.3. Custom fields
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-views-and-wip-limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.4. Views and WIP limits
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25-automation-and-charts" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.5. Automation and charts
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-jira" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Jira
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Practice
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. References
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="5-agile-project-management-tools">5. Agile project management tools<a class="headerlink" href="#5-agile-project-management-tools" title="Permanent link">&para;</a></h1>
+<p>A whiteboard with sticky notes works for a team sitting in the same room. Most teams today, especially remote or hybrid ones, use digital tools. In this page you will learn what these tools offer and you will set up a board with <strong>GitHub Projects</strong>, the tool you will also use in the version control unit.</p>
+<h2 id="1-what-do-these-tools-offer">1. What do these tools offer?<a class="headerlink" href="#1-what-do-these-tools-offer" title="Permanent link">&para;</a></h2>
+<p>Agile project management tools usually include:</p>
+<ul>
+<li><strong>Backlog</strong>: an ordered list of work items (user stories, tasks, bugs).</li>
+<li><strong>Boards</strong>: Kanban-style views with columns and cards.</li>
+<li><strong>Iterations</strong>: support for Sprints, with start and end dates.</li>
+<li><strong>Custom fields</strong>: priority, estimate, person responsible, labels…</li>
+<li><strong>Reports</strong>: burndown charts, velocity, cycle time…</li>
+<li><strong>Integration with code</strong>: links between tasks and commits, branches or pull requests.</li>
+</ul>
+<p>Some popular tools:</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>GitHub Projects</strong></td>
+<td>Integrated with GitHub repositories and issues. Free.</td>
+</tr>
+<tr>
+<td><strong>Jira</strong> (Atlassian)</td>
+<td>The most widespread tool in companies. Free plan for small teams.</td>
+</tr>
+<tr>
+<td><strong>GitLab issue boards</strong></td>
+<td>Integrated with GitLab repositories.</td>
+</tr>
+<tr>
+<td><strong>Azure Boards</strong></td>
+<td>Part of Microsoft Azure DevOps.</td>
+</tr>
+<tr>
+<td><strong>Trello</strong></td>
+<td>Very simple Kanban boards, not specific to software.</td>
+</tr>
+<tr>
+<td><strong>Taiga</strong></td>
+<td>Open source, designed for Scrum and Kanban.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-github-projects">2. GitHub Projects<a class="headerlink" href="#2-github-projects" title="Permanent link">&para;</a></h2>
+<p><strong>GitHub</strong> is a web platform to host code repositories, which you will study in the next unit. <strong>GitHub Projects</strong> is its planning tool. A project is a table or board whose items can be:</p>
+<ul>
+<li><strong>Draft issues</strong>: simple notes that only exist inside the project.</li>
+<li><strong>Issues</strong>: tasks, bugs or ideas registered in a repository. An <strong>issue</strong> has a title, a description, comments, labels and a person assigned.</li>
+<li><strong>Pull requests</strong>: proposed code changes (you will see them in the version control unit).</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">You need a GitHub account</p>
+<p>If you do not have one yet, sign up for free at <a href="https://github.com/">github.com</a> (<strong>Sign up</strong> button). Use a professional username: you will show your GitHub profile to companies in the future.</p>
+</div>
+<h3 id="21-create-a-project">2.1. Create a project<a class="headerlink" href="#21-create-a-project" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Click your profile picture (top right) and choose <strong>Your profile</strong>.</li>
+<li>Open the <strong>Projects</strong> tab and click <strong>New project</strong>.</li>
+<li>Under <em>Start from scratch</em>, choose <strong>Board</strong>. You can also try one of the templates.</li>
+<li>Give the project a name and click <strong>Create project</strong>.</li>
+</ol>
+<p>The new board has three columns that come from the <strong>Status</strong> field: <em>Todo</em>, <em>In Progress</em> and <em>Done</em>.</p>
+<h3 id="22-add-items">2.2. Add items<a class="headerlink" href="#22-add-items" title="Permanent link">&para;</a></h3>
+<p>At the bottom of any column, type a title and press <em>Enter</em>. This creates a <strong>draft issue</strong>. Click its title to add a description.</p>
+<p>If the project is linked to a repository, you can convert a draft into a real issue, or paste the URL of an existing issue or pull request to add it to the project.</p>
+<div class="admonition tip">
+<p class="admonition-title">Write items as user stories</p>
+<p>Use the user story template for the description: <em>As a … I want … so that …</em>, followed by the acceptance criteria. You can write a checklist in the description with Markdown:</p>
+<div class="language-markdown highlight"><span class="filename">Item description</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>As a library user, I want to search books by author so that I can check if the library has them.
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="k">- [ ]</span> The search works with partial words
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="k">- [ ]</span> Each result shows if the book is available
+</span></code></pre></div>
+</div>
+<h3 id="23-custom-fields">2.3. Custom fields<a class="headerlink" href="#23-custom-fields" title="Permanent link">&para;</a></h3>
+<p>Besides <em>Status</em>, you can add your own fields. In the table layout, click the <strong>+</strong> button in the last column header and choose <strong>New field</strong>. Useful fields for an agile team:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Type</th>
+<th>Values</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Priority</td>
+<td>Single select</td>
+<td>High, Medium, Low</td>
+</tr>
+<tr>
+<td>Estimate</td>
+<td>Number</td>
+<td>Story points</td>
+</tr>
+<tr>
+<td>Sprint</td>
+<td>Iteration</td>
+<td>Periods of 1 or 2 weeks with start dates</td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>iteration</strong> field lets you plan Sprints: each item is assigned to an iteration, and you can filter the board to show only the current one with the filter <code>iteration:@current</code>.</p>
+<p>To add new columns to the board (for example, <em>Review</em>), add new options to the <em>Status</em> field from the project <strong>Settings</strong>.</p>
+<h3 id="24-views-and-wip-limits">2.4. Views and WIP limits<a class="headerlink" href="#24-views-and-wip-limits" title="Permanent link">&para;</a></h3>
+<p>A project can have several <strong>views</strong> of the same items. Click <strong>New view</strong> and choose its layout in <strong>View options</strong>:</p>
+<ul>
+<li><strong>Table</strong>: a spreadsheet with all the fields. Good to edit many items quickly.</li>
+<li><strong>Board</strong>: Kanban columns. By default the columns come from <em>Status</em>, but you can use any single select or iteration field.</li>
+<li><strong>Roadmap</strong>: a timeline with dates or iterations. Good to see the plan for the coming weeks.</li>
+</ul>
+<p>In a board view you can set a <strong>WIP limit</strong> for each column: open the column menu (<strong>⋯</strong> next to the column name), click <strong>Set column limit</strong>, type the number and click <strong>Save</strong>. The column shows the number of cards and the limit, and is highlighted when the limit is exceeded.</p>
+<div class="admonition warning">
+<p class="admonition-title">GitHub does not block the column</p>
+<p>The column limit is only a warning: GitHub still lets you add cards beyond the limit. Respecting it is the team's responsibility.</p>
+</div>
+<p>Other useful options in <strong>View options</strong>:</p>
+<ul>
+<li><strong>Group by</strong>: splits the board into horizontal sections, for example by priority or by person.</li>
+<li><strong>Field sum</strong>: shows the sum of a number field at the top of each column, for example the total story points.</li>
+</ul>
+<p>Views have to be saved: when a view shows that it has unsaved changes, open <strong>View options</strong> and click <strong>Save changes</strong>.</p>
+<h3 id="25-automation-and-charts">2.5. Automation and charts<a class="headerlink" href="#25-automation-and-charts" title="Permanent link">&para;</a></h3>
+<p>Open the project menu (top right) and choose <strong>Workflows</strong> to automate repetitive changes. For example, a workflow can move an item to <em>Done</em> when its issue is closed or its pull request is merged, or add new issues of a repository to the project automatically.</p>
+<p>The <strong>Insights</strong> button (top right) shows charts about the project, such as the number of items in each status over time. You can create your own charts with filters.</p>
+<h2 id="3-jira">3. Jira<a class="headerlink" href="#3-jira" title="Permanent link">&para;</a></h2>
+<p><strong>Jira</strong> is the most used tool in software companies. Its basic concepts are the same as in GitHub Projects:</p>
+<ul>
+<li>When you create a project, you choose a <strong>Scrum</strong> or <strong>Kanban</strong> template.</li>
+<li>In Scrum projects, the <strong>Backlog</strong> view shows the Product Backlog. From there you create a <strong>sprint</strong>, drag items into it and click <strong>Start sprint</strong> with its dates.</li>
+<li>The <strong>Board</strong> shows the active sprint (in Scrum) or the continuous flow (in Kanban). Columns can have WIP limits.</li>
+<li>The <strong>Reports</strong> section includes burndown charts, velocity charts and cumulative flow diagrams.</li>
+<li>Each work item has a key formed by the project initials and a number (for example, <code>SHOP-42</code>). The same key can be used in commit messages to link code and tasks.</li>
+</ul>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">GitHub Projects</label><label for="__tabbed_1_2">Jira</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Name in GitHub Projects</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Work item</td>
+<td>Issue / draft issue</td>
+</tr>
+<tr>
+<td>Sprint</td>
+<td>Iteration field</td>
+</tr>
+<tr>
+<td>Board column</td>
+<td>Status option</td>
+</tr>
+<tr>
+<td>WIP limit</td>
+<td>Column limit</td>
+</tr>
+<tr>
+<td>Reports</td>
+<td>Insights</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tabbed-block">
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Name in Jira</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Work item</td>
+<td>Issue / work item (story, task, bug, epic)</td>
+</tr>
+<tr>
+<td>Sprint</td>
+<td>Sprint</td>
+</tr>
+<tr>
+<td>Board column</td>
+<td>Column (mapped to statuses)</td>
+</tr>
+<tr>
+<td>WIP limit</td>
+<td>Column constraint</td>
+</tr>
+<tr>
+<td>Reports</td>
+<td>Reports</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">The tool is not the method</p>
+<p>Using Jira or GitHub Projects does not make a team agile. A board is useful only if the team keeps it updated, respects the WIP limits and uses it in its meetings.</p>
+</div>
+<h2 id="4-practice">4. Practice<a class="headerlink" href="#4-practice" title="Permanent link">&para;</a></h2>
+<div class="admonition question">
+<p class="admonition-title">Exercise 1</p>
+<p>Create a GitHub project called <strong>First term</strong> to organise your studies with Kanban:</p>
+<ol>
+<li>Use the <strong>Board</strong> layout.</li>
+<li>Add a <em>Review</em> option to the <em>Status</em> field so that the columns are <em>Todo</em>, <em>In Progress</em>, <em>Review</em> and <em>Done</em>.</li>
+<li>Set a WIP limit of 2 in <em>In Progress</em>.</li>
+<li>Add a <em>Module</em> field (single select) with the modules you are studying, and a <em>Due date</em> field (date).</li>
+<li>Add at least eight items: assignments, exams and study tasks for this term. Fill the fields of each item.</li>
+<li>Create a second view with the <strong>Roadmap</strong> layout using the <em>Due date</em> field.</li>
+<li>Move the cards to the right column and keep the board updated for the next two weeks.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<p>There is no single solution. Check that your project:</p>
+<ul>
+<li>Has four columns in the board view, and <em>In Progress</em> shows a limit of 2.</li>
+<li>Has the <em>Module</em> and <em>Due date</em> fields, and every item has a value in both.</li>
+<li>Has a roadmap view where the items appear on their due dates.</li>
+<li>Never has more than two items in <em>In Progress</em>.</li>
+</ul>
+<p>If you share the project with your teacher or classmates, set its visibility to <strong>Public</strong> in the project settings, or invite them as collaborators.</p>
+</details>
+<div class="admonition question">
+<p class="admonition-title">Exercise 2</p>
+<p>Simulate the start of a Scrum project. A small gym wants a web app for its members.</p>
+<ol>
+<li>Write a Product Backlog in a new GitHub project with at least six user stories, each one with two acceptance criteria. Order them by priority.</li>
+<li>Add an <em>Estimate</em> field and estimate each story in story points (1, 2, 3, 5, 8, 13).</li>
+<li>Add an iteration field called <em>Sprint</em> with two-week iterations.</li>
+<li>Assume your team's velocity is 13 points. Plan Sprint 1: assign the stories to the first iteration, respecting the priority, without exceeding the velocity. Write a Sprint Goal in the project's description.</li>
+<li>Create a board view filtered with <code>iteration:@current</code> and enable <strong>Field sum</strong> for <em>Estimate</em>.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 2</summary>
+<p>A possible Product Backlog, ordered by priority:</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>User story</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>As a <strong>member</strong>, I want to <strong>log in with my email</strong> so that <strong>I can access my data</strong>.</td>
+<td>3</td>
+</tr>
+<tr>
+<td>2</td>
+<td>As a <strong>member</strong>, I want to <strong>see the weekly class timetable</strong> so that <strong>I can plan my training</strong>.</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>As a <strong>member</strong>, I want to <strong>book a place in a class</strong> so that <strong>I am sure there is room for me</strong>.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>4</td>
+<td>As a <strong>member</strong>, I want to <strong>cancel a booking</strong> so that <strong>someone else can use my place</strong>.</td>
+<td>2</td>
+</tr>
+<tr>
+<td>5</td>
+<td>As a <strong>receptionist</strong>, I want to <strong>see the list of members booked in each class</strong> so that <strong>I can check who attends</strong>.</td>
+<td>3</td>
+</tr>
+<tr>
+<td>6</td>
+<td>As a <strong>manager</strong>, I want to <strong>see monthly attendance statistics</strong> so that <strong>I can decide which classes to keep</strong>.</td>
+<td>8</td>
+</tr>
+</tbody>
+</table>
+<p>Example of acceptance criteria for story 3:</p>
+<ul>
+<li>A member cannot book a class that is full.</li>
+<li>A member cannot book two classes at the same time.</li>
+</ul>
+<p><strong>Sprint 1</strong> (velocity 13): stories 1, 2, 3 and 4 → 3 + 2 + 5 + 2 = <strong>12 points</strong>. Adding story 5 would give 15, which exceeds the velocity.</p>
+<p><strong>Sprint Goal</strong>: <em>"Members can log in, check the timetable and book or cancel a place in a class."</em></p>
+<p>In the board view filtered by the current iteration, the field sum at the top of the <em>Todo</em> column should show 12.</p>
+</details>
+<h2 id="5-references">5. References<a class="headerlink" href="#5-references" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects">About Projects</a> (GitHub Docs).</li>
+<li><a href="https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/quickstart-for-projects">Quickstart for Projects</a> (GitHub Docs).</li>
+<li><a href="https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-board-layout">Customizing the board layout</a> (GitHub Docs).</li>
+<li><a href="https://www.atlassian.com/software/jira">Jira</a> (Atlassian).</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2021-2025 Francisco Pérez
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["navigation.instant", "navigation.top", "navigation.tracking", "toc.integrate", "toc.follow", "navigation.indexes", "content.code.annotate", "announce.dismiss", "content.code.copy"], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.50899def.min.js"></script>
+      
+        <script src="../js/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+      
+    
+  </body>
+</html>

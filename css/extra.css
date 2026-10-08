@@ -1,0 +1,127 @@
+/* Anchura para rejillas (por ejemplo, el panel central de la página */
+/*.md-grid {
+    max-width: initial;
+}
+*/
+
+/* Mostrar footer en impresión */
+@media print {
+
+  /* Reset de colores del footer */
+  .md-footer,
+  .md-footer__inner,
+  .md-footer__copyright,
+  .md-footer *:not(.md-footer__copyright) {
+    background-color: white !important;
+    color: #555 !important;
+  }
+
+  .md-footer {
+    display: block !important;
+    color: #000 !important;
+    border-top: 1px solid #ccc;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    /*    position: fixed;
+    bottom: 0;
+    width: 100%; */
+  }
+
+
+  .md-footer-copyright {
+    text-align: center;
+    display: block !important;
+    visibility: visible !important;
+  }
+
+}
+
+/* Justificar texto de párrafos */
+.md-typeset p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Títulos en negrita */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: bold !important;
+}
+
+/* Tamaño letra adminition */
+.md-typeset .admonition {
+  font-size: 1.0em;
+}
+
+.img-center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.img-right {
+  display: block;
+  margin-left: auto;
+  margin-right: 0;
+}
+
+.img-left {
+  display: block;
+  margin-left: 0;
+  margin-right: auto;
+}
+
+.img-float-left {
+  float: left;
+  /* Mueve la imagen a la izquierda */
+  margin-right: 15px;
+  /* Espacio entre la imagen y el texto */
+  width: 20%;
+  /* Ajusta tamaño si quieres */
+}
+
+.img-task-logo {
+  width: 40%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Centrar las imágenes que van solas en un párrafo (sin necesidad de ///caption) */
+.md-typeset p>img:only-child {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Centrar los vídeos incrustados y evitar que se salgan de la pantalla en móvil */
+.md-typeset iframe {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+}
+
+/* Centrar los diagramas Mermaid. Material dibuja el SVG dentro de un shadow DOM,
+   así que se centra desde el contenedor */
+.md-typeset .mermaid {
+  display: flex;
+  justify-content: center;
+}
+
+/* Centrar las tablas. Material envuelve cada tabla en un bloque inline-block
+   (.md-typeset__table) dentro de .md-typeset__scrollwrap, así que se centra
+   desde el contenedor y se devuelve la alineación a la izquierda al contenido.
+   Si la tabla es más ancha que la página, se alinea a la izquierda y mantiene
+   el scroll horizontal */
+.md-typeset__scrollwrap {
+  text-align: center;
+}
+
+.md-typeset__table {
+  text-align: left;
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Development Environments logo">
+  <title>Development Environments</title>
+  <!-- IDE window -->
+  <rect x="28" y="60" width="456" height="392" rx="52" fill="#FFFFFF" stroke="#B39DDB" stroke-width="8"/>
+  <!-- Title bar -->
+  <path d="M80 56 H432 A56 56 0 0 1 488 112 V152 H24 V112 A56 56 0 0 1 80 56 Z" fill="#03A9F4"/>
+  <circle cx="92" cy="104" r="17" fill="#FFFFFF"/>
+  <circle cx="144" cy="104" r="17" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="196" cy="104" r="17" fill="#FFFFFF" opacity="0.6"/>
+  <!-- </> symbol -->
+  <g fill="none" stroke="#5E35B1" stroke-width="40" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="176,232 104,304 176,376"/>
+    <polyline points="336,232 408,304 336,376"/>
+    <line x1="284" y1="216" x2="228" y2="392"/>
+  </g>
+</svg>

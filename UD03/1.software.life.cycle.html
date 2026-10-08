@@ -1,0 +1,1068 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/UD03/1.software.life.cycle.html">
+      
+      
+        <link rel="prev" href="index.html">
+      
+      
+        <link rel="next" href="2.traditional.methodologies.html">
+      
+      
+      <link rel="icon" href="../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>1. Software life cycle - Development Environments</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#1-software-life-cycle" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../index.html" title="Development Environments" class="md-header__button md-logo" aria-label="Development Environments" data-md-component="logo">
+      
+  <img src="../img/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Development Environments
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              1. Software life cycle
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="light-blue"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Development Environments" class="md-nav__button md-logo" aria-label="Development Environments" data-md-component="logo">
+      
+  <img src="../img/logo.svg" alt="logo">
+
+    </a>
+    Development Environments
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Development Environments
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD03
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            UD03
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    1. Software life cycle
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="1.software.life.cycle.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Software life cycle
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-software-engineering" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Software engineering
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Software engineering">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-stages-of-software-development" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.1. Stages of software development
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-life-cycle-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Life cycle models
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Life cycle models">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-waterfall-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.1. Waterfall model
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-v-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.2. V model
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-iterative-and-incremental-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.3. Iterative and incremental models
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-spiral-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.4. Spiral model
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25-choosing-a-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.5. Choosing a model
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. References
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="2.traditional.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Traditional methodologies
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="3.agile.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. Agile methodologies
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="4.scrum.and.kanban.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Scrum and Kanban
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="5.agile.tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    5. Agile project management tools
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="1-software-life-cycle">1. Software life cycle<a class="headerlink" href="#1-software-life-cycle" title="Permanent link">&para;</a></h1>
+<p>Building software is more than writing code. Before coding, someone must understand what the customer needs. After coding, someone must check that the program works, install it and keep it running for years. This page explains the stages of that process and the classic ways of organising them.</p>
+<h2 id="1-software-engineering">1. Software engineering<a class="headerlink" href="#1-software-engineering" title="Permanent link">&para;</a></h2>
+<p><strong>Software engineering</strong> is the discipline that applies a systematic, measurable approach to developing, running and maintaining software. In short, it helps teams build software with quality, on time and within budget.</p>
+<p>It appeared in the late 1960s, when many projects were late, cost far more than planned or simply failed. That situation was called the <em>software crisis</em>. The idea was to organise software development like other engineering work: plan it, divide it into stages and control each stage.</p>
+<h3 id="11-stages-of-software-development">1.1. Stages of software development<a class="headerlink" href="#11-stages-of-software-development" title="Permanent link">&para;</a></h3>
+<p>Almost every software project goes through these stages, whatever the method used:</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Question it answers</th>
+<th>Main result (deliverable)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Requirements analysis</strong></td>
+<td><em>What</em> does the customer need?</td>
+<td>Requirements specification</td>
+</tr>
+<tr>
+<td><strong>Design</strong></td>
+<td><em>How</em> will we build it?</td>
+<td>Architecture, data model, UML diagrams</td>
+</tr>
+<tr>
+<td><strong>Implementation</strong> (coding)</td>
+<td>Build it</td>
+<td>Source code, executables</td>
+</tr>
+<tr>
+<td><strong>Testing</strong></td>
+<td>Does it work as expected?</td>
+<td>Test plan, test reports, bug list</td>
+</tr>
+<tr>
+<td><strong>Deployment</strong></td>
+<td>Put it into operation</td>
+<td>Installed system, user manual</td>
+</tr>
+<tr>
+<td><strong>Maintenance</strong></td>
+<td>Keep it useful over time</td>
+<td>New versions, patches</td>
+</tr>
+</tbody>
+</table>
+<p>A <strong>deliverable</strong> is any product a stage produces: a document, a diagram, code, a test report… It is the output of one stage and usually the input of the next one.</p>
+<p>Some details about each stage:</p>
+<ul>
+<li><strong>Requirements analysis.</strong> The team talks to the customer (interviews, meetings, questionnaires) and writes down what the system must do. A <strong>requirement</strong> is a condition or capability the system must have. For example: <em>"Users must log in with their email and password"</em>. You will study requirements in depth in the analysis and design unit.</li>
+<li><strong>Design.</strong> The team decides the internal structure: which modules or classes there will be, how they communicate, which database tables are needed, which technologies to use.</li>
+<li><strong>Implementation.</strong> Programmers write the code in one or more programming languages, following the design.</li>
+<li><strong>Testing.</strong> The team checks that the software meets the requirements and finds <strong>bugs</strong> (errors in the code). Ideally, part of the testing is done by people who did not write the code.</li>
+<li><strong>Deployment.</strong> The software is installed and configured in its real environment (the customer's servers, an app store, the cloud…). Users get access and, often, training.</li>
+<li><strong>Maintenance.</strong> Once in use, the software keeps changing. There are three kinds of maintenance:<ul>
+<li><em>Corrective</em>: fixing bugs found by users.</li>
+<li><em>Adaptive</em>: adapting the software to changes in its environment (new operating system, new law, new database version).</li>
+<li><em>Perfective</em>: adding features or improving performance.</li>
+</ul>
+</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Maintenance is the longest stage</p>
+<p>A program may take one year to build and then be used for ten. For that reason, most of the total cost of a software product is spent on maintenance, not on the first version.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Different names, same ideas</p>
+<p>Books and companies use different names for these stages. For example, <em>coding</em> instead of <em>implementation</em>, or <em>release</em> instead of <em>deployment</em>. Sometimes analysis is split into <em>requirements specification</em> and <em>system analysis</em>. The underlying ideas are the same.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Exercise 1</p>
+<p>A team is building an online booking system for a hairdresser. Say in which stage of development each activity takes place:</p>
+<ol>
+<li>The developers decide to use a MySQL database with three tables: <code>customers</code>, <code>services</code> and <code>appointments</code>.</li>
+<li>The owner explains that customers must be able to cancel an appointment up to 24 hours before.</li>
+<li>A tester tries to book two appointments at the same time with the same hairdresser and finds that the system allows it.</li>
+<li>The app is uploaded to a hosting service and the owner gets the administrator password.</li>
+<li>Six months later, the owner asks for a new option to pay online.</li>
+<li>A programmer writes the Java class that sends confirmation emails.</li>
+<li>A new version of the operating system breaks the email sending, and the team fixes it.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<ol>
+<li>Design.</li>
+<li>Requirements analysis.</li>
+<li>Testing.</li>
+<li>Deployment.</li>
+<li>Maintenance (perfective: a new feature).</li>
+<li>Implementation.</li>
+<li>Maintenance (adaptive: a change in the environment).</li>
+</ol>
+</details>
+<h2 id="2-life-cycle-models">2. Life cycle models<a class="headerlink" href="#2-life-cycle-models" title="Permanent link">&para;</a></h2>
+<p>The <strong>software life cycle</strong> is the whole life of a software product: from the moment someone has the idea until the product is no longer used.</p>
+<p>A <strong>life cycle model</strong> describes how the development stages are organised over time: in which order they happen, whether they can overlap, and whether they can be repeated. Each model also sets the deliverables that must be ready to move from one stage to the next.</p>
+<p>Some models allow going back to a previous stage when a problem is found. This is called <strong>feedback</strong>. Other models repeat the whole sequence of stages several times. Each repetition is an <strong>iteration</strong>.</p>
+<p>There is no "best" model. Each one suits a different kind of project. Let's see the classic ones.</p>
+<h3 id="21-waterfall-model">2.1. Waterfall model<a class="headerlink" href="#21-waterfall-model" title="Permanent link">&para;</a></h3>
+<p>The <strong>waterfall model</strong> (also called <em>cascade</em> model) is the oldest one. It is usually attributed to Winston Royce (1970). Stages are done strictly one after another: a stage does not start until the previous one has finished and its deliverables are approved. The process flows downwards, like water in a waterfall.</p>
+<figure>
+<p><img alt="Waterfall model: six stages placed like steps, each one starting when the previous one ends" src="img/waterfall-model.svg" /></p>
+<figcaption>
+<p>Waterfall model</p>
+</figcaption>
+</figure>
+<p><strong>Advantages</strong></p>
+<ul>
+<li>Simple and easy to understand and manage.</li>
+<li>Each stage has clear deliverables and a clear end, so progress is easy to measure.</li>
+<li>Produces complete documentation.</li>
+</ul>
+<p><strong>Disadvantages</strong></p>
+<ul>
+<li>All the requirements must be known at the beginning, which rarely happens in real projects.</li>
+<li>The customer does not see anything working until the end.</li>
+<li>Errors made in the requirements or design are found very late, during testing, when fixing them is expensive.</li>
+<li>Going back to a previous stage is difficult and costly.</li>
+</ul>
+<p><strong>When to use it:</strong> small or well-known projects with stable, clear requirements. For example, a new version of a system the team has built many times, or projects with a fixed contract that defines everything in advance.</p>
+<div class="admonition note">
+<p class="admonition-title">Sashimi model</p>
+<p>The <strong>sashimi model</strong> is a variant where consecutive stages overlap, like slices of sashimi on a plate. For example, design starts while the last requirements are still being written.</p>
+<figure>
+<p><img alt="Sashimi model: the six stages placed like steps, each one overlapping with the next" src="img/sashimi-model.svg" /></p>
+<figcaption>
+<p>Sashimi model</p>
+</figcaption>
+</figure>
+<p>This reduces waiting times and allows small corrections: problems found while designing can still change the requirements. However, it makes it harder to know when a stage has really finished.</p>
+</div>
+<h3 id="22-v-model">2.2. V model<a class="headerlink" href="#22-v-model" title="Permanent link">&para;</a></h3>
+<p>The <strong>V model</strong> is an evolution of the waterfall model that puts testing at the same level as development. The stages are drawn in the shape of a V:</p>
+<ul>
+<li>The <strong>left branch</strong> goes down: each stage defines the system in more detail.</li>
+<li>The bottom is the <strong>implementation</strong>.</li>
+<li>The <strong>right branch</strong> goes up: each level of testing checks one stage of the left branch.</li>
+</ul>
+<figure>
+<p><img alt="V model: each design stage on the left is linked to a testing level on the right" src="img/v-model.svg" /></p>
+<figcaption>
+<p>V model</p>
+</figcaption>
+</figure>
+<p>The key idea is that each stage on the left plans the tests on the right. For example, when the requirements are written, the team also writes the <strong>acceptance tests</strong>: the tests the customer will run to accept the product. When a module is designed, its <strong>unit tests</strong> are planned.</p>
+<p>Two terms are associated with this model:</p>
+<ul>
+<li><strong>Verification</strong>: <em>"Are we building the product right?"</em> It checks that each stage follows its specification.</li>
+<li><strong>Validation</strong>: <em>"Are we building the right product?"</em> It checks that the final product meets the customer's real needs.</li>
+</ul>
+<p><strong>Advantages</strong></p>
+<ul>
+<li>Testing is planned from the start, so many errors are found earlier than in the waterfall model.</li>
+<li>Each stage has clear deliverables, including test plans.</li>
+<li>Simple to manage.</li>
+</ul>
+<p><strong>Disadvantages</strong></p>
+<ul>
+<li>It is still rigid: requirements must be stable.</li>
+<li>There are no intermediate versions; the customer sees the product at the end.</li>
+<li>If a test fails, going back to the corresponding design stage is expensive.</li>
+</ul>
+<p><strong>When to use it:</strong> projects where reliability is critical and requirements are stable. It is common in safety-critical sectors such as automotive, aviation or medical devices.</p>
+<h3 id="23-iterative-and-incremental-models">2.3. Iterative and incremental models<a class="headerlink" href="#23-iterative-and-incremental-models" title="Permanent link">&para;</a></h3>
+<p>In most real projects the customer does not know exactly what they want at the beginning. The <strong>iterative model</strong> deals with this by repeating the development stages several times. Each iteration produces a working version of the product that the customer can try. Their <strong>feedback</strong> (opinions, corrections, new ideas) is used in the next iteration.</p>
+<figure>
+<p><img alt="Iterative model: each iteration repeats analysis, design, coding and testing and produces a version that the customer reviews" src="img/iterative-model.svg" /></p>
+<figcaption>
+<p>Iterative model</p>
+</figcaption>
+</figure>
+<p>Two related ideas are often mixed:</p>
+<ul>
+<li><strong>Iterative</strong>: the same parts of the product are revisited and improved in each iteration.</li>
+<li><strong>Incremental</strong>: each iteration adds new parts (an <strong>increment</strong>) to the product. For example, version 1 has login and product list; version 2 adds the shopping cart; version 3 adds online payment.</li>
+</ul>
+<p>In practice, most modern projects are both iterative and incremental.</p>
+<p><strong>Advantages</strong></p>
+<ul>
+<li>Requirements do not need to be complete at the start.</li>
+<li>The customer sees working versions early and can give feedback.</li>
+<li>Problems and risks appear early, when they are cheaper to fix.</li>
+<li>Each increment is smaller, so it is easier to test.</li>
+</ul>
+<p><strong>Disadvantages</strong></p>
+<ul>
+<li>Planning the whole project (final cost and date) is harder.</li>
+<li>Requirements that appear late may force big changes in the design.</li>
+<li>Without discipline, the code can become messy after many iterations.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Prototype-based model</p>
+<p>A <strong>prototype</strong> is a quick, simplified version of the product used to check an idea with the customer. In the <strong>prototype-based model</strong>, the team gathers some requirements, builds a prototype quickly and shows it to the customer. The prototype can be:</p>
+<ul>
+<li><em>Throwaway</em>: it is used only to clarify requirements and then discarded.</li>
+<li><em>Evolutionary</em>: it is improved step by step until it becomes the final product.</li>
+</ul>
+<p>It involves the customer from the very beginning. The risk is that the customer may think the prototype is almost finished, or that the team keeps poor-quality prototype code in the final product.</p>
+</div>
+<h3 id="24-spiral-model">2.4. Spiral model<a class="headerlink" href="#24-spiral-model" title="Permanent link">&para;</a></h3>
+<p>The <strong>spiral model</strong> was proposed by Barry Boehm in 1986. It combines the iterative model with <strong>risk analysis</strong>. A <strong>risk</strong> is something that might go wrong and harm the project: a technology the team does not know, a vague requirement, a supplier that may be late…</p>
+<p>The process is drawn as a spiral that starts in the centre and moves outwards. Each turn is an iteration and goes through four sectors:</p>
+<figure>
+<p><img alt="Spiral model: four sectors and a spiral growing from the centre" src="img/spiral-model.svg" /></p>
+<figcaption>
+<p>Spiral model</p>
+</figcaption>
+</figure>
+<ol>
+<li><strong>Determine objectives</strong>: set the goals of this iteration, the alternatives and the constraints (budget, time…).</li>
+<li><strong>Evaluate alternatives and resolve risks</strong>: identify the risks and reduce them, for example by building a prototype to test a new technology.</li>
+<li><strong>Develop and test</strong> the next version of the product.</li>
+<li><strong>Plan the next iteration</strong>: review the result with the customer and decide whether another turn is needed.</li>
+</ol>
+<p>The distance from the centre represents the accumulated cost of the project: each turn costs more than the previous one.</p>
+<p><strong>Advantages</strong></p>
+<ul>
+<li>Risks are identified and reduced in every iteration.</li>
+<li>Suitable for large, complex or innovative projects.</li>
+<li>The customer sees prototypes from the early stages.</li>
+</ul>
+<p><strong>Disadvantages</strong></p>
+<ul>
+<li>Analysing risks well requires experienced people.</li>
+<li>It is expensive: each turn produces many documents and prototypes.</li>
+<li>Not worth it for small projects.</li>
+</ul>
+<div class="admonition question">
+<p class="admonition-title">Exercise 2</p>
+<p>Copy this table into a text editor and fill each cell with <em>Yes</em> or <em>No</em>.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Waterfall</th>
+<th>V</th>
+<th>Iterative</th>
+<th>Spiral</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>It is simple and easy to manage</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>It produces intermediate versions of the product</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>It suits projects with unclear requirements</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>It explicitly evaluates the risks of the project</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Testing is planned from the first stage</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+<details class="success">
+<summary>Solution: Exercise 2</summary>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Waterfall</th>
+<th>V</th>
+<th>Iterative</th>
+<th>Spiral</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>It is simple and easy to manage</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td>It produces intermediate versions of the product</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>It suits projects with unclear requirements</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>It explicitly evaluates the risks of the project</td>
+<td>No</td>
+<td>No</td>
+<td>No (*)</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Testing is planned from the first stage</td>
+<td>No</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p>(*) The iterative model reduces risks because problems appear early, but it does not include a formal risk analysis in each iteration. The spiral model does.</p>
+</details>
+<h3 id="25-choosing-a-model">2.5. Choosing a model<a class="headerlink" href="#25-choosing-a-model" title="Permanent link">&para;</a></h3>
+<p>To choose a life cycle model, ask these questions about the project:</p>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>If the answer is <em>yes</em>…</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Are the requirements clear and stable from the start?</td>
+<td>Waterfall or V model</td>
+</tr>
+<tr>
+<td>Is reliability critical (people's safety, money)?</td>
+<td>V model</td>
+</tr>
+<tr>
+<td>Does the customer need to see results soon, or are the requirements unclear?</td>
+<td>Iterative / incremental</td>
+</tr>
+<tr>
+<td>Is the project large, expensive or using unknown technology?</td>
+<td>Spiral</td>
+</tr>
+<tr>
+<td>Is the project small?</td>
+<td>Avoid spiral: too expensive</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">What companies use today</p>
+<p>Pure waterfall is uncommon in modern software companies. Most teams work in short iterations using agile methodologies, which you will see later in this unit. However, waterfall and V models are still used in public sector contracts, in safety-critical systems and in projects with a fixed price and scope.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Exercise 3</p>
+<p>Our team will develop an application to manage the accounting of a cinema company. The customer does not yet know exactly what they expect from the application. We also want to use a very new technology that nobody in the team masters.</p>
+<p>Which life cycle models are the most suitable? Which ones are not recommended? Justify your answer.</p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 3</summary>
+<p>The requirements are unclear, so the <strong>waterfall</strong> and <strong>V</strong> models are not recommended: they need stable requirements from the start.</p>
+<p>The <strong>spiral</strong> model is the best choice: it includes risk analysis in every iteration, and using an unknown technology is a big risk. For example, the first turn could build a small prototype to test the new technology. The <strong>iterative</strong> model is also acceptable, because it lets the customer see versions early and clarify what they want.</p>
+</details>
+<div class="admonition question">
+<p class="admonition-title">Exercise 4</p>
+<p>A teacher wants a small program to correct their students' multiple-choice tests automatically. A group of former students will build it. The teacher is a computer scientist and knows exactly what they want from the very beginning. The project is small and should take a few weeks.</p>
+<p>Which life cycle models are the most suitable? Justify your answer.</p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 4</summary>
+<p>The requirements are clear and stable, and the project is small. The <strong>waterfall</strong> or <strong>V</strong> models fit well: they are simple and the team will not need to go back to earlier stages. The V model adds the advantage of planning the tests from the beginning.</p>
+<p>An <strong>iterative</strong> model would also work, but intermediate versions would add time without much benefit. The <strong>spiral</strong> model must be discarded: it is too expensive for a small project.</p>
+</details>
+<h2 id="3-references">3. References<a class="headerlink" href="#3-references" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Spiral_model">Spiral model</a> (Wikipedia).</li>
+<li><a href="https://en.wikipedia.org/wiki/V-model_(software_development)">V-model (software development)</a> (Wikipedia).</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2021-2025 Francisco Pérez
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["navigation.instant", "navigation.top", "navigation.tracking", "toc.integrate", "toc.follow", "navigation.indexes", "content.code.annotate", "announce.dismiss", "content.code.copy"], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.50899def.min.js"></script>
+      
+        <script src="../js/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+      
+    
+  </body>
+</html>

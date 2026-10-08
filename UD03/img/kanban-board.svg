@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 822 420" width="822" height="420" role="img" aria-label="Kanban board" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Kanban board</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker></defs>
+<rect x="0" y="0" width="822" height="420" rx="12" fill="#FFFFFF"/>
+<rect x="12" y="15" width="150" height="390" rx="8" fill="#F5F5F5" stroke="#E0E0E0"/>
+<rect x="12" y="15" width="150" height="40" rx="8" fill="#5E35B1"/>
+<text x="87.0" y="41" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="bold">Backlog</text>
+<rect x="22" y="70" width="130" height="64" rx="8" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="2"/>
+<text x="87.0" y="98.75" text-anchor="middle" font-size="13" fill="#212121">Export report</text>
+<text x="87.0" y="114.35" text-anchor="middle" font-size="13" fill="#212121">to PDF</text>
+<rect x="22" y="150" width="130" height="64" rx="8" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="2"/>
+<text x="87.0" y="186.55" text-anchor="middle" font-size="13" fill="#212121">Dark mode</text>
+<rect x="22" y="230" width="130" height="64" rx="8" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="2"/>
+<text x="87.0" y="258.75" text-anchor="middle" font-size="13" fill="#212121">Password</text>
+<text x="87.0" y="274.35" text-anchor="middle" font-size="13" fill="#212121">recovery</text>
+<rect x="174" y="15" width="150" height="390" rx="8" fill="#F5F5F5" stroke="#E0E0E0"/>
+<rect x="174" y="15" width="150" height="40" rx="8" fill="#5E35B1"/>
+<text x="249.0" y="41" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="bold">To do</text>
+<rect x="184" y="70" width="130" height="64" rx="8" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="2"/>
+<text x="249.0" y="106.55" text-anchor="middle" font-size="13" fill="#212121">Login form</text>
+<rect x="184" y="150" width="130" height="64" rx="8" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="2"/>
+<text x="249.0" y="178.75" text-anchor="middle" font-size="13" fill="#212121">Product list</text>
+<text x="249.0" y="194.35" text-anchor="middle" font-size="13" fill="#212121">page</text>
+<rect x="336" y="15" width="150" height="390" rx="8" fill="#F5F5F5" stroke="#E0E0E0"/>
+<rect x="336" y="15" width="150" height="40" rx="8" fill="#5E35B1"/>
+<text x="411.0" y="41" text-anchor="middle" font-size="12" fill="#FFFFFF" font-weight="bold">In progress  (WIP 2/2)</text>
+<rect x="346" y="70" width="130" height="64" rx="8" fill="#FFF8E1" stroke="#BDBDBD" stroke-width="2"/>
+<text x="411.0" y="98.75" text-anchor="middle" font-size="13" fill="#212121">Shopping cart</text>
+<text x="411.0" y="114.35" text-anchor="middle" font-size="13" fill="#212121">(Ana)</text>
+<rect x="346" y="150" width="130" height="64" rx="8" fill="#FFF8E1" stroke="#BDBDBD" stroke-width="2"/>
+<text x="411.0" y="178.75" text-anchor="middle" font-size="13" fill="#212121">Payment API</text>
+<text x="411.0" y="194.35" text-anchor="middle" font-size="13" fill="#212121">(Luis)</text>
+<rect x="498" y="15" width="150" height="390" rx="8" fill="#F5F5F5" stroke="#E0E0E0"/>
+<rect x="498" y="15" width="150" height="40" rx="8" fill="#5E35B1"/>
+<text x="573.0" y="41" text-anchor="middle" font-size="12" fill="#FFFFFF" font-weight="bold">Review  (WIP 1/2)</text>
+<rect x="508" y="70" width="130" height="64" rx="8" fill="#E1F5FE" stroke="#BDBDBD" stroke-width="2"/>
+<text x="573.0" y="98.75" text-anchor="middle" font-size="13" fill="#212121">Search bar</text>
+<text x="573.0" y="114.35" text-anchor="middle" font-size="13" fill="#212121">(Marta)</text>
+<rect x="660" y="15" width="150" height="390" rx="8" fill="#F5F5F5" stroke="#E0E0E0"/>
+<rect x="660" y="15" width="150" height="40" rx="8" fill="#5E35B1"/>
+<text x="735.0" y="41" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="bold">Done</text>
+<rect x="670" y="70" width="130" height="64" rx="8" fill="#E8F5E9" stroke="#BDBDBD" stroke-width="2"/>
+<text x="735.0" y="106.55" text-anchor="middle" font-size="13" fill="#212121">Project setup</text>
+<rect x="670" y="150" width="130" height="64" rx="8" fill="#E8F5E9" stroke="#BDBDBD" stroke-width="2"/>
+<text x="735.0" y="178.75" text-anchor="middle" font-size="13" fill="#212121">Database</text>
+<text x="735.0" y="194.35" text-anchor="middle" font-size="13" fill="#212121">schema</text>
+<text x="411.0" y="418" text-anchor="middle" font-size="12" fill="#212121"></text>
+</svg>

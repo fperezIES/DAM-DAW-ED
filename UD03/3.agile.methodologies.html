@@ -1,0 +1,1068 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/UD03/3.agile.methodologies.html">
+      
+      
+        <link rel="prev" href="2.traditional.methodologies.html">
+      
+      
+        <link rel="next" href="4.scrum.and.kanban.html">
+      
+      
+      <link rel="icon" href="../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>3. Agile methodologies - Development Environments</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#3-agile-methodologies" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../index.html" title="Development Environments" class="md-header__button md-logo" aria-label="Development Environments" data-md-component="logo">
+      
+  <img src="../img/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Development Environments
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              3. Agile methodologies
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="light-blue"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Development Environments" class="md-nav__button md-logo" aria-label="Development Environments" data-md-component="logo">
+      
+  <img src="../img/logo.svg" alt="logo">
+
+    </a>
+    Development Environments
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Development Environments
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD03
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            UD03
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1.software.life.cycle.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Software life cycle
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="2.traditional.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Traditional methodologies
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    3. Agile methodologies
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="3.agile.methodologies.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. Agile methodologies
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-what-does-agile-mean" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. What does "agile" mean?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-agile-manifesto" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. The Agile Manifesto
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. The Agile Manifesto">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-the-four-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.1. The four values
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-the-twelve-principles" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.2. The twelve principles
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-common-agile-practices" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Common agile practices
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Common agile practices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-user-stories" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.1. User stories
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-estimation-with-story-points" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.2. Estimation with story points
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-pair-programming" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.3. Pair programming
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-test-driven-development-tdd" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.4. Test-driven development (TDD)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-continuous-integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.5. Continuous integration
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-extreme-programming-xp" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Extreme Programming (XP)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. References
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="4.scrum.and.kanban.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Scrum and Kanban
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="5.agile.tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    5. Agile project management tools
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="3-agile-methodologies">3. Agile methodologies<a class="headerlink" href="#3-agile-methodologies" title="Permanent link">&para;</a></h1>
+<p>Traditional methodologies work well when everything can be planned in advance. But many projects are small, have tight deadlines or requirements that change every few weeks. In those projects, long documents and rigid plans slow the team down. Agile methodologies were born to solve this problem.</p>
+<h2 id="1-what-does-agile-mean">1. What does "agile" mean?<a class="headerlink" href="#1-what-does-agile-mean" title="Permanent link">&para;</a></h2>
+<p>An <strong>agile methodology</strong> develops software in short cycles, delivers working versions very often and adapts quickly to changes. Its main features are:</p>
+<ul>
+<li><strong>Short iterations</strong>: each iteration lasts between one and four weeks. A fixed period of time like this is called a <strong>timebox</strong>: when the time is over, the iteration ends, even if some work is not finished.</li>
+<li><strong>Working software in every iteration</strong>: each iteration goes through all the stages (requirements, design, coding, testing) and produces an increment that works, even if it has few features.</li>
+<li><strong>Close collaboration with the customer</strong>: the customer, or someone who represents them, works with the team and gives feedback all the time.</li>
+<li><strong>Small, self-organised teams</strong>: usually fewer than ten people, who decide together how to do the work.</li>
+<li><strong>Just enough documentation</strong>: documents are written only when they are useful.</li>
+</ul>
+<p>Agile methodologies are based on the iterative and incremental life cycle models you saw in the first page of this unit.</p>
+<h2 id="2-the-agile-manifesto">2. The Agile Manifesto<a class="headerlink" href="#2-the-agile-manifesto" title="Permanent link">&para;</a></h2>
+<p>In February 2001, seventeen software developers met in Utah (USA) to discuss lighter ways of developing software. They wrote the <strong>Manifesto for Agile Software Development</strong>, usually called the <strong>Agile Manifesto</strong>. It has four values and twelve principles.</p>
+<h3 id="21-the-four-values">2.1. The four values<a class="headerlink" href="#21-the-four-values" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Individuals and interactions</strong> over processes and tools</p>
+<p><strong>Working software</strong> over comprehensive documentation</p>
+<p><strong>Customer collaboration</strong> over contract negotiation</p>
+<p><strong>Responding to change</strong> over following a plan</p>
+<p>That is, while there is value in the items on the right, we value the items on the left more.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Value</th>
+<th>What it means in practice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Individuals and interactions</td>
+<td>A good team that communicates well matters more than a perfect process or the most expensive tool.</td>
+</tr>
+<tr>
+<td>Working software</td>
+<td>Progress is measured by software that works, not by the number of documents written.</td>
+</tr>
+<tr>
+<td>Customer collaboration</td>
+<td>The customer is part of the project, not an opponent in a contract.</td>
+</tr>
+<tr>
+<td>Responding to change</td>
+<td>Changes in requirements are expected and welcome, even late in the project.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Agile does not mean <em>no documentation</em> or <em>no planning</em></p>
+<p>The last sentence of the manifesto is important: the items on the right still have value. Agile teams write documentation and make plans. They just keep them short and update them often, instead of writing everything at the beginning.</p>
+</div>
+<h3 id="22-the-twelve-principles">2.2. The twelve principles<a class="headerlink" href="#22-the-twelve-principles" title="Permanent link">&para;</a></h3>
+<p>The principles develop the four values. They can be grouped like this:</p>
+<table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Principles (summarised)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Customer and delivery</strong></td>
+<td>Satisfy the customer through early and continuous delivery of valuable software. Deliver working software frequently, from a couple of weeks to a couple of months, preferring the shorter period. Working software is the main measure of progress.</td>
+</tr>
+<tr>
+<td><strong>Change</strong></td>
+<td>Welcome changing requirements, even late in development.</td>
+</tr>
+<tr>
+<td><strong>People</strong></td>
+<td>Business people and developers must work together daily. Build projects around motivated people and trust them. Face-to-face conversation is the most effective way of sharing information. The best architectures, requirements and designs emerge from self-organising teams.</td>
+</tr>
+<tr>
+<td><strong>Pace</strong></td>
+<td>Promote sustainable development: the team should be able to keep a constant pace indefinitely (no endless overtime).</td>
+</tr>
+<tr>
+<td><strong>Quality</strong></td>
+<td>Continuous attention to technical excellence and good design improves agility. Simplicity, <em>the art of maximizing the amount of work not done</em>, is essential.</td>
+</tr>
+<tr>
+<td><strong>Improvement</strong></td>
+<td>At regular intervals, the team reflects on how to become more effective and adjusts its behaviour.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition question">
+<p class="admonition-title">Exercise 1</p>
+<p>Each situation goes against one value of the Agile Manifesto. Say which one.</p>
+<ol>
+<li>The team spends the first three months writing a 200-page design document before writing any code.</li>
+<li>The customer asks for a small change in a screen. The company answers that the contract is signed and any change will cost extra and must be negotiated by lawyers.</li>
+<li>The project manager forbids developers from talking to each other directly: every question must be sent through the ticketing tool.</li>
+<li>Halfway through the project, the market changes and the customer needs a new feature. The team refuses because "it is not in the initial plan".</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<ol>
+<li><em>Working software over comprehensive documentation</em>.</li>
+<li><em>Customer collaboration over contract negotiation</em>.</li>
+<li><em>Individuals and interactions over processes and tools</em>.</li>
+<li><em>Responding to change over following a plan</em>.</li>
+</ol>
+</details>
+<h2 id="3-common-agile-practices">3. Common agile practices<a class="headerlink" href="#3-common-agile-practices" title="Permanent link">&para;</a></h2>
+<p>Agile methodologies share a set of practices. Many companies use them even if they do not follow a specific methodology.</p>
+<h3 id="31-user-stories">3.1. User stories<a class="headerlink" href="#31-user-stories" title="Permanent link">&para;</a></h3>
+<p>A <strong>user story</strong> is a short description of a feature, written from the point of view of the person who will use it. It usually follows this template:</p>
+<blockquote>
+<p>As a <strong>\&lt;type of user&gt;</strong>, I want <strong>\&lt;goal&gt;</strong> so that <strong>\&lt;benefit&gt;</strong>.</p>
+</blockquote>
+<div class="admonition example">
+<p class="admonition-title">User stories for an online shop</p>
+<ul>
+<li>As a <strong>customer</strong>, I want to <strong>save products in a wish list</strong> so that <strong>I can buy them later</strong>.</li>
+<li>As a <strong>customer</strong>, I want to <strong>pay with my credit card</strong> so that <strong>I do not need to go to the shop</strong>.</li>
+<li>As a <strong>shop manager</strong>, I want to <strong>see the products with low stock</strong> so that <strong>I can order them in time</strong>.</li>
+</ul>
+</div>
+<p>A user story is not a complete specification. It is a reminder for a conversation between the team and the customer. To know when a story is finished, the team adds <strong>acceptance criteria</strong>: conditions the feature must meet.</p>
+<div class="admonition example">
+<p class="admonition-title">Acceptance criteria</p>
+<p><em>As a customer, I want to save products in a wish list so that I can buy them later.</em></p>
+<ul>
+<li>The customer must be logged in to use the wish list.</li>
+<li>A product cannot appear twice in the list.</li>
+<li>The list is kept when the customer logs out and in again.</li>
+</ul>
+</div>
+<p>A good user story follows the <strong>INVEST</strong> rule. It is:</p>
+<table>
+<thead>
+<tr>
+<th>Letter</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>I</strong>ndependent</td>
+<td>It can be developed without depending on other stories.</td>
+</tr>
+<tr>
+<td><strong>N</strong>egotiable</td>
+<td>Details can be discussed and changed.</td>
+</tr>
+<tr>
+<td><strong>V</strong>aluable</td>
+<td>It gives value to the user or the customer.</td>
+</tr>
+<tr>
+<td><strong>E</strong>stimable</td>
+<td>The team can estimate its effort.</td>
+</tr>
+<tr>
+<td><strong>S</strong>mall</td>
+<td>It fits in one iteration.</td>
+</tr>
+<tr>
+<td><strong>T</strong>estable</td>
+<td>It is possible to check whether it is done.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition question">
+<p class="admonition-title">Exercise 2</p>
+<p>Rewrite these requirements as user stories using the template. Add two acceptance criteria to each one.</p>
+<ol>
+<li><em>"The system will send a reminder email."</em> (It is an app to book appointments at a dentist.)</li>
+<li><em>"Add a search bar."</em> (It is the website of a public library.)</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 2</summary>
+<p>There are many valid answers. For example:</p>
+<ol>
+<li>As a <strong>patient</strong>, I want to <strong>receive a reminder email the day before my appointment</strong> so that <strong>I do not forget it</strong>.<ul>
+<li>The email is sent 24 hours before the appointment.</li>
+<li>The email includes the date, time and a link to cancel the appointment.</li>
+</ul>
+</li>
+<li>As a <strong>library user</strong>, I want to <strong>search books by title or author</strong> so that <strong>I can check if the library has them</strong>.<ul>
+<li>The search works with partial words (searching <em>"Cerv"</em> finds <em>Cervantes</em>).</li>
+<li>Each result shows whether the book is available or on loan.</li>
+</ul>
+</li>
+</ol>
+</details>
+<h3 id="32-estimation-with-story-points">3.2. Estimation with story points<a class="headerlink" href="#32-estimation-with-story-points" title="Permanent link">&para;</a></h3>
+<p>Agile teams estimate how much effort each user story needs. Instead of hours, they often use <strong>story points</strong>: a relative measure of size and difficulty. A story worth 8 points is roughly four times bigger than a story worth 2 points.</p>
+<p>A popular technique is <strong>planning poker</strong>:</p>
+<ol>
+<li>Each team member has cards with numbers from a modified Fibonacci series: 1, 2, 3, 5, 8, 13, 20…</li>
+<li>The customer's representative explains a story.</li>
+<li>Everyone chooses a card secretly and all cards are shown at the same time.</li>
+<li>If the estimates differ a lot, the people with the highest and lowest values explain their reasons. Then the team votes again.</li>
+</ol>
+<p>After a few iterations, the team knows its <strong>velocity</strong>: the number of story points it completes in one iteration. Velocity helps to plan how much work fits in the next iteration.</p>
+<div class="admonition question">
+<p class="admonition-title">Exercise 3</p>
+<p>A team has completed 21, 18 and 24 story points in its last three iterations. The pending stories are worth 5, 8, 3, 13, 2 and 8 points, in order of priority.</p>
+<ol>
+<li>What is the team's average velocity?</li>
+<li>Which stories should the team plan for the next iteration?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 3</summary>
+<ol>
+<li>(21 + 18 + 24) / 3 = <strong>21 points</strong> per iteration.</li>
+<li>Taking stories in order of priority: 5 + 8 + 3 = 16. Adding the next one (13) would give 29, which is too much. The team can skip it and add the following story of 2 points: 16 + 2 = 18 points. Ideally, they would talk with the customer before skipping a high-priority story.</li>
+</ol>
+</details>
+<h3 id="33-pair-programming">3.3. Pair programming<a class="headerlink" href="#33-pair-programming" title="Permanent link">&para;</a></h3>
+<p>In <strong>pair programming</strong>, two programmers work together at the same computer:</p>
+<ul>
+<li>The <strong>driver</strong> writes the code.</li>
+<li>The <strong>navigator</strong> reviews each line as it is typed, thinks about the overall design and suggests improvements.</li>
+</ul>
+<p>They swap roles often, for example every 20 or 30 minutes. Pairs can also work remotely using tools that share the editor, such as Visual Studio Code Live Share.</p>
+<p><strong>Advantages</strong></p>
+<ul>
+<li>Fewer bugs and better design, because the code is reviewed while it is written.</li>
+<li>Knowledge spreads in the team: a junior learns from a senior, and several people know each part of the code.</li>
+<li>If someone leaves the team, others know their work.</li>
+<li>Fewer distractions: it is harder to get lost when someone is working with you.</li>
+</ul>
+<p><strong>Disadvantages</strong></p>
+<ul>
+<li>Two people work on one task, so it can look more expensive.</li>
+<li>Some people prefer to work alone and find it tiring.</li>
+<li>Differences in experience or personality can make the pair uncomfortable.</li>
+</ul>
+<h3 id="34-test-driven-development-tdd">3.4. Test-driven development (TDD)<a class="headerlink" href="#34-test-driven-development-tdd" title="Permanent link">&para;</a></h3>
+<p>In <strong>test-driven development</strong>, the programmer writes an automatic test <em>before</em> writing the code that makes it pass. An <strong>automatic test</strong> is a small program that runs a piece of code and checks that the result is the expected one.</p>
+<p>TDD follows a short cycle known as <strong>red, green, refactor</strong>:</p>
+<pre class="mermaid"><code>flowchart LR
+    R["1. Red&lt;br/&gt;Write a test that fails"] --&gt; G["2. Green&lt;br/&gt;Write the minimum code&lt;br/&gt;to pass the test"]
+    G --&gt; F["3. Refactor&lt;br/&gt;Improve the code&lt;br/&gt;keeping the tests green"]
+    F --&gt; R</code></pre>
+<ol>
+<li><strong>Red</strong>: write a test for a small piece of new behaviour. Run it: it fails because the code does not exist yet.</li>
+<li><strong>Green</strong>: write the simplest code that makes the test pass.</li>
+<li><strong>Refactor</strong>: improve the code (remove duplication, rename, simplify) without changing its behaviour. All tests must still pass.</li>
+</ol>
+<p><strong>Refactoring</strong> means changing the internal structure of the code without changing what it does.</p>
+<div class="admonition example">
+<p class="admonition-title">TDD with Java and JUnit</p>
+<p>We want a method that tells whether a year is a leap year. First we write a test with <strong>JUnit</strong>, the most used testing library for Java:</p>
+<div class="language-java highlight"><span class="filename">LeapYearTest.java</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">org.junit.jupiter.api.Test</span><span class="p">;</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kn">import static</span><span class="w"> </span><span class="nn">org.junit.jupiter.api.Assertions.*</span><span class="p">;</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="kd">class</span> <span class="nc">LeapYearTest</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="nd">@Test</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">yearDivisibleBy4IsLeap</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">        </span><span class="n">assertTrue</span><span class="p">(</span><span class="n">LeapYear</span><span class="p">.</span><span class="na">isLeap</span><span class="p">(</span><span class="mi">2024</span><span class="p">));</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>The test fails: the class <code>LeapYear</code> does not exist (red). Now we write the minimum code to pass it (green):</p>
+<div class="language-java highlight"><span class="filename">LeapYear.java</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">LeapYear</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="nf">isLeap</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">year</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">year</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="mi">4</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>Next, we add a new test: <code>assertFalse(LeapYear.isLeap(1900))</code>, because years divisible by 100 are not leap years unless they are divisible by 400. It fails (red), so we change the code to make it pass (green), and so on.</p>
+<p>You will learn to write JUnit tests in the software testing unit. For now, focus on the cycle.</p>
+</div>
+<p>The main advantages of TDD are that every feature has tests, bugs are found immediately and programmers do not write code that is not needed.</p>
+<h3 id="35-continuous-integration">3.5. Continuous integration<a class="headerlink" href="#35-continuous-integration" title="Permanent link">&para;</a></h3>
+<p><strong>Integrating</strong> code means joining the work of several developers into a single version of the product. If each developer works alone for weeks, joining everything at the end causes many conflicts and errors.</p>
+<p>With <strong>continuous integration</strong> (CI), developers join their changes into the main version of the code at least once a day. Each time, an automatic system compiles the project and runs all the tests. If something fails, the team fixes it immediately.</p>
+<p>Continuous integration needs two tools that you will study in this course:</p>
+<ul>
+<li>A <strong>version control system</strong>, such as Git, to share and join the code.</li>
+<li>A <strong>CI server or service</strong>, such as GitHub Actions or Jenkins, to compile and test automatically.</li>
+</ul>
+<h2 id="4-extreme-programming-xp">4. Extreme Programming (XP)<a class="headerlink" href="#4-extreme-programming-xp" title="Permanent link">&para;</a></h2>
+<p><strong>Extreme Programming</strong> (XP) is an agile methodology created by Kent Beck in the late 1990s. It is centred on programming practices. Its name comes from taking good practices to the extreme: if code reviews are good, review code all the time (pair programming); if testing is good, test all the time (TDD).</p>
+<p>XP is based on five <strong>values</strong>: communication, simplicity, feedback, courage and respect.</p>
+<p>Its main <strong>practices</strong> are:</p>
+<table>
+<thead>
+<tr>
+<th>Practice</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Planning game</td>
+<td>Customer and team choose the user stories for each release and iteration.</td>
+</tr>
+<tr>
+<td>Small releases</td>
+<td>New versions are delivered very often.</td>
+</tr>
+<tr>
+<td>Simple design</td>
+<td>Design only what is needed now.</td>
+</tr>
+<tr>
+<td>Test-driven development</td>
+<td>Tests are written before the code.</td>
+</tr>
+<tr>
+<td>Refactoring</td>
+<td>The code is improved continuously.</td>
+</tr>
+<tr>
+<td>Pair programming</td>
+<td>All production code is written by pairs.</td>
+</tr>
+<tr>
+<td>Collective code ownership</td>
+<td>Anyone can change any part of the code.</td>
+</tr>
+<tr>
+<td>Continuous integration</td>
+<td>Code is integrated and tested several times a day.</td>
+</tr>
+<tr>
+<td>Sustainable pace</td>
+<td>No long overtime: tired people make mistakes.</td>
+</tr>
+<tr>
+<td>On-site customer</td>
+<td>A customer representative works with the team every day.</td>
+</tr>
+<tr>
+<td>Coding standards</td>
+<td>Everyone follows the same style rules.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition question">
+<p class="admonition-title">Exercise 4</p>
+<p>Read the description of this team and say which XP practices it is applying and which ones it is breaking.</p>
+<p><em>"In our team, Lucía and Pablo always program together at the same computer. Before coding a new feature, they write the tests. Each developer is responsible for their own classes, and nobody else may change them. We deliver a new version to the customer every two weeks. This month we have worked until 10 p.m. every day to finish on time. We merge our code into the main branch only at the end of each month."</em></p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 4</summary>
+<p><strong>Applying:</strong></p>
+<ul>
+<li>Pair programming (Lucía and Pablo program together).</li>
+<li>Test-driven development (tests before code).</li>
+<li>Small releases (a version every two weeks).</li>
+</ul>
+<p><strong>Breaking:</strong></p>
+<ul>
+<li>Collective code ownership: each class belongs to one developer.</li>
+<li>Sustainable pace: working until 10 p.m. every day.</li>
+<li>Continuous integration: merging only once a month.</li>
+</ul>
+</details>
+<h2 id="5-references">5. References<a class="headerlink" href="#5-references" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="https://agilemanifesto.org/">Manifesto for Agile Software Development</a> and its <a href="https://agilemanifesto.org/principles.html">twelve principles</a>.</li>
+<li><a href="https://www.atlassian.com/agile/project-management/user-stories">User stories with examples and a template</a> (Atlassian).</li>
+<li><a href="https://martinfowler.com/bliki/TestDrivenDevelopment.html">Test Driven Development</a> (Martin Fowler).</li>
+<li><a href="https://martinfowler.com/articles/on-pair-programming.html">On Pair Programming</a> (Martin Fowler).</li>
+<li><a href="https://martinfowler.com/articles/continuousIntegration.html">Continuous Integration</a> (Martin Fowler).</li>
+<li><a href="http://www.extremeprogramming.org/">Extreme Programming: a gentle introduction</a>.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2021-2025 Francisco Pérez
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["navigation.instant", "navigation.top", "navigation.tracking", "toc.integrate", "toc.follow", "navigation.indexes", "content.code.annotate", "announce.dismiss", "content.code.copy"], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.50899def.min.js"></script>
+      
+        <script src="../js/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+      
+    
+  </body>
+</html>
