@@ -126,11 +126,18 @@ h6 {
   text-align: left;
 }
 /* Recuadro alrededor de las pestañas (=== "Linux" / === "Windows") para que se vea
-   dónde empieza y dónde termina el contenido. Usa variables del tema, así que
-   funciona en modo claro y oscuro */
+   dónde empieza y dónde termina el contenido. Usa el color primario del tema
+   (--md-primary-fg-color), así que funciona en modo claro y oscuro */
 .md-typeset .tabbed-set {
-  border: 1px solid var(--md-default-fg-color--lighter);
+  border: 1px solid var(--md-primary-fg-color);
   border-radius: 0.2rem;
+  overflow: hidden;
+}
+
+/* Barra de pestañas con un fondo suave del color primario y separada del contenido */
+.md-typeset .tabbed-set > .tabbed-labels {
+  background-color: color-mix(in srgb, var(--md-primary-fg-color) 8%, transparent);
+  box-shadow: 0 -1px var(--md-primary-fg-color) inset;
 }
 
 /* Margen interior del contenido; la barra de pestañas ocupa todo el ancho */

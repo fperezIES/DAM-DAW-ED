@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 380" width="890" height="380" role="img" aria-label="States of a file in Git: untracked, unmodified, modified and staged, and the commands that move a file between them" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>States of a file in Git: untracked, unmodified, modified and staged, and the commands that move a file between them</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker></defs>
+<rect x="0" y="0" width="890" height="380" rx="12" fill="#FFFFFF"/>
+<!-- transitions -->
+<path d="M150,150 C150,90 260,75 353,75" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="200" y="82" text-anchor="end" font-size="14" fill="#616161" font-style="italic">edit the file</text>
+<path d="M535,75 C630,75 740,90 740,148" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="690" y="82" font-size="14" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">git add</text>
+<path d="M650,185 L242,185" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="445" y="175" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">git commit</text>
+<path d="M535,325 C630,325 740,290 740,222" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="690" y="322" font-size="14" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">git add</text>
+<path d="M150,222 C150,290 260,325 353,325" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="200" y="322" text-anchor="end" font-size="14" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">git rm --cached</text>
+<!-- states -->
+<rect x="60" y="150" width="180" height="70" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="150" y="180" text-anchor="middle" font-size="17" fill="#2E7D32" font-weight="bold">Unmodified</text>
+<text x="150" y="203" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">Same as the last commit</text>
+<rect x="355" y="40" width="180" height="70" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="445" y="70" text-anchor="middle" font-size="17" fill="#EF6C00" font-weight="bold">Modified</text>
+<text x="445" y="93" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">Changed, not staged</text>
+<rect x="650" y="150" width="180" height="70" rx="8" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="740" y="180" text-anchor="middle" font-size="17" fill="#0277BD" font-weight="bold">Staged</text>
+<text x="740" y="203" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">Goes in the next commit</text>
+<rect x="355" y="290" width="180" height="70" rx="8" fill="#F5F5F5" stroke="#757575" stroke-width="2"/>
+<text x="445" y="320" text-anchor="middle" font-size="17" fill="#616161" font-weight="bold">Untracked</text>
+<text x="445" y="343" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">New, unknown to Git</text>
+</svg>

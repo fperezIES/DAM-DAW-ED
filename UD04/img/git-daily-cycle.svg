@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 360" width="890" height="360" role="img" aria-label="The daily cycle with Git: pull, edit files, add, commit, push" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>The daily cycle with Git: pull, edit files, add, commit, push</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker></defs>
+<rect x="0" y="0" width="890" height="360" rx="12" fill="#FFFFFF"/>
+<!-- inner loop: commit -> edit -->
+<path d="M775,110 C745,55 365,55 335,108" fill="none" stroke="#757575" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<text x="555" y="42" text-anchor="middle" font-size="13.5" fill="#616161" font-style="italic">More changes? Keep working and commit again</text>
+<!-- boxes -->
+<rect x="30" y="110" width="170" height="80" rx="8" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/>
+<text x="115" y="145" text-anchor="middle" font-size="17" fill="#5E35B1" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">git pull</text>
+<text x="115" y="170" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">Get the latest version</text>
+<rect x="250" y="110" width="170" height="80" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="335" y="145" text-anchor="middle" font-size="17" fill="#2E7D32" font-weight="bold">Edit files</text>
+<text x="335" y="170" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">In the working directory</text>
+<rect x="470" y="110" width="170" height="80" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="555" y="145" text-anchor="middle" font-size="17" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">git add</text>
+<text x="555" y="170" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">Stage the changes</text>
+<rect x="690" y="110" width="170" height="80" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="775" y="145" text-anchor="middle" font-size="17" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">git commit</text>
+<text x="775" y="170" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">Save a snapshot</text>
+<rect x="690" y="240" width="170" height="80" rx="8" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/>
+<text x="775" y="275" text-anchor="middle" font-size="17" fill="#5E35B1" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">git push</text>
+<text x="775" y="300" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">Share your work</text>
+<!-- main cycle arrows -->
+<path d="M200,150 L248,150" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M420,150 L468,150" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M640,150 L688,150" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M775,190 L775,238" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M690,280 L115,280 L115,192" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="400" y="270" text-anchor="middle" font-size="13.5" fill="#616161" font-style="italic">Next working session</text>
+<!-- legend -->
+<rect x="30" y="318" width="16" height="16" rx="3" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.5"/>
+<text x="54" y="331" font-size="13" fill="#212121">Only on your computer</text>
+<rect x="230" y="318" width="16" height="16" rx="3" fill="#EDE7F6" stroke="#5E35B1" stroke-width="1.5"/>
+<text x="254" y="331" font-size="13" fill="#212121">Talks to the remote (GitHub)</text>
+</svg>

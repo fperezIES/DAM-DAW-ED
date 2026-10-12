@@ -14,7 +14,7 @@
         <link rel="prev" href="1.version.control.html">
       
       
-        <link rel="next" href="3.git.branches.html">
+        <link rel="next" href="3.github.html">
       
       
       <link rel="icon" href="../img/logo.svg">
@@ -731,6 +731,8 @@
       
         
       
+        
+      
     
     
     
@@ -971,64 +973,55 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#7-tags" class="md-nav__link">
+  <a href="#7-undoing-changes" class="md-nav__link">
     <span class="md-ellipsis">
-      7. Tags
+      7. Undoing changes
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#8-undoing-changes" class="md-nav__link">
-    <span class="md-ellipsis">
-      8. Undoing changes
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="8. Undoing changes">
+    <nav class="md-nav" aria-label="7. Undoing changes">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#81-discard-changes-in-the-working-directory" class="md-nav__link">
+  <a href="#71-discard-changes-in-the-working-directory" class="md-nav__link">
     <span class="md-ellipsis">
-      8.1. Discard changes in the working directory
+      7.1. Discard changes in the working directory
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#82-unstage-a-file" class="md-nav__link">
+  <a href="#72-unstage-a-file" class="md-nav__link">
     <span class="md-ellipsis">
-      8.2. Unstage a file
+      7.2. Unstage a file
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#83-fix-the-last-commit" class="md-nav__link">
+  <a href="#73-fix-the-last-commit" class="md-nav__link">
     <span class="md-ellipsis">
-      8.3. Fix the last commit
+      7.3. Fix the last commit
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#84-undo-a-commit-with-git-revert" class="md-nav__link">
+  <a href="#74-undo-a-commit-with-git-revert" class="md-nav__link">
     <span class="md-ellipsis">
-      8.4. Undo a commit with git revert
+      7.4. Undo a commit with git revert
     </span>
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#85-git-reset-rewriting-history" class="md-nav__link">
+  <a href="#75-git-reset-rewriting-history" class="md-nav__link">
     <span class="md-ellipsis">
-      8.5. git reset: rewriting history
+      7.5. git reset: rewriting history
     </span>
   </a>
   
@@ -1040,18 +1033,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#9-summary" class="md-nav__link">
+  <a href="#8-summary" class="md-nav__link">
     <span class="md-ellipsis">
-      9. Summary
+      8. Summary
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#10-references" class="md-nav__link">
+  <a href="#9-references" class="md-nav__link">
     <span class="md-ellipsis">
-      10. References
+      9. References
     </span>
   </a>
   
@@ -1073,12 +1066,12 @@
   
   
     <li class="md-nav__item">
-      <a href="3.git.branches.html" class="md-nav__link">
+      <a href="3.github.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    3. Branches
+    3. Remote repositories and GitHub
     
   </span>
   
@@ -1096,12 +1089,12 @@
   
   
     <li class="md-nav__item">
-      <a href="4.github.html" class="md-nav__link">
+      <a href="4.git.branches.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    4. Remote repositories and GitHub
+    4. Branches
     
   </span>
   
@@ -1119,12 +1112,35 @@
   
   
     <li class="md-nav__item">
-      <a href="5.git.in.the.ide.html" class="md-nav__link">
+      <a href="5.github.collaboration.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    5. Git in the IDE
+    5. Collaborating on GitHub
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="6.git.in.the.ide.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    6. Git in the IDE
     
   </span>
   
@@ -1228,7 +1244,7 @@
 </tr>
 </tbody>
 </table>
-<p>Both names work exactly the same; only the name is different. But if your local repository uses <code>master</code> and the GitHub repository uses <code>main</code>, you will end up with <strong>two different branches</strong> when you push (see page 4). To avoid it, configure Git once so that new repositories also use <code>main</code>:</p>
+<p>Both names work exactly the same; only the name is different. But if your repository uses <code>master</code> and you later upload it to a GitHub repository that uses <code>main</code> (page 3), you will end up with <strong>two different branches</strong>. To avoid it, configure Git once so that new repositories also use <code>main</code>:</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>init.defaultBranch<span class="w"> </span>main
 </span></code></pre></div>
 <p>In old tutorials and projects you will still find <code>master</code>. In these notes we always use <code>main</code>.</p>
@@ -1296,6 +1312,10 @@
 </span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>
 </span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="go">nothing to commit (create/copy files and use &quot;git add&quot; to track)</span>
 </span></code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">What is a branch?</p>
+<p>A <strong>branch</strong> is a line of work inside the repository. For now your repository has only one, called <code>main</code>, and that is all you need in this page. You will learn to create and join branches in page 4.</p>
+</div>
 <div class="admonition question">
 <p class="admonition-title">Exercise 1</p>
 <ol>
@@ -1448,7 +1468,7 @@
 </span><span id="__span-15-11"><a id="__codelineno-15-11" name="__codelineno-15-11" href="#__codelineno-15-11"></a>
 </span><span id="__span-15-12"><a id="__codelineno-15-12" name="__codelineno-15-12" href="#__codelineno-15-12"></a><span class="go">    Add notes file</span>
 </span></code></pre></div>
-<p><code>HEAD</code> marks the commit you are working on now. You will learn more about it in the next page.</p>
+<p><code>HEAD</code> marks the commit you are working on now. You will learn more about it in page 4.</p>
 <p>Useful options:</p>
 <table>
 <thead>
@@ -1464,7 +1484,7 @@
 </tr>
 <tr>
 <td><code>git log --oneline --graph --all</code></td>
-<td>All the branches, drawn as a graph. <strong>The most useful one.</strong></td>
+<td>The history drawn as a graph, including all the branches. <strong>The most useful one</strong> once you work with branches (page 4).</td>
 </tr>
 <tr>
 <td><code>git log -3</code></td>
@@ -1657,81 +1677,45 @@
 </span><span id="__span-22-2"><a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;Add .gitignore&quot;</span>
 </span></code></pre></div>
 </details>
-<h2 id="7-tags">7. Tags<a class="headerlink" href="#7-tags" title="Permanent link">&para;</a></h2>
-<p>A <strong>tag</strong> is a name attached to a specific commit, usually to mark a <strong>version</strong> of the software (<code>v1.0</code>, <code>v2.1.3</code>). Unlike branches, tags do not move.</p>
-<p>There are two kinds:</p>
-<ul>
-<li><strong>Lightweight tag</strong>: just a name pointing to a commit.</li>
-<li><strong>Annotated tag</strong> (<code>-a</code>): also stores the author, the date and a message. Use annotated tags for releases.</li>
-</ul>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>git<span class="w"> </span>tag<span class="w"> </span>v1.0<span class="w">                                  </span><span class="c1"># lightweight tag on the current commit</span>
-</span><span id="__span-23-2"><a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a>git<span class="w"> </span>tag<span class="w"> </span>-a<span class="w"> </span>v1.1<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;Version with CSS styles&quot;</span><span class="w">  </span><span class="c1"># annotated tag on the current commit</span>
-</span><span id="__span-23-3"><a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a>git<span class="w"> </span>tag<span class="w"> </span>-a<span class="w"> </span>v0.9<span class="w"> </span>3f2a1c9<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;First prototype&quot;</span><span class="w">  </span><span class="c1"># tag an older commit by its hash</span>
-</span><span id="__span-23-4"><a id="__codelineno-23-4" name="__codelineno-23-4" href="#__codelineno-23-4"></a>git<span class="w"> </span>tag<span class="w">                                       </span><span class="c1"># list the tags</span>
-</span><span id="__span-23-5"><a id="__codelineno-23-5" name="__codelineno-23-5" href="#__codelineno-23-5"></a>git<span class="w"> </span>show<span class="w"> </span>v1.1<span class="w">                                 </span><span class="c1"># show the tag and its commit</span>
-</span><span id="__span-23-6"><a id="__codelineno-23-6" name="__codelineno-23-6" href="#__codelineno-23-6"></a>git<span class="w"> </span>tag<span class="w"> </span>-d<span class="w"> </span>v0.9<span class="w">                               </span><span class="c1"># delete a tag</span>
-</span></code></pre></div>
-<div class="admonition note">
-<p class="admonition-title">Semantic versioning</p>
-<p>Most projects name their versions with <a href="https://semver.org/">Semantic Versioning</a>: <code>MAJOR.MINOR.PATCH</code>. Increase <strong>PATCH</strong> for bug fixes (<code>1.4.2</code> → <code>1.4.3</code>), <strong>MINOR</strong> for new compatible features (<code>1.4.3</code> → <code>1.5.0</code>) and <strong>MAJOR</strong> for changes that break compatibility (<code>1.5.0</code> → <code>2.0.0</code>).</p>
-</div>
-<div class="admonition question">
-<p class="admonition-title">Exercise 5</p>
-<ol>
-<li>Look at the history of <code>git-practice</code> with <code>git log --oneline</code>.</li>
-<li>Tag the <strong>first</strong> commit as <code>v0.1</code> and the last one as <code>v1.0</code> (annotated, with a message).</li>
-<li>List the tags and show the log again. Where do the tags appear?</li>
-</ol>
-</div>
-<details class="success">
-<summary>Solution: Exercise 5</summary>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w">                     </span><span class="c1"># copy the hash of the first (bottom) commit</span>
-</span><span id="__span-24-2"><a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>git<span class="w"> </span>tag<span class="w"> </span>v0.1<span class="w"> </span>3f2a1c9<span class="w">                  </span><span class="c1"># use your own hash</span>
-</span><span id="__span-24-3"><a id="__codelineno-24-3" name="__codelineno-24-3" href="#__codelineno-24-3"></a>git<span class="w"> </span>tag<span class="w"> </span>-a<span class="w"> </span>v1.0<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;First stable version&quot;</span>
-</span><span id="__span-24-4"><a id="__codelineno-24-4" name="__codelineno-24-4" href="#__codelineno-24-4"></a>git<span class="w"> </span>tag
-</span><span id="__span-24-5"><a id="__codelineno-24-5" name="__codelineno-24-5" href="#__codelineno-24-5"></a>git<span class="w"> </span>log<span class="w"> </span>--oneline
-</span></code></pre></div>
-<p>The log shows the tags next to the commits: <code>a71b3e0 (HEAD -&gt; main, tag: v1.0) ...</code>.</p>
-</details>
-<h2 id="8-undoing-changes">8. Undoing changes<a class="headerlink" href="#8-undoing-changes" title="Permanent link">&para;</a></h2>
+<h2 id="7-undoing-changes">7. Undoing changes<a class="headerlink" href="#7-undoing-changes" title="Permanent link">&para;</a></h2>
 <p>Mistakes happen. The right command depends on <strong>where</strong> the change is:</p>
 <pre class="mermaid"><code>flowchart TD
     Q{Where is the change&lt;br&gt;you want to undo?}
     Q --&gt;|"Edited, not staged"| R1["git restore file&lt;br&gt;&lt;small&gt;discards the changes ⚠️&lt;/small&gt;"]
     Q --&gt;|"Staged, not committed"| R2["git restore --staged file&lt;br&gt;&lt;small&gt;keeps the changes, unstages them&lt;/small&gt;"]
-    Q --&gt;|"Last commit, not pushed"| R3["git commit --amend&lt;br&gt;&lt;small&gt;fixes the message or adds files&lt;/small&gt;"]
-    Q --&gt;|"Commit already shared"| R4["git revert hash&lt;br&gt;&lt;small&gt;new commit that undoes it&lt;/small&gt;"]
+    Q --&gt;|"In the last commit"| R3["git commit --amend&lt;br&gt;&lt;small&gt;fixes the message or adds files&lt;/small&gt;"]
+    Q --&gt;|"In an older commit"| R4["git revert hash&lt;br&gt;&lt;small&gt;new commit that undoes it&lt;/small&gt;"]
     classDef safe fill:#E8F5E9,stroke:#2E7D32,color:#212121
     classDef warn fill:#FFF3E0,stroke:#EF6C00,color:#212121
     class R2,R4 safe
     class R1,R3 warn</code></pre>
-<h3 id="81-discard-changes-in-the-working-directory">8.1. Discard changes in the working directory<a class="headerlink" href="#81-discard-changes-in-the-working-directory" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>git<span class="w"> </span>restore<span class="w"> </span>index.html<span class="w">      </span><span class="c1"># back to the last committed (or staged) version</span>
-</span><span id="__span-25-2"><a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a>git<span class="w"> </span>restore<span class="w"> </span>.<span class="w">               </span><span class="c1"># discard all unstaged changes</span>
+<h3 id="71-discard-changes-in-the-working-directory">7.1. Discard changes in the working directory<a class="headerlink" href="#71-discard-changes-in-the-working-directory" title="Permanent link">&para;</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>git<span class="w"> </span>restore<span class="w"> </span>index.html<span class="w">      </span><span class="c1"># back to the last committed (or staged) version</span>
+</span><span id="__span-23-2"><a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a>git<span class="w"> </span>restore<span class="w"> </span>.<span class="w">               </span><span class="c1"># discard all unstaged changes</span>
 </span></code></pre></div>
 <div class="admonition warning">
 <p class="admonition-title">There is no way back</p>
 <p><code>git restore</code> throws your changes away. Git cannot recover them because they were never committed.</p>
 </div>
-<h3 id="82-unstage-a-file">8.2. Unstage a file<a class="headerlink" href="#82-unstage-a-file" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>git<span class="w"> </span>restore<span class="w"> </span>--staged<span class="w"> </span>index.html<span class="w">     </span><span class="c1"># the changes stay in the working directory</span>
+<h3 id="72-unstage-a-file">7.2. Unstage a file<a class="headerlink" href="#72-unstage-a-file" title="Permanent link">&para;</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>git<span class="w"> </span>restore<span class="w"> </span>--staged<span class="w"> </span>index.html<span class="w">     </span><span class="c1"># the changes stay in the working directory</span>
 </span></code></pre></div>
-<h3 id="83-fix-the-last-commit">8.3. Fix the last commit<a class="headerlink" href="#83-fix-the-last-commit" title="Permanent link">&para;</a></h3>
+<h3 id="73-fix-the-last-commit">7.3. Fix the last commit<a class="headerlink" href="#73-fix-the-last-commit" title="Permanent link">&para;</a></h3>
 <p>If you forgot a file or wrote a wrong message:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>git<span class="w"> </span>add<span class="w"> </span>forgotten-file.css
-</span><span id="__span-27-2"><a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a>git<span class="w"> </span>commit<span class="w"> </span>--amend<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;Add home page with styles&quot;</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>git<span class="w"> </span>add<span class="w"> </span>forgotten-file.css
+</span><span id="__span-25-2"><a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a>git<span class="w"> </span>commit<span class="w"> </span>--amend<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;Add home page with styles&quot;</span>
 </span></code></pre></div>
-<p><code>--amend</code> replaces the last commit with a new one. Use it <strong>only if you have not pushed</strong> the commit yet.</p>
-<h3 id="84-undo-a-commit-with-git-revert">8.4. Undo a commit with <code>git revert</code><a class="headerlink" href="#84-undo-a-commit-with-git-revert" title="Permanent link">&para;</a></h3>
-<p><code>git revert</code> creates a <strong>new commit</strong> that does the opposite of an old one. The history is kept, so it is safe even if other people already have the commit:</p>
-<div class="language-console highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="gp">$ </span>git<span class="w"> </span>log<span class="w"> </span>--oneline
-</span><span id="__span-28-2"><a id="__codelineno-28-2" name="__codelineno-28-2" href="#__codelineno-28-2"></a><span class="go">c4d5e6f (HEAD -&gt; main) Add banner with wrong colours</span>
-</span><span id="__span-28-3"><a id="__codelineno-28-3" name="__codelineno-28-3" href="#__codelineno-28-3"></a><span class="go">a71b3e0 Add author to notes</span>
-</span><span id="__span-28-4"><a id="__codelineno-28-4" name="__codelineno-28-4" href="#__codelineno-28-4"></a><span class="go">3f2a1c9 Add notes file</span>
-</span><span id="__span-28-5"><a id="__codelineno-28-5" name="__codelineno-28-5" href="#__codelineno-28-5"></a><span class="gp">$ </span>git<span class="w"> </span>revert<span class="w"> </span>c4d5e6f<span class="w"> </span>--no-edit
-</span><span id="__span-28-6"><a id="__codelineno-28-6" name="__codelineno-28-6" href="#__codelineno-28-6"></a><span class="go">[main 9e8d7c6] Revert &quot;Add banner with wrong colours&quot;</span>
+<p><code>--amend</code> does not modify the last commit: it <strong>replaces</strong> it with a new commit, with a different hash. The old commit disappears from the history.</p>
+<h3 id="74-undo-a-commit-with-git-revert">7.4. Undo a commit with <code>git revert</code><a class="headerlink" href="#74-undo-a-commit-with-git-revert" title="Permanent link">&para;</a></h3>
+<p><code>git revert</code> creates a <strong>new commit</strong> that does the opposite of an old one. Nothing disappears from the history: you can still see the wrong commit and the commit that undid it.</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="gp">$ </span>git<span class="w"> </span>log<span class="w"> </span>--oneline
+</span><span id="__span-26-2"><a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a><span class="go">c4d5e6f (HEAD -&gt; main) Add banner with wrong colours</span>
+</span><span id="__span-26-3"><a id="__codelineno-26-3" name="__codelineno-26-3" href="#__codelineno-26-3"></a><span class="go">a71b3e0 Add author to notes</span>
+</span><span id="__span-26-4"><a id="__codelineno-26-4" name="__codelineno-26-4" href="#__codelineno-26-4"></a><span class="go">3f2a1c9 Add notes file</span>
+</span><span id="__span-26-5"><a id="__codelineno-26-5" name="__codelineno-26-5" href="#__codelineno-26-5"></a><span class="gp">$ </span>git<span class="w"> </span>revert<span class="w"> </span>c4d5e6f<span class="w"> </span>--no-edit
+</span><span id="__span-26-6"><a id="__codelineno-26-6" name="__codelineno-26-6" href="#__codelineno-26-6"></a><span class="go">[main 9e8d7c6] Revert &quot;Add banner with wrong colours&quot;</span>
 </span></code></pre></div>
-<h3 id="85-git-reset-rewriting-history">8.5. <code>git reset</code>: rewriting history<a class="headerlink" href="#85-git-reset-rewriting-history" title="Permanent link">&para;</a></h3>
+<h3 id="75-git-reset-rewriting-history">7.5. <code>git reset</code>: rewriting history<a class="headerlink" href="#75-git-reset-rewriting-history" title="Permanent link">&para;</a></h3>
 <p><code>git reset</code> moves the branch back to an older commit and <strong>deletes the newer commits from the history</strong>:</p>
 <table>
 <thead>
@@ -1764,30 +1748,30 @@
 </tbody>
 </table>
 <p><code>HEAD~1</code> means <em>the commit before HEAD</em>; <code>HEAD~3</code> means three commits back.</p>
-<div class="admonition warning">
-<p class="admonition-title">Never use <code>git reset</code> on commits you have already pushed</p>
-<p>Your history would be different from the one on the server and from your teammates' copies. To push it you would need <code>git push --force</code>, which <strong>deletes other people's work</strong> from the server. For shared commits, use <code>git revert</code>.</p>
+<div class="admonition note">
+<p class="admonition-title">Rewriting history</p>
+<p><code>git commit --amend</code> and <code>git reset</code> <strong>rewrite the history</strong>: they remove commits and put others in their place. On your own computer this is fine. Once you share your commits with other people, it causes serious problems; page 3 explains why and what to do instead.</p>
 </div>
 <div class="admonition question">
-<p class="admonition-title">Exercise 6</p>
+<p class="admonition-title">Exercise 5</p>
 <p>In <code>git-practice</code>, solve each situation with the right command:</p>
 <ol>
 <li>You have edited <code>notes.txt</code> and you want to go back to the last committed version.</li>
 <li>You ran <code>git add .</code> and staged <code>secret.txt</code> by mistake. You want to keep the file, but not commit it.</li>
-<li>You have just committed with the message <code>fix</code>. Nobody else has the commit. Change the message to <code>Fix typo in notes</code>.</li>
-<li>Your last commit, already pushed to the team's server, broke the application. Undo it.</li>
+<li>You have just committed with the message <code>fix</code>. Change the message to <code>Fix typo in notes</code>.</li>
+<li>Three commits ago you added a line to <code>notes.txt</code> that you no longer want. Undo that commit, but keep a record of it in the history.</li>
 </ol>
 </div>
 <details class="success">
-<summary>Solution: Exercise 6</summary>
+<summary>Solution: Exercise 5</summary>
 <ol>
 <li><code>git restore notes.txt</code></li>
 <li><code>git restore --staged secret.txt</code> (and add it to <code>.gitignore</code> so it does not happen again).</li>
 <li><code>git commit --amend -m "Fix typo in notes"</code></li>
-<li><code>git revert &lt;hash of the commit&gt;</code> and then push the new commit. Do not use <code>git reset</code>: the commit is shared.</li>
+<li><code>git revert &lt;hash of the commit&gt;</code>. Use <code>git log --oneline</code> to find the hash.</li>
 </ol>
 </details>
-<h2 id="9-summary">9. Summary<a class="headerlink" href="#9-summary" title="Permanent link">&para;</a></h2>
+<h2 id="8-summary">8. Summary<a class="headerlink" href="#8-summary" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
@@ -1833,10 +1817,6 @@
 <td>Deletes / renames a tracked file.</td>
 </tr>
 <tr>
-<td><code>git tag -a v1.0 -m "…"</code></td>
-<td>Tags the current commit.</td>
-</tr>
-<tr>
 <td><code>git restore &lt;file&gt;</code></td>
 <td>Discards unstaged changes.</td>
 </tr>
@@ -1846,7 +1826,7 @@
 </tr>
 <tr>
 <td><code>git commit --amend</code></td>
-<td>Fixes the last (unpushed) commit.</td>
+<td>Replaces the last commit.</td>
 </tr>
 <tr>
 <td><code>git revert &lt;commit&gt;</code></td>
@@ -1854,13 +1834,13 @@
 </tr>
 </tbody>
 </table>
-<h2 id="10-references">10. References<a class="headerlink" href="#10-references" title="Permanent link">&para;</a></h2>
+<h2 id="9-references">9. References<a class="headerlink" href="#9-references" title="Permanent link">&para;</a></h2>
 <ul>
 <li><a href="https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository"><em>Pro Git</em>, chapter 2: Git Basics</a>.</li>
 <li><a href="https://git-scm.com/docs">Git reference manual</a>: official documentation of every command. You can also run <code>git help &lt;command&gt;</code>.</li>
 <li><a href="https://education.github.com/git-cheat-sheet-education.pdf">GitHub Git cheat sheet</a> (PDF).</li>
 <li><a href="https://github.com/github/gitignore">gitignore templates</a> (GitHub).</li>
-<li><a href="https://www.conventionalcommits.org/en/v1.0.0/">Conventional Commits</a> and <a href="https://semver.org/">Semantic Versioning</a>.</li>
+<li><a href="https://www.conventionalcommits.org/en/v1.0.0/">Conventional Commits</a>.</li>
 </ul>
 
 
@@ -1897,7 +1877,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Copyright © 2021-2025 Francisco Pérez
+      Copyright © 2026-2027 Francisco Pérez
     </div>
   
   

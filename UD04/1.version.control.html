@@ -731,6 +731,8 @@
       
         
       
+        
+      
     
     
     
@@ -1028,12 +1030,12 @@
   
   
     <li class="md-nav__item">
-      <a href="3.git.branches.html" class="md-nav__link">
+      <a href="3.github.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    3. Branches
+    3. Remote repositories and GitHub
     
   </span>
   
@@ -1051,12 +1053,12 @@
   
   
     <li class="md-nav__item">
-      <a href="4.github.html" class="md-nav__link">
+      <a href="4.git.branches.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    4. Remote repositories and GitHub
+    4. Branches
     
   </span>
   
@@ -1074,12 +1076,35 @@
   
   
     <li class="md-nav__item">
-      <a href="5.git.in.the.ide.html" class="md-nav__link">
+      <a href="5.github.collaboration.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    5. Git in the IDE
+    5. Collaborating on GitHub
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="6.git.in.the.ide.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    6. Git in the IDE
     
   </span>
   
@@ -1259,7 +1284,7 @@
 </tr>
 </tbody>
 </table>
-<p>You can use Git without GitHub (only on your computer, or with another platform). GitHub, on the other hand, is built on top of Git. You will learn Git first and then connect it to GitHub in page 4.</p>
+<p>You can use Git without GitHub (only on your computer, or with another platform). GitHub, on the other hand, is built on top of Git. You will learn Git first and then connect it to GitHub in page 3.</p>
 <h2 id="4-how-git-works">4. How Git works<a class="headerlink" href="#4-how-git-works" title="Permanent link">&para;</a></h2>
 <h3 id="41-snapshots-not-differences">4.1. Snapshots, not differences<a class="headerlink" href="#41-snapshots-not-differences" title="Permanent link">&para;</a></h3>
 <p>Many VCS store each version as a list of <strong>differences</strong> with the previous one. Git works differently: every commit is a <strong>snapshot</strong> of the whole project at that moment. To be efficient, if a file has not changed, Git does not store it again; it just points to the copy it already has.</p>
@@ -1319,13 +1344,7 @@
 </tr>
 </tbody>
 </table>
-<pre class="mermaid"><code>stateDiagram-v2
-    direction LR
-    Untracked --&gt; Staged: git add
-    Unmodified --&gt; Modified: edit the file
-    Modified --&gt; Staged: git add
-    Staged --&gt; Unmodified: git commit
-    Unmodified --&gt; Untracked: git rm --cached</code></pre>
+<p><img alt="States of a file: editing an unmodified file makes it modified, git add stages a modified or untracked file, git commit makes it unmodified again, and git rm --cached makes it untracked" src="img/git-file-states.svg" /></p>
 <div class="admonition question">
 <p class="admonition-title">Exercise 2</p>
 <p>You create a repository and do these steps. Say the state of <code>index.html</code> and <code>style.css</code> after each step.</p>
@@ -1424,7 +1443,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Copyright © 2021-2025 Francisco Pérez
+      Copyright © 2026-2027 Francisco Pérez
     </div>
   
   

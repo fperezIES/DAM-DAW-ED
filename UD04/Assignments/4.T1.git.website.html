@@ -725,6 +725,8 @@
       
         
       
+        
+      
     
     
     
@@ -818,12 +820,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../3.git.branches.html" class="md-nav__link">
+      <a href="../3.github.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    3. Branches
+    3. Remote repositories and GitHub
     
   </span>
   
@@ -841,12 +843,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../4.github.html" class="md-nav__link">
+      <a href="../4.git.branches.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    4. Remote repositories and GitHub
+    4. Branches
     
   </span>
   
@@ -864,12 +866,35 @@
   
   
     <li class="md-nav__item">
-      <a href="../5.git.in.the.ide.html" class="md-nav__link">
+      <a href="../5.github.collaboration.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    5. Git in the IDE
+    5. Collaborating on GitHub
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../6.git.in.the.ide.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    6. Git in the IDE
     
   </span>
   
@@ -916,7 +941,7 @@
 <li>
 <p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5M12 8v11.5c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5m1 3.5c1.11-.68 2.6-1 4.5-1 .91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23q-2.655 0-4.5.84zm4.5.17c-1.71 0-3.21.26-4.5.79v1.69c1.11-.65 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23m2.5 2.9c-.87-.16-1.71-.24-2.5-.24-1.83 0-3.33.27-4.5.8v1.69c1.11-.66 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24z"/></svg></span> <strong>Based on</strong></p>
 <hr />
-<p>All the pages of UD04, especially <a href="../2.git.basics.html">2. Git basics</a>, <a href="../3.git.branches.html">3. Branches</a> and <a href="../4.github.html">4. GitHub</a>.</p>
+<p>All the pages of UD04, especially <a href="../2.git.basics.html">2. Git basics</a>, <a href="../3.github.html">3. Remote repositories and GitHub</a>, <a href="../4.git.branches.html">4. Branches</a> and <a href="../6.git.in.the.ide.html">6. Git in the IDE</a>. The parts follow the order of the notes.</p>
 </li>
 <li>
 <p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg></span> <strong>Deliverable</strong></p>
@@ -936,8 +961,8 @@
 <ul>
 <li>Work on a <strong>clone</strong> of the repository on your computer. <strong>Push</strong> your changes to GitHub at the end of every part: the history on GitHub is part of the evaluation.</li>
 <li>Use <strong>exactly</strong> the branch names, tag names and commit messages given in each part.</li>
-<li>Use the <strong>command line</strong> unless a part says otherwise. Part 3 must be done from the IDE.</li>
-<li>Do not rewrite the history (<code>git reset</code>, <code>git commit --amend</code> after pushing, <code>git push --force</code>). If you make a mistake, fix it with a new commit.</li>
+<li>Use the <strong>command line</strong> unless a part says otherwise. Part 8 must be done from the IDE.</li>
+<li>Do not rewrite the history once it is pushed (<code>git reset</code>, <code>git commit --amend</code>, <code>git push --force</code>); see <a href="../3.github.html#5-do-not-rewrite-shared-history">section 5 of page 3</a>. If you make a mistake, fix it with a new commit or with <code>git revert</code>.</li>
 </ul>
 </div>
 <h3 id="11-the-document-you-will-submit">1.1. The document you will submit<a class="headerlink" href="#11-the-document-you-will-submit" title="Permanent link">&para;</a></h3>
@@ -946,7 +971,7 @@
 <li>The <strong>URL of your public GitHub repository</strong>.</li>
 <li>The <strong>URL of your website</strong> on GitHub Pages.</li>
 <li>For each part, the <strong>sequence of commands</strong> you used, in a code block, with a short explanation when it helps.</li>
-<li>The screenshots requested in parts 3 and 5.</li>
+<li>The screenshots requested in parts 6 and 8.</li>
 <li>At the end, the output of <code>git log --oneline --graph --all</code>.</li>
 </ol>
 <p>Submit it as a <strong>PDF</strong> called <code>4.T1_Surname_Name.pdf</code>.</p>
@@ -956,6 +981,7 @@
 </div>
 <h2 id="2-tasks">2. Tasks<a class="headerlink" href="#2-tasks" title="Permanent link">&para;</a></h2>
 <h3 id="21-part-1-create-the-repository-2-points">2.1. Part 1: Create the repository (2 points)<a class="headerlink" href="#21-part-1-create-the-repository-2-points" title="Permanent link">&para;</a></h3>
+<p><em>Notes:</em> <a href="../3.github.html#2-creating-a-repository-on-github">3. Remote repositories and GitHub, section 2</a>.</p>
 <ol>
 <li>Create a new <strong>public</strong> repository on GitHub called <strong><code>ed-git-website</code></strong>, with a <code>README.md</code> file.</li>
 <li>Edit the <code>README.md</code> (on GitHub or later on your computer) so that it includes:<ul>
@@ -967,6 +993,7 @@
 <li>Write the URL of the repository in your document.</li>
 </ol>
 <h3 id="22-part-2-add-and-style-a-web-page-1-point">2.2. Part 2: Add and style a web page (1 point)<a class="headerlink" href="#22-part-2-add-and-style-a-web-page-1-point" title="Permanent link">&para;</a></h3>
+<p><em>Notes:</em> <a href="../2.git.basics.html#4-recording-changes">2. Git basics, section 4</a> and <a href="../3.github.html#4-working-with-a-remote">3. Remote repositories and GitHub, section 4</a>.</p>
 <ol>
 <li><strong>Clone</strong> the repository to your computer.</li>
 <li>Create an <code>index.html</code> file with basic HTML content. Commit it with the message <strong><code>Add initial web page</code></strong>.</li>
@@ -990,24 +1017,28 @@
 </span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
 </span></code></pre></div>
 </div>
-<h3 id="23-part-3-add-an-image-from-the-ide-1-point">2.3. Part 3: Add an image from the IDE (1 point)<a class="headerlink" href="#23-part-3-add-an-image-from-the-ide-1-point" title="Permanent link">&para;</a></h3>
-<p>Do this part <strong>from your IDE</strong> (VS Code or IntelliJ IDEA), without using the terminal.</p>
+<h3 id="23-part-3-ignore-unnecessary-files-1-point">2.3. Part 3: Ignore unnecessary files (1 point)<a class="headerlink" href="#23-part-3-ignore-unnecessary-files-1-point" title="Permanent link">&para;</a></h3>
+<p><em>Notes:</em> <a href="../2.git.basics.html#6-ignoring-files-gitignore">2. Git basics, section 6</a>.</p>
 <ol>
-<li>
-<p>Add an image file to the repository (for example, inside an <code>img/</code> folder) and display it in <code>index.html</code>:</p>
-<div class="language-html highlight"><span class="filename">index.html</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">&lt;</span><span class="nt">img</span> <span class="na">src</span><span class="o">=</span><span class="s">&quot;img/bikes.jpg&quot;</span> <span class="na">alt</span><span class="o">=</span><span class="s">&quot;Bikes ready to rent&quot;</span><span class="p">&gt;</span>
-</span></code></pre></div>
+<li>Create a <code>.gitignore</code> file that excludes at least:<ul>
+<li>Editor settings: <code>.vscode/</code> and <code>.idea/</code>.</li>
+<li>Operating system files: <code>.DS_Store</code> and <code>Thumbs.db</code>.</li>
+<li>Temporary files: <code>*.tmp</code>, <code>*.log</code>.</li>
+</ul>
 </li>
-<li>
-<p>Stage, commit with the message <strong><code>Add first image</code></strong> and push, all from the IDE.</p>
-</li>
-<li>Include in your document a <strong>screenshot</strong> of the IDE showing the commit (the Source Control view of VS Code or the Commit window of IntelliJ).</li>
+<li>Commit it with the message <strong><code>Add .gitignore to exclude unnecessary files</code></strong> and push.</li>
+<li>If any of those files was already in the repository, stop tracking it.</li>
 </ol>
-<div class="admonition warning">
-<p class="admonition-title">Use free images</p>
-<p>Use your own pictures or images with a free licence, for example from <a href="https://unsplash.com/">Unsplash</a> or <a href="https://www.pexels.com/">Pexels</a>. Keep them small (less than 1 MB): Git is not designed for big binary files.</p>
-</div>
-<h3 id="24-part-4-add-contact-information-in-a-new-branch-1-point">2.4. Part 4: Add contact information in a new branch (1 point)<a class="headerlink" href="#24-part-4-add-contact-information-in-a-new-branch-1-point" title="Permanent link">&para;</a></h3>
+<h3 id="24-part-4-publish-the-website-with-github-pages-1-point">2.4. Part 4: Publish the website with GitHub Pages (1 point)<a class="headerlink" href="#24-part-4-publish-the-website-with-github-pages-1-point" title="Permanent link">&para;</a></h3>
+<p><em>Notes:</em> <a href="../3.github.html#6-github-pages">3. Remote repositories and GitHub, section 6</a>.</p>
+<ol>
+<li>Enable <strong>GitHub Pages</strong> in your repository: <em>Settings &gt; Pages</em>, source <strong>Deploy from a branch</strong>, branch <strong><code>main</code></strong>, folder <strong><code>/ (root)</code></strong>.</li>
+<li>Open the URL that GitHub gives you and check that the page and the styles work. From now on, every push to <code>main</code> updates the website.</li>
+<li>Add the URL to the <code>README.md</code> file. Commit with the message <strong><code>Add GitHub Pages URL to README</code></strong> and push.</li>
+<li>Write the URL in your document.</li>
+</ol>
+<h3 id="25-part-5-add-contact-information-in-a-new-branch-1-point">2.5. Part 5: Add contact information in a new branch (1 point)<a class="headerlink" href="#25-part-5-add-contact-information-in-a-new-branch-1-point" title="Permanent link">&para;</a></h3>
+<p><em>Notes:</em> <a href="../4.git.branches.html#2-working-with-branches">4. Branches, section 2</a> and <a href="../4.git.branches.html#61-pushing-branches">section 6.1</a>.</p>
 <ol>
 <li>Create a new local branch called <strong><code>about</code></strong> and switch to it.</li>
 <li>
@@ -1016,10 +1047,10 @@
 <li>The company name.</li>
 <li>A contact email.</li>
 </ul>
-<div class="language-html highlight"><span class="filename">index.html</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">&lt;</span><span class="nt">footer</span><span class="p">&gt;</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>  <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Green Bikes S.L.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>  <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;mailto:info@example.com&quot;</span><span class="p">&gt;</span>info@example.com<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="p">&lt;/</span><span class="nt">footer</span><span class="p">&gt;</span>
+<div class="language-html highlight"><span class="filename">index.html</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">&lt;</span><span class="nt">footer</span><span class="p">&gt;</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>  <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Green Bikes S.L.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>  <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;mailto:info@example.com&quot;</span><span class="p">&gt;</span>info@example.com<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="p">&lt;/</span><span class="nt">footer</span><span class="p">&gt;</span>
 </span></code></pre></div>
 </li>
 <li>
@@ -1027,7 +1058,8 @@
 </li>
 <li><strong>Push the branch</strong> to the remote repository. Check that it appears on GitHub.</li>
 </ol>
-<h3 id="25-part-5-merge-branches-and-resolve-a-conflict-2-points">2.5. Part 5: Merge branches and resolve a conflict (2 points)<a class="headerlink" href="#25-part-5-merge-branches-and-resolve-a-conflict-2-points" title="Permanent link">&para;</a></h3>
+<h3 id="26-part-6-merge-branches-and-resolve-a-conflict-2-points">2.6. Part 6: Merge branches and resolve a conflict (2 points)<a class="headerlink" href="#26-part-6-merge-branches-and-resolve-a-conflict-2-points" title="Permanent link">&para;</a></h3>
+<p><em>Notes:</em> <a href="../4.git.branches.html#3-merging-branches">4. Branches, section 3</a> and <a href="../4.git.branches.html#4-merge-conflicts">section 4</a>.</p>
 <p><strong>Merge without conflicts</strong></p>
 <ol>
 <li>Switch to <code>main</code> and merge the <code>about</code> branch into it, using the command line. Push <code>main</code>.</li>
@@ -1045,7 +1077,8 @@
 <p class="admonition-title">Check before committing</p>
 <p>Before finishing the merge, make sure no conflict markers (<code>&lt;&lt;&lt;&lt;&lt;&lt;&lt;</code>, <code>=======</code>, <code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code>) are left in the file, and open the page in the browser to check that it looks right.</p>
 </div>
-<h3 id="26-part-6-tag-versions-1-point">2.6. Part 6: Tag versions (1 point)<a class="headerlink" href="#26-part-6-tag-versions-1-point" title="Permanent link">&para;</a></h3>
+<h3 id="27-part-7-tag-versions-1-point">2.7. Part 7: Tag versions (1 point)<a class="headerlink" href="#27-part-7-tag-versions-1-point" title="Permanent link">&para;</a></h3>
+<p><em>Notes:</em> <a href="../4.git.branches.html#5-tags">4. Branches, section 5</a> and <a href="../4.git.branches.html#63-pushing-tags">section 6.3</a>.</p>
 <ol>
 <li>Create an annotated tag <strong><code>v1.0</code></strong> on the commit <em>Add initial web page</em>.</li>
 <li>Create an annotated tag <strong><code>v1.1</code></strong> on the commit <em>Add CSS styles to web page</em>.</li>
@@ -1053,26 +1086,27 @@
 </ol>
 <div class="admonition tip">
 <p class="admonition-title">Tagging old commits</p>
-<p>Use <code>git log --oneline</code> to find the hash of each commit. You will find an example in <a href="../2.git.basics.html#7-tags">section 7 of Git basics</a>.</p>
+<p>Use <code>git log --oneline</code> to find the hash of each commit. Exercise 4 of <a href="../4.git.branches.html#5-tags">Branches</a> does the same.</p>
 </div>
-<h3 id="27-part-7-publish-the-website-with-github-pages-1-point">2.7. Part 7: Publish the website with GitHub Pages (1 point)<a class="headerlink" href="#27-part-7-publish-the-website-with-github-pages-1-point" title="Permanent link">&para;</a></h3>
+<h3 id="28-part-8-add-an-image-from-the-ide-1-point">2.8. Part 8: Add an image from the IDE (1 point)<a class="headerlink" href="#28-part-8-add-an-image-from-the-ide-1-point" title="Permanent link">&para;</a></h3>
+<p><em>Notes:</em> <a href="../6.git.in.the.ide.html">6. Git in the IDE</a>.</p>
+<p>Do this part <strong>from your IDE</strong> (VS Code or IntelliJ IDEA), without using the terminal.</p>
 <ol>
-<li>Enable <strong>GitHub Pages</strong> in your repository: <em>Settings &gt; Pages</em>, source <strong>Deploy from a branch</strong>, branch <strong><code>main</code></strong>, folder <strong><code>/ (root)</code></strong>.</li>
-<li>Open the URL that GitHub gives you and check that the page, the styles and the image work.</li>
-<li>Add the URL to the <code>README.md</code> file. Commit with the message <strong><code>Add GitHub Pages URL to README</code></strong> and push.</li>
-<li>Write the URL in your document.</li>
-</ol>
-<h3 id="28-part-8-ignore-unnecessary-files-1-point">2.8. Part 8: Ignore unnecessary files (1 point)<a class="headerlink" href="#28-part-8-ignore-unnecessary-files-1-point" title="Permanent link">&para;</a></h3>
-<ol>
-<li>Create a <code>.gitignore</code> file that excludes at least:<ul>
-<li>Editor settings: <code>.vscode/</code> and <code>.idea/</code>.</li>
-<li>Operating system files: <code>.DS_Store</code> and <code>Thumbs.db</code>.</li>
-<li>Temporary files: <code>*.tmp</code>, <code>*.log</code>.</li>
-</ul>
+<li>
+<p>Add an image file to the repository (for example, inside an <code>img/</code> folder) and display it in <code>index.html</code>:</p>
+<div class="language-html highlight"><span class="filename">index.html</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">&lt;</span><span class="nt">img</span> <span class="na">src</span><span class="o">=</span><span class="s">&quot;img/bikes.jpg&quot;</span> <span class="na">alt</span><span class="o">=</span><span class="s">&quot;Bikes ready to rent&quot;</span><span class="p">&gt;</span>
+</span></code></pre></div>
 </li>
-<li>Commit it with the message <strong><code>Add .gitignore to exclude unnecessary files</code></strong> and push.</li>
-<li>If any of those files was already in the repository, stop tracking it.</li>
+<li>
+<p>Stage, commit with the message <strong><code>Add first image</code></strong> and push, all from the IDE.</p>
+</li>
+<li>Open your GitHub Pages URL and check that the image appears.</li>
+<li>Include in your document a <strong>screenshot</strong> of the IDE showing the commit (the Source Control view of VS Code or the Commit window of IntelliJ).</li>
 </ol>
+<div class="admonition warning">
+<p class="admonition-title">Use free images</p>
+<p>Use your own pictures or images with a free licence, for example from <a href="https://unsplash.com/">Unsplash</a> or <a href="https://www.pexels.com/">Pexels</a>. Keep them small (less than 1 MB): Git is not designed for big binary files.</p>
+</div>
 <h2 id="3-expected-history">3. Expected history<a class="headerlink" href="#3-expected-history" title="Permanent link">&para;</a></h2>
 <p>At the end, your history should look similar to this (your commits in <code>home</code> and <code>main</code> will have different messages):</p>
 <pre class="mermaid"><code>%%{init: {'themeCSS': '.branchLabel .label, .branchLabel .label * { color: #FFFFFF !important; fill: #FFFFFF !important; } .commit-label-bkg { fill: #EEEEEE !important; opacity: 1 !important; } .commit-label { fill: #212121 !important; } .tag-label { fill: #212121 !important; }', 'themeVariables': {'git0': '#5E35B1', 'git1': '#2E7D32', 'git2': '#0277BD', 'git3': '#EF6C00', 'git4': '#C62828', 'git5': '#00838F', 'git6': '#AD1457', 'git7': '#6D4C41', 'gitBranchLabel0': '#FFFFFF', 'gitBranchLabel1': '#FFFFFF', 'gitBranchLabel2': '#FFFFFF', 'gitBranchLabel3': '#FFFFFF', 'gitBranchLabel4': '#FFFFFF', 'gitBranchLabel5': '#FFFFFF', 'gitBranchLabel6': '#FFFFFF', 'gitBranchLabel7': '#FFFFFF', 'commitLabelColor': '#212121', 'commitLabelBackground': '#EEEEEE', 'tagLabelColor': '#212121', 'tagLabelBackground': '#FFF3E0', 'tagLabelBorder': '#EF6C00'}}}%%
@@ -1080,7 +1114,8 @@ gitGraph
     commit id: "Initial commit"
     commit id: "Add initial web page" tag: "v1.0"
     commit id: "Add CSS styles" tag: "v1.1"
-    commit id: "Add first image"
+    commit id: "Add .gitignore"
+    commit id: "Add GitHub Pages URL"
     commit id: "Add contact information"
     branch home
     checkout home
@@ -1088,8 +1123,7 @@ gitGraph
     checkout main
     commit id: "Add opening hours"
     merge home id: "Merge branch 'home'"
-    commit id: "Add GitHub Pages URL"
-    commit id: "Add .gitignore"</code></pre>
+    commit id: "Add first image"</code></pre>
 <p><em>Add contact information</em> appears on <code>main</code> because the merge of <code>about</code> was a fast-forward.</p>
 <h2 id="4-assessment">4. Assessment<a class="headerlink" href="#4-assessment" title="Permanent link">&para;</a></h2>
 <table>
@@ -1112,34 +1146,34 @@ gitGraph
 <td>Two commits with the right messages. CSS linked. Pushed.</td>
 </tr>
 <tr>
-<td>3. Image from the IDE</td>
+<td>3. <code>.gitignore</code></td>
 <td style="text-align: center;">1</td>
-<td>Image displayed. Commit made from the IDE, with screenshot.</td>
+<td>Required patterns. Committed with the right message.</td>
 </tr>
 <tr>
-<td>4. Branch <code>about</code></td>
-<td style="text-align: center;">1</td>
-<td>Branch created, committed and pushed. Footer with company and email.</td>
-</tr>
-<tr>
-<td>5. Merges and conflict</td>
-<td style="text-align: center;">2</td>
-<td><code>about</code> merged and type of merge explained. Conflict produced, screenshot, correctly resolved (no markers, content from both branches).</td>
-</tr>
-<tr>
-<td>6. Tags</td>
-<td style="text-align: center;">1</td>
-<td><code>v1.0</code> and <code>v1.1</code> on the right commits and pushed.</td>
-</tr>
-<tr>
-<td>7. GitHub Pages</td>
+<td>4. GitHub Pages</td>
 <td style="text-align: center;">1</td>
 <td>Website online and working. URL in the README and in the document.</td>
 </tr>
 <tr>
-<td>8. <code>.gitignore</code></td>
+<td>5. Branch <code>about</code></td>
 <td style="text-align: center;">1</td>
-<td>Required patterns. Committed with the right message.</td>
+<td>Branch created, committed and pushed. Footer with company and email.</td>
+</tr>
+<tr>
+<td>6. Merges and conflict</td>
+<td style="text-align: center;">2</td>
+<td><code>about</code> merged and type of merge explained. Conflict produced, screenshot, correctly resolved (no markers, content from both branches).</td>
+</tr>
+<tr>
+<td>7. Tags</td>
+<td style="text-align: center;">1</td>
+<td><code>v1.0</code> and <code>v1.1</code> on the right commits and pushed.</td>
+</tr>
+<tr>
+<td>8. Image from the IDE</td>
+<td style="text-align: center;">1</td>
+<td>Image displayed on the website. Commit made from the IDE, with screenshot.</td>
 </tr>
 <tr>
 <td><strong>Total</strong></td>
@@ -1159,7 +1193,7 @@ gitGraph
 </ul>
 </div>
 <h2 id="5-optional-challenge-plan-it-with-a-board">5. Optional challenge: plan it with a board<a class="headerlink" href="#5-optional-challenge-plan-it-with-a-board" title="Permanent link">&para;</a></h2>
-<p>Apply what you learnt in UD03: before you start, create a <strong>GitHub Projects</strong> board linked to the repository, with one <strong>issue</strong> for each part of the assignment. Move each issue across the columns as you work, and close it from a commit message (<code>Closes #3</code>). Include a screenshot of the final board in your document.</p>
+<p>Apply what you learnt in UD03: before you start, create a <strong>GitHub Projects</strong> board linked to the repository, with one <strong>issue</strong> for each part of the assignment. Move each issue across the columns as you work, and close it from a commit message (<code>Closes #3</code>); see <a href="../5.github.collaboration.html#2-issues">section 2 of page 5</a>. Include a screenshot of the final board in your document.</p>
 
 
 
@@ -1198,7 +1232,7 @@ gitGraph
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Copyright © 2021-2025 Francisco Pérez
+      Copyright © 2026-2027 Francisco Pérez
     </div>
   
   
