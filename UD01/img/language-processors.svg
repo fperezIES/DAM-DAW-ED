@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" role="img" aria-label="How source code becomes something the CPU can run: compiler, virtual machine and interpreter" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>How source code becomes something the CPU can run: compiler, virtual machine and interpreter</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker></defs>
+<rect x="0" y="0" width="1000" height="440" rx="12" fill="#FFFFFF"/>
+<rect x="15" y="30" width="970" height="120" rx="10" fill="#FAFAFA" stroke="#EF6C00" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="95" y="85" text-anchor="middle" font-size="17" fill="#EF6C00" font-weight="bold">Compiled</text>
+<text x="95" y="106" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">C, C++, Go, Rust</text>
+<rect x="200" y="59.0" width="125" height="62" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="262.5" y="87.0" text-anchor="middle" font-size="16" fill="#EF6C00" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">test.c</text>
+<text x="262.5" y="107.0" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">source code</text>
+<line x1="329" y1="90" x2="416" y2="90" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="339.9" y="50" width="65.19999999999999" height="22" rx="11" fill="#FFFFFF" stroke="#424242" stroke-width="1.2"/>
+<text x="372.5" y="66" text-anchor="middle" font-size="12.5" fill="#424242" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">gcc -c</text>
+<rect x="420" y="59.0" width="125" height="62" rx="8" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="482.5" y="87.0" text-anchor="middle" font-size="16" fill="#0277BD" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">test.o</text>
+<text x="482.5" y="107.0" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">object code</text>
+<line x1="549" y1="90" x2="636" y2="90" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="559.9" y="50" width="65.19999999999999" height="22" rx="11" fill="#FFFFFF" stroke="#424242" stroke-width="1.2"/>
+<text x="592.5" y="66" text-anchor="middle" font-size="12.5" fill="#424242" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">linker</text>
+<rect x="640" y="59.0" width="125" height="62" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="702.5" y="87.0" text-anchor="middle" font-size="16" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">test.exe</text>
+<text x="702.5" y="107.0" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">executable</text>
+<line x1="769" y1="90" x2="856" y2="90" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="792.2" y="50" width="40.599999999999994" height="22" rx="11" fill="#FFFFFF" stroke="#424242" stroke-width="1.2"/>
+<text x="812.5" y="66" text-anchor="middle" font-size="12.5" fill="#424242" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">run</text>
+<rect x="860" y="59.0" width="115" height="62" rx="8" fill="#EEEEEE" stroke="#424242" stroke-width="2"/>
+<text x="917.5" y="87" text-anchor="middle" font-size="17" fill="#424242" font-weight="bold">CPU</text>
+<text x="917.5" y="107" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">machine code</text>
+<rect x="15" y="165" width="970" height="120" rx="10" fill="#FAFAFA" stroke="#0277BD" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="95" y="220" text-anchor="middle" font-size="17" fill="#0277BD" font-weight="bold">Virtual machine</text>
+<text x="95" y="241" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">Java, Kotlin, C#</text>
+<rect x="200" y="194.0" width="125" height="62" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="262.5" y="222.0" text-anchor="middle" font-size="16" fill="#EF6C00" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">Test.java</text>
+<text x="262.5" y="242.0" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">source code</text>
+<line x1="329" y1="225" x2="416" y2="225" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="344.0" y="185" width="57.0" height="22" rx="11" fill="#FFFFFF" stroke="#424242" stroke-width="1.2"/>
+<text x="372.5" y="201" text-anchor="middle" font-size="12.5" fill="#424242" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">javac</text>
+<rect x="420" y="194.0" width="125" height="62" rx="8" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="482.5" y="222.0" text-anchor="middle" font-size="16" fill="#0277BD" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">Test.class</text>
+<text x="482.5" y="242.0" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">bytecode</text>
+<line x1="549" y1="225" x2="636" y2="225" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="568.1" y="185" width="48.8" height="22" rx="11" fill="#FFFFFF" stroke="#424242" stroke-width="1.2"/>
+<text x="592.5" y="201" text-anchor="middle" font-size="12.5" fill="#424242" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">java</text>
+<rect x="640" y="194.0" width="125" height="62" rx="8" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/>
+<text x="702.5" y="222.0" text-anchor="middle" font-size="16" fill="#5E35B1" font-weight="bold">JVM</text>
+<text x="702.5" y="242.0" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">interpreter + JIT</text>
+<line x1="769" y1="225" x2="856" y2="225" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="860" y="194.0" width="115" height="62" rx="8" fill="#EEEEEE" stroke="#424242" stroke-width="2"/>
+<text x="917.5" y="222" text-anchor="middle" font-size="17" fill="#424242" font-weight="bold">CPU</text>
+<text x="917.5" y="242" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">machine code</text>
+<rect x="15" y="300" width="970" height="120" rx="10" fill="#FAFAFA" stroke="#2E7D32" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="95" y="355" text-anchor="middle" font-size="17" fill="#2E7D32" font-weight="bold">Interpreted</text>
+<text x="95" y="376" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">Python, PHP, JavaScript</text>
+<rect x="200" y="329.0" width="125" height="62" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="262.5" y="357.0" text-anchor="middle" font-size="16" fill="#EF6C00" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">test.py</text>
+<text x="262.5" y="377.0" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">source code</text>
+<line x1="329" y1="360" x2="636" y2="360" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="417.1" y="320" width="130.79999999999998" height="22" rx="11" fill="#FFFFFF" stroke="#424242" stroke-width="1.2"/>
+<text x="482.5" y="336" text-anchor="middle" font-size="12.5" fill="#424242" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">python test.py</text>
+<rect x="640" y="329.0" width="125" height="62" rx="8" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/>
+<text x="702.5" y="357.0" text-anchor="middle" font-size="16" fill="#5E35B1" font-weight="bold">Interpreter</text>
+<text x="702.5" y="377.0" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">translates + runs</text>
+<line x1="769" y1="360" x2="856" y2="360" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="860" y="329.0" width="115" height="62" rx="8" fill="#EEEEEE" stroke="#424242" stroke-width="2"/>
+<text x="917.5" y="357" text-anchor="middle" font-size="17" fill="#424242" font-weight="bold">CPU</text>
+<text x="917.5" y="377" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">machine code</text>
+</svg>

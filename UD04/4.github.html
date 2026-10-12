@@ -1,0 +1,1757 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/UD04/4.github.html">
+      
+      
+        <link rel="prev" href="3.git.branches.html">
+      
+      
+        <link rel="next" href="5.git.in.the.ide.html">
+      
+      
+      <link rel="icon" href="../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>4. Remote repositories and GitHub - Development Environments</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#4-remote-repositories-and-github" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../index.html" title="Development Environments" class="md-header__button md-logo" aria-label="Development Environments" data-md-component="logo">
+      
+  <img src="../img/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Development Environments
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              4. Remote repositories and GitHub
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="light-blue"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Development Environments" class="md-nav__button md-logo" aria-label="Development Environments" data-md-component="logo">
+      
+  <img src="../img/logo.svg" alt="logo">
+
+    </a>
+    Development Environments
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Development Environments
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD01/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD01
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            UD01
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD01/1.software.and.languages.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Software, languages and compilers
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD01/2.first.steps.java.c.python.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. First steps with Java, C and Python
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD02/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD02
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            UD02
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/1.ide.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Integrated development environments
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/2.vscode.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Visual Studio Code
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/3.intellij.idea.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. IntelliJ IDEA
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/4.other.ides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Other IDEs
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD03/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD03
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            UD03
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/1.software.life.cycle.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Software life cycle
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/2.traditional.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Traditional methodologies
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/3.agile.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. Agile methodologies
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/4.scrum.and.kanban.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Scrum and Kanban
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/5.agile.tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    5. Agile project management tools
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD04
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            UD04
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1.version.control.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Version control
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="2.git.basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Git basics
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="3.git.branches.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. Branches
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    4. Remote repositories and GitHub
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="4.github.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Remote repositories and GitHub
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-remote-repositories" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Remote repositories
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-creating-a-repository-on-github" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Creating a repository on GitHub
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Creating a repository on GitHub">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-the-readme-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.1. The README file
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-authentication" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Authentication
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-working-with-a-remote" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Working with a remote
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Working with a remote">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-cloning-a-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.1. Cloning a repository
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-connecting-an-existing-local-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.2. Connecting an existing local repository
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-sending-commits-git-push" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.3. Sending commits: git push
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-receiving-commits-git-fetch-and-git-pull" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.4. Receiving commits: git fetch and git pull
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#45-the-daily-cycle" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.5. The daily cycle
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-remote-branches-and-tags" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Remote branches and tags
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Remote branches and tags">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-pushing-branches" class="md-nav__link">
+    <span class="md-ellipsis">
+      5.1. Pushing branches
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-pushing-tags" class="md-nav__link">
+    <span class="md-ellipsis">
+      5.2. Pushing tags
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-collaborating-on-github-optional" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Collaborating on GitHub (optional)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Collaborating on GitHub (optional)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-collaborators" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.1. Collaborators
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-issues" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.2. Issues
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63-pull-requests" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.3. Pull requests
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-github-pages" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. GitHub Pages
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Summary
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. References
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="5.git.in.the.ide.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    5. Git in the IDE
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="4-remote-repositories-and-github">4. Remote repositories and GitHub<a class="headerlink" href="#4-remote-repositories-and-github" title="Permanent link">&para;</a></h1>
+<p>Until now your repository only lived on your computer. If your disk breaks, you lose everything, and nobody else can work on the project. In this page you will connect your local repository to a <strong>remote repository</strong> on GitHub, share your work with other people and publish a web page for free.</p>
+<h2 id="1-remote-repositories">1. Remote repositories<a class="headerlink" href="#1-remote-repositories" title="Permanent link">&para;</a></h2>
+<p>A <strong>remote repository</strong> (or simply <strong>remote</strong>) is a copy of the repository stored on another computer, usually a server on the Internet. You <strong>send</strong> your commits to it and <strong>receive</strong> the commits of other people from it.</p>
+<p>Several platforms host remote Git repositories:</p>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/">GitHub</a></td>
+<td>The most popular. Owned by Microsoft. Free public and private repositories.</td>
+</tr>
+<tr>
+<td><a href="https://gitlab.com/">GitLab</a></td>
+<td>Very used in companies; it can also be installed on your own servers.</td>
+</tr>
+<tr>
+<td><a href="https://bitbucket.org/">Bitbucket</a></td>
+<td>From Atlassian, well integrated with Jira.</td>
+</tr>
+<tr>
+<td><a href="https://codeberg.org/">Codeberg</a>, <a href="https://about.gitea.com/">Gitea</a></td>
+<td>Open source alternatives.</td>
+</tr>
+</tbody>
+</table>
+<p>All of them work with the same Git commands. In this course we use GitHub, which you already know from the GitHub Projects board in UD03.</p>
+<div class="admonition tip">
+<p class="admonition-title">GitHub Education</p>
+<p>As a student, you can ask for the free <a href="https://education.github.com/pack">GitHub Student Developer Pack</a>, which includes GitHub Copilot, extra features and offers from many companies.</p>
+</div>
+<h2 id="2-creating-a-repository-on-github">2. Creating a repository on GitHub<a class="headerlink" href="#2-creating-a-repository-on-github" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Sign in to <a href="https://github.com/">github.com</a>.</li>
+<li>Click the <strong>+</strong> button (top right) and choose <strong>New repository</strong>.</li>
+<li>Fill in the form:<ul>
+<li><strong>Repository name</strong>: short, lowercase, words separated with hyphens: <code>my-first-web</code>.</li>
+<li><strong>Description</strong> (optional): one sentence about the project.</li>
+<li><strong>Public</strong> (anybody can see it) or <strong>Private</strong> (only you and the people you invite).</li>
+<li><strong>Add a README file</strong>: recommended if you are going to clone the repository. Leave it unchecked if you are going to upload an existing local repository (section 4.2).</li>
+<li><strong>Add .gitignore</strong>: choose a template for your language.</li>
+<li><strong>Choose a license</strong>: tells others what they can do with your code. <a href="https://choosealicense.com/">choosealicense.com</a> helps you choose one.</li>
+</ul>
+</li>
+<li>Click <strong>Create repository</strong>.</li>
+</ol>
+<p>The main page of the repository shows the files and the <code>README.md</code> file rendered below them. At the top there are tabs: <strong>Code</strong>, <strong>Issues</strong>, <strong>Pull requests</strong>, <strong>Actions</strong>, <strong>Projects</strong>, <strong>Settings</strong>…</p>
+<h3 id="21-the-readme-file">2.1. The README file<a class="headerlink" href="#21-the-readme-file" title="Permanent link">&para;</a></h3>
+<p><code>README.md</code> is the cover page of the project. It is written in <strong>Markdown</strong>, a simple format that uses symbols to give format to plain text. A good README explains what the project is, how to install or open it and how to use it.</p>
+<div class="language-markdown highlight"><span class="filename">README.md</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="gh"># Green Bikes website</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>Website of <span class="gs">**Green Bikes**</span>, a bike rental shop.
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="gu">## Technologies</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="k">-</span><span class="w"> </span>HTML
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="k">-</span><span class="w"> </span>CSS
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="gu">## How to open it</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="k">1.</span> Clone or download the repository.
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="k">2.</span> Open <span class="sb">`index.html`</span> in your browser.
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>Online version: &lt;https://ana-garcia.github.io/green-bikes/&gt;
+</span></code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Markdown</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code># Title</code>, <code>## Subtitle</code></td>
+<td>Headings</td>
+</tr>
+<tr>
+<td><code>**bold**</code>, <code>*italic*</code></td>
+<td><strong>bold</strong>, <em>italic</em></td>
+</tr>
+<tr>
+<td><code>- item</code></td>
+<td>Bulleted list</td>
+</tr>
+<tr>
+<td><code>1. item</code></td>
+<td>Numbered list</td>
+</tr>
+<tr>
+<td><code>`code`</code></td>
+<td><code>code</code></td>
+</tr>
+<tr>
+<td><code>[text](https://example.com)</code></td>
+<td>Link</td>
+</tr>
+<tr>
+<td><code>![alt text](image.png)</code></td>
+<td>Image</td>
+</tr>
+</tbody>
+</table>
+<p>See GitHub's <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">Basic writing and formatting syntax</a> for more.</p>
+<div class="admonition note">
+<p class="admonition-title">Editing on the web</p>
+<p>You can create and edit files directly on GitHub (<strong>Add file</strong> button or the pencil icon). It is useful for small changes such as fixing the README, but the normal way to work is on your computer with Git, as you will see now.</p>
+</div>
+<h2 id="3-authentication">3. Authentication<a class="headerlink" href="#3-authentication" title="Permanent link">&para;</a></h2>
+<p>GitHub must know who you are before accepting your commits. <strong>Your GitHub password does not work in the terminal</strong> (GitHub stopped accepting it in 2021). These are the usual options:</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:3"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><input id="__tabbed_1_3" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Git Credential Manager (HTTPS)</label><label for="__tabbed_1_2">GitHub CLI (HTTPS)</label><label for="__tabbed_1_3">SSH key</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>Included with Git for Windows and recommended by GitHub. The first time you push, a browser window opens to sign in to GitHub. Your credentials are then stored securely and you will not be asked again.</p>
+<p>On Linux and macOS, install <a href="https://github.com/git-ecosystem/git-credential-manager">Git Credential Manager</a> or use the GitHub CLI.</p>
+</div>
+<div class="tabbed-block">
+<p>Install the <a href="https://cli.github.com/">GitHub CLI</a> and run:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>gh<span class="w"> </span>auth<span class="w"> </span>login
+</span></code></pre></div>
+<p>Answer the questions (GitHub.com, HTTPS, authenticate Git with your credentials, login with a web browser). After that, Git uses your GitHub session automatically.</p>
+</div>
+<div class="tabbed-block">
+<p>An <strong>SSH key</strong> is a pair of files: a <strong>private key</strong> that stays on your computer and a <strong>public key</strong> that you give to GitHub.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>ssh-keygen<span class="w"> </span>-t<span class="w"> </span>ed25519<span class="w"> </span>-C<span class="w"> </span><span class="s2">&quot;you@example.com&quot;</span><span class="w">   </span><span class="c1"># press Enter to accept the defaults</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>cat<span class="w"> </span>~/.ssh/id_ed25519.pub<span class="w">                     </span><span class="c1"># copy the public key</span>
+</span></code></pre></div>
+<p>Paste the public key in GitHub: <em>Settings &gt; SSH and GPG keys &gt; New SSH key</em>. Then use the SSH URLs (<code>git@github.com:user/repo.git</code>) instead of the HTTPS ones.</p>
+</div>
+</div>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Never share your private key or tokens</p>
+<p>The private key (<code>id_ed25519</code>, without <code>.pub</code>) and any personal access token are like your password. Never commit them to a repository or send them to anybody.</p>
+</div>
+<h2 id="4-working-with-a-remote">4. Working with a remote<a class="headerlink" href="#4-working-with-a-remote" title="Permanent link">&para;</a></h2>
+<p><img alt="Git areas with a remote repository" src="img/git-remote.svg" /></p>
+<p>A remote has a <strong>name</strong> and a <strong>URL</strong>. By convention, the main remote is called <strong><code>origin</code></strong>.</p>
+<h3 id="41-cloning-a-repository">4.1. Cloning a repository<a class="headerlink" href="#41-cloning-a-repository" title="Permanent link">&para;</a></h3>
+<p>If the repository already exists on GitHub, <strong>clone</strong> it. Copy the URL from the green <strong>Code</strong> button and run:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="gp">$ </span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/ana-garcia/green-bikes.git
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="go">Cloning into &#39;green-bikes&#39;...</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="go">remote: Enumerating objects: 3, done.</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="go">Receiving objects: 100% (3/3), done.</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="gp">$ </span><span class="nb">cd</span><span class="w"> </span>green-bikes
+</span></code></pre></div>
+<p><code>git clone</code> creates the folder, downloads <strong>the whole history</strong>, configures the remote <code>origin</code> and leaves you on the <code>main</code> branch, ready to work.</p>
+<h3 id="42-connecting-an-existing-local-repository">4.2. Connecting an existing local repository<a class="headerlink" href="#42-connecting-an-existing-local-repository" title="Permanent link">&para;</a></h3>
+<p>If you started the project with <code>git init</code>, create an <strong>empty</strong> repository on GitHub (without README) and connect it:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>git<span class="w"> </span>remote<span class="w"> </span>add<span class="w"> </span>origin<span class="w"> </span>https://github.com/ana-garcia/green-bikes.git
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>git<span class="w"> </span>remote<span class="w"> </span>-v<span class="w">                    </span><span class="c1"># check the remotes</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>git<span class="w"> </span>push<span class="w"> </span>-u<span class="w"> </span>origin<span class="w"> </span>main<span class="w">          </span><span class="c1"># first push</span>
+</span></code></pre></div>
+<p>GitHub shows these commands on the page of any new empty repository.</p>
+<div class="admonition warning">
+<p class="admonition-title"><code>master</code> locally, <code>main</code> on GitHub</p>
+<p>If <code>git init</code> created your local branch as <code>master</code> (see <a href="2.git.basics.html#2-first-configuration">page 2</a>), <code>git push -u origin main</code> fails with <code>error: src refspec main does not match any</code>, because you have no branch called <code>main</code>. Check the name with <code>git branch</code> and rename it before pushing:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>git<span class="w"> </span>branch<span class="w"> </span>-m<span class="w"> </span>master<span class="w"> </span>main<span class="w">        </span><span class="c1"># rename the current branch</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>git<span class="w"> </span>push<span class="w"> </span>-u<span class="w"> </span>origin<span class="w"> </span>main
+</span></code></pre></div>
+<p>If you push <code>master</code> instead, GitHub creates a second branch called <code>master</code> next to <code>main</code>. And if the GitHub repository was created <strong>with</strong> a README, its <code>main</code> has a commit that your local repository does not have. In that case it is easier to <strong>clone</strong> the GitHub repository and copy your files into it.</p>
+</div>
+<h3 id="43-sending-commits-git-push">4.3. Sending commits: <code>git push</code><a class="headerlink" href="#43-sending-commits-git-push" title="Permanent link">&para;</a></h3>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="gp">$ </span>git<span class="w"> </span>push
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="go">Enumerating objects: 5, done.</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="go">Writing objects: 100% (3/3), 320 bytes | 320.00 KiB/s, done.</span>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="go">To https://github.com/ana-garcia/green-bikes.git</span>
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="go">   3f2a1c9..a71b3e0  main -&gt; main</span>
+</span></code></pre></div>
+<p>The first time you push a branch, use <code>git push -u origin &lt;branch&gt;</code>. The <code>-u</code> option (<em>upstream</em>) links your local branch with the remote branch, so the next times <code>git push</code> and <code>git pull</code> are enough.</p>
+<div class="admonition warning">
+<p class="admonition-title">Commit is not push</p>
+<p><code>git commit</code> saves the snapshot <strong>only on your computer</strong>. Until you <code>git push</code>, nobody (including your teacher) can see your commits on GitHub.</p>
+</div>
+<h3 id="44-receiving-commits-git-fetch-and-git-pull">4.4. Receiving commits: <code>git fetch</code> and <code>git pull</code><a class="headerlink" href="#44-receiving-commits-git-fetch-and-git-pull" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>git fetch</code></td>
+<td>Downloads the new commits from the remote, but <strong>does not change</strong> your files or your branches. You can review them first.</td>
+</tr>
+<tr>
+<td><code>git pull</code></td>
+<td><code>git fetch</code> + <code>git merge</code>: downloads the new commits <strong>and merges</strong> them into your current branch.</td>
+</tr>
+</tbody>
+</table>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="gp">$ </span>git<span class="w"> </span>pull
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="go">Updating a71b3e0..c4d5e6f</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="go">Fast-forward</span>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="go"> about.html | 25 +++++++++++++++++++++++++</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="go"> 1 file changed, 25 insertions(+)</span>
+</span></code></pre></div>
+<p>Since <code>git pull</code> is a merge, it can produce <strong>conflicts</strong>. You solve them exactly as in the previous page.</p>
+<h3 id="45-the-daily-cycle">4.5. The daily cycle<a class="headerlink" href="#45-the-daily-cycle" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>flowchart LR
+    A["git pull&lt;br&gt;&lt;small&gt;get the latest version&lt;/small&gt;"] --&gt; B["Edit files"]
+    B --&gt; C["git add"]
+    C --&gt; D["git commit"]
+    D --&gt; B
+    D --&gt; E["git push&lt;br&gt;&lt;small&gt;share your work&lt;/small&gt;"]
+    E --&gt; A
+    classDef remote fill:#EDE7F6,stroke:#5E35B1,color:#212121
+    classDef local fill:#E8F5E9,stroke:#2E7D32,color:#212121
+    class A,E remote
+    class B,C,D local</code></pre>
+<div class="admonition warning">
+<p class="admonition-title">Push rejected</p>
+<p>If somebody pushed commits after your last pull, your push is rejected:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="gp">$ </span>git<span class="w"> </span>push
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="go"> ! [rejected]        main -&gt; main (fetch first)</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="go">error: failed to push some refs to &#39;https://github.com/ana-garcia/green-bikes.git&#39;</span>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="go">hint: Updates were rejected because the remote contains work that you do not</span>
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="go">hint: have locally.</span>
+</span></code></pre></div>
+<p>The solution is to run <code>git pull</code> (and solve conflicts if there are any), then <code>git push</code> again. <strong>Never</strong> use <code>git push --force</code> to "fix" it: you would delete your teammates' commits from the server.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Exercise 1</p>
+<ol>
+<li>Create a public repository on GitHub called <code>git-remote-practice</code> <strong>with</strong> a README.</li>
+<li>Clone it on your computer.</li>
+<li>Create a file <code>shopping-list.txt</code>, commit it and push it.</li>
+<li>Refresh the page of the repository on GitHub and check that the file is there. Click <strong>commits</strong> to see the history.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/&lt;your-user&gt;/git-remote-practice.git
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="nb">cd</span><span class="w"> </span>git-remote-practice
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;Milk&quot;</span><span class="w"> </span>&gt;<span class="w"> </span>shopping-list.txt
+</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a>git<span class="w"> </span>add<span class="w"> </span>shopping-list.txt
+</span><span id="__span-9-5"><a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;Add shopping list&quot;</span>
+</span><span id="__span-9-6"><a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a>git<span class="w"> </span>push
+</span></code></pre></div>
+<p>No <code>-u</code> is needed: <code>git clone</code> already linked <code>main</code> with <code>origin/main</code>.</p>
+</details>
+<div class="admonition question">
+<p class="admonition-title">Exercise 2</p>
+<p>Simulate two people working on the same repository:</p>
+<ol>
+<li>Clone <code>git-remote-practice</code> again into <strong>another folder</strong>, called <code>copy-b</code>.</li>
+<li>In <code>copy-b</code>, create <code>to-do.txt</code>, commit and push.</li>
+<li>Go to the first folder and try to see <code>to-do.txt</code>. Then run <code>git pull</code>.</li>
+<li>Now, in <strong>both</strong> folders, change the first line of <code>shopping-list.txt</code> in a different way and commit. Push from <code>copy-b</code> first and then from the first folder. What happens? Solve it.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 2</summary>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="nb">cd</span><span class="w"> </span>..
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/&lt;your-user&gt;/git-remote-practice.git<span class="w"> </span>copy-b
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="nb">cd</span><span class="w"> </span>copy-b
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;Study Git&quot;</span><span class="w"> </span>&gt;<span class="w"> </span>to-do.txt
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a>git<span class="w"> </span>add<span class="w"> </span>to-do.txt
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;Add to-do list&quot;</span>
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a>git<span class="w"> </span>push
+</span><span id="__span-10-8"><a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a><span class="nb">cd</span><span class="w"> </span>../git-remote-practice
+</span><span id="__span-10-9"><a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a>ls<span class="w">                       </span><span class="c1"># to-do.txt is not there yet</span>
+</span><span id="__span-10-10"><a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a>git<span class="w"> </span>pull<span class="w">                 </span><span class="c1"># now it is</span>
+</span></code></pre></div>
+<p>In step 4, the second push is <strong>rejected</strong> because the remote has a commit that you do not have. Run <code>git pull</code>: Git tries to merge and finds a <strong>conflict</strong> in <code>shopping-list.txt</code>. Edit the file, remove the markers, then <code>git add shopping-list.txt</code>, <code>git commit --no-edit</code> and <code>git push</code>.</p>
+</details>
+<h2 id="5-remote-branches-and-tags">5. Remote branches and tags<a class="headerlink" href="#5-remote-branches-and-tags" title="Permanent link">&para;</a></h2>
+<h3 id="51-pushing-branches">5.1. Pushing branches<a class="headerlink" href="#51-pushing-branches" title="Permanent link">&para;</a></h3>
+<p>Local branches are <strong>private</strong> until you push them:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>git<span class="w"> </span>switch<span class="w"> </span>-c<span class="w"> </span>feature/contact
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="c1"># ...commits...</span>
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a>git<span class="w"> </span>push<span class="w"> </span>-u<span class="w"> </span>origin<span class="w"> </span>feature/contact
+</span></code></pre></div>
+<p>Your local repository keeps a copy of the state of each remote branch, called a <strong>remote-tracking branch</strong>: <code>origin/main</code>, <code>origin/feature/contact</code>… They are updated every time you <code>fetch</code>, <code>pull</code> or <code>push</code>.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>git<span class="w"> </span>branch<span class="w"> </span>-a<span class="w">                           </span><span class="c1"># local and remote-tracking branches</span>
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>git<span class="w"> </span>switch<span class="w"> </span>feature/contact<span class="w">              </span><span class="c1"># if only origin/feature/contact exists, Git creates the local branch for you</span>
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a>git<span class="w"> </span>push<span class="w"> </span>origin<span class="w"> </span>--delete<span class="w"> </span>feature/contact<span class="w">    </span><span class="c1"># delete a branch on the remote</span>
+</span></code></pre></div>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="gp">$ </span>git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> </span>--graph<span class="w"> </span>--all
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="go">* 8b1f2c3 (HEAD -&gt; feature/contact, origin/feature/contact) Add contact form</span>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="go">* a71b3e0 (origin/main, origin/HEAD, main) Add home page</span>
+</span></code></pre></div>
+<h3 id="52-pushing-tags">5.2. Pushing tags<a class="headerlink" href="#52-pushing-tags" title="Permanent link">&para;</a></h3>
+<p><code>git push</code> does <strong>not</strong> send tags. Push them explicitly:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>git<span class="w"> </span>push<span class="w"> </span>origin<span class="w"> </span>v1.0<span class="w">         </span><span class="c1"># one tag</span>
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>git<span class="w"> </span>push<span class="w"> </span>--tags<span class="w">              </span><span class="c1"># all the tags</span>
+</span></code></pre></div>
+<p>On GitHub, tags appear in the <strong>Tags</strong> section of the repository. From a tag you can create a <strong>release</strong>, which adds release notes and downloadable files.</p>
+<div class="admonition question">
+<p class="admonition-title">Exercise 3</p>
+<p>In <code>git-remote-practice</code>:</p>
+<ol>
+<li>Create the branch <code>feature/readme</code>, improve the README and commit.</li>
+<li>Push the branch. Check on GitHub that it appears in the branch selector.</li>
+<li>Merge it into <code>main</code> locally and push <code>main</code>.</li>
+<li>Tag the current commit as <code>v1.0</code>, push the tag and find it on GitHub.</li>
+<li>Delete the branch locally and on the remote.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 3</summary>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>git<span class="w"> </span>switch<span class="w"> </span>-c<span class="w"> </span>feature/readme
+</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="c1"># edit README.md</span>
+</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a>git<span class="w"> </span>commit<span class="w"> </span>-a<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;Improve README&quot;</span>
+</span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a>git<span class="w"> </span>push<span class="w"> </span>-u<span class="w"> </span>origin<span class="w"> </span>feature/readme
+</span><span id="__span-15-5"><a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a>git<span class="w"> </span>switch<span class="w"> </span>main
+</span><span id="__span-15-6"><a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a>git<span class="w"> </span>merge<span class="w"> </span>feature/readme
+</span><span id="__span-15-7"><a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a>git<span class="w"> </span>push
+</span><span id="__span-15-8"><a id="__codelineno-15-8" name="__codelineno-15-8" href="#__codelineno-15-8"></a>git<span class="w"> </span>tag<span class="w"> </span>-a<span class="w"> </span>v1.0<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;First version&quot;</span>
+</span><span id="__span-15-9"><a id="__codelineno-15-9" name="__codelineno-15-9" href="#__codelineno-15-9"></a>git<span class="w"> </span>push<span class="w"> </span>origin<span class="w"> </span>v1.0
+</span><span id="__span-15-10"><a id="__codelineno-15-10" name="__codelineno-15-10" href="#__codelineno-15-10"></a>git<span class="w"> </span>branch<span class="w"> </span>-d<span class="w"> </span>feature/readme
+</span><span id="__span-15-11"><a id="__codelineno-15-11" name="__codelineno-15-11" href="#__codelineno-15-11"></a>git<span class="w"> </span>push<span class="w"> </span>origin<span class="w"> </span>--delete<span class="w"> </span>feature/readme
+</span></code></pre></div>
+</details>
+<h2 id="6-collaborating-on-github-optional">6. Collaborating on GitHub (optional)<a class="headerlink" href="#6-collaborating-on-github-optional" title="Permanent link">&para;</a></h2>
+<div class="admonition note">
+<p class="admonition-title">Optional</p>
+<p>This section is not essential to do Assignment 4.T1. You will use issues and pull requests when you work in a team, in the final project. Exercise 4 is done in pairs: do it if you can agree with a classmate.</p>
+</div>
+<h3 id="61-collaborators">6.1. Collaborators<a class="headerlink" href="#61-collaborators" title="Permanent link">&para;</a></h3>
+<p>To let other people push to your repository, invite them: <em>Settings &gt; Collaborators &gt; Add people</em>. They will receive an invitation that they must accept.</p>
+<h3 id="62-issues">6.2. Issues<a class="headerlink" href="#62-issues" title="Permanent link">&para;</a></h3>
+<p>An <strong>issue</strong> is a task, bug or idea registered in the repository (<em>Issues</em> tab). It has a title, a description, comments, <strong>labels</strong> (<code>bug</code>, <code>enhancement</code>…) and <strong>assignees</strong>. Issues can be added to a GitHub Projects board, like the one you created in UD03.</p>
+<p>Each issue has a number. If a commit message contains <code>Closes #12</code> or <code>Fixes #12</code>, GitHub closes issue 12 automatically when the commit reaches <code>main</code>.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;Add contact form (closes #12)&quot;</span>
+</span></code></pre></div>
+<h3 id="63-pull-requests">6.3. Pull requests<a class="headerlink" href="#63-pull-requests" title="Permanent link">&para;</a></h3>
+<p>A <strong>pull request</strong> (<strong>PR</strong>) is a request to merge one branch into another <strong>on GitHub</strong>. Instead of merging on your computer, you ask the team to review your changes first. It is the standard way of working in professional teams and in open source projects.</p>
+<pre class="mermaid"><code>sequenceDiagram
+    actor Dev as Developer
+    participant Local as Local repo
+    participant GH as GitHub
+    actor Rev as Reviewer
+    Dev-&gt;&gt;Local: git switch -c feature/contact
+    Dev-&gt;&gt;Local: commits
+    Local-&gt;&gt;GH: git push -u origin feature/contact
+    Dev-&gt;&gt;GH: Open pull request (feature/contact → main)
+    GH-&gt;&gt;Rev: Notification
+    Rev-&gt;&gt;GH: Review: comments / request changes
+    Dev-&gt;&gt;Local: More commits
+    Local-&gt;&gt;GH: git push (the PR updates itself)
+    Rev-&gt;&gt;GH: Approve
+    Dev-&gt;&gt;GH: Merge pull request + delete branch
+    GH-&gt;&gt;Local: git switch main &amp;&amp; git pull</code></pre>
+<p>How to open one:</p>
+<ol>
+<li>Push your branch. GitHub shows a yellow banner with the <strong>Compare &amp; pull request</strong> button. You can also go to <em>Pull requests &gt; New pull request</em>.</li>
+<li>Choose the <strong>base</strong> branch (where the changes go, usually <code>main</code>) and the <strong>compare</strong> branch (yours).</li>
+<li>Write a clear title and a description: what changes, why, how to test it. Mention related issues (<code>Closes #12</code>).</li>
+<li>Click <strong>Create pull request</strong>.</li>
+</ol>
+<p>In the PR page, the <strong>Files changed</strong> tab shows the diff. Reviewers can comment on specific lines and <strong>approve</strong> or <strong>request changes</strong>. When it is approved, click <strong>Merge pull request</strong>. GitHub offers three ways:</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Create a merge commit</strong></td>
+<td>All the commits of the branch plus a merge commit (like <code>git merge --no-ff</code>).</td>
+</tr>
+<tr>
+<td><strong>Squash and merge</strong></td>
+<td>All the commits of the branch are joined into a single commit on <code>main</code>.</td>
+</tr>
+<tr>
+<td><strong>Rebase and merge</strong></td>
+<td>The commits are copied one by one on top of <code>main</code>, without a merge commit.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Good pull requests</p>
+<ul>
+<li>Small: one feature or one fix per PR. Big PRs are hard to review.</li>
+<li>A description that explains the <em>why</em>.</li>
+<li>Review your own diff before asking others.</li>
+<li>When reviewing, be kind and specific: suggest, do not just criticise.</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Forks</p>
+<p>To contribute to a repository where you do not have permission (for example, an open source project), you first create a <strong>fork</strong>: your own copy of the repository on GitHub. You work on your fork and then open a pull request from it to the original repository.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Exercise 4 (in pairs)</p>
+<p>Student A creates a repository called <code>team-recipes</code> with a README and invites student B as a collaborator.</p>
+<ol>
+<li>Both students clone the repository.</li>
+<li>Each student creates a branch (<code>feature/recipe-&lt;name&gt;</code>), adds a file with a recipe and pushes the branch.</li>
+<li>Each student opens a pull request. The other one reviews it, writes at least one comment and approves it.</li>
+<li>Merge both PRs on GitHub and delete the branches.</li>
+<li>Both students update their local <code>main</code> with <code>git pull</code>.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 4</summary>
+<p>Commands for student B (student A does the same with their own branch):</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/&lt;student-a&gt;/team-recipes.git
+</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a><span class="nb">cd</span><span class="w"> </span>team-recipes
+</span><span id="__span-17-3"><a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a>git<span class="w"> </span>switch<span class="w"> </span>-c<span class="w"> </span>feature/recipe-tortilla
+</span><span id="__span-17-4"><a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a><span class="c1"># create tortilla.md</span>
+</span><span id="__span-17-5"><a id="__codelineno-17-5" name="__codelineno-17-5" href="#__codelineno-17-5"></a>git<span class="w"> </span>add<span class="w"> </span>tortilla.md
+</span><span id="__span-17-6"><a id="__codelineno-17-6" name="__codelineno-17-6" href="#__codelineno-17-6"></a>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;Add tortilla recipe&quot;</span>
+</span><span id="__span-17-7"><a id="__codelineno-17-7" name="__codelineno-17-7" href="#__codelineno-17-7"></a>git<span class="w"> </span>push<span class="w"> </span>-u<span class="w"> </span>origin<span class="w"> </span>feature/recipe-tortilla
+</span><span id="__span-17-8"><a id="__codelineno-17-8" name="__codelineno-17-8" href="#__codelineno-17-8"></a><span class="c1"># open and review the PR on GitHub, then merge it</span>
+</span><span id="__span-17-9"><a id="__codelineno-17-9" name="__codelineno-17-9" href="#__codelineno-17-9"></a>git<span class="w"> </span>switch<span class="w"> </span>main
+</span><span id="__span-17-10"><a id="__codelineno-17-10" name="__codelineno-17-10" href="#__codelineno-17-10"></a>git<span class="w"> </span>pull
+</span><span id="__span-17-11"><a id="__codelineno-17-11" name="__codelineno-17-11" href="#__codelineno-17-11"></a>git<span class="w"> </span>branch<span class="w"> </span>-d<span class="w"> </span>feature/recipe-tortilla
+</span></code></pre></div>
+<p>If both PRs change the same lines of the README, the second one will show a conflict. GitHub lets you solve simple conflicts in the browser (<strong>Resolve conflicts</strong> button), or you can merge <code>main</code> into your branch locally, solve it and push.</p>
+</details>
+<h2 id="7-github-pages">7. GitHub Pages<a class="headerlink" href="#7-github-pages" title="Permanent link">&para;</a></h2>
+<p><strong>GitHub Pages</strong> publishes the HTML, CSS and JavaScript files of a repository as a website, for free. It is perfect for portfolios, project documentation or static websites. (These notes, for example, are published with GitHub Pages.)</p>
+<ol>
+<li>Make sure the repository contains an <code>index.html</code> file in the root folder. It will be the home page.</li>
+<li>On GitHub, go to <em>Settings &gt; Pages</em>.</li>
+<li>Under <strong>Build and deployment</strong>, choose <em>Source</em>: <strong>Deploy from a branch</strong>.</li>
+<li>Select the branch <strong>main</strong> and the folder <strong>/ (root)</strong>, and click <strong>Save</strong>.</li>
+<li>
+<p>Wait a minute and refresh the page. GitHub shows the address of your site:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>https://&lt;your-user&gt;.github.io/&lt;repository-name&gt;/
+</span></code></pre></div>
+</li>
+</ol>
+<p>Every time you push to <code>main</code>, the website is updated automatically (it can take a minute). You can follow the progress in the <strong>Actions</strong> tab.</p>
+<div class="admonition warning">
+<p class="admonition-title">Typical problems</p>
+<ul>
+<li><strong>404 error</strong>: there is no <code>index.html</code> in the root, or the name is different (<code>Index.html</code>, <code>index.htm</code>).</li>
+<li><strong>No styles or images</strong>: paths are case sensitive on the server (<code>Logo.png</code> is not <code>logo.png</code>). Use relative paths (<code>css/styles.css</code>), not paths of your computer (<code>C:\Users\...</code>).</li>
+<li>GitHub Pages is free for <strong>public</strong> repositories with a free account.</li>
+</ul>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Exercise 5</p>
+<ol>
+<li>Create a public repository <code>&lt;your-user&gt;.github.io</code> (replace with your GitHub username) with an <code>index.html</code> that introduces you: name, studies and a link to your GitHub profile.</li>
+<li>Enable GitHub Pages if it is not enabled automatically and visit <code>https://&lt;your-user&gt;.github.io/</code>.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 5</summary>
+<p>A repository called exactly <code>&lt;your-user&gt;.github.io</code> is your <strong>user site</strong>: it is published at the root address, without the repository name. A minimal page:</p>
+<div class="language-html highlight"><span class="filename">index.html</span><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="cp">&lt;!DOCTYPE html&gt;</span>
+</span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a><span class="p">&lt;</span><span class="nt">html</span> <span class="na">lang</span><span class="o">=</span><span class="s">&quot;en&quot;</span><span class="p">&gt;</span>
+</span><span id="__span-19-3"><a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+</span><span id="__span-19-4"><a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a>  <span class="p">&lt;</span><span class="nt">meta</span> <span class="na">charset</span><span class="o">=</span><span class="s">&quot;UTF-8&quot;</span><span class="p">&gt;</span>
+</span><span id="__span-19-5"><a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a>  <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Ana García<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+</span><span id="__span-19-6"><a id="__codelineno-19-6" name="__codelineno-19-6" href="#__codelineno-19-6"></a><span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+</span><span id="__span-19-7"><a id="__codelineno-19-7" name="__codelineno-19-7" href="#__codelineno-19-7"></a><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+</span><span id="__span-19-8"><a id="__codelineno-19-8" name="__codelineno-19-8" href="#__codelineno-19-8"></a>  <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Ana García<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+</span><span id="__span-19-9"><a id="__codelineno-19-9" name="__codelineno-19-9" href="#__codelineno-19-9"></a>  <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Student of Web Application Development.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+</span><span id="__span-19-10"><a id="__codelineno-19-10" name="__codelineno-19-10" href="#__codelineno-19-10"></a>  <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;https://github.com/ana-garcia&quot;</span><span class="p">&gt;</span>My GitHub profile<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+</span><span id="__span-19-11"><a id="__codelineno-19-11" name="__codelineno-19-11" href="#__codelineno-19-11"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+</span><span id="__span-19-12"><a id="__codelineno-19-12" name="__codelineno-19-12" href="#__codelineno-19-12"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</span></code></pre></div>
+</details>
+<h2 id="8-summary">8. Summary<a class="headerlink" href="#8-summary" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>git clone &lt;url&gt;</code></td>
+<td>Downloads a remote repository with its whole history.</td>
+</tr>
+<tr>
+<td><code>git remote add origin &lt;url&gt;</code></td>
+<td>Connects a local repository to a remote.</td>
+</tr>
+<tr>
+<td><code>git remote -v</code></td>
+<td>Lists the remotes.</td>
+</tr>
+<tr>
+<td><code>git push -u origin &lt;branch&gt;</code></td>
+<td>First push of a branch (links it with the remote).</td>
+</tr>
+<tr>
+<td><code>git push</code></td>
+<td>Sends your commits to the remote.</td>
+</tr>
+<tr>
+<td><code>git fetch</code></td>
+<td>Downloads commits without merging.</td>
+</tr>
+<tr>
+<td><code>git pull</code></td>
+<td>Downloads commits and merges them.</td>
+</tr>
+<tr>
+<td><code>git branch -a</code></td>
+<td>Lists local and remote branches.</td>
+</tr>
+<tr>
+<td><code>git push origin --delete &lt;branch&gt;</code></td>
+<td>Deletes a remote branch.</td>
+</tr>
+<tr>
+<td><code>git push origin &lt;tag&gt;</code> / <code>git push --tags</code></td>
+<td>Sends tags.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="9-references">9. References<a class="headerlink" href="#9-references" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes"><em>Pro Git</em>, section 2.5: Working with Remotes</a>.</li>
+<li><a href="https://docs.github.com/en/get-started">Get started with GitHub</a> (GitHub Docs).</li>
+<li><a href="https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git">Caching your GitHub credentials in Git</a> (GitHub Docs).</li>
+<li><a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests">About pull requests</a> (GitHub Docs).</li>
+<li><a href="https://docs.github.com/en/pages/quickstart">Quickstart for GitHub Pages</a> (GitHub Docs).</li>
+<li><a href="https://skills.github.com/">GitHub Skills</a>: free interactive courses on GitHub.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2021-2025 Francisco Pérez
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["navigation.instant", "navigation.top", "navigation.tracking", "toc.integrate", "toc.follow", "navigation.indexes", "content.code.annotate", "announce.dismiss", "content.code.copy"], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.50899def.min.js"></script>
+      
+        <script src="../js/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+      
+    
+  </body>
+</html>

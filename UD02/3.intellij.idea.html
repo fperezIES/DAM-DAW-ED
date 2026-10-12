@@ -1,0 +1,1699 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/UD02/3.intellij.idea.html">
+      
+      
+        <link rel="prev" href="2.vscode.html">
+      
+      
+        <link rel="next" href="4.other.ides.html">
+      
+      
+      <link rel="icon" href="../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>3. IntelliJ IDEA - Development Environments</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#3-intellij-idea" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../index.html" title="Development Environments" class="md-header__button md-logo" aria-label="Development Environments" data-md-component="logo">
+      
+  <img src="../img/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Development Environments
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              3. IntelliJ IDEA
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="light-blue"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Development Environments" class="md-nav__button md-logo" aria-label="Development Environments" data-md-component="logo">
+      
+  <img src="../img/logo.svg" alt="logo">
+
+    </a>
+    Development Environments
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Development Environments
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD01/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD01
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            UD01
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD01/1.software.and.languages.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Software, languages and compilers
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD01/2.first.steps.java.c.python.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. First steps with Java, C and Python
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD02
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            UD02
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1.ide.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Integrated development environments
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="2.vscode.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Visual Studio Code
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    3. IntelliJ IDEA
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="3.intellij.idea.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. IntelliJ IDEA
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-licence-and-installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Licence and installation
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Licence and installation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-one-product-free-and-paid-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.1. One product, free and paid features
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.2. Installation
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-updates" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.3. Updates
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-creating-a-java-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Creating a Java project
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-work-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. The work environment
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-running-and-debugging" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Running and debugging
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Running and debugging">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-running" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.1. Running
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-debugging" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.2. Debugging
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-editing-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Editing features
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Editing features">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-live-templates-and-postfix-completion" class="md-nav__link">
+    <span class="md-ellipsis">
+      5.1. Live templates and postfix completion
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-customising-intellij-idea" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Customising IntelliJ IDEA
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Customising IntelliJ IDEA">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-plugins" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.1. Plugins
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-settings-worth-knowing" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.2. Settings worth knowing
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-the-same-code-in-two-environments" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. The same code in two environments
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. References
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="4.other.ides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Other IDEs
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD03/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD03
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            UD03
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/1.software.life.cycle.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Software life cycle
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/2.traditional.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Traditional methodologies
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/3.agile.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. Agile methodologies
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/4.scrum.and.kanban.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Scrum and Kanban
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/5.agile.tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    5. Agile project management tools
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD04/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD04
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            UD04
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/1.version.control.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Version control
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/2.git.basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Git basics
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/3.git.branches.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. Branches
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/4.github.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Remote repositories and GitHub
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/5.git.in.the.ide.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    5. Git in the IDE
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="3-intellij-idea">3. IntelliJ IDEA<a class="headerlink" href="#3-intellij-idea" title="Permanent link">&para;</a></h1>
+<p><strong>IntelliJ IDEA</strong> is an IDE developed by the Czech company <a href="https://www.jetbrains.com/">JetBrains</a> since 2001. It is specialised in <strong>Java</strong> and <strong>Kotlin</strong>, and it is the most used IDE among professional Java developers. It analyses the whole project while you type, so it can detect errors, suggest corrections and refactor code very precisely. <strong>Android Studio</strong>, the official IDE for Android, is based on it. It is the IDE you will use for Java in this module.</p>
+<h2 id="1-licence-and-installation">1. Licence and installation<a class="headerlink" href="#1-licence-and-installation" title="Permanent link">&para;</a></h2>
+<h3 id="11-one-product-free-and-paid-features">1.1. One product, free and paid features<a class="headerlink" href="#11-one-product-free-and-paid-features" title="Permanent link">&para;</a></h3>
+<p>IntelliJ IDEA is distributed as a <strong>single product</strong>. The basic features for Java and Kotlin are free. Advanced features (frameworks like Spring, databases, web development…) need a subscription, which was called the <em>Ultimate</em> edition.</p>
+<div class="admonition tip">
+<p class="admonition-title">Free licence for students</p>
+<p>As a student, you can use all the features <strong>for free</strong> with the <a href="https://www.jetbrains.com/academy/student-pack/">JetBrains Student Pack</a>. Register with your school email address (<code>@alu.edu.gva.es</code>). Once the account is verified, sign in to your JetBrains account from IntelliJ IDEA to activate the licence. The licence also works for the other JetBrains IDEs (PyCharm, WebStorm, CLion…).</p>
+</div>
+<h3 id="12-installation">1.2. Installation<a class="headerlink" href="#12-installation" title="Permanent link">&para;</a></h3>
+<p>There are two ways to install it:</p>
+<ul>
+<li><strong>JetBrains Toolbox App</strong> (recommended): a small application that installs, updates and uninstalls all JetBrains IDEs. Download it from <a href="https://www.jetbrains.com/toolbox-app/">jetbrains.com/toolbox-app</a>, open it and click <strong>Install</strong> next to IntelliJ IDEA.</li>
+<li><strong>Direct installer</strong> from <a href="https://www.jetbrains.com/idea/download/">jetbrains.com/idea/download</a>:</li>
+</ul>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:3"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><input id="__tabbed_1_3" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Windows</label><label for="__tabbed_1_2">Linux</label><label for="__tabbed_1_3">macOS</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>Run the <code>.exe</code> installer. On the <em>Installation Options</em> screen, it is useful to enable <strong>Add "Open Folder as Project"</strong> (to open a folder from the Explorer with a right click) and <strong>Add "bin" folder to the PATH</strong>.</p>
+</div>
+<div class="tabbed-block">
+<p>Download the <code>.tar.gz</code> file, unzip it (for example in <code>/opt</code> or your home folder) and run <code>bin/idea.sh</code> (<code>bin/idea</code> in recent versions). The first time, use <em>Tools &gt; Create Desktop Entry</em> to add it to the applications menu.</p>
+</div>
+<div class="tabbed-block">
+<p>Open the <code>.dmg</code> file and drag <strong>IntelliJ IDEA</strong> into the <em>Applications</em> folder.</p>
+</div>
+</div>
+</div>
+<p>The first time you open it, it offers to import settings from a previous installation or from other editors such as VS Code. You can also choose the theme and install some plugins.</p>
+<h3 id="13-updates">1.3. Updates<a class="headerlink" href="#13-updates" title="Permanent link">&para;</a></h3>
+<ul>
+<li>With the <strong>Toolbox App</strong>, updates are shown in the Toolbox and installed with one click. You can enable automatic updates in its settings.</li>
+<li>Without the Toolbox, the IDE notifies you when there is a new version. Configure it in <em>Settings &gt; Appearance &amp; Behavior &gt; System Settings &gt; Updates</em>: check updates automatically or not, receive only <strong>stable</strong> versions or also <strong>Early Access</strong> (test) versions, and update plugins.</li>
+<li>To check manually: <em>Help &gt; Check for Updates</em> (<em>IntelliJ IDEA &gt; Check for Updates</em> on macOS).</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Settings</p>
+<p>All the options of the IDE are in <strong>Settings</strong> (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-s">S</kbd></span>, <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-comma">,</kbd></span> on macOS). It has a search box at the top: the quickest way to find any option.</p>
+</div>
+<h2 id="2-creating-a-java-project">2. Creating a Java project<a class="headerlink" href="#2-creating-a-java-project" title="Permanent link">&para;</a></h2>
+<p>On the welcome screen you can create a <strong>New Project</strong>, <strong>Open</strong> an existing one or <strong>Clone Repository</strong> from Git.</p>
+<p>Click <strong>New Project</strong> and choose <strong>Java</strong> on the left:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What to choose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Name</strong> and <strong>Location</strong></td>
+<td>The name of the project and the folder where it will be saved. By default, <code>IdeaProjects</code> in your user folder.</td>
+</tr>
+<tr>
+<td><strong>Create Git repository</strong></td>
+<td>Leave it disabled for now (you will use Git in UD04).</td>
+</tr>
+<tr>
+<td><strong>Build system</strong></td>
+<td><strong>IntelliJ</strong> for simple projects. <strong>Maven</strong> and <strong>Gradle</strong> are build tools that manage libraries; you will use them later.</td>
+</tr>
+<tr>
+<td><strong>JDK</strong></td>
+<td>The JDK you installed (25). If it does not appear, choose <strong>Add JDK…</strong> and select its folder, or <strong>Download JDK…</strong> to download one from the IDE.</td>
+</tr>
+<tr>
+<td><strong>Add sample code</strong></td>
+<td>Creates a <code>Main</code> class with a <code>main</code> method.</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<p><img alt="New Project dialog of IntelliJ IDEA with Java selected and JDK 25" src="img/intellij-new-project.png" width="75%" /></p>
+<figcaption>
+<p>The <strong>New Project</strong> dialog: Java selected on the left, the IntelliJ build system and the JDK 25 (Temurin).</p>
+</figcaption>
+</figure>
+<p>Click <strong>Create</strong>. The project has this structure:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>my-project/
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>├── .idea/            ← settings of the project for IntelliJ
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>├── src/              ← source code (.java files)
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>│   └── Main.java
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>├── out/              ← compiled bytecode (.class files), created when you run
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>└── my-project.iml    ← description of the module for IntelliJ
+</span></code></pre></div>
+<p>To create a new class: right-click the <code>src</code> folder &gt; <strong>New &gt; Java Class</strong>, type the name and press <span class="keys"><kbd class="key-enter">Enter</kbd></span>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Do not copy only the <code>.java</code> files</p>
+<p>IntelliJ needs the whole project folder. To open a project, use <em>File &gt; Open</em> and choose the <strong>project folder</strong>, not a single file.</p>
+</div>
+<h2 id="3-the-work-environment">3. The work environment<a class="headerlink" href="#3-the-work-environment" title="Permanent link">&para;</a></h2>
+<p><img alt="The IntelliJ IDEA window" src="img/intellij-window.svg" /></p>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>What it contains</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A. Main toolbar</strong></td>
+<td>Project and Git branch selectors on the left. On the right, the <strong>run configuration</strong> selector and the <strong>Run</strong> (▶) and <strong>Debug</strong> (🐞) buttons.</td>
+</tr>
+<tr>
+<td><strong>B. Tool window bars</strong></td>
+<td>Buttons to open and close the <strong>tool windows</strong>: Project, Git, Run, Terminal, Problems…</td>
+</tr>
+<tr>
+<td><strong>C. Project tool window</strong></td>
+<td>Files and folders of the project (<span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-1">1</kbd></span>).</td>
+</tr>
+<tr>
+<td><strong>D. Editor</strong></td>
+<td>The open files. The <strong>gutter</strong> (left margin) shows line numbers, a ▶ to run <code>main</code> and the breakpoints.</td>
+</tr>
+<tr>
+<td><strong>E. Bottom tool window</strong></td>
+<td>The output of the program (Run), the Terminal (<span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-f12">F12</kbd></span>), the Problems list…</td>
+</tr>
+<tr>
+<td><strong>F. Status bar</strong></td>
+<td>Path of the file, line and column, line separator, encoding and indentation.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Search Everywhere</p>
+<p>Press <span class="keys"><kbd class="key-shift">Shift</kbd></span> twice to search for anything: files, classes, symbols, settings and IDE actions. If you only remember one IntelliJ shortcut, make it this one. <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-a">A</kbd></span> searches only actions (commands).</p>
+</div>
+<h2 id="4-running-and-debugging">4. Running and debugging<a class="headerlink" href="#4-running-and-debugging" title="Permanent link">&para;</a></h2>
+<h3 id="41-running">4.1. Running<a class="headerlink" href="#41-running" title="Permanent link">&para;</a></h3>
+<p>To run a class with a <code>main</code> method, click the ▶ in the gutter next to the class or the method and choose <strong>Run</strong>, or press <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f10">F10</kbd></span> to repeat the last run configuration. IntelliJ compiles the changed files (into the <code>out</code> folder) and runs the program. The output appears in the <strong>Run</strong> tool window.</p>
+<p>The selector in the main toolbar shows the <strong>run configuration</strong>: which class is run, with which JDK and which arguments. You can edit it with <em>Run &gt; Edit Configurations…</em>, for example to pass arguments to <code>main</code>.</p>
+<h3 id="42-debugging">4.2. Debugging<a class="headerlink" href="#42-debugging" title="Permanent link">&para;</a></h3>
+<p>The <strong>debugger</strong> lets you run the program line by line and look at the variables:</p>
+<ol>
+<li>Click the gutter, next to a line number, to add a <strong>breakpoint</strong> (a red dot), or press <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f8">F8</kbd></span>.</li>
+<li>Run with <strong>Debug</strong> (🐞, <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f9">F9</kbd></span>). The program stops <strong>before</strong> executing the line with the breakpoint.</li>
+<li>In the <strong>Debug</strong> tool window you can see the values of all the variables. You can also hover over a variable in the editor.</li>
+<li>Control the execution:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Shortcut</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Step Over</td>
+<td><span class="keys"><kbd class="key-f8">F8</kbd></span></td>
+<td>Executes the current line and stops at the next one.</td>
+</tr>
+<tr>
+<td>Step Into</td>
+<td><span class="keys"><kbd class="key-f7">F7</kbd></span></td>
+<td>If the line calls a method, enters it.</td>
+</tr>
+<tr>
+<td>Step Out</td>
+<td><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f8">F8</kbd></span></td>
+<td>Finishes the current method and returns to the caller.</td>
+</tr>
+<tr>
+<td>Resume</td>
+<td><span class="keys"><kbd class="key-f9">F9</kbd></span></td>
+<td>Continues until the next breakpoint or the end.</td>
+</tr>
+<tr>
+<td>Stop</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f2">F2</kbd></span></td>
+<td>Stops the program.</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<p><img alt="IntelliJ IDEA stopped at a breakpoint inside the loop, with the values of i and total" src="img/intellij-debug.png" /></p>
+<figcaption>
+<p>The program stopped at the breakpoint (red dot) inside the loop. The editor shows the values next to the code, and the <strong>Threads &amp; Variables</strong> tab of the <strong>Debug</strong> window lists <code>total = 3</code> and <code>i = 3</code>.</p>
+</figcaption>
+</figure>
+<p>You will use the debugger a lot in the Java units.</p>
+<div class="admonition question">
+<p class="admonition-title">Exercise 1</p>
+<ol>
+<li>Install IntelliJ IDEA and activate your student licence.</li>
+<li>
+<p>Create a Java project called <code>intellij-practice</code> without sample code and add a class <code>Test</code> with this code. Run it.</p>
+<div class="language-java highlight"><span class="filename">Test.java</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Test</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">5</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">            </span><span class="n">total</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">i</span><span class="p">;</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">        </span><span class="p">}</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Total: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">total</span><span class="p">);</span>
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="p">}</span>
+</span></code></pre></div>
+</li>
+<li>
+<p>Put a breakpoint on the line <code>total = total + i;</code> and debug the program. Write down the values of <code>i</code> and <code>total</code> each time the program stops.</p>
+</li>
+<li>Find the file <code>Test.class</code>. In which folder is it?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<ol>
+<li>
+<p>Using <strong>Resume</strong> (<span class="keys"><kbd class="key-f9">F9</kbd></span>) each time:</p>
+<table>
+<thead>
+<tr>
+<th>Stop</th>
+<th><code>i</code></th>
+<th><code>total</code> (before the line)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>4</td>
+<td>4</td>
+<td>6</td>
+</tr>
+<tr>
+<td>5</td>
+<td>5</td>
+<td>10</td>
+</tr>
+</tbody>
+</table>
+<p>Then the program prints <code>Total: 15</code>.</p>
+</li>
+<li>
+<p>In <code>out/production/intellij-practice/Test.class</code>. You can see it in the Project tool window if you choose the <strong>Project Files</strong> view, or in the file explorer of your operating system.</p>
+</li>
+</ol>
+</details>
+<h2 id="5-editing-features">5. Editing features<a class="headerlink" href="#5-editing-features" title="Permanent link">&para;</a></h2>
+<p>IntelliJ understands Java deeply, so its help goes further than syntax highlighting and completion:</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Shortcut</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Basic completion</strong></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-space">Space</kbd></span></td>
+<td>Suggests names of variables, methods and classes.</td>
+</tr>
+<tr>
+<td><strong>Intention actions and quick fixes</strong></td>
+<td><span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span></td>
+<td>When there is an error or a warning (red or yellow), proposes a fix: import a class, create a missing method, simplify code… <strong>The most useful shortcut of IntelliJ.</strong></td>
+</tr>
+<tr>
+<td><strong>Reformat code</strong></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-l">L</kbd></span></td>
+<td>Indents and formats the file.</td>
+</tr>
+<tr>
+<td><strong>Rename</strong></td>
+<td><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f6">F6</kbd></span></td>
+<td>Renames a variable, method or class everywhere, including other files.</td>
+</tr>
+<tr>
+<td><strong>Go to declaration</strong></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-b">B</kbd></span> or <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-left-button">Left Button</kbd></span></td>
+<td>Jumps to where something is declared.</td>
+</tr>
+<tr>
+<td><strong>Duplicate line</strong></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-d">D</kbd></span></td>
+<td>Duplicates the current line or selection.</td>
+</tr>
+<tr>
+<td><strong>Delete line</strong></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-y">Y</kbd></span></td>
+<td>Deletes the current line.</td>
+</tr>
+<tr>
+<td><strong>Comment line</strong></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-slash">/</kbd></span></td>
+<td>Comments or uncomments the line.</td>
+</tr>
+<tr>
+<td><strong>Move statement</strong></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-arrow-up">Up</kbd></span> / <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-arrow-down">Down</kbd></span></td>
+<td>Moves the whole statement or method up or down.</td>
+</tr>
+<tr>
+<td><strong>Extend selection</strong></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-w">W</kbd></span></td>
+<td>Selects a word, then the expression, the line, the block… each time you press it.</td>
+</tr>
+<tr>
+<td><strong>Recent files</strong></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-e">E</kbd></span></td>
+<td>Shows the files you opened recently.</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<p><img alt="Intention actions menu offering to import the Scanner class" src="img/intellij-alt-enter.png" /></p>
+<figcaption>
+<p><span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span> on <code>Scanner</code>, which is not imported: the first option, <strong>Import class</strong>, adds <code>import java.util.Scanner;</code>. The preview on the right shows the change.</p>
+</figcaption>
+</figure>
+<p>On macOS, <span class="keys"><kbd class="key-control">Ctrl</kbd></span> is usually <span class="keys"><kbd class="key-command">Cmd</kbd></span> and <span class="keys"><kbd class="key-alt">Alt</kbd></span> is <span class="keys"><kbd class="key-option">Option</kbd></span> (for example, Reformat code is <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-l">L</kbd></span>). The full list is in <em>Help &gt; Keyboard Shortcuts PDF</em>.</p>
+<div class="admonition tip">
+<p class="admonition-title">Learn the shortcuts</p>
+<p>The <strong>Key Promoter X</strong> plugin shows you the shortcut every time you click a button or menu that has one. It is a great way to learn them.</p>
+</div>
+<h3 id="51-live-templates-and-postfix-completion">5.1. Live templates and postfix completion<a class="headerlink" href="#51-live-templates-and-postfix-completion" title="Permanent link">&para;</a></h3>
+<p><strong>Live templates</strong> are IntelliJ's snippets. Type the abbreviation and press <span class="keys"><kbd class="key-tab">Tab</kbd></span>:</p>
+<table>
+<thead>
+<tr>
+<th>Abbreviation</th>
+<th>Generates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>psvm</code> or <code>main</code></td>
+<td><code>public static void main(String[] args) { }</code></td>
+</tr>
+<tr>
+<td><code>sout</code></td>
+<td><code>System.out.println();</code></td>
+</tr>
+<tr>
+<td><code>fori</code></td>
+<td>A <code>for</code> loop with an index.</td>
+</tr>
+<tr>
+<td><code>iter</code></td>
+<td>A <code>for-each</code> loop over an array or collection.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Postfix completion</strong> transforms an expression you have already written. Type a dot and the template after the expression:</p>
+<table>
+<thead>
+<tr>
+<th>You type</th>
+<th>You get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>total.sout</code></td>
+<td><code>System.out.println(total);</code></td>
+</tr>
+<tr>
+<td><code>names.for</code></td>
+<td><code>for (String name : names) { }</code></td>
+</tr>
+<tr>
+<td><code>x &gt; 0.if</code></td>
+<td><code>if (x &gt; 0) { }</code></td>
+</tr>
+</tbody>
+</table>
+<p>You can see, change and create live templates in <em>Settings &gt; Editor &gt; Live Templates</em>.</p>
+<div class="admonition question">
+<p class="admonition-title">Exercise 2</p>
+<p>In <code>intellij-practice</code>:</p>
+<ol>
+<li>Create a class <code>Greeting</code> and write the <code>main</code> method using a live template.</li>
+<li>Inside <code>main</code>, write <code>String name = "Ana";</code> and then <code>name.sout</code> to print it.</li>
+<li>Write <code>Scanner sc = new Scanner(System.in);</code> without the <code>import</code>. What does IntelliJ show? Fix it with <span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span>.</li>
+<li>Rename the variable <code>name</code> to <code>userName</code> with the refactoring shortcut and reformat the file.</li>
+<li>Create your own live template <code>hello</code> that generates <code>System.out.println("Hello, world!");</code>.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 2</summary>
+<ol>
+<li>Type <code>psvm</code> (or <code>main</code>) inside the class and press <span class="keys"><kbd class="key-tab">Tab</kbd></span>.</li>
+<li><code>name.sout</code> + <span class="keys"><kbd class="key-tab">Tab</kbd></span> generates <code>System.out.println(name);</code>.</li>
+<li><code>Scanner</code> appears in red because the class is not imported. <span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span> &gt; <strong>Import class</strong> adds <code>import java.util.Scanner;</code> at the top. (IntelliJ may also add it automatically while you type.)</li>
+<li><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f6">F6</kbd></span> on <code>name</code>, type <code>userName</code>, <span class="keys"><kbd class="key-enter">Enter</kbd></span>. Then <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-l">L</kbd></span>.</li>
+<li><em>Settings &gt; Editor &gt; Live Templates</em>, select the <strong>Java</strong> group, click <strong>+</strong> &gt; <strong>Live Template</strong>. Abbreviation <code>hello</code>, template text <code>System.out.println("Hello, world!");</code>. At the bottom, click <strong>Define</strong> and choose <strong>Java &gt; Statement</strong>. Apply and try it.</li>
+</ol>
+</details>
+<h2 id="6-customising-intellij-idea">6. Customising IntelliJ IDEA<a class="headerlink" href="#6-customising-intellij-idea" title="Permanent link">&para;</a></h2>
+<h3 id="61-plugins">6.1. Plugins<a class="headerlink" href="#61-plugins" title="Permanent link">&para;</a></h3>
+<p><strong>Plugins</strong> add features to IntelliJ: new languages, frameworks, tools, themes… Manage them in <em>Settings &gt; Plugins</em>:</p>
+<ul>
+<li><strong>Marketplace</strong> tab: search and install plugins from <a href="https://plugins.jetbrains.com/">JetBrains Marketplace</a>.</li>
+<li><strong>Installed</strong> tab: see the installed plugins. Untick a plugin to <strong>disable</strong> it, or open its menu (gear icon) to <strong>uninstall</strong> it. Many bundled plugins can be disabled but not uninstalled.</li>
+<li>Most changes require <strong>restarting</strong> the IDE.</li>
+</ul>
+<figure>
+<p><img alt="Plugins page of the IntelliJ IDEA settings with Key Promoter X selected" src="img/intellij-plugins.png" /></p>
+<figcaption>
+<p><em>Settings &gt; Plugins</em>, <strong>Marketplace</strong> tab: the plugin <em>Key Promoter X</em> with its <strong>Install</strong> button and description.</p>
+</figcaption>
+</figure>
+<p>Some useful plugins: <strong>Key Promoter X</strong> (learn shortcuts), <strong>Rainbow Brackets</strong> (colours for matching brackets), <strong>CheckStyle-IDEA</strong> and <strong>SonarQube for IDE</strong> (code quality, UD12), language packs (for example, <strong>Spanish Language Pack</strong>).</p>
+<h3 id="62-settings-worth-knowing">6.2. Settings worth knowing<a class="headerlink" href="#62-settings-worth-knowing" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Theme (light, dark, high contrast)</td>
+<td><em>Settings &gt; Appearance &amp; Behavior &gt; Appearance</em></td>
+</tr>
+<tr>
+<td>Font and size of the editor</td>
+<td><em>Settings &gt; Editor &gt; Font</em></td>
+</tr>
+<tr>
+<td>Keymap: shortcuts and presets of other editors (VS Code, Eclipse)</td>
+<td><em>Settings &gt; Keymap</em></td>
+</tr>
+<tr>
+<td>Code style: indentation, spaces, where braces go</td>
+<td><em>Settings &gt; Editor &gt; Code Style &gt; Java</em></td>
+</tr>
+<tr>
+<td>Automatic actions on save (reformat, optimise imports)</td>
+<td><em>Settings &gt; Tools &gt; Actions on Save</em></td>
+</tr>
+<tr>
+<td>Synchronise settings between computers</td>
+<td><em>Settings &gt; Backup and Sync</em> (with your JetBrains account)</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition question">
+<p class="admonition-title">Exercise 3</p>
+<ol>
+<li>Install the <strong>Key Promoter X</strong> plugin. Restart if needed and click the <strong>Run</strong> button with the mouse a few times: what does the plugin show?</li>
+<li>Configure IntelliJ to <strong>reformat code</strong> and <strong>optimise imports</strong> every time you save.</li>
+<li>Disable a bundled plugin you do not need (for example, a language you will not use), restart, and enable it again.</li>
+<li>Check your update settings: are automatic checks enabled? Which update channel is selected?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 3</summary>
+<ol>
+<li><em>Settings &gt; Plugins &gt; Marketplace</em>, search <em>Key Promoter X</em>, <strong>Install</strong>. When you click a button that has a shortcut, a notification tells you the shortcut (<span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f10">F10</kbd></span> for Run) and how many times you have clicked instead of using it.</li>
+<li><em>Settings &gt; Tools &gt; Actions on Save</em>: enable <strong>Reformat code</strong> and <strong>Optimize imports</strong>.</li>
+<li><em>Settings &gt; Plugins &gt; Installed</em>, untick the plugin, <strong>Apply</strong>, restart. Then tick it again.</li>
+<li><em>Settings &gt; Appearance &amp; Behavior &gt; System Settings &gt; Updates</em>. By default, <strong>Check IDE updates for: Stable Releases</strong> with automatic checks enabled. If you installed with the Toolbox App, updates are managed there.</li>
+</ol>
+</details>
+<h2 id="7-the-same-code-in-two-environments">7. The same code in two environments<a class="headerlink" href="#7-the-same-code-in-two-environments" title="Permanent link">&para;</a></h2>
+<p>The <code>.java</code> source code does not depend on the IDE: any IDE (or the terminal) can compile it, because all of them use the JDK.</p>
+<div class="admonition question">
+<p class="admonition-title">Exercise 4</p>
+<p>Use the same <code>Test.java</code> file of exercise 1 in three environments:</p>
+<ol>
+<li>Compile and run it from the <strong>terminal</strong> with <code>javac</code> and <code>java</code> (UD01).</li>
+<li>Run it from <strong>VS Code</strong>: open the folder that contains it.</li>
+<li>Run it from <strong>IntelliJ IDEA</strong> (it is already in <code>intellij-practice</code>).</li>
+</ol>
+<p>Where is the <code>.class</code> file in each case? Is the output the same? What do the three environments have in common?</p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 4</summary>
+<ol>
+<li><strong>Terminal</strong>: <code>Test.class</code> is created next to <code>Test.java</code>.</li>
+<li><strong>VS Code</strong>: the Java extension stores the bytecode in its own work folder, outside the project (or in <code>bin/</code> if the project is configured that way).</li>
+<li><strong>IntelliJ IDEA</strong>: in <code>out/production/intellij-practice/</code>.</li>
+</ol>
+<p>The output is the same in all of them. The three environments use the same JDK: its <code>javac</code> compiler generates the bytecode and its JVM runs it. The IDE only decides where to save the files and runs the commands for you.</p>
+</details>
+<h2 id="8-references">8. References<a class="headerlink" href="#8-references" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="https://www.jetbrains.com/help/idea/getting-started.html">IntelliJ IDEA documentation</a> (JetBrains).</li>
+<li><a href="https://www.jetbrains.com/help/idea/creating-and-running-your-first-java-application.html">Create your first Java application</a> (JetBrains).</li>
+<li><a href="https://www.jetbrains.com/help/idea/debugging-your-first-java-application.html">Debug your first Java application</a> (JetBrains).</li>
+<li><a href="https://www.jetbrains.com/help/idea/mastering-keyboard-shortcuts.html">IntelliJ IDEA keyboard shortcuts</a> (JetBrains).</li>
+<li><a href="https://www.jetbrains.com/help/idea/using-live-templates.html">Live templates</a> (JetBrains).</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2021-2025 Francisco Pérez
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["navigation.instant", "navigation.top", "navigation.tracking", "toc.integrate", "toc.follow", "navigation.indexes", "content.code.annotate", "announce.dismiss", "content.code.copy"], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.50899def.min.js"></script>
+      
+        <script src="../js/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+      
+    
+  </body>
+</html>

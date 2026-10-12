@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 375" width="990" height="375" role="img" aria-label="Git areas with a remote repository: add, commit, push, fetch and pull" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Git areas with a remote repository: add, commit, push, fetch and pull</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker></defs>
+<rect x="0" y="0" width="990" height="375" rx="12" fill="#FFFFFF"/>
+<rect x="20" y="110" width="200" height="110" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="120" y="142" text-anchor="middle" font-size="17" fill="#EF6C00" font-weight="bold">Working directory</text>
+<text x="120" y="167" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">project folder</text>
+<text x="120" y="195" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">The files you edit</text>
+<rect x="270" y="110" width="200" height="110" rx="8" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="370" y="142" text-anchor="middle" font-size="17" fill="#0277BD" font-weight="bold">Staging area</text>
+<text x="370" y="167" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">index</text>
+<text x="370" y="195" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">Next commit</text>
+<rect x="520" y="110" width="200" height="110" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="620" y="142" text-anchor="middle" font-size="17" fill="#2E7D32" font-weight="bold">Local repository</text>
+<text x="620" y="167" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">.git folder</text>
+<text x="620" y="195" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">Your computer</text>
+<rect x="770" y="110" width="200" height="110" rx="8" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/>
+<text x="870" y="142" text-anchor="middle" font-size="17" fill="#5E35B1" font-weight="bold">Remote repository</text>
+<text x="870" y="167" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">origin</text>
+<text x="870" y="195" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">GitHub, GitLab…</text>
+<path d="M170,110 C195,50 295,50 320,110" fill="none" stroke="#0277BD" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="245.0" y="57.0" text-anchor="middle" font-size="14" fill="#0277BD" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">add</text>
+<path d="M420,110 C445,50 545,50 570,110" fill="none" stroke="#2E7D32" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="495.0" y="57.0" text-anchor="middle" font-size="14" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">commit</text>
+<path d="M670,110 C695,50 795,50 820,110" fill="none" stroke="#5E35B1" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="745.0" y="57.0" text-anchor="middle" font-size="14" fill="#5E35B1" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">push</text>
+<path d="M820,220 C795,265 695,265 670,220" fill="none" stroke="#5E35B1" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="745.0" y="272.75" text-anchor="middle" font-size="14" fill="#5E35B1" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">fetch</text>
+<path d="M870,220 C845,345 145,345 120,220" fill="none" stroke="#C62828" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="495.0" y="332.75" text-anchor="middle" font-size="14" fill="#C62828" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">pull = fetch + merge</text>
+</svg>

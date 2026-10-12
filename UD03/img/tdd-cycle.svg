@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-label="TDD cycle: red, green, refactor" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>TDD cycle: red, green, refactor</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker></defs>
+<rect x="0" y="0" width="720" height="440" rx="12" fill="#FFFFFF"/>
+<circle cx="360" cy="240" r="150" fill="none" stroke="#E0E0E0" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M448.2,118.6 A150,150 0 0 1 509.2,224.3" fill="none" stroke="#757575" stroke-width="3" marker-end="url(#arr)"/>
+<path d="M421.0,377.0 A150,150 0 0 1 299.0,377.0" fill="none" stroke="#757575" stroke-width="3" marker-end="url(#arr)"/>
+<path d="M210.8,224.3 A150,150 0 0 1 271.8,118.6" fill="none" stroke="#757575" stroke-width="3" marker-end="url(#arr)"/>
+<text x="522" y="150" text-anchor="start" font-size="14" fill="#616161" font-style="italic">the test fails</text>
+<text x="360" y="420" text-anchor="middle" font-size="14" fill="#616161" font-style="italic">the test passes</text>
+<text x="198" y="150" text-anchor="end" font-size="14" fill="#616161" font-style="italic">next behaviour</text>
+<text x="360" y="248" text-anchor="middle" font-size="26" fill="#424242" font-weight="bold">TDD</text>
+<circle cx="360" cy="110" r="80" fill="#FFEBEE" stroke="#C62828" stroke-width="3"/>
+<text x="360" y="100" text-anchor="middle" font-size="18" fill="#C62828" font-weight="bold">1. Red</text>
+<text x="360" y="122" text-anchor="middle" font-size="13" fill="#212121">Write a test</text>
+<text x="360" y="139" text-anchor="middle" font-size="13" fill="#212121">that fails</text>
+<circle cx="490" cy="315" r="80" fill="#E8F5E9" stroke="#2E7D32" stroke-width="3"/>
+<text x="490" y="305" text-anchor="middle" font-size="18" fill="#2E7D32" font-weight="bold">2. Green</text>
+<text x="490" y="327" text-anchor="middle" font-size="13" fill="#212121">Write the minimum</text>
+<text x="490" y="344" text-anchor="middle" font-size="13" fill="#212121">code to pass it</text>
+<circle cx="230" cy="315" r="80" fill="#E1F5FE" stroke="#0277BD" stroke-width="3"/>
+<text x="230" y="305" text-anchor="middle" font-size="18" fill="#0277BD" font-weight="bold">3. Refactor</text>
+<text x="230" y="327" text-anchor="middle" font-size="13" fill="#212121">Improve the code,</text>
+<text x="230" y="344" text-anchor="middle" font-size="13" fill="#212121">tests stay green</text>
+</svg>
