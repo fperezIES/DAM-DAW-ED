@@ -981,6 +981,15 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#47-merge-conflicts" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.7. Merge conflicts
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -1341,7 +1350,7 @@
 </span></code></pre></div>
 <div class="admonition note">
 <p class="admonition-title">Conflicts</p>
-<p>If you and the other person changed <strong>the same lines of the same file</strong>, Git cannot join the changes automatically. This is a <strong>merge conflict</strong>. You will learn to solve conflicts in page 4. Until then, avoid them: pull before you start working and push as soon as you finish.</p>
+<p>If you and the other person changed <strong>the same lines of the same file</strong>, Git cannot join the changes automatically. This is a <strong>merge conflict</strong>, and you must solve it by hand, as explained in section 4.7.</p>
 </div>
 <h3 id="46-the-daily-cycle">4.6. The daily cycle<a class="headerlink" href="#46-the-daily-cycle" title="Permanent link">&para;</a></h3>
 <p><img alt="The daily cycle: git pull, edit files, git add, git commit and git push" src="img/git-daily-cycle.svg" /></p>
@@ -1354,7 +1363,7 @@
 </span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="go">hint: Updates were rejected because the remote contains work that you do not</span>
 </span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="go">hint: have locally.</span>
 </span></code></pre></div>
-<p>The solution is to run <code>git pull</code> to bring those commits to your computer (Git creates a merge commit, as explained above), then <code>git push</code> again. <strong>Never</strong> use <code>git push --force</code> to "fix" it: you would delete your teammates' commits from the server (see section 5).</p>
+<p>The solution is to run <code>git pull</code> to bring those commits to your computer (Git creates a merge commit, as explained above, or asks you to solve a conflict, as in section 4.7), then <code>git push</code> again. <strong>Never</strong> use <code>git push --force</code> to "fix" it: you would delete your teammates' commits from the server (see section 5).</p>
 </div>
 <div class="admonition question">
 <p class="admonition-title">Exercise 1</p>
@@ -1416,6 +1425,124 @@
 </span></code></pre></div>
 <p>The graph shows the two commits made in parallel and the merge commit that joins them. There is no conflict because each person changed a different file.</p>
 </details>
+<h3 id="47-merge-conflicts">4.7. Merge conflicts<a class="headerlink" href="#47-merge-conflicts" title="Permanent link">&para;</a></h3>
+<p>A <strong>merge conflict</strong> happens when you and another person changed <strong>the same lines of the same file</strong>. Git cannot know which version is right, so it stops and asks you to decide. Conflicts are normal when several people work on the same project: they are not an error, just a question that Git asks you.</p>
+<p><strong>How you notice it.</strong> <code>git pull</code> does not finish:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="gp">$ </span>git<span class="w"> </span>pull
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="go">Auto-merging index.html</span>
+</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="go">CONFLICT (content): Merge conflict in index.html</span>
+</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a><span class="go">Automatic merge failed; fix conflicts and then commit the result.</span>
+</span></code></pre></div>
+<p>The merge stops halfway. <code>git status</code> tells you which files are in conflict:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="gp">$ </span>git<span class="w"> </span>status
+</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="go">On branch main</span>
+</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a><span class="go">Your branch and &#39;origin/main&#39; have diverged,</span>
+</span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a><span class="go">and have 1 and 1 different commits each, respectively.</span>
+</span><span id="__span-15-5"><a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a><span class="go">  (use &quot;git pull&quot; if you want to integrate the remote branch with yours)</span>
+</span><span id="__span-15-6"><a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a>
+</span><span id="__span-15-7"><a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a><span class="go">You have unmerged paths.</span>
+</span><span id="__span-15-8"><a id="__codelineno-15-8" name="__codelineno-15-8" href="#__codelineno-15-8"></a><span class="go">  (fix conflicts and run &quot;git commit&quot;)</span>
+</span><span id="__span-15-9"><a id="__codelineno-15-9" name="__codelineno-15-9" href="#__codelineno-15-9"></a><span class="go">  (use &quot;git merge --abort&quot; to abort the merge)</span>
+</span><span id="__span-15-10"><a id="__codelineno-15-10" name="__codelineno-15-10" href="#__codelineno-15-10"></a>
+</span><span id="__span-15-11"><a id="__codelineno-15-11" name="__codelineno-15-11" href="#__codelineno-15-11"></a><span class="go">Unmerged paths:</span>
+</span><span id="__span-15-12"><a id="__codelineno-15-12" name="__codelineno-15-12" href="#__codelineno-15-12"></a><span class="go">  (use &quot;git add &lt;file&gt;...&quot; to mark resolution)</span>
+</span><span id="__span-15-13"><a id="__codelineno-15-13" name="__codelineno-15-13" href="#__codelineno-15-13"></a><span class="go">        both modified:   index.html</span>
+</span></code></pre></div>
+<p>Git writes both versions inside the file, separated by <strong>conflict markers</strong>:</p>
+<div class="language-html highlight"><span class="filename">index.html</span><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a><span class="err">&lt;&lt;&lt;&lt;&lt;&lt;</span><span class="p">&lt;</span> <span class="nt">HEAD</span>
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>  <span class="err">&lt;</span><span class="na">h1</span><span class="p">&gt;</span>Welcome to Green Bikes<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a>  <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Bike rental in Alicante since 2010.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a>=======
+</span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a>  <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Green Bikes: rent your bike<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+</span><span id="__span-16-7"><a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a>  <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Electric and mountain bikes for everybody.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+</span><span id="__span-16-8"><a id="__codelineno-16-8" name="__codelineno-16-8" href="#__codelineno-16-8"></a>&gt;&gt;&gt;&gt;&gt;&gt;&gt; 9c2d4e1f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d
+</span><span id="__span-16-9"><a id="__codelineno-16-9" name="__codelineno-16-9" href="#__codelineno-16-9"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+</span></code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Marker</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD</code></td>
+<td>Start of <strong>your</strong> version (the one in your last commit).</td>
+</tr>
+<tr>
+<td><code>=======</code></td>
+<td>Separator between the two versions.</td>
+</tr>
+<tr>
+<td><code>&gt;&gt;&gt;&gt;&gt;&gt;&gt; 9c2d4e1…</code></td>
+<td>End of the version you <strong>downloaded</strong>. Git shows the hash of that commit.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>How you solve it.</strong></p>
+<ol>
+<li><strong>Open the file</strong> and decide the final content: keep your version, the other one, or a mix of both. If you are not sure, ask the other person.</li>
+<li><strong>Delete the three marker lines</strong> (<code>&lt;&lt;&lt;&lt;&lt;&lt;&lt;</code>, <code>=======</code>, <code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code>).</li>
+<li><strong>Stage the file</strong> with <code>git add</code> to tell Git the conflict is solved.</li>
+<li><strong>Commit</strong> to finish the merge.</li>
+<li><strong>Push</strong>, so that the other person gets the result.</li>
+</ol>
+<div class="language-html highlight"><span class="filename">index.html (resolved)</span><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a>  <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Green Bikes: rent your bike<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+</span><span id="__span-17-3"><a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a>  <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Electric and mountain bikes in Alicante since 2010.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+</span><span id="__span-17-4"><a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+</span></code></pre></div>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>git<span class="w"> </span>add<span class="w"> </span>index.html
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>git<span class="w"> </span>commit<span class="w"> </span>--no-edit<span class="w">            </span><span class="c1"># uses the default merge message</span>
+</span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a>git<span class="w"> </span>push
+</span></code></pre></div>
+<p>If you get lost, you can cancel the merge and go back to the state before the pull:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>git<span class="w"> </span>merge<span class="w"> </span>--abort
+</span></code></pre></div>
+<div class="admonition tip">
+<p class="admonition-title">Resolve conflicts in your IDE</p>
+<p>VS Code and IntelliJ detect conflict markers and show buttons such as <strong>Accept Current Change</strong>, <strong>Accept Incoming Change</strong> and <strong>Accept Both Changes</strong>, or a three-panel merge editor. You will see them in page 6. Whatever tool you use, check the result before committing.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Typical mistakes</p>
+<ul>
+<li>Committing a file that <strong>still contains</strong> <code>&lt;&lt;&lt;&lt;&lt;&lt;&lt;</code> or <code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code>. The web page or the program will be broken. Search for <code>&lt;&lt;&lt;&lt;</code> before committing.</li>
+<li>Choosing one version without reading the other one: you may delete a teammate's work.</li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">How to avoid conflicts</p>
+<ul>
+<li><code>git pull</code> before you start working, and push as soon as you finish.</li>
+<li>Make <strong>small commits</strong> and push often.</li>
+<li>Agree with your team who works on which files.</li>
+<li>Do not reformat whole files (changing indentation, for example) together with a functional change.</li>
+</ul>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Exercise 3</p>
+<p>Use the two copies of <code>git-remote-practice</code> from Exercise 2 (the first folder and <code>copy-b</code>) to produce a conflict:</p>
+<ol>
+<li>Run <code>git pull</code> in both folders so they are up to date.</li>
+<li>In <strong>both</strong> folders, change the first line of <code>shopping-list.txt</code> in a different way and commit.</li>
+<li>Push from <code>copy-b</code> first and then from the first folder. What happens?</li>
+<li>Solve the problem and push. Show the history with <code>git log --oneline --graph</code>.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 3</summary>
+<p>The second push is <strong>rejected</strong> because the remote has a commit that you do not have. Then:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>git<span class="w"> </span>pull<span class="w">                 </span><span class="c1"># CONFLICT (content): Merge conflict in shopping-list.txt</span>
+</span><span id="__span-20-2"><a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a><span class="c1"># edit shopping-list.txt: choose the final first line and remove the markers</span>
+</span><span id="__span-20-3"><a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a>git<span class="w"> </span>add<span class="w"> </span>shopping-list.txt
+</span><span id="__span-20-4"><a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a>git<span class="w"> </span>commit<span class="w"> </span>--no-edit
+</span><span id="__span-20-5"><a id="__codelineno-20-5" name="__codelineno-20-5" href="#__codelineno-20-5"></a>git<span class="w"> </span>push
+</span><span id="__span-20-6"><a id="__codelineno-20-6" name="__codelineno-20-6" href="#__codelineno-20-6"></a>git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> </span>--graph
+</span></code></pre></div>
+<p>Go to <code>copy-b</code> and run <code>git pull</code>: it receives your merge commit without any conflict, because the conflict is already solved.</p>
+</details>
 <h2 id="5-do-not-rewrite-shared-history">5. Do not rewrite shared history<a class="headerlink" href="#5-do-not-rewrite-shared-history" title="Permanent link">&para;</a></h2>
 <p>In page 2 you learnt two commands that <strong>rewrite the history</strong>: <code>git commit --amend</code> and <code>git reset</code>. Both remove commits and, in the case of <code>--amend</code>, put a new one in their place.</p>
 <p>While the commits are only on your computer, this is fine. But once you have pushed them, the remote and your teammates' clones have those commits too. If you rewrite them on your computer:</p>
@@ -1447,7 +1574,7 @@
 <p>If Git rejects your push, do not force it. Read the message: usually you only need to <code>git pull</code> first.</p>
 </div>
 <div class="admonition question">
-<p class="admonition-title">Exercise 3</p>
+<p class="admonition-title">Exercise 4</p>
 <p>In <code>git-remote-practice</code>:</p>
 <ol>
 <li>Add the line <code>Wrong item</code> to <code>shopping-list.txt</code>, commit and push.</li>
@@ -1456,12 +1583,12 @@
 </ol>
 </div>
 <details class="success">
-<summary>Solution: Exercise 3</summary>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;Wrong item&quot;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>shopping-list.txt
-</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>git<span class="w"> </span>commit<span class="w"> </span>-a<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;Add wrong item&quot;</span>
-</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>git<span class="w"> </span>push
-</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a>git<span class="w"> </span>revert<span class="w"> </span>HEAD<span class="w"> </span>--no-edit<span class="w">       </span><span class="c1"># HEAD is the last commit</span>
-</span><span id="__span-14-5"><a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a>git<span class="w"> </span>push
+<summary>Solution: Exercise 4</summary>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;Wrong item&quot;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>shopping-list.txt
+</span><span id="__span-21-2"><a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a>git<span class="w"> </span>commit<span class="w"> </span>-a<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;Add wrong item&quot;</span>
+</span><span id="__span-21-3"><a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a>git<span class="w"> </span>push
+</span><span id="__span-21-4"><a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a>git<span class="w"> </span>revert<span class="w"> </span>HEAD<span class="w"> </span>--no-edit<span class="w">       </span><span class="c1"># HEAD is the last commit</span>
+</span><span id="__span-21-5"><a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a>git<span class="w"> </span>push
 </span></code></pre></div>
 <p>With <code>--amend</code>, the push would be <strong>rejected</strong>, because the commit on GitHub is no longer in your history. You would need <code>git push --force</code>, which is exactly what you must avoid.</p>
 </details>
@@ -1474,7 +1601,7 @@
 <li>Select the branch <strong>main</strong> and the folder <strong>/ (root)</strong>, and click <strong>Save</strong>.</li>
 <li>
 <p>Wait a minute and refresh the page. GitHub shows the address of your site:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>https://&lt;your-user&gt;.github.io/&lt;repository-name&gt;/
+<div class="language-text highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>https://&lt;your-user&gt;.github.io/&lt;repository-name&gt;/
 </span></code></pre></div>
 </li>
 </ol>
@@ -1488,27 +1615,27 @@
 </ul>
 </div>
 <div class="admonition question">
-<p class="admonition-title">Exercise 4</p>
+<p class="admonition-title">Exercise 5</p>
 <ol>
 <li>Create a public repository <code>&lt;your-user&gt;.github.io</code> (replace with your GitHub username) with an <code>index.html</code> that introduces you: name, studies and a link to your GitHub profile.</li>
 <li>Enable GitHub Pages if it is not enabled automatically and visit <code>https://&lt;your-user&gt;.github.io/</code>.</li>
 </ol>
 </div>
 <details class="success">
-<summary>Solution: Exercise 4</summary>
+<summary>Solution: Exercise 5</summary>
 <p>A repository called exactly <code>&lt;your-user&gt;.github.io</code> is your <strong>user site</strong>: it is published at the root address, without the repository name. A minimal page:</p>
-<div class="language-html highlight"><span class="filename">index.html</span><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a><span class="cp">&lt;!DOCTYPE html&gt;</span>
-</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a><span class="p">&lt;</span><span class="nt">html</span> <span class="na">lang</span><span class="o">=</span><span class="s">&quot;en&quot;</span><span class="p">&gt;</span>
-</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
-</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a>  <span class="p">&lt;</span><span class="nt">meta</span> <span class="na">charset</span><span class="o">=</span><span class="s">&quot;UTF-8&quot;</span><span class="p">&gt;</span>
-</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a>  <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Ana García<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
-</span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a><span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
-</span><span id="__span-16-7"><a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
-</span><span id="__span-16-8"><a id="__codelineno-16-8" name="__codelineno-16-8" href="#__codelineno-16-8"></a>  <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Ana García<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
-</span><span id="__span-16-9"><a id="__codelineno-16-9" name="__codelineno-16-9" href="#__codelineno-16-9"></a>  <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Student of Web Application Development.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
-</span><span id="__span-16-10"><a id="__codelineno-16-10" name="__codelineno-16-10" href="#__codelineno-16-10"></a>  <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;https://github.com/ana-garcia&quot;</span><span class="p">&gt;</span>My GitHub profile<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
-</span><span id="__span-16-11"><a id="__codelineno-16-11" name="__codelineno-16-11" href="#__codelineno-16-11"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
-</span><span id="__span-16-12"><a id="__codelineno-16-12" name="__codelineno-16-12" href="#__codelineno-16-12"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+<div class="language-html highlight"><span class="filename">index.html</span><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="cp">&lt;!DOCTYPE html&gt;</span>
+</span><span id="__span-23-2"><a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a><span class="p">&lt;</span><span class="nt">html</span> <span class="na">lang</span><span class="o">=</span><span class="s">&quot;en&quot;</span><span class="p">&gt;</span>
+</span><span id="__span-23-3"><a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+</span><span id="__span-23-4"><a id="__codelineno-23-4" name="__codelineno-23-4" href="#__codelineno-23-4"></a>  <span class="p">&lt;</span><span class="nt">meta</span> <span class="na">charset</span><span class="o">=</span><span class="s">&quot;UTF-8&quot;</span><span class="p">&gt;</span>
+</span><span id="__span-23-5"><a id="__codelineno-23-5" name="__codelineno-23-5" href="#__codelineno-23-5"></a>  <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Ana García<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+</span><span id="__span-23-6"><a id="__codelineno-23-6" name="__codelineno-23-6" href="#__codelineno-23-6"></a><span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+</span><span id="__span-23-7"><a id="__codelineno-23-7" name="__codelineno-23-7" href="#__codelineno-23-7"></a><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+</span><span id="__span-23-8"><a id="__codelineno-23-8" name="__codelineno-23-8" href="#__codelineno-23-8"></a>  <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Ana García<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+</span><span id="__span-23-9"><a id="__codelineno-23-9" name="__codelineno-23-9" href="#__codelineno-23-9"></a>  <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Student of Web Application Development.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+</span><span id="__span-23-10"><a id="__codelineno-23-10" name="__codelineno-23-10" href="#__codelineno-23-10"></a>  <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;https://github.com/ana-garcia&quot;</span><span class="p">&gt;</span>My GitHub profile<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+</span><span id="__span-23-11"><a id="__codelineno-23-11" name="__codelineno-23-11" href="#__codelineno-23-11"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+</span><span id="__span-23-12"><a id="__codelineno-23-12" name="__codelineno-23-12" href="#__codelineno-23-12"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
 </span></code></pre></div>
 </details>
 <h2 id="7-summary">7. Summary<a class="headerlink" href="#7-summary" title="Permanent link">&para;</a></h2>
@@ -1551,6 +1678,10 @@
 <tr>
 <td><code>git config --global pull.rebase false</code></td>
 <td>Makes <code>git pull</code> merge when the histories have diverged.</td>
+</tr>
+<tr>
+<td><code>git merge --abort</code></td>
+<td>Cancels a merge with conflicts.</td>
 </tr>
 <tr>
 <td><code>git revert &lt;commit&gt;</code> + <code>git push</code></td>
