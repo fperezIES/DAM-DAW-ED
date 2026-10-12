@@ -1124,7 +1124,12 @@ gitGraph
     commit id: "Add opening hours"
     merge home id: "Merge branch 'home'"
     commit id: "Add first image"</code></pre>
-<p><em>Add contact information</em> appears on <code>main</code> because the merge of <code>about</code> was a fast-forward.</p>
+<div class="admonition note">
+<p class="admonition-title">Where is the <code>about</code> branch?</p>
+<p>The merge of <code>about</code> was a <strong>fast-forward</strong>: <code>main</code> had no new commits, so Git just moved the <code>main</code> label forward to <em>Add contact information</em> (see <a href="../4.git.branches.html#31-fast-forward-merge">Branches, section 3.1</a>). No merge commit is created, so the history stays a straight line and <em>Add contact information</em> appears on <code>main</code>.</p>
+<p>The <code>home</code> merge is different: both branches had new commits, so Git created a merge commit and the graph shows two lines.</p>
+<p>In your own <code>git log --oneline --graph --all</code>, the <code>about</code> branch appears only as a label next to that commit: <code>(about, origin/about) Add contact information</code>.</p>
+</div>
 <h2 id="4-assessment">4. Assessment<a class="headerlink" href="#4-assessment" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
