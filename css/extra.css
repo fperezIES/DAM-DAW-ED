@@ -98,6 +98,12 @@ h6 {
   margin-right: auto;
 }
 
+/* Lo mismo cuando glightbox envuelve la imagen en un enlace para ampliarla */
+.md-typeset p>a.glightbox:only-child {
+  display: block;
+  text-align: center;
+}
+
 /* Centrar los vídeos incrustados y evitar que se salgan de la pantalla en móvil */
 .md-typeset iframe {
   display: block;

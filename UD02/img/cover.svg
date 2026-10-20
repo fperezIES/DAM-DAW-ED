@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" aria-label="An IDE window with the project files, the code editor with a breakpoint and the terminal, surrounded by its tools: debugger, Git, terminal, extensions and code assistance" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>An IDE window with the project files, the code editor with a breakpoint and the terminal, surrounded by its tools: debugger, Git, terminal, extensions and code assistance</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="330" rx="12" fill="#FFFFFF"/>
+<defs><linearGradient id="bgFFF3E0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF3E0"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
+<rect x="0" y="0" width="900" height="330" rx="12" fill="url(#bgFFF3E0)"/>
+<circle cx="840" cy="40" r="90" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="740" cy="10" r="40" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="40" cy="310" r="70" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="405.0" cy="360" r="80" fill="#FFFFFF" opacity="0.55"/>
+<rect x="0" y="0" width="900" height="330" rx="12" fill="none" stroke="#FFF3E0" stroke-width="2"/>
+<rect x="176" y="33" width="560" height="280" rx="10" fill="#000000" opacity="0.08"/>
+<rect x="170" y="25" width="560" height="280" rx="10" fill="#FFFFFF" stroke="#B0BEC5" stroke-width="1.5"/>
+<path d="M 170 51 L 170 35 Q 170 25 180 25 L 720 25 Q 730 25 730 35 L 730 51 z" fill="#ECEFF1"/>
+<circle cx="186" cy="38" r="4.5" fill="#EF5350"/>
+<circle cx="200" cy="38" r="4.5" fill="#FFCA28"/>
+<circle cx="214" cy="38" r="4.5" fill="#66BB6A"/>
+<text x="450" y="43" text-anchor="middle" font-size="12" fill="#616161">Main.java — hello-world</text>
+<rect x="170" y="51" width="34" height="236" fill="#F5F5F5"/>
+<g transform="translate(187 73) scale(0.45)">
+<path d="M -13 -17 L 5 -17 L 13 -9 L 13 17 L -13 17 z" fill="#FFFFFF" stroke="#0277BD" stroke-width="3" stroke-linejoin="round"/>
+<path d="M 5 -17 L 5 -9 L 13 -9" fill="none" stroke="#0277BD" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="-7" y1="-3.0" x2="7" y2="-3.0" stroke="#0277BD" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="-7" y1="3.5" x2="7" y2="3.5" stroke="#0277BD" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="-7" y1="10.0" x2="7" y2="10.0" stroke="#0277BD" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<g transform="translate(187 107) scale(0.45)">
+<circle cx="-4" cy="-4" r="11" fill="#FFFFFF" stroke="#78909C" stroke-width="3.5"/>
+<line x1="4" y1="4" x2="14" y2="14" stroke="#78909C" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="-4" cy="-3" rx="3.5" ry="4.5" fill="#78909C"/>
+<circle cx="-4" cy="-8.5" r="2.2" fill="#78909C"/>
+</g>
+<g transform="translate(187 141) scale(0.45)">
+<path d="M -8 -12 L -8 12 M -8 4 C -8 -4, 9 -2, 9 -10" stroke="#78909C" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<circle cx="-8" cy="-14" r="4.5" fill="#FFFFFF" stroke="#78909C" stroke-width="3"/>
+<circle cx="-8" cy="14" r="4.5" fill="#FFFFFF" stroke="#78909C" stroke-width="3"/>
+<circle cx="9" cy="-12" r="4.5" fill="#FFFFFF" stroke="#78909C" stroke-width="3"/>
+</g>
+<g transform="translate(187 175) scale(0.45)">
+<path d="M -15 -9.600000000000001 L -7 -6 M 15 -9.600000000000001 L 7 -6" stroke="#78909C" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+<line x1="-16" y1="-2" x2="16" y2="2" stroke="#78909C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M -15 9.600000000000001 L -7 6 M 15 9.600000000000001 L 7 6" stroke="#78909C" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+<ellipse cx="0" cy="2" rx="9" ry="12" fill="#78909C"/>
+<circle cx="0" cy="-12" r="5.5" fill="#78909C"/>
+<path d="M -3 -16 L -8 -23 M 3 -16 L 8 -23" stroke="#78909C" stroke-width="2" stroke-linecap="round" fill="none"/>
+<line x1="0" y1="-8" x2="0" y2="13" stroke="#FFFFFF" stroke-width="1.5"/>
+</g>
+<g transform="translate(187 209) scale(0.45)">
+<path d="M -14 -12 L -4 -12 A 5 5 0 1 1 4 -12 L 14 -12 L 14 -3 A 5 5 0 1 1 14 5 L 14 14 L -14 14 z" fill="#78909C"/>
+</g>
+<rect x="204" y="51" width="120" height="236" fill="#FAFAFA"/>
+<line x1="324" y1="51" x2="324" y2="287" stroke="#E0E0E0" stroke-width="1"/>
+<text x="214" y="71" text-anchor="start" font-size="10" fill="#616161" font-weight="bold">PROJECT</text>
+<text x="216" y="95" text-anchor="start" font-size="12" fill="#616161">src</text>
+<rect x="206" y="103" width="116" height="20" fill="#E1F5FE"/>
+<text x="228" y="117" text-anchor="start" font-size="12" fill="#0277BD" font-weight="bold">Main.java</text>
+<text x="228" y="139" text-anchor="start" font-size="12" fill="#616161">Utils.java</text>
+<text x="216" y="161" text-anchor="start" font-size="12" fill="#616161">README.md</text>
+<text x="356" y="77" text-anchor="end" font-size="11.5" fill="#9E9E9E" font-family="Roboto Mono, Consolas, monospace">1</text>
+<text x="366" y="77" font-family="Roboto Mono, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#0D47A1">public class </tspan><tspan fill="#6A1B9A">Main</tspan><tspan fill="#212121"> {</tspan></text>
+<text x="356" y="99" text-anchor="end" font-size="11.5" fill="#9E9E9E" font-family="Roboto Mono, Consolas, monospace">2</text>
+<text x="366" y="99" font-family="Roboto Mono, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#0D47A1">    public static void </tspan><tspan fill="#212121">main</tspan><tspan fill="#212121">(</tspan><tspan fill="#6A1B9A">String</tspan><tspan fill="#212121">[] args) {</tspan></text>
+<text x="356" y="121" text-anchor="end" font-size="11.5" fill="#9E9E9E" font-family="Roboto Mono, Consolas, monospace">3</text>
+<text x="366" y="121" font-family="Roboto Mono, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#6A1B9A">        String</tspan><tspan fill="#212121"> name = </tspan><tspan fill="#2E7D32">"Ana"</tspan><tspan fill="#212121">;</tspan></text>
+<rect x="326" y="128" width="404" height="21" fill="#FFF9C4"/>
+<circle cx="336" cy="138.5" r="5.5" fill="#C62828"/>
+<text x="356" y="143" text-anchor="end" font-size="11.5" fill="#9E9E9E" font-family="Roboto Mono, Consolas, monospace">4</text>
+<text x="366" y="143" font-family="Roboto Mono, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#212121">        System.out.println(</tspan><tspan fill="#2E7D32">"Hi, "</tspan><tspan fill="#212121"> + name);</tspan></text>
+<text x="356" y="165" text-anchor="end" font-size="11.5" fill="#9E9E9E" font-family="Roboto Mono, Consolas, monospace">5</text>
+<text x="366" y="165" font-family="Roboto Mono, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#212121">    }</tspan></text>
+<text x="356" y="187" text-anchor="end" font-size="11.5" fill="#9E9E9E" font-family="Roboto Mono, Consolas, monospace">6</text>
+<text x="366" y="187" font-family="Roboto Mono, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#212121">}</tspan></text>
+<line x1="326" y1="215" x2="730" y2="215" stroke="#E0E0E0" stroke-width="1"/>
+<text x="340" y="233" text-anchor="start" font-size="10" fill="#616161" font-weight="bold">TERMINAL</text>
+<line x1="340" y1="238" x2="396" y2="238" stroke="#EF6C00" stroke-width="2"/>
+<text x="340" y="261" font-family="Roboto Mono, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#616161">$ </tspan><tspan fill="#212121">java Main.java</tspan></text>
+<text x="340" y="281" font-family="Roboto Mono, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#2E7D32">Hi, Ana</tspan></text>
+<path d="M 170 287 L 730 287 L 730 295 Q 730 305 720 305 L 180 305 Q 170 305 170 295 z" fill="#0277BD"/>
+<g transform="translate(188 296) scale(0.32)">
+<path d="M -8 -12 L -8 12 M -8 4 C -8 -4, 9 -2, 9 -10" stroke="#FFFFFF" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<circle cx="-8" cy="-14" r="4.5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3"/>
+<circle cx="-8" cy="14" r="4.5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3"/>
+<circle cx="9" cy="-12" r="4.5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3"/>
+</g>
+<text x="198" y="300" text-anchor="start" font-size="11" fill="#FFFFFF">main</text>
+<text x="716" y="300" text-anchor="end" font-size="11" fill="#FFFFFF">Java 21   UTF-8</text>
+<circle cx="85" cy="58" r="30" fill="#FFFFFF" stroke="#C62828" stroke-width="2.5"/>
+<g transform="translate(85 58) scale(0.85)">
+<path d="M -15 -9.600000000000001 L -7 -6 M 15 -9.600000000000001 L 7 -6" stroke="#C62828" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+<line x1="-16" y1="-2" x2="16" y2="2" stroke="#C62828" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M -15 9.600000000000001 L -7 6 M 15 9.600000000000001 L 7 6" stroke="#C62828" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+<ellipse cx="0" cy="2" rx="9" ry="12" fill="#C62828"/>
+<circle cx="0" cy="-12" r="5.5" fill="#C62828"/>
+<path d="M -3 -16 L -8 -23 M 3 -16 L 8 -23" stroke="#C62828" stroke-width="2" stroke-linecap="round" fill="none"/>
+<line x1="0" y1="-8" x2="0" y2="13" stroke="#FFFFFF" stroke-width="1.5"/>
+</g>
+<text x="85" y="106" text-anchor="middle" font-size="14" fill="#C62828" font-weight="bold">Debugger</text>
+<circle cx="85" cy="150" r="30" fill="#FFFFFF" stroke="#EF6C00" stroke-width="2.5"/>
+<g transform="translate(85 150) scale(0.85)">
+<path d="M -8 -12 L -8 12 M -8 4 C -8 -4, 9 -2, 9 -10" stroke="#EF6C00" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<circle cx="-8" cy="-14" r="4.5" fill="#FFFFFF" stroke="#EF6C00" stroke-width="3"/>
+<circle cx="-8" cy="14" r="4.5" fill="#FFFFFF" stroke="#EF6C00" stroke-width="3"/>
+<circle cx="9" cy="-12" r="4.5" fill="#FFFFFF" stroke="#EF6C00" stroke-width="3"/>
+</g>
+<text x="85" y="198" text-anchor="middle" font-size="14" fill="#EF6C00" font-weight="bold">Git</text>
+<circle cx="85" cy="242" r="30" fill="#FFFFFF" stroke="#616161" stroke-width="2.5"/>
+<g transform="translate(85 242) scale(0.85)">
+<rect x="-18" y="-14" width="36" height="28" rx="4" fill="#616161"/>
+<path d="M -11 -5 L -5 0 L -11 5" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="-1" y1="6" x2="10" y2="6" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<text x="85" y="290" text-anchor="middle" font-size="14" fill="#616161" font-weight="bold">Terminal</text>
+<circle cx="815" cy="58" r="30" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2.5"/>
+<g transform="translate(815 58) scale(0.85)">
+<path d="M -14 -12 L -4 -12 A 5 5 0 1 1 4 -12 L 14 -12 L 14 -3 A 5 5 0 1 1 14 5 L 14 14 L -14 14 z" fill="#6A1B9A"/>
+</g>
+<text x="815" y="106" text-anchor="middle" font-size="14" fill="#6A1B9A" font-weight="bold">Extensions</text>
+<circle cx="815" cy="150" r="30" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2.5"/>
+<g transform="translate(815 150) scale(0.85)">
+<line x1="0.0" y1="-22.72" x2="0" y2="-28" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="-13.26" y1="-17.259999999999998" x2="-17" y2="-21" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="13.26" y1="-17.259999999999998" x2="17" y2="-21" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="-17.94" y1="-4.0" x2="-23" y2="-4" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="17.94" y1="-4.0" x2="23" y2="-4" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="0" cy="-4" r="11" fill="#2E7D32"/>
+<rect x="-6" y="6" width="12" height="9" rx="2" fill="#2E7D32"/>
+<line x1="-5" y1="10.5" x2="5" y2="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+</g>
+<text x="815" y="198" text-anchor="middle" font-size="14" fill="#2E7D32" font-weight="bold">Assistance</text>
+<circle cx="815" cy="242" r="30" fill="#FFFFFF" stroke="#0277BD" stroke-width="2.5"/>
+<g transform="translate(815 242) scale(0.85)">
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#0277BD" transform="rotate(0 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#0277BD" transform="rotate(45 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#0277BD" transform="rotate(90 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#0277BD" transform="rotate(135 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#0277BD" transform="rotate(180 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#0277BD" transform="rotate(225 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#0277BD" transform="rotate(270 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#0277BD" transform="rotate(315 0 0)"/>
+<circle cx="0" cy="0" r="11" fill="#0277BD"/>
+<circle cx="0" cy="0" r="4.5" fill="#FFFFFF"/>
+</g>
+<text x="815" y="290" text-anchor="middle" font-size="14" fill="#0277BD" font-weight="bold">Build</text>
+</svg>

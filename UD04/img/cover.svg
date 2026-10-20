@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" aria-label="Two developers push and pull their commits to a shared repository on GitHub; below, the history with a feature branch that is merged into main" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Two developers push and pull their commits to a shared repository on GitHub; below, the history with a feature branch that is merged into main</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="330" rx="12" fill="#FFFFFF"/>
+<defs><linearGradient id="bgF3E5F5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3E5F5"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
+<rect x="0" y="0" width="900" height="330" rx="12" fill="url(#bgF3E5F5)"/>
+<circle cx="840" cy="40" r="90" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="740" cy="10" r="40" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="40" cy="310" r="70" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="405.0" cy="360" r="80" fill="#FFFFFF" opacity="0.55"/>
+<rect x="0" y="0" width="900" height="330" rx="12" fill="none" stroke="#F3E5F5" stroke-width="2"/>
+<g transform="translate(450 78) scale(4.6)">
+<path d="M -14 12 A 9 9 0 0 1 -15 -5 A 12 12 0 0 1 6 -10 A 9 9 0 0 1 15 12 z" fill="#37474F"/>
+</g>
+<text x="450" y="92" text-anchor="middle" font-size="22" fill="#FFFFFF" font-weight="bold">GitHub</text>
+<text x="450" y="113" text-anchor="middle" font-size="12" fill="#ECEFF1" font-style="italic">remote repository</text>
+<g transform="translate(88 126) scale(1.5)">
+<circle cx="0" cy="-8" r="8" fill="#EF6C00"/>
+<path d="M -15 16 A 15 14 0 0 1 15 16 z" fill="#EF6C00"/>
+</g>
+<rect x="116" y="94" width="74" height="50" rx="5" fill="#37474F"/>
+<rect x="121" y="99" width="64" height="40" rx="2" fill="#FFFFFF"/>
+<rect x="127" y="105" width="40" height="5" rx="2.5" fill="#0277BD" opacity="0.7"/>
+<rect x="135" y="116" width="28" height="5" rx="2.5" fill="#2E7D32" opacity="0.7"/>
+<rect x="127" y="127" width="46" height="5" rx="2.5" fill="#EF6C00" opacity="0.7"/>
+<path d="M 106 150 L 200 150 L 192 144 L 114 144 z" fill="#37474F"/>
+<g transform="translate(708 126) scale(1.5)">
+<circle cx="0" cy="-8" r="8" fill="#0277BD"/>
+<path d="M -15 16 A 15 14 0 0 1 15 16 z" fill="#0277BD"/>
+</g>
+<rect x="736" y="94" width="74" height="50" rx="5" fill="#37474F"/>
+<rect x="741" y="99" width="64" height="40" rx="2" fill="#FFFFFF"/>
+<rect x="747" y="105" width="40" height="5" rx="2.5" fill="#0277BD" opacity="0.7"/>
+<rect x="755" y="116" width="28" height="5" rx="2.5" fill="#2E7D32" opacity="0.7"/>
+<rect x="747" y="127" width="46" height="5" rx="2.5" fill="#EF6C00" opacity="0.7"/>
+<path d="M 726 150 L 820 150 L 812 144 L 734 144 z" fill="#37474F"/>
+<path d="M 200 88 Q 260 50 360 62" fill="none" stroke="#2E7D32" stroke-width="3" marker-end="url(#arrG)"/>
+<path d="M 365 100 Q 280 112 205 112" fill="none" stroke="#0277BD" stroke-width="3" marker-end="url(#arrB)"/>
+<text x="270" y="50" text-anchor="middle" font-size="14" fill="#2E7D32" font-weight="bold">push</text>
+<text x="285" y="128" text-anchor="middle" font-size="14" fill="#0277BD" font-weight="bold">pull</text>
+<path d="M 540 62 Q 640 50 700 88" fill="none" stroke="#0277BD" stroke-width="3" marker-end="url(#arrB)"/>
+<path d="M 695 112 Q 620 112 535 100" fill="none" stroke="#2E7D32" stroke-width="3" marker-end="url(#arrG)"/>
+<text x="630" y="50" text-anchor="middle" font-size="14" fill="#0277BD" font-weight="bold">clone, pull</text>
+<text x="615" y="128" text-anchor="middle" font-size="14" fill="#2E7D32" font-weight="bold">push</text>
+<line x1="70" y1="280" x2="820" y2="280" stroke="#0277BD" stroke-width="5"/>
+<path d="M 190 280 C 240 280, 240 222, 290 222 L 490 222 C 540 222, 540 280, 590 280" stroke="#2E7D32" stroke-width="5" fill="none"/>
+<circle cx="90" cy="280" r="10" fill="#FFFFFF" stroke="#0277BD" stroke-width="4"/>
+<circle cx="190" cy="280" r="10" fill="#FFFFFF" stroke="#0277BD" stroke-width="4"/>
+<circle cx="390" cy="280" r="10" fill="#FFFFFF" stroke="#0277BD" stroke-width="4"/>
+<circle cx="590" cy="280" r="10" fill="#FFFFFF" stroke="#0277BD" stroke-width="4"/>
+<circle cx="690" cy="280" r="10" fill="#FFFFFF" stroke="#0277BD" stroke-width="4"/>
+<circle cx="790" cy="280" r="10" fill="#FFFFFF" stroke="#0277BD" stroke-width="4"/>
+<circle cx="290" cy="222" r="10" fill="#FFFFFF" stroke="#2E7D32" stroke-width="4"/>
+<circle cx="390" cy="222" r="10" fill="#FFFFFF" stroke="#2E7D32" stroke-width="4"/>
+<circle cx="490" cy="222" r="10" fill="#FFFFFF" stroke="#2E7D32" stroke-width="4"/>
+<circle cx="590" cy="280" r="13" fill="#0277BD" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="60" y="294" width="54" height="22" rx="11" fill="#0277BD"/>
+<text x="87.0" y="310" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="bold">main</text>
+<rect x="260" y="174" width="81" height="22" rx="11" fill="#2E7D32"/>
+<text x="300.5" y="190" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="bold">feature</text>
+<text x="590" y="314" text-anchor="middle" font-size="13" fill="#0277BD" font-weight="bold">merge</text>
+<path d="M 764 234 L 806 234 L 816 245 L 806 256 L 764 256 z" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="787" y="250" text-anchor="middle" font-size="13" fill="#EF6C00" font-weight="bold">v1.0</text>
+<line x1="790" y1="256" x2="790" y2="269" stroke="#EF6C00" stroke-width="2"/>
+</svg>
