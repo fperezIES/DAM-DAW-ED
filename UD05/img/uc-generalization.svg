@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400" role="img" aria-label="Actor generalization: customer and administrator inherit the use cases of user" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Actor generalization: customer and administrator inherit the use cases of user</title>
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#5E35B1" stroke-width="1.6"/></marker>
+<marker id="tri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" orient="auto"><path d="M1,1 L13,7 L1,13 z" fill="#FFFFFF" stroke="#212121" stroke-width="1.3"/></marker>
+</defs>
+<rect x="0" y="0" width="700" height="400" rx="12" fill="#FFFFFF"/>
+<rect x="310" y="20" width="370" height="360" rx="6" fill="#FAFAFA" stroke="#616161" stroke-width="1.8"/>
+<text x="322.0" y="44.0" text-anchor="start" font-size="15" fill="#212121" font-weight="bold">Online shop</text>
+<line x1="92.0" y1="68.9" x2="412.5" y2="81.5" stroke="#212121" stroke-width="1.6"/>
+<line x1="212.0" y1="188.9" x2="412.4" y2="196.6" stroke="#212121" stroke-width="1.6"/>
+<line x1="92.0" y1="317.8" x2="412.0" y2="315.6" stroke="#212121" stroke-width="1.6"/>
+<line x1="92.0" y1="90.0" x2="168.0" y2="166.0" stroke="#212121" stroke-width="1.6" marker-end="url(#tri)"/>
+<line x1="92.0" y1="294.2" x2="168.0" y2="211.8" stroke="#212121" stroke-width="1.6" marker-end="url(#tri)"/>
+<ellipse cx="500" cy="85" rx="88" ry="34" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="500.0" y="90.0" text-anchor="middle" font-size="14" fill="#212121">Buy product</text>
+<ellipse cx="500" cy="200" rx="88" ry="34" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="500.0" y="205.0" text-anchor="middle" font-size="14" fill="#212121">Browse catalogue</text>
+<ellipse cx="500" cy="315" rx="88" ry="34" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="500.0" y="320.0" text-anchor="middle" font-size="14" fill="#212121">Manage products</text>
+<g stroke="#212121" stroke-width="2" fill="none"><circle cx="70" cy="40" r="10" fill="#FFFFFF"/><line x1="70" y1="50" x2="70" y2="80"/><line x1="52" y1="60" x2="88" y2="60"/><line x1="70" y1="80" x2="56" y2="102"/><line x1="70" y1="80" x2="84" y2="102"/></g>
+<text x="70.0" y="122.0" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Customer</text>
+<g stroke="#212121" stroke-width="2" fill="none"><circle cx="190" cy="160" r="10" fill="#FFFFFF"/><line x1="190" y1="170" x2="190" y2="200"/><line x1="172" y1="180" x2="208" y2="180"/><line x1="190" y1="200" x2="176" y2="222"/><line x1="190" y1="200" x2="204" y2="222"/></g>
+<text x="190.0" y="242.0" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">User</text>
+<g stroke="#212121" stroke-width="2" fill="none"><circle cx="70" cy="290" r="10" fill="#FFFFFF"/><line x1="70" y1="300" x2="70" y2="330"/><line x1="52" y1="310" x2="88" y2="310"/><line x1="70" y1="330" x2="56" y2="352"/><line x1="70" y1="330" x2="84" y2="352"/></g>
+<text x="70.0" y="372.0" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Administrator</text>
+</svg>

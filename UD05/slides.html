@@ -1,0 +1,1574 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/UD05/slides.html">
+      
+      
+      
+      
+      <link rel="icon" href="../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>UD05 slides - Development Environments</title>
+      
+    
+    
+  
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+  <link rel="stylesheet" href="../reveal/dist/reveal.css">
+  <link rel="stylesheet" href="../css/slides.css">
+
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ud05-requirements-and-uml-diagrams" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+          <script>if (typeof document$ !== "undefined") location.reload()</script>
+  <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+  <div class="reveal">
+    <div class="slides"></div>
+  </div>
+  <div id="slides-source" hidden>
+    <h1 id="ud05-requirements-and-uml-diagrams">UD05. Requirements and <abbr title="Unified Modeling Language">UML</abbr> diagrams<a class="headerlink" href="#ud05-requirements-and-uml-diagrams" title="Permanent link">&para;</a></h1>
+<p>Development Environments · <abbr title="Desarrollo de Aplicaciones Multiplataforma (Multiplatform Application Development)">DAM</abbr> / <abbr title="Desarrollo de Aplicaciones Web (Web Application Development)">DAW</abbr></p>
+<p><img alt="The customer explains a need, the team writes the requirements and describes the system with use case, activity, class, sequence and state machine diagrams" class="h-sm" src="img/cover.svg" /></p>
+<h3 class="small" id="what-you-will-learn">What you will learn<a class="headerlink" href="#what-you-will-learn" title="Permanent link">&para;</a></h3>
+<div class="cards grid-4">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-4.18C14.25 1.44 12.53.64 11 1.2c-.86.3-1.5.96-1.82 1.8H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m-7 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M7 7h10V5h2v14H5V5h2zm10 4H7V9h10zm-2 4H7v-2h8z"/></svg></span></p>
+<p><strong>1. Requirements</strong></p>
+<p>Find out what the customer needs and write it down.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 13.5v8H3v-8zm-2 2H5v4h4zM12 2l5.5 9h-11zm0 3.86L10.08 9h3.84zM17.5 13c2.5 0 4.5 2 4.5 4.5S20 22 17.5 22 13 20 13 17.5s2-4.5 4.5-4.5m0 2a2.5 2.5 0 0 0-2.5 2.5 2.5 2.5 0 0 0 2.5 2.5 2.5 2.5 0 0 0 2.5-2.5 2.5 2.5 0 0 0-2.5-2.5"/></svg></span></p>
+<p><strong>2. <abbr title="Unified Modeling Language">UML</abbr></strong></p>
+<p>The diagrams of <abbr title="Unified Modeling Language">UML</abbr> and the tools to draw them.</p>
+</div>
+<div class="uml-usecase">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 5a3.5 3.5 0 0 0-3.5 3.5A3.5 3.5 0 0 0 12 12a3.5 3.5 0 0 0 3.5-3.5A3.5 3.5 0 0 0 12 5m0 2a1.5 1.5 0 0 1 1.5 1.5A1.5 1.5 0 0 1 12 10a1.5 1.5 0 0 1-1.5-1.5A1.5 1.5 0 0 1 12 7M5.5 8A2.5 2.5 0 0 0 3 10.5c0 .94.53 1.75 1.29 2.18.36.2.77.32 1.21.32s.85-.12 1.21-.32c.37-.21.68-.51.91-.87A5.42 5.42 0 0 1 6.5 8.5v-.28c-.3-.14-.64-.22-1-.22m13 0c-.36 0-.7.08-1 .22v.28c0 1.2-.39 2.36-1.12 3.31.12.19.25.34.4.49a2.482 2.482 0 0 0 1.72.7c.44 0 .85-.12 1.21-.32.76-.43 1.29-1.24 1.29-2.18A2.5 2.5 0 0 0 18.5 8M12 14c-2.34 0-7 1.17-7 3.5V19h14v-1.5c0-2.33-4.66-3.5-7-3.5m-7.29.55C2.78 14.78 0 15.76 0 17.5V19h3v-1.93c0-1.01.69-1.85 1.71-2.52m14.58 0c1.02.67 1.71 1.51 1.71 2.52V19h3v-1.5c0-1.74-2.78-2.72-4.71-2.95M12 16c1.53 0 3.24.5 4.23 1H7.77c.99-.5 2.7-1 4.23-1"/></svg></span></p>
+<p><strong>3. Use cases</strong></p>
+<p>Who uses the system and what for.</p>
+</div>
+<div class="uml-activity">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16v-3c0-1.11-.89-2-2-2h-6V8h2V2H9v6h2v3H5c-1.11 0-2 .89-2 2v3H1v6h6v-6H5v-3h6v3H9v6h6v-6h-2v-3h6v3h-2v6h6v-6zM11 4h2v2h-2zM5 20H3v-2h2zm8 0h-2v-2h2zm8 0h-2v-2h2z"/></svg></span></p>
+<p><strong>4. Activity</strong></p>
+<p>The steps of a process.</p>
+</div>
+<div class="uml-class">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 13H7v5h5v2H5V10h2v1h5zM8 4v2H4V4zm2-2H2v6h8zm10 9v2h-4v-2zm2-2h-8v6h8zm-2 9v2h-4v-2zm2-2h-8v6h8z"/></svg></span></p>
+<p><strong>5. Classes</strong></p>
+<p>What the system is made of.</p>
+</div>
+<div class="uml-sequence">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2m0 14H5.2L4 17.2V4h16zM8 9v2h4.5l-1.8 1.8L12 14l4-4-4-4-1.2 1.2L12.5 9z"/></svg></span></p>
+<p><strong>6. Sequence</strong></p>
+<p>Who sends messages to whom.</p>
+</div>
+<div class="uml-state">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.27 17.05A2.991 2.991 0 0 1 4 22c-1.66 0-3-1.34-3-3s1.34-3 3-3c.18 0 .36 0 .53.05l3.07-5.36-1.74-.99 4.09-1.12 1.12 4.09-1.74-.99zM20 16c-1.3 0-2.4.84-2.82 2H11v-2l-3 3 3 3v-2h6.18c.42 1.16 1.52 2 2.82 2 1.66 0 3-1.34 3-3s-1.34-3-3-3m-8-8c.18 0 .36 0 .53-.05l3.07 5.36-1.74.99 4.09 1.12 1.12-4.09-1.74.99-3.06-5.37A2.991 2.991 0 0 0 12 2c-1.66 0-3 1.34-3 3s1.34 3 3 3"/></svg></span></p>
+<p><strong>7. States</strong></p>
+<p>How an object changes.</p>
+</div>
+</div>
+<p>Each column of slides is one page of the <a href="index.html">notes</a>: read it and do its exercises after the session.</p>
+<div class="admonition tip">
+<p class="admonition-title"><span class="keys"><kbd class="key-arrow-left">Left</kbd></span> <span class="keys"><kbd class="key-arrow-right">Right</kbd></span> move · <span class="keys"><kbd class="key-escape">Esc</kbd></span> overview · <span class="keys"><kbd class="key-t">T</kbd></span> light / dark · <span class="keys"><kbd class="key-f">F</kbd></span> full screen · <span class="keys"><kbd class="key-question">?</kbd></span> help</p>
+</div>
+<h2 id="1-requirements">1. Requirements<a class="headerlink" href="#1-requirements" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-4.18C14.25 1.44 12.53.64 11 1.2c-.86.3-1.5.96-1.82 1.8H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m-7 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M7 7h10V5h2v14H5V5h2zm10 4H7V9h10zm-2 4H7v-2h8z"/></svg></span></p>
+</div>
+<p>Most projects fail because the team built something the customer did not need. First, find out <strong>what</strong> the system must do.</p>
+<p>Notes: <a href="1.requirements.html">1. Requirements</a></p>
+<h3 id="11-where-does-a-project-come-from">1.1. Where does a project come from?<a class="headerlink" href="#11-where-does-a-project-come-from" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3v18h-6v-3.5h-2V21H5V3zm-4 4h2V5h-2zm-4 0h2V5h-2zM7 7h2V5H7zm8 4h2V9h-2zm-4 0h2V9h-2zm-4 0h2V9H7zm8 4h2v-2h-2zm-4 0h2v-2h-2zm-4 0h2v-2H7zm8 4h2v-2h-2zm-8 0h2v-2H7zM21 1H3v22h18z"/></svg></span></p>
+<p><strong>External customer</strong></p>
+<p>Another company asks for the software. You are the <strong>provider</strong>: the project must be profitable for both.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 15h-2v2h2m0-6h-2v2h2m2 6h-8v-2h2v-2h-2v-2h2v-2h-2V9h8M10 7H8V5h2m0 6H8V9h2m0 6H8v-2h2m0 6H8v-2h2M6 7H4V5h2m0 6H4V9h2m0 6H4v-2h2m0 6H4v-2h2m6-10V3H2v18h20V7z"/></svg></span></p>
+<p><strong>Internal project</strong></p>
+<p>The company builds software for itself or to sell it. It is its own customer.</p>
+</div>
+</div>
+<p class="big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3c-1.27 0-2.4.8-2.82 2H3v2h1.95L2 14c-.47 2 1 3 3.5 3s4.06-1 3.5-3L6.05 7h3.12c.33.85.98 1.5 1.83 1.83V20H2v2h20v-2h-9V8.82c.85-.32 1.5-.97 1.82-1.82h3.13L15 14c-.47 2 1 3 3.5 3s4.06-1 3.5-3l-2.95-7H21V5h-6.17C14.4 3.8 13.27 3 12 3m0 2a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1m-6.5 5.25L7 14H4zm13 0L20 14h-3z"/></svg></span> Is it <strong>viable</strong>? <small>Technically possible, with an acceptable cost and time.</small></p>
+<h3 id="12-stakeholders">1.2. Stakeholders<a class="headerlink" href="#12-stakeholders" title="Permanent link">&para;</a></h3>
+<p>A <strong>stakeholder</strong> is anyone affected by the system or interested in it.</p>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v12H3zm9 3a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3M7 8a2 2 0 0 1-2 2v4a2 2 0 0 1 2 2h10a2 2 0 0 1 2-2v-4a2 2 0 0 1-2-2z"/></svg></span> <strong>Customer</strong></p>
+<p>Pays for the project.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.07 10.41a5 5 0 0 0 0-5.82A3.4 3.4 0 0 1 15 4a3.5 3.5 0 0 1 0 7 3.4 3.4 0 0 1-1.93-.59M5.5 7.5A3.5 3.5 0 1 1 9 11a3.5 3.5 0 0 1-3.5-3.5m2 0A1.5 1.5 0 1 0 9 6a1.5 1.5 0 0 0-1.5 1.5M16 17v2H2v-2s0-4 7-4 7 4 7 4m-2 0c-.14-.78-1.33-2-5-2s-4.93 1.31-5 2m11.95-4A5.32 5.32 0 0 1 18 17v2h4v-2s0-3.63-6.06-4Z"/></svg></span> <strong>Users</strong></p>
+<p>Use it every day. Often not the customer.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 6h16v10H4m16 2a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4c-1.11 0-2 .89-2 2v10a2 2 0 0 0 2 2H0v2h24v-2z"/></svg></span> <strong>Team</strong></p>
+<p>Analysts, developers, testers, project manager.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m2.3 20.28 9.6-9.6-1.4-1.42-.72.71a.996.996 0 0 1-1.41 0l-.71-.71a.996.996 0 0 1 0-1.41l5.66-5.66a.996.996 0 0 1 1.41 0l.71.71c.39.39.39 1.02 0 1.41l-.71.69 1.42 1.43a.996.996 0 0 1 1.41 0c.39.39.39 1.03 0 1.42l1.41 1.41.71-.71c.39-.39 1.03-.39 1.42 0l.7.71c.39.39.39 1.03 0 1.42l-5.65 5.65c-.39.39-1.03.39-1.42 0l-.7-.7a.99.99 0 0 1 0-1.42l.7-.71-1.41-1.41-9.61 9.61a.996.996 0 0 1-1.41 0c-.39-.39-.39-1.03 0-1.42M20 19a2 2 0 0 1 2 2v1H12v-1a2 2 0 0 1 2-2z"/></svg></span> <strong>Others</strong></p>
+<p>Administrators, legal department, regulators.</p>
+</div>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Their needs can be in conflict: part of the job is to find a balance.</p>
+</div>
+<h3 id="13-the-project-manager">1.3. The project manager<a class="headerlink" href="#13-the-project-manager" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<div class="cards stack">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2 1 21h22M12 6l7.53 13H4.47M11 10v4h2v-4m-2 6v2h2v-2"/></svg></span> Identifies the <strong>risks</strong>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 13h1.5v2.82l2.44 1.41-.75 1.3L15 16.69zm4-5H5v11h4.67c-.43-.91-.67-1.93-.67-3a7 7 0 0 1 7-7c1.07 0 2.09.24 3 .67zM5 21a2 2 0 0 1-2-2V5c0-1.11.89-2 2-2h1V1h2v2h8V1h2v2h1a2 2 0 0 1 2 2v6.1c1.24 1.26 2 2.99 2 4.9a7 7 0 0 1-7 7c-1.91 0-3.64-.76-4.9-2zm11-9.85A4.85 4.85 0 0 0 11.15 16c0 2.68 2.17 4.85 4.85 4.85A4.85 4.85 0 0 0 20.85 16c0-2.68-2.17-4.85-4.85-4.85"/></svg></span> Plans <strong>budget</strong>, <strong>schedule</strong> and <strong>tasks</strong>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 4v7H5.17L4 12.17V4zm1-2H3a1 1 0 0 0-1 1v14l4-4h10a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1m5 4h-2v9H6v2a1 1 0 0 0 1 1h11l4 4V7a1 1 0 0 0-1-1"/></svg></span> Makes the <strong>team</strong> communicate well, and decides how to talk to the <strong>customer</strong>.</p>
+</div>
+</div>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3c2.21 0 4 1.79 4 4s-1.79 4-4 4-4-1.79-4-4 1.79-4 4-4m4 10.54c0 1.06-.28 3.53-2.19 6.29L13 15l.94-1.88c-.62-.07-1.27-.12-1.94-.12s-1.32.05-1.94.12L11 15l-.81 4.83C8.28 17.07 8 14.6 8 13.54c-2.39.7-4 1.96-4 3.46v4h16v-4c0-1.5-1.6-2.76-4-3.46"/></svg></span></p>
+<p>An experienced professional who knows the <strong>business</strong> of the customer.</p>
+<div class="admonition note">
+<p class="admonition-title">In Scrum (UD03)</p>
+<p>No project manager: the <strong>Product Owner</strong> and the <strong>Scrum Master</strong> share the job.</p>
+</div>
+</div>
+</div>
+<h3 id="2-gathering-requirements">2. Gathering requirements<a class="headerlink" href="#2-gathering-requirements" title="Permanent link">&para;</a></h3>
+<p><img alt="Four drawings of a swing hanging from a tree: the customer explained three seats, the analyst understood a seat crossed by the trunk, the developer built a seat on the ground, and the customer needed a simple tyre" class="h-md" src="img/tree-swing.svg" /></p>
+<p>Each person understands the same request differently. <strong>Ask</strong>, <strong>write it down</strong> and <strong>check it with the customer</strong>.</p>
+<h3 id="21-techniques">2.1. Techniques<a class="headerlink" href="#21-techniques" title="Permanent link">&para;</a></h3>
+<div class="cards grid-4">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.3 11c0 3-2.54 5.1-5.3 5.1S6.7 14 6.7 11H5c0 3.41 2.72 6.23 6 6.72V21h2v-3.28c3.28-.49 6-3.31 6-6.72m-8.2-6.1c0-.66.54-1.2 1.2-1.2s1.2.54 1.2 1.2l-.01 6.2c0 .66-.53 1.2-1.19 1.2s-1.2-.54-1.2-1.2M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3 3 3 0 0 0-3 3v6a3 3 0 0 0 3 3"/></svg></span> <strong>Interviews</strong></p>
+<p>The most common. Almost always.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 5.5A3.5 3.5 0 0 1 15.5 9a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 8.5 9 3.5 3.5 0 0 1 12 5.5M5 8c.56 0 1.08.15 1.53.42-.15 1.43.27 2.85 1.13 3.96C7.16 13.34 6.16 14 5 14a3 3 0 0 1-3-3 3 3 0 0 1 3-3m14 0a3 3 0 0 1 3 3 3 3 0 0 1-3 3c-1.16 0-2.16-.66-2.66-1.62a5.54 5.54 0 0 0 1.13-3.96c.45-.27.97-.42 1.53-.42M5.5 18.25c0-2.07 2.91-3.75 6.5-3.75s6.5 1.68 6.5 3.75V20h-13zM0 20v-1.5c0-1.39 1.89-2.56 4.45-2.9-.59.68-.95 1.62-.95 2.65V20zm24 0h-3.5v-1.75c0-1.03-.36-1.97-.95-2.65 2.56.34 4.45 1.51 4.45 2.9z"/></svg></span> <strong><abbr title="Joint Application Development">JAD</abbr></strong></p>
+<p>Workshops of several days with customer and team.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 9a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3m0-4.5c5 0 9.27 3.11 11 7.5-1.73 4.39-6 7.5-11 7.5S2.73 16.39 1 12c1.73-4.39 6-7.5 11-7.5M3.18 12a9.821 9.821 0 0 0 17.64 0 9.821 9.821 0 0 0-17.64 0"/></svg></span> <strong>Observation</strong></p>
+<p>Watch how people really work.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg></span> <strong>Documents</strong></p>
+<p>Forms, reports, manuals, laws.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 5h3l-1.5 2zM5 2h14a2 2 0 0 1 2 2v16c0 1.11-.89 2-2 2H5a2 2 0 0 1-2-2V4c0-1.1.9-2 2-2m0 2v4h14V4zm0 16h14V10H5zm2-8h10v2H7zm0 4h10v2H7z"/></svg></span> <strong>Questionnaires</strong></p>
+<p>Many users, in many places.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11h3v2h-3zM1 11h3v2H1zM13 1v3h-2V1zM4.92 3.5l2.13 2.14-1.42 1.41L3.5 4.93zm12.03 2.13 2.12-2.13 1.43 1.43-2.13 2.12zM12 6a6 6 0 0 1 6 6c0 2.22-1.21 4.16-3 5.2V19a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-1.8c-1.79-1.04-3-2.98-3-5.2a6 6 0 0 1 6-6m2 15v1a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-1zm-3-3h2v-2.13c1.73-.44 3-2.01 3-3.87a4 4 0 0 0-4-4 4 4 0 0 0-4 4c0 1.86 1.27 3.43 3 3.87z"/></svg></span> <strong>Brainstorming</strong></p>
+<p>New products, unclear ideas.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 1a2 2 0 0 0-2 2v18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2zm0 3h10v16H7zm2 2v4h1.5V7.5H13V6zm4.5 8v2.5H11V18h4v-4z"/></svg></span> <strong>Prototypes</strong></p>
+<p>Sketches of the screens: Figma, Penpot, paper.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 13.5c0 1.76-1.3 3.22-3 3.46V20a2 2 0 0 1-2 2h-3.8v-.3a2.7 2.7 0 0 0-2.7-2.7c-1.5 0-2.7 1.21-2.7 2.7v.3H4a2 2 0 0 1-2-2v-3.8h.3C3.79 16.2 5 15 5 13.5s-1.21-2.7-2.7-2.7H2V7a2 2 0 0 1 2-2h3.04c.24-1.7 1.7-3 3.46-3s3.22 1.3 3.46 3H17a2 2 0 0 1 2 2v3.04c1.7.24 3 1.7 3 3.46M17 15h1.5a1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-1.5-1.5H17V7h-5V5.5A1.5 1.5 0 0 0 10.5 4 1.5 1.5 0 0 0 9 5.5V7H4v2.12c1.76.68 3 2.38 3 4.38s-1.25 3.7-3 4.38V20h2.12a4.7 4.7 0 0 1 4.38-3c2 0 3.7 1.25 4.38 3H17z"/></svg></span> <strong>Combine them</strong></p>
+<p>A project usually uses several.</p>
+</div>
+</div>
+<h3 id="22-interviews">2.2. Interviews<a class="headerlink" href="#22-interviews" title="Permanent link">&para;</a></h3>
+<p><img alt="The three stages of an interview: preparation, the interview, which goes from open to closed questions like a funnel, and analysis" class="h-md" src="img/interview-stages.svg" /></p>
+<p>Like a funnel: <strong>open</strong> questions first, <strong>closed</strong> questions later. Repeat the answers in your own words.</p>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 1: true or false? Why?</p>
+<ol>
+<li>Interviews are always the best technique to gather requirements.</li>
+<li><abbr title="Joint Application Development">JAD</abbr> is a quick technique for projects with several departments.</li>
+<li>Questionnaires are useful when the users are in different cities.</li>
+<li>With observation and documents alone you can write a complete specification.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<ol>
+<li><strong>False</strong>: the most used, but usually combined with others. 2. <strong>False</strong>: good for several departments, but the workshops last days. 3. <strong>True</strong>. 4. <strong>False</strong>: you miss needs and exceptions that are not written anywhere.</li>
+</ol>
+</details>
+<h3 id="3-types-of-requirements">3. Types of requirements<a class="headerlink" href="#3-types-of-requirements" title="Permanent link">&para;</a></h3>
+<p><img alt="Three types of requirements: functional, what the system must do; non-functional, how well; and system, on what it runs. Below, the seven categories of non-functional requirements" class="h-md" src="img/requirement-types.svg" /></p>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 2: functional, non-functional or system?</p>
+<ol>
+<li>The application must save the data before closing.</li>
+<li>The database server must be on a separate computer.</li>
+<li>If the connection is lost, the application must show an error and close.</li>
+<li>The response time must not be longer than 10 milliseconds.</li>
+<li>The connection must have enough bandwidth to stream video in real time.</li>
+<li>The system must validate the name, ID number and phone entered by the user.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 2</summary>
+<ol>
+<li>Functional. 2. System. 3. Functional. 4. Non-functional (performance). 5. System and non-functional. 6. Functional.</li>
+</ol>
+</details>
+<h3 id="4-writing-good-requirements">4. Writing good requirements<a class="headerlink" href="#4-writing-good-requirements" title="Permanent link">&para;</a></h3>
+<div class="cards grid-3">
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></svg></span> <strong>Vague</strong></p>
+<p><em>The system must be fast.</em></p>
+</div>
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></svg></span> <strong>Not testable</strong></p>
+<p><em>The interface must be user-friendly.</em></p>
+</div>
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></svg></span> <strong>Several in one</strong></p>
+<p><em>Users can register, log in and change their photo.</em></p>
+</div>
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></svg></span> <strong>Clear</strong></p>
+<p><em>Results appear in less than 2 seconds.</em></p>
+</div>
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></svg></span> <strong>Verifiable</strong></p>
+<p><em>90 % of new users buy in less than 3 minutes without help.</em></p>
+</div>
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></svg></span> <strong>Atomic</strong></p>
+<p>Three requirements, one per sentence.</p>
+</div>
+</div>
+<p>Also <strong>necessary</strong> (someone needs it) and <strong>feasible</strong> (<em>99.5 % available</em>, not <em>never fails</em>).</p>
+<h3 id="4-identifiers-and-traceability">4. Identifiers and traceability<a class="headerlink" href="#4-identifiers-and-traceability" title="Permanent link">&para;</a></h3>
+<p>Each requirement has an <strong>identifier</strong>: <code>FR-01</code>, <code>FR-02</code>… (functional), <code>NFR-01</code>… (non-functional).</p>
+<p><img alt="Traceability: the requirement FR-03 is linked to its design, its code and its test, in both directions" src="img/traceability.svg" /></p>
+<p>In agile projects, functional requirements are <strong>user stories</strong> (UD03).</p>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 3: make them clear and verifiable</p>
+<ol>
+<li>The application must load quickly.</li>
+<li>The system must support a lot of users.</li>
+<li>The website must work on mobile phones.</li>
+<li>The system must be secure.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 3</summary>
+<ol>
+<li>The home page loads in less than 3 s with 4G. 2. 1,000 simultaneous users with responses below 2 s. 3. No horizontal scroll from 360 px wide, in the last two versions of Chrome and Safari for mobile. 4. Several requirements: hashed passwords, session expires after 30 min, account blocked after 5 failed logins, <abbr title="HyperText Transfer Protocol Secure">HTTPS</abbr>.</li>
+</ol>
+</details>
+<h3 id="5-the-requirements-specification">5. The requirements specification<a class="headerlink" href="#5-the-requirements-specification" title="Permanent link">&para;</a></h3>
+<div class="cols wide-right">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg></span></p>
+<p><strong><abbr title="Software Requirements Specification">SRS</abbr></strong>: <em>Software Requirements Specification</em>.</p>
+<p>The reference for design, code and tests. Often part of the <strong>contract</strong>.</p>
+<p>Standard: <strong><abbr title="International Organization for Standardization">ISO</abbr>/<abbr title="International Electrotechnical Commission">IEC</abbr>/<abbr title="Institute of Electrical and Electronics Engineers">IEEE</abbr> 29148</strong>.</p>
+</div>
+<div>
+<div class="cards stack">
+<div>
+<p><strong>1. Introduction</strong>: purpose, scope, definitions.</p>
+</div>
+<div>
+<p><strong>2. General description</strong>: users, constraints, assumptions.</p>
+</div>
+<div>
+<p><strong>3. Specific requirements</strong>: functional, non-functional, interfaces.</p>
+</div>
+<div>
+<p><strong>4. Appendices</strong>: diagrams, glossary.</p>
+</div>
+</div>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 4: find the requirements</p>
+<p><em>A blog has administrators, editors and visitors. All users must log in. Administrators register users, editors publish posts and visitors comment on them. The website must be highly available, with several servers to balance the load. The interface must be simple. Posts and comments are stored in a MySQL database with daily backups, and passwords are encrypted.</em></p>
+<p>Classify them as functional, non-functional or system, and give each one an identifier. Exercise 5 is in the notes.</p>
+</div>
+<h2 id="2-introduction-to-uml">2. Introduction to <abbr title="Unified Modeling Language">UML</abbr><a class="headerlink" href="#2-introduction-to-uml" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 13.5v8H3v-8zm-2 2H5v4h4zM12 2l5.5 9h-11zm0 3.86L10.08 9h3.84zM17.5 13c2.5 0 4.5 2 4.5 4.5S20 22 17.5 22 13 20 13 17.5s2-4.5 4.5-4.5m0 2a2.5 2.5 0 0 0-2.5 2.5 2.5 2.5 0 0 0 2.5 2.5 2.5 2.5 0 0 0 2.5-2.5 2.5 2.5 0 0 0-2.5-2.5"/></svg></span></p>
+</div>
+<p>One graphical language that the whole team understands.</p>
+<p>Notes: <a href="2.uml.introduction.html">2. Introduction to <abbr title="Unified Modeling Language">UML</abbr></a></p>
+<h3 id="1-what-is-uml">1. What is <abbr title="Unified Modeling Language">UML</abbr>?<a class="headerlink" href="#1-what-is-uml" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<ul>
+<li><strong><abbr title="Unified Modeling Language">UML</abbr></strong>: <em>Unified Modeling Language</em>.</li>
+<li>Booch, Rumbaugh and Jacobson <strong>unified</strong> their notations in the 1990s.</li>
+<li>A standard of the <strong><abbr title="Object Management Group">OMG</abbr></strong>. Current version: <strong><abbr title="Unified Modeling Language">UML</abbr> 2.5.1</strong>.</li>
+<li>A <strong>language</strong>, not a methodology: Scrum teams use it too.</li>
+</ul>
+</div>
+<div>
+<div class="cards stack">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 9a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3m0-4.5c5 0 9.27 3.11 11 7.5-1.73 4.39-6 7.5-11 7.5S2.73 16.39 1 12c1.73-4.39 6-7.5 11-7.5M3.18 12a9.821 9.821 0 0 0 17.64 0 9.821 9.821 0 0 0-17.64 0"/></svg></span> <strong>Specify</strong> and <strong>visualise</strong> a system.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8 3a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2H3v2h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h2v-2H8v-5a2 2 0 0 0-2-2 2 2 0 0 0 2-2V5h2V3m6 0a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1v2h-1a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-2v-2h2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5h-2V3z"/></svg></span> <strong>Build</strong> it and <strong>document</strong> it.</p>
+</div>
+</div>
+</div>
+</div>
+<h3 id="2-types-of-uml-diagrams">2. Types of <abbr title="Unified Modeling Language">UML</abbr> diagrams<a class="headerlink" href="#2-types-of-uml-diagrams" title="Permanent link">&para;</a></h3>
+<p><img alt="The 14 UML diagram types: structure and behaviour diagrams, with interaction diagrams as a subgroup of behaviour diagrams" class="h-md" src="img/uml-diagram-types.svg" /></p>
+<p><strong>Structure</strong>: what the system <strong>is</strong>. <strong>Behaviour</strong>: what it <strong>does</strong>.</p>
+<h3 id="2-the-five-diagrams-of-this-unit">2. The five diagrams of this unit<a class="headerlink" href="#2-the-five-diagrams-of-this-unit" title="Permanent link">&para;</a></h3>
+<p><img alt="The five UML diagrams of this unit and the question each one answers" src="img/slides-uml-diagrams.svg" /></p>
+<p>Each diagram answers <strong>one question</strong>. Choose the diagram by the question.</p>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 1: which diagram would you use?</p>
+<ol>
+<li>Explain to the customer which functions each type of user will have.</li>
+<li>Show which classes the program has and how they are related.</li>
+<li>Describe the steps to return a product in an online shop, with decisions.</li>
+<li>Show how the app, the server and the payment service exchange messages.</li>
+<li>Show that an order can be <em>pending</em>, <em>paid</em>, <em>shipped</em>… and when it changes.</li>
+<li>Show on which servers the web, the database and the cache are installed.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<ol>
+<li>Use case. 2. Class. 3. Activity. 4. Sequence. 5. State machine. 6. Deployment.</li>
+</ol>
+</details>
+<h3 id="3-tools">3. Tools<a class="headerlink" href="#3-tools" title="Permanent link">&para;</a></h3>
+<p><img alt="Two families of UML tools: graphical editors and diagrams as code. draw.io can import PlantUML code" src="img/slides-uml-tools.svg" /></p>
+<p>In this unit: <strong>draw.io</strong> or <strong>PlantUML</strong>. Export as <strong><abbr title="Portable Network Graphics">PNG</abbr></strong> or <strong><abbr title="Scalable Vector Graphics">SVG</abbr></strong>.</p>
+<h3 id="31-drawio">3.1. draw.io<a class="headerlink" href="#31-drawio" title="Permanent link">&para;</a></h3>
+<div class="cards grid-4">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2m-5.15 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56M14.34 14H9.66c-.1-.66-.16-1.32-.16-2s.06-1.35.16-2h4.68c.09.65.16 1.32.16 2s-.07 1.34-.16 2M12 19.96c-.83-1.2-1.5-2.53-1.91-3.96h3.82c-.41 1.43-1.08 2.76-1.91 3.96M8 8H5.08A7.92 7.92 0 0 1 9.4 4.44C8.8 5.55 8.35 6.75 8 8m-2.92 8H8c.35 1.25.8 2.45 1.4 3.56A8 8 0 0 1 5.08 16m-.82-2C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2M12 4.03c.83 1.2 1.5 2.54 1.91 3.97h-3.82c.41-1.43 1.08-2.77 1.91-3.97M18.92 8h-2.95a15.7 15.7 0 0 0-1.38-3.56c1.84.63 3.37 1.9 4.33 3.56M12 2C6.47 2 2 6.5 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></svg></span> <strong>1. Open</strong></p>
+<p><a href="https://app.diagrams.net/">app.diagrams.net</a> or the desktop app. <strong>Blank Diagram</strong>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M2 2h9v9H2zm15.5 0C20 2 22 4 22 6.5S20 11 17.5 11 13 9 13 6.5 15 2 17.5 2m-11 12 4.5 8H2zM19 17h3v2h-3v3h-2v-3h-3v-2h3v-3h2z"/></svg></span> <strong>2. Shapes</strong></p>
+<p><strong>+ More Shapes</strong>: enable <strong><abbr title="Unified Modeling Language">UML</abbr></strong>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m11.5 11 6.38 5.37-.88.18-.64.12c-.63.13-.99.83-.71 1.4l.27.58 1.36 2.94-1.42.66-1.36-2.93-.26-.58a.985.985 0 0 0-1.52-.36l-.51.4-.71.57zm-.74-2.31a.76.76 0 0 0-.76.76V20.9c0 .42.34.76.76.76.19 0 .35-.06.48-.16l1.91-1.55 1.66 3.62c.13.27.4.43.69.43.11 0 .22 0 .33-.08l2.76-1.28c.38-.18.56-.64.36-1.01L17.28 18l2.41-.45a.9.9 0 0 0 .43-.26c.27-.32.23-.79-.12-1.08l-8.74-7.35-.01.01a.76.76 0 0 0-.49-.18M15 10V8h5v2zm-1.17-5.24 2.83-2.83 1.41 1.41-2.83 2.83zM10 0h2v5h-2zM3.93 14.66l2.83-2.83 1.41 1.41-2.83 2.83zm0-11.32 1.41-1.41 2.83 2.83-1.41 1.41zM7 10H2V8h5z"/></svg></span> <strong>3. Draw</strong></p>
+<p>Drag shapes. Double-click to edit. Drag the blue arrow to connect.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m23 12-4-4v3h-9v2h9v3M1 18V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3h-2V6H3v12h12v-3h2v3a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2"/></svg></span> <strong>4. Export</strong></p>
+<p><em>File &gt; Export as &gt; <abbr title="Portable Network Graphics">PNG</abbr> / <abbr title="Scalable Vector Graphics">SVG</abbr></em>.</p>
+</div>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Enable <strong>Include a copy of my diagram</strong>: the image can be edited again in draw.io.</p>
+</div>
+<h3 id="32-plantuml">3.2. PlantUML<a class="headerlink" href="#32-plantuml" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<div class="language-text highlight"><span class="filename">hospital.puml</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>left to right direction
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>actor Patient
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>actor Doctor
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>rectangle Hospital {
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>  usecase &quot;Make appointment&quot; as UC1
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>  usecase &quot;Perform medical tests&quot; as UC2
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>}
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>Patient --&gt; UC1
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>Patient --&gt; UC2
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>Doctor --&gt; UC2
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>@enduml
+</span></code></pre></div>
+</div>
+<div>
+<p><img alt="Hospital use case diagram" src="img/uc-hospital.svg" /></p>
+<p>Try it in the <a href="https://www.plantuml.com/plantuml/uml/">online server</a>, or with the plugin of IntelliJ IDEA or VS Code.</p>
+</div>
+</div>
+<h3 id="32-plantuml-in-drawio">3.2. PlantUML in draw.io<a class="headerlink" href="#32-plantuml-in-drawio" title="Permanent link">&para;</a></h3>
+<div class="cards grid-4">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16c0 1.11.89 2 2 2h12c1.11 0 2-.89 2-2V8zm4 18H6V4h7v5h5zm-3-8.07V19H7.93l2.12-2.12-2.83-2.83 2.83-2.83 2.83 2.83z"/></svg></span> <strong>1. Insert</strong></p>
+<p><em>Arrange &gt; Insert &gt; Advanced &gt; PlantUML</em>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 20H5V4h2v3h10V4h2m-7-2a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1m7 0h-4.18C14.4.84 13.3 0 12 0S9.6.84 9.18 2H5a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2"/></svg></span> <strong>2. Paste</strong></p>
+<p>Paste the code and click <strong>Preview</strong>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 13.5v8H3v-8zm-2 2H5v4h4zM12 2l5.5 9h-11zm0 3.86L10.08 9h3.84zM17.5 13c2.5 0 4.5 2 4.5 4.5S20 22 17.5 22 13 20 13 17.5s2-4.5 4.5-4.5m0 2a2.5 2.5 0 0 0-2.5 2.5 2.5 2.5 0 0 0 2.5 2.5 2.5 2.5 0 0 0 2.5-2.5 2.5 2.5 0 0 0-2.5-2.5"/></svg></span> <strong>3. Arrange</strong></p>
+<p>Type <strong>Diagram</strong>, <strong>Insert</strong>. Move it and add shapes with the mouse.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.06 9 .94.94L5.92 19H5v-.92zm3.6-6c-.25 0-.51.1-.7.29l-1.83 1.83 3.75 3.75 1.83-1.83c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.2-.2-.45-.29-.71-.29m-3.6 3.19L3 17.25V21h3.75L17.81 9.94z"/></svg></span> <strong>4. Edit the code</strong></p>
+<p>Pen icon (<strong>Edit</strong>) and regenerate.</p>
+</div>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Shapes added by hand are <strong>not</strong> added to the code. Some elements (icons, legends…) may not appear.</p>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 2: graphical or code?</p>
+<ol>
+<li>Draw the hospital diagram in <strong>draw.io</strong> and export it as <abbr title="Portable Network Graphics">PNG</abbr>.</li>
+<li>Paste the PlantUML code in the online server and compare.</li>
+<li>Which was faster? Which would be easier to update with a new use case?</li>
+</ol>
+</div>
+<h2 class="uml-usecase" id="3-use-case-diagrams">3. Use case diagrams<a class="headerlink" href="#3-use-case-diagrams" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 5a3.5 3.5 0 0 0-3.5 3.5A3.5 3.5 0 0 0 12 12a3.5 3.5 0 0 0 3.5-3.5A3.5 3.5 0 0 0 12 5m0 2a1.5 1.5 0 0 1 1.5 1.5A1.5 1.5 0 0 1 12 10a1.5 1.5 0 0 1-1.5-1.5A1.5 1.5 0 0 1 12 7M5.5 8A2.5 2.5 0 0 0 3 10.5c0 .94.53 1.75 1.29 2.18.36.2.77.32 1.21.32s.85-.12 1.21-.32c.37-.21.68-.51.91-.87A5.42 5.42 0 0 1 6.5 8.5v-.28c-.3-.14-.64-.22-1-.22m13 0c-.36 0-.7.08-1 .22v.28c0 1.2-.39 2.36-1.12 3.31.12.19.25.34.4.49a2.482 2.482 0 0 0 1.72.7c.44 0 .85-.12 1.21-.32.76-.43 1.29-1.24 1.29-2.18A2.5 2.5 0 0 0 18.5 8M12 14c-2.34 0-7 1.17-7 3.5V19h14v-1.5c0-2.33-4.66-3.5-7-3.5m-7.29.55C2.78 14.78 0 15.76 0 17.5V19h3v-1.93c0-1.01.69-1.85 1.71-2.52m14.58 0c1.02.67 1.71 1.51 1.71 2.52V19h3v-1.5c0-1.74-2.78-2.72-4.71-2.95M12 16c1.53 0 3.24.5 4.23 1H7.77c.99-.5 2.7-1 4.23-1"/></svg></span></p>
+</div>
+<p><strong>Who</strong> uses the system and <strong>what</strong> they can do with it. The first diagram of a project: the customer can understand it.</p>
+<p>Notes: <a href="3.use.case.diagrams.html">3. Use case diagrams</a></p>
+<h3 id="1-elements">1. Elements<a class="headerlink" href="#1-elements" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<p><img alt="Use case diagram of a hospital" src="img/uc-hospital.svg" /></p>
+</div>
+<div>
+<div class="cards stack">
+<div class="uml-usecase">
+<p><img alt="System" class="symbol" src="img/symbols/uc-system.svg" /> <strong>System</strong>: the boundary.</p>
+</div>
+<div class="uml-usecase">
+<p><img alt="Actor" class="symbol" src="img/symbols/uc-actor.svg" /> <strong>Actor</strong>: outside.</p>
+</div>
+<div class="uml-usecase">
+<p><img alt="Use case" class="symbol" src="img/symbols/uc-usecase.svg" /> <strong>Use case</strong>: inside.</p>
+</div>
+<div class="uml-usecase">
+<p><img alt="Association" class="symbol" src="img/symbols/uc-association.svg" /> <strong>Association</strong>.</p>
+</div>
+</div>
+</div>
+</div>
+<h3 id="12-actors">1.2. Actors<a class="headerlink" href="#12-actors" title="Permanent link">&para;</a></h3>
+<p>An <strong>actor</strong> is a <strong>role</strong> outside the system, not a specific person.</p>
+<div class="cards">
+<div class="uml-usecase">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 4a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 2a2 2 0 0 0-2 2 2 2 0 0 0 2 2 2 2 0 0 0 2-2 2 2 0 0 0-2-2m0 7c2.67 0 8 1.33 8 4v3H4v-3c0-2.67 5.33-4 8-4m0 1.9c-2.97 0-6.1 1.46-6.1 2.1v1.1h12.2V17c0-.64-3.13-2.1-6.1-2.1"/></svg></span> <strong>People</strong></p>
+<p><em>Customer</em>, <em>Teacher</em>. One person can play several roles.</p>
+</div>
+<div class="uml-usecase">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 19h1a1 1 0 0 1 1 1h7v2h-7a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1H2v-2h7a1 1 0 0 1 1-1h1v-2H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-7zM4 3h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1m5 4h1V5H9zm0 8h1v-2H9zM5 5v2h2V5zm0 8v2h2v-2z"/></svg></span> <strong>Other systems</strong></p>
+<p><em>Payment gateway</em>, <em>Email server</em>.</p>
+</div>
+<div class="uml-usecase">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20a8 8 0 0 0 8-8 8 8 0 0 0-8-8 8 8 0 0 0-8 8 8 8 0 0 0 8 8m0-18a10 10 0 0 1 10 10 10 10 0 0 1-10 10C6.47 22 2 17.5 2 12A10 10 0 0 1 12 2m.5 5v5.25l4.5 2.67-.75 1.23L11 13V7z"/></svg></span> <strong>Time</strong></p>
+<p><em>Clock</em>: a nightly backup.</p>
+</div>
+</div>
+<p>The <strong>primary</strong> actor starts the use case. <strong>Secondary</strong> actors help (the bank that authorises a payment).</p>
+<h3 id="13-use-cases">1.3. Use cases<a class="headerlink" href="#13-use-cases" title="Permanent link">&para;</a></h3>
+<p>A <strong>use case</strong> is a function that gives a <strong>result of value</strong> to an actor.</p>
+<p class="big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.06 18a4 4 0 0 1-.2-.89c-.67.7-1.48 1.05-2.41 1.05-.83 0-1.52-.24-2.05-.71-.53-.45-.8-1.06-.8-1.79 0-.88.33-1.56 1-2.05s1.61-.73 2.83-.73h1.4v-.64q0-.735-.45-1.17c-.3-.29-.75-.43-1.33-.43-.52 0-.95.12-1.3.36-.35.25-.52.54-.52.89h-1.46c0-.43.15-.84.45-1.24.28-.4.71-.71 1.22-.94.51-.21 1.06-.35 1.69-.35.98 0 1.74.24 2.29.73s.84 1.16.86 2.02V16c0 .8.1 1.42.3 1.88V18zm-2.4-1.12c.45 0 .88-.11 1.29-.32.4-.21.7-.49.88-.83v-1.57H18.7c-1.77 0-2.66.47-2.66 1.41 0 .43.15.73.46.96.3.23.68.35 1.16.35m-12.2-3.17h4.07L7.5 8.29zM6.64 6h1.72l4.71 12h-1.93l-.97-2.57H4.82L3.86 18H1.93z"/></svg></span> verb + object <small>from the point of view of the actor</small></p>
+<div class="cards">
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></svg></span> <strong>Complete goals</strong></p>
+<p><em>Make appointment</em>, <em>Pay order</em>, <em>Buy a ticket</em>.</p>
+</div>
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></svg></span> <strong>Single clicks</strong></p>
+<p><em>Press the OK button</em>, <em>Click "Save"</em>.</p>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 1: read the hospital diagram</p>
+<ol>
+<li>Can a doctor make an appointment, according to the diagram?</li>
+<li>Which use case involves two actors?</li>
+<li>A receptionist can make appointments by phone. How would you change the diagram?</li>
+<li>Is <em>Click "Save"</em> a good use case? Why?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<ol>
+<li>No: no line between <em>Doctor</em> and <em>Make appointment</em>. 2. <em>Perform medical tests</em>. 3. A new actor <em>Receptionist</em> connected to <em>Make appointment</em>. 4. No: it is a click, not a goal.</li>
+</ol>
+</details>
+<h3 id="21-include">2.1. Include<a class="headerlink" href="#21-include" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<p><img alt="Include relationship in an ATM" src="img/uc-include.svg" /></p>
+</div>
+<div>
+<p class="big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 17H7v-3l-4 4 4 4v-3h12v-6h-2M7 7h10v3l4-4-4-4v3H5v6h2z"/></svg></span> always</p>
+<p>Both use cases <strong>always</strong> need <em>Authenticate</em>: describe it <strong>once</strong>.</p>
+<p>Arrow: <strong>base → included</strong>.</p>
+</div>
+</div>
+<h3 id="22-extend">2.2. Extend<a class="headerlink" href="#22-extend" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<p><img alt="Extend relationship in a hotel booking system" src="img/uc-extend.svg" /></p>
+</div>
+<div>
+<p class="big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 15.5h1.5V17H11zm1-8.55c2.7.11 3.87 2.83 2.28 4.86-.42.5-1.09.83-1.43 1.26-.35.43-.35.93-.35 1.43H11c0-.85 0-1.56.35-2.06.33-.5 1-.8 1.42-1.13 1.23-1.13.91-2.72-.77-2.85-.82 0-1.5.67-1.5 1.51H9c0-1.67 1.35-3.02 3-3.02M12 2c-.5 0-1 .19-1.41.59l-8 8c-.79.78-.79 2.04 0 2.82l8 8c.78.79 2.04.79 2.82 0l8-8c.79-.78.79-2.04 0-2.82l-8-8C13 2.19 12.5 2 12 2m0 2 8 8-8 8-8-8Z"/></svg></span> sometimes</p>
+<p>Only when a condition is true. <em>Reserve room</em> works without it.</p>
+<p>Arrow: <strong>extending → base</strong>.</p>
+</div>
+</div>
+<h3 id="2-include-or-extend">2. Include or extend?<a class="headerlink" href="#2-include-or-extend" title="Permanent link">&para;</a></h3>
+<p>Read the arrow as a sentence: it <strong>starts at the subject</strong>.</p>
+<div class="cards">
+<div class="uml-usecase">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 17H7v-3l-4 4 4 4v-3h12v-6h-2M7 7h10v3l4-4-4-4v3H5v6h2z"/></svg></span> <strong><code>«include»</code>: always</strong></p>
+<p><em>Withdraw money</em> <strong>includes</strong> <em>Authenticate</em>.</p>
+<p>The base is <strong>incomplete</strong> without it.</p>
+</div>
+<div class="uml-usecase">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 15.5h1.5V17H11zm1-8.55c2.7.11 3.87 2.83 2.28 4.86-.42.5-1.09.83-1.43 1.26-.35.43-.35.93-.35 1.43H11c0-.85 0-1.56.35-2.06.33-.5 1-.8 1.42-1.13 1.23-1.13.91-2.72-.77-2.85-.82 0-1.5.67-1.5 1.51H9c0-1.67 1.35-3.02 3-3.02M12 2c-.5 0-1 .19-1.41.59l-8 8c-.79.78-.79 2.04 0 2.82l8 8c.78.79 2.04.79 2.82 0l8-8c.79-.78.79-2.04 0-2.82l-8-8C13 2.19 12.5 2 12 2m0 2 8 8-8 8-8-8Z"/></svg></span> <strong><code>«extend»</code>: sometimes</strong></p>
+<p><em>Ask for extra bed</em> <strong>extends</strong> <em>Reserve room</em>.</p>
+<p>The base is <strong>complete</strong> without it.</p>
+</div>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Typical mistake: drawing the arrow of extend in the same direction as include.</p>
+</div>
+<h3 id="23-generalisation">2.3. Generalisation<a class="headerlink" href="#23-generalisation" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<p><img alt="Actor generalisation in an online shop" class="h-md" src="img/uc-generalization.svg" /></p>
+</div>
+<div>
+<p><em>Customer</em> and <em>Administrator</em> <strong>are</strong> <em>Users</em>: they inherit <em>Browse catalogue</em>.</p>
+<p>Hollow triangle <strong>to the general</strong> actor.</p>
+<div class="admonition tip">
+<p class="admonition-title">Use it for actors, not for use cases.</p>
+</div>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 2: include, extend or generalisation?</p>
+<ol>
+<li>In a shop, <em>Pay order</em> always needs <em>Calculate shipping costs</em>.</li>
+<li>In a bank app, the user can <em>Save as favourite recipient</em> during a transfer, if they want.</li>
+<li><em>Teacher</em> and <em>Student</em> both <em>Log in</em> and <em>View timetable</em>; teachers also <em>Grade exams</em>.</li>
+<li><em>Print in colour</em> happens only if the user chooses it.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 2</summary>
+<ol>
+<li><code>«include»</code>: <em>Pay order</em> → <em>Calculate shipping costs</em>. 2. <code>«extend»</code>: <em>Save as favourite recipient</em> → <em>Make transfer</em>. 3. Generalisation: <em>Teacher</em> and <em>Student</em> → <em>User</em>. 4. <code>«extend»</code>: <em>Print in colour</em> → <em>Print document</em>.</li>
+</ol>
+</details>
+<h3 class="small" id="3-describing-a-use-case">3. Describing a use case<a class="headerlink" href="#3-describing-a-use-case" title="Permanent link">&para;</a></h3>
+<p>The diagram says <strong>which</strong> use cases exist. The <strong>specification</strong> says <strong>how</strong> each one works.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>UC3. Withdraw money</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Actors</strong></td>
+<td>Customer (primary), Bank system (secondary)</td>
+</tr>
+<tr>
+<td><strong>Preconditions</strong></td>
+<td>The <abbr title="Automated Teller Machine">ATM</abbr> is working and has money.</td>
+</tr>
+<tr>
+<td><strong>Main flow</strong></td>
+<td>1. Insert card. 2. Include <em>UC1. Authenticate</em>. 3. Choose amount. 4. Check the balance with the bank. 5. Give money and card.</td>
+</tr>
+<tr>
+<td><strong>Alternative flows</strong></td>
+<td>4a. Not enough balance: show an error, back to step 3.</td>
+</tr>
+<tr>
+<td><strong>Postconditions</strong></td>
+<td>The balance is updated.</td>
+</tr>
+</tbody>
+</table>
+<p>Main flow: the <strong>happy path</strong>. Alternative flows: errors and exceptions.</p>
+<h3 id="4-a-complete-example">4. A complete example<a class="headerlink" href="#4-a-complete-example" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<p><img alt="Use case diagram of a coffee machine" src="img/uc-coffee.svg" /></p>
+</div>
+<div>
+<p>A coffee machine: insert money, choose sugar, choose product, get the change, or cancel.</p>
+<div class="admonition warning">
+<p class="admonition-title">Not a flowchart</p>
+<p>No <strong>order</strong> and no <strong>decisions</strong>: they go in the specification or in an activity diagram.</p>
+</div>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 3: a snack machine</p>
+<p><em>A snack machine has a two-digit code for each product. The user types the code, then inserts the money. The user can cancel before confirming, and the money is returned. After the confirmation, the machine drops the product and returns the change if necessary.</em></p>
+<p>Draw the use case diagram. Exercises 4 and 5 are in the notes.</p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 3</summary>
+<p><img alt="Use case diagram of the snack vending machine" class="h-sm" src="img/uc-sol-snack.svg" /></p>
+</details>
+<h2 class="uml-activity" id="4-activity-diagrams">4. Activity diagrams<a class="headerlink" href="#4-activity-diagrams" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16v-3c0-1.11-.89-2-2-2h-6V8h2V2H9v6h2v3H5c-1.11 0-2 .89-2 2v3H1v6h6v-6H5v-3h6v3H9v6h6v-6h-2v-3h6v3h-2v6h6v-6zM11 4h2v2h-2zM5 20H3v-2h2zm8 0h-2v-2h2zm8 0h-2v-2h2z"/></svg></span></p>
+</div>
+<p><strong>How</strong> a process works: steps, decisions, loops and tasks at the same time. The <abbr title="Unified Modeling Language">UML</abbr> version of the <strong>flowchart</strong>.</p>
+<p>Notes: <a href="4.activity.diagrams.html">4. Activity diagrams</a></p>
+<h3 class="small" id="1-elements_1">1. Elements<a class="headerlink" href="#1-elements_1" title="Permanent link">&para;</a></h3>
+<div class="cards grid-4">
+<div class="uml-activity">
+<p><img alt="Initial node" class="symbol" src="img/symbols/act-initial.svg" /></p>
+<p><strong>Initial node</strong>: the start.</p>
+</div>
+<div class="uml-activity">
+<p><img alt="Action" class="symbol" src="img/symbols/act-action.svg" /></p>
+<p><strong>Action</strong>: one step, with a verb.</p>
+</div>
+<div class="uml-activity">
+<p><img alt="Decision node" class="symbol" src="img/symbols/act-decision.svg" /></p>
+<p><strong>Decision</strong>: one path, by a <code>[guard]</code>.</p>
+</div>
+<div class="uml-activity">
+<p><img alt="Merge node" class="symbol" src="img/symbols/act-merge.svg" /></p>
+<p><strong>Merge</strong>: joins the paths again.</p>
+</div>
+<div class="uml-activity">
+<p><img alt="Fork" class="symbol" src="img/symbols/act-fork.svg" /></p>
+<p><strong>Fork</strong>: starts parallel flows.</p>
+</div>
+<div class="uml-activity">
+<p><img alt="Join" class="symbol" src="img/symbols/act-join.svg" /></p>
+<p><strong>Join</strong>: waits for all of them.</p>
+</div>
+<div class="uml-activity">
+<p><img alt="Final node" class="symbol" src="img/symbols/act-final.svg" /></p>
+<p><strong>Final node</strong>: the end. There can be several.</p>
+</div>
+<div class="uml-activity">
+<p><img alt="Partition" class="symbol" src="img/symbols/act-partition.svg" /></p>
+<p><strong>Partition</strong>: who does each step.</p>
+</div>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Guards cover every case without overlapping: <code>[age &gt;= 18]</code> and <code>[age &lt; 18]</code>, never <code>[age &lt; 20]</code>.</p>
+</div>
+<h3 id="21-validate-user-and-password">2.1. Validate user and password<a class="headerlink" href="#21-validate-user-and-password" title="Permanent link">&para;</a></h3>
+<div class="cols wide-right">
+<div>
+<pre class="mermaid"><code>flowchart TD
+    start@{ shape: sm-circ }
+    A(Ask for username and password)
+    B(Validate credentials)
+    D{ }
+    E(Show error message)
+    F(Show welcome message)
+    stop@{ shape: fr-circ }
+    start --&gt; A --&gt; B --&gt; D
+    D --&gt;|"[not valid]"| E --&gt; A
+    D --&gt;|"[valid]"| F --&gt; stop
+    classDef dot fill:#212121,stroke:#212121
+    classDef final fill:#212121,stroke:#fff
+    class start dot
+    class stop final</code></pre>
+</div>
+<div>
+<div class="cards stack">
+<div class="uml-activity">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.64 13.4C8.63 12.5 7.34 12.03 6 12v3l-4-4 4-4v3c1.67 0 3.3.57 4.63 1.59a8 8 0 0 0-.99 1.81M18 15v-3c-.5 0-4.5.16-4.95 4.2 1.56.55 2.38 2.27 1.83 3.83a3.006 3.006 0 0 1-3.83 1.83c-1.55-.56-2.38-2.27-1.83-3.83.28-.86.98-1.53 1.83-1.83A6.75 6.75 0 0 1 18 10V7l4 4zm-5 4a1 1 0 0 0-1-1 1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1m-2-7.88c.58-.66 1.25-1.23 2-1.69V5h3l-4-4-4 4h3z"/></svg></span> <strong>Decision</strong> with two guards: <code>[valid]</code> and <code>[not valid]</code>.</p>
+</div>
+<div class="uml-activity">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 17H7v-3l-4 4 4 4v-3h12v-6h-2M7 7h10v3l4-4-4-4v3H5v6h2z"/></svg></span> Going <strong>back</strong> to a previous action is a <strong>loop</strong>.</p>
+</div>
+</div>
+</div>
+</div>
+<h3 id="23-parallel-tasks">2.3. Parallel tasks<a class="headerlink" href="#23-parallel-tasks" title="Permanent link">&para;</a></h3>
+<div class="cols wide-right">
+<div>
+<pre class="mermaid"><code>flowchart TD
+    start@{ shape: sm-circ }
+    P(Receive payment)
+    F@{ shape: fork }
+    W(Prepare package)
+    I(Issue invoice)
+    J@{ shape: fork }
+    S(Ship order)
+    stop@{ shape: fr-circ }
+    start --&gt; P --&gt; F
+    F --&gt; W --&gt; J
+    F --&gt; I --&gt; J
+    J --&gt; S --&gt; stop
+    classDef dot fill:#212121,stroke:#212121
+    classDef final fill:#212121,stroke:#fff
+    class start,F,J dot
+    class stop final</code></pre>
+</div>
+<div>
+<p>The warehouse prepares the package <strong>while</strong> accounting issues the invoice.</p>
+<div class="cards stack">
+<div class="uml-activity">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14 4 2.29 2.29-2.88 2.88 1.42 1.42 2.88-2.88L20 10V4M10 4H4v6l2.29-2.29 4.71 4.7V20h2v-8.41l-5.29-5.3"/></svg></span> <strong>Fork</strong>: both tasks start.</p>
+</div>
+<div class="uml-activity">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 20.41 18.41 19 15 15.59 13.59 17M7.5 8H11v5.59L5.59 19 7 20.41l6-6V8h3.5L12 3.5"/></svg></span> <strong>Join</strong>: ship only when <strong>both</strong> have finished.</p>
+</div>
+</div>
+</div>
+</div>
+<h3 id="24-partitions-swimlanes">2.4. Partitions (swimlanes)<a class="headerlink" href="#24-partitions-swimlanes" title="Permanent link">&para;</a></h3>
+<div class="cols wide-right">
+<div>
+<pre class="mermaid"><code>flowchart TD
+    subgraph Customer
+        start@{ shape: sm-circ }
+        A(Request return)
+        E(Send product)
+    end
+    subgraph Shop
+        B(Check purchase date)
+        D{ }
+        R(Reject return)
+        G(Refund money)
+        stop@{ shape: fr-circ }
+    end
+    start --&gt; A --&gt; B --&gt; D
+    D --&gt;|"[more than 30 days]"| R --&gt; stop
+    D --&gt;|"[30 days or less]"| E --&gt; G --&gt; stop
+    classDef dot fill:#212121,stroke:#212121
+    classDef final fill:#212121,stroke:#fff
+    class start dot
+    class stop final</code></pre>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v13h17V5zm10 2v9h-3V7zM6 7h3v9H6zm13 9h-3V7h3z"/></svg></span></p>
+<p>One <strong>partition</strong> for each actor or department.</p>
+<p>Each action goes in the partition of <strong>who does it</strong>.</p>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 1: read the order process (section 2.3 of the notes)</p>
+<ol>
+<li>Can the order be shipped before the invoice is issued? Why?</li>
+<li>What happens if the customer does not pay?</li>
+<li>Write the process step by step.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<ol>
+<li>No: <em>Ship order</em> is after the <strong>join</strong>, which waits for both tasks. 2. After 3 days without payment, the order is cancelled. 3. Receive order; if not paid in 3 days, cancel; if paid, prepare package and issue invoice at the same time; when both finish, ship.</li>
+</ol>
+</details>
+<h3 id="3-from-activity-diagrams-to-code">3. From activity diagrams to code<a class="headerlink" href="#3-from-activity-diagrams-to-code" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<pre class="mermaid"><code>flowchart TD
+    start@{ shape: sm-circ }
+    A(Read number)
+    D{ }
+    E(Show 'even')
+    O(Show 'odd')
+    M{ }
+    stop@{ shape: fr-circ }
+    start --&gt; A --&gt; D
+    D --&gt;|"[number % 2 == 0]"| E --&gt; M
+    D --&gt;|"[else]"| O --&gt; M
+    M --&gt; stop
+    classDef dot fill:#212121,stroke:#212121
+    classDef final fill:#212121,stroke:#fff
+    class start dot
+    class stop final</code></pre>
+</div>
+<div>
+<div class="language-java highlight"><span class="filename">EvenOdd.java</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kt">int</span><span class="w"> </span><span class="n">number</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">scanner</span><span class="p">.</span><span class="na">nextInt</span><span class="p">();</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">number</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">     </span><span class="c1">// decision</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;even&quot;</span><span class="p">);</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;odd&quot;</span><span class="p">);</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="p">}</span><span class="w">                          </span><span class="c1">// merge</span>
+</span></code></pre></div>
+<div class="cards stack">
+<div class="uml-activity">
+<p>Decision + merge → <code>if</code> / <code>else</code>. Going back → <code>while</code>. Fork / join → threads.</p>
+</div>
+</div>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 2: draw the activity diagram</p>
+<ol>
+<li>A program asks for numbers until the user types an odd number.</li>
+<li>It asks for numbers until the user types 0. Then it shows how many were positive and how many negative.</li>
+<li>It asks for a username and password, up to 3 attempts. After the third failure, it shows an error and ends.</li>
+</ol>
+<p>The solutions are in the notes. Exercise 3 too.</p>
+</div>
+<h2 class="uml-class" id="5-class-diagrams">5. Class diagrams<a class="headerlink" href="#5-class-diagrams" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 13H7v5h5v2H5V10h2v1h5zM8 4v2H4V4zm2-2H2v6h8zm10 9v2h-4v-2zm2-2h-8v6h8zm-2 9v2h-4v-2zm2-2h-8v6h8z"/></svg></span></p>
+</div>
+<p>What the system <strong>is made of</strong>. The most important <abbr title="Unified Modeling Language">UML</abbr> diagram: each class becomes a class in Java.</p>
+<p>Notes: <a href="5.class.diagrams.html">5. Class diagrams</a></p>
+<h3 id="1-classes-and-objects">1. Classes and objects<a class="headerlink" href="#1-classes-and-objects" title="Permanent link">&para;</a></h3>
+<p><img alt="A class is a mould: the class Customer is written once. Each object is one customer with its own values" class="h-md" src="img/slides-class-objects.svg" /></p>
+<div class="cards">
+<div class="uml-class">
+<p><strong>Attribute</strong>: data it stores. <code>email</code></p>
+</div>
+<div class="uml-class">
+<p><strong>Method</strong>: what it can do. <code>logIn()</code></p>
+</div>
+<div class="uml-class">
+<p><strong>Relationship</strong>: a customer <strong>has</strong> a cart.</p>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 1: class, attribute, method or object?</p>
+<p>In a library application: <em>Book</em>, <em>title</em>, <em>Member</em>, <em>borrow</em>, <em>"Don Quixote"</em>, <em><abbr title="International Standard Book Number">ISBN</abbr></em>, <em>Loan</em>, <em>return date</em>, <em>renew</em>, <em>the member with card number 1234</em>.</p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<p>Classes: <em>Book</em>, <em>Member</em>, <em>Loan</em>. Attributes: <em>title</em>, <em><abbr title="International Standard Book Number">ISBN</abbr></em>, <em>return date</em>. Methods: <em>borrow</em>, <em>renew</em>. Objects: <em>"Don Quixote"</em> and <em>the member 1234</em>.</p>
+</details>
+<h3 id="2-representing-a-class">2. Representing a class<a class="headerlink" href="#2-representing-a-class" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<pre class="mermaid"><code>classDiagram
+    class BankAccount {
+        -iban: String
+        -balance: double
+        +deposit(amount: double) void
+        +withdraw(amount: double) boolean
+        +getBalance() double
+    }</code></pre>
+</div>
+<div>
+<div class="cards stack">
+<div class="uml-class">
+<p><strong>Name</strong>: singular, <code>UpperCamelCase</code>.</p>
+</div>
+<div class="uml-class">
+<p><strong>Attributes</strong>: <code>-balance: double</code></p>
+</div>
+<div class="uml-class">
+<p><strong>Methods</strong>: <code>+withdraw(amount: double): boolean</code></p>
+</div>
+</div>
+</div>
+</div>
+<h3 id="21-visibility">2.1. Visibility<a class="headerlink" href="#21-visibility" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div class="uml-class">
+<p class="big"><strong>+</strong></p>
+<p><strong>public</strong>: any class.</p>
+</div>
+<div class="uml-class">
+<p class="big"><strong>−</strong></p>
+<p><strong>private</strong>: only the class.</p>
+</div>
+<div class="uml-class">
+<p class="big"><strong>#</strong></p>
+<p><strong>protected</strong>: the class and its subclasses.</p>
+</div>
+<div class="uml-class">
+<p class="big"><strong>~</strong></p>
+<p><strong>package</strong>: the same package.</p>
+</div>
+</div>
+<p class="big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 17a2 2 0 0 1-2-2c0-1.11.89-2 2-2a2 2 0 0 1 2 2 2 2 0 0 1-2 2m6 3V10H6v10zm0-12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V10c0-1.11.89-2 2-2h1V6a5 5 0 0 1 5-5 5 5 0 0 1 5 5v2zm-6-5a3 3 0 0 0-3 3v2h6V6a3 3 0 0 0-3-3"/></svg></span> Attributes <strong>private</strong>, methods <strong>public</strong> <small>encapsulation</small></p>
+<h3 id="31-association">3.1. Association<a class="headerlink" href="#31-association" title="Permanent link">&para;</a></h3>
+<p><img alt="How to read multiplicities: one Customer places zero or more Orders; one Order is placed by exactly one Customer" class="h-sm" src="img/slides-multiplicity.svg" /></p>
+<div class="cards">
+<div class="uml-class">
+<p><code>1</code> exactly one</p>
+</div>
+<div class="uml-class">
+<p><code>0..1</code> optional</p>
+</div>
+<div class="uml-class">
+<p><code>*</code> zero or more</p>
+</div>
+<div class="uml-class">
+<p><code>1..*</code> one or more</p>
+</div>
+<div class="uml-class">
+<p><code>2..5</code> from 2 to 5</p>
+</div>
+</div>
+<h3 id="32-aggregation-and-composition">3.2. Aggregation and composition<a class="headerlink" href="#32-aggregation-and-composition" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>classDiagram
+    direction LR
+    Team "0..1" o-- "11..*" Player : has
+    Invoice "1" *-- "1..*" InvoiceLine : contains</code></pre>
+<div class="cards">
+<div class="uml-class">
+<p><img alt="Aggregation" class="symbol" src="img/symbols/cls-aggregation.svg" /> <strong>Aggregation</strong></p>
+<p>The part <strong>lives alone</strong> and can be shared: a player changes team.</p>
+</div>
+<div class="uml-class">
+<p><img alt="Composition" class="symbol" src="img/symbols/cls-composition.svg" /> <strong>Composition</strong></p>
+<p>The part <strong>dies with the whole</strong>: a line without its invoice makes no sense.</p>
+</div>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">When in doubt, use a simple association: it is never wrong.</p>
+</div>
+<h3 id="33-generalisation-inheritance">3.3. Generalisation (inheritance)<a class="headerlink" href="#33-generalisation-inheritance" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<pre class="mermaid"><code>classDiagram
+    Vehicle &lt;|-- Car
+    Vehicle &lt;|-- Van
+    class Vehicle {
+        -brand: String
+        -wheels: int
+        +start() void
+    }
+    class Car {
+        -convertible: boolean
+    }
+    class Van {
+        -maxLoad: double
+    }</code></pre>
+</div>
+<div>
+<p>The subclass <strong>inherits</strong> everything and adds its own. Do not repeat it.</p>
+<div class="cards stack">
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></svg></span> <em>A car </em><em>is a</em><em> vehicle.</em></p>
+</div>
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></svg></span> <em>An engine </em><em>is a</em><em> vehicle.</em> A car <strong>has</strong> an engine.</p>
+</div>
+</div>
+</div>
+</div>
+<h3 id="34-dependency-and-35-interfaces">3.4. Dependency and 3.5. interfaces<a class="headerlink" href="#34-dependency-and-35-interfaces" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<pre class="mermaid"><code>classDiagram
+    direction LR
+    Order ..&gt; PaymentGateway : uses</code></pre>
+<p><strong>Dependency</strong>: uses another class <strong>for a moment</strong> (a parameter, a new object). Not an attribute.</p>
+</div>
+<div>
+<pre class="mermaid"><code>classDiagram
+    direction LR
+    class Payable {
+        &lt;&lt;interface&gt;&gt;
+        +pay(amount: double) boolean
+    }
+    Payable &lt;|.. CreditCard</code></pre>
+<p><strong>Realisation</strong>: the class <strong>implements</strong> the methods of the interface (UD06).</p>
+</div>
+</div>
+<h3 id="36-summary-of-relationships">3.6. Summary of relationships<a class="headerlink" href="#36-summary-of-relationships" title="Permanent link">&para;</a></h3>
+<p><img alt="Choosing a class relationship with a sentence: uses, knows, has, is made of, is a, implements" src="img/slides-class-relations.svg" /></p>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 2: which relationship? Add the multiplicities</p>
+<ol>
+<li><code>House</code> and <code>Room</code>.</li>
+<li><code>Student</code> and <code>Course</code> (several courses per student).</li>
+<li><code>Employee</code> and <code>Manager</code>.</li>
+<li><code>Playlist</code> and <code>Song</code>.</li>
+<li><code>ReportGenerator</code> and <code>PdfFile</code> (it creates a <abbr title="Portable Document Format">PDF</abbr> and returns it).</li>
+<li><code>Person</code> and <code>Passport</code>.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 2</summary>
+<ol>
+<li>Composition <code>House "1" *-- "1..*" Room</code>. 2. Association <code>"*" -- "*"</code>. 3. Generalisation <code>Employee &lt;|-- Manager</code>. 4. Aggregation <code>"*" o-- "*"</code>. 5. Dependency <code>..&gt;</code>. 6. Association <code>Person "1" -- "0..1" Passport</code>.</li>
+</ol>
+</details>
+<h3 class="small" id="4-reading-a-class-diagram">4. Reading a class diagram<a class="headerlink" href="#4-reading-a-class-diagram" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>classDiagram
+    direction LR
+    User &lt;|-- Customer
+    User &lt;|-- Administrator
+    Customer "1" *-- "1" ShoppingCart : owns
+    Customer "1" *-- "0..*" Order : places
+    ShoppingCart "*" o-- "*" Product : contains
+    Order "*" o-- "1..*" Product : contains
+    Administrator ..&gt; Product : manages
+    class User {
+        -email: String
+        +logIn() boolean
+    }
+    class Customer {
+        -address: String
+    }
+    class Order {
+        -date: LocalDate
+    }
+    class Product {
+        -name: String
+        -price: double
+    }</code></pre>
+<p>Customers and administrators <strong>are</strong> users. A customer <strong>owns</strong> one cart and <strong>places</strong> orders (composition). Carts and orders <strong>contain</strong> products (aggregation).</p>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 3: answer with the diagram</p>
+<ol>
+<li>Does an administrator have an address?</li>
+<li>Can an order be empty?</li>
+<li>Can a product be in several orders?</li>
+<li>What happens to the orders of a customer who deletes their account?</li>
+<li>Can another class read the <code>price</code> of a product directly?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 3</summary>
+<ol>
+<li>No: <code>address</code> is in <code>Customer</code>, not in <code>User</code>. 2. No: <code>1..*</code>. 3. Yes: <code>*</code>. 4. They are deleted: composition. 5. No, it is private: it needs a public <code>getPrice()</code>.</li>
+</ol>
+</details>
+<h3 id="5-from-a-description-to-a-diagram">5. From a description to a diagram<a class="headerlink" href="#5-from-a-description-to-a-diagram" title="Permanent link">&para;</a></h3>
+<p><em>A <span class="hl-noun">school</span> <span class="hl-verb">has</span> several <span class="hl-noun">classrooms</span>. Each classroom has a <span class="hl-noun">number</span> and a <span class="hl-noun">capacity</span>. <span class="hl-noun">Teachers</span> <span class="hl-verb">teach</span> <span class="hl-noun">subjects</span>; each subject has a <span class="hl-noun">name</span> and a number of <span class="hl-noun">hours</span>.</em></p>
+<div class="cards">
+<div class="uml-class">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m18.5 4 1.16 4.35-.96.26c-.45-.87-.91-1.74-1.44-2.18C16.73 6 16.11 6 15.5 6H13v10.5c0 .5 0 1 .33 1.25.34.25 1 .25 1.67.25v1H9v-1c.67 0 1.33 0 1.67-.25.33-.25.33-.75.33-1.25V6H8.5c-.61 0-1.23 0-1.76.43-.53.44-.99 1.31-1.44 2.18l-.96-.26L5.5 4z"/></svg></span> <strong>1. Nouns</strong></p>
+<p>Classes: <code>School</code>, <code>Classroom</code>, <code>Teacher</code>, <code>Subject</code>. Attributes: <code>number</code>, <code>capacity</code>, <code>name</code>, <code>hours</code>.</p>
+</div>
+<div class="uml-sequence">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.5 5.5c1.09 0 2-.92 2-2a2 2 0 0 0-2-2c-1.11 0-2 .88-2 2 0 1.08.89 2 2 2M9.89 19.38l1-4.38L13 17v6h2v-7.5l-2.11-2 .61-3A7.3 7.3 0 0 0 19 13v-2c-1.91 0-3.5-1-4.31-2.42l-1-1.58c-.4-.62-1-1-1.69-1-.31 0-.5.08-.81.08L6 8.28V13h2V9.58l1.79-.7L8.19 17l-4.9-1-.4 2z"/></svg></span> <strong>2. Verbs</strong></p>
+<p>Methods or associations: <em>Teacher </em><em>teaches</em><em> Subject</em>.</p>
+</div>
+<div class="uml-class">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 13v6h-1l-2-2h-8V9H7v2H5V9H2V7h3V5h2v2h6v8h6l2-2Z"/></svg></span> <strong>3. Is a / has</strong></p>
+<p><code>School "1" *-- "1..*" Classroom</code>. Then ask <strong>how many?</strong></p>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 4: ships</p>
+<p><em>For every ship we store its name, number of anchors, hull material and length. There are four types: </em><em>container ships</em><em> (capacity in <abbr title="Twenty-foot Equivalent Unit">TEU</abbr>), </em><em>bulk carriers</em><em> (number of hatches), </em><em>tankers</em><em> (double hull or not, and capacity in tons) and </em><em>fishing boats</em><em> (type of fishing).</em></p>
+<p>Draw the class diagram. Exercises 5 and 6 are in the notes.</p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 4</summary>
+<p>A superclass <code>Ship</code> with <code>name</code>, <code>anchors</code>, <code>material</code> and <code>length</code>, and four subclasses (generalisation): <code>ContainerShip</code> (<code>teu</code>), <code>BulkCarrier</code> (<code>hatches</code>), <code>Tanker</code> (<code>doubleHull</code>, <code>capacity</code>) and <code>FishingBoat</code> (<code>fishingType</code>).</p>
+</details>
+<h3 id="6-from-the-diagram-to-the-code-preview">6. From the diagram to the code (preview)<a class="headerlink" href="#6-from-the-diagram-to-the-code-preview" title="Permanent link">&para;</a></h3>
+<div class="cols wide-right">
+<div>
+<pre class="mermaid"><code>classDiagram
+    Vehicle &lt;|-- Car
+    class Vehicle {
+        -brand: String
+        +start() void
+    }
+    class Car {
+        -convertible: boolean
+    }</code></pre>
+</div>
+<div>
+<div class="language-java highlight"><span class="filename">Car.java</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Car</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">Vehicle</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="n">convertible</span><span class="p">;</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="p">}</span>
+</span></code></pre></div>
+<div class="cards stack">
+<div class="uml-class">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.5 6.08s-6.84 1.71-3.56 5.48c.97 1.11-.25 2.11-.25 2.11s2.45-1.25 1.31-2.85c-1.06-1.47-1.86-2.2 2.5-4.74m-4.47 1.2C16.08 4.08 14 2 14 2c.84 3.3-2.96 4.3-4.33 6.36-.94 1.4.46 2.91 2.33 4.64-.71-1.7-3.22-3.16.03-5.72M9.37 17.47c-3.08.86 1.88 2.63 5.79.96-.38-.15-.75-.33-1.1-.54-1.36.31-2.76.37-4.14.18-1.31-.16-.55-.6-.55-.6m5.32-1.68c-1.75.38-3.56.47-5.34.26-1.31-.13-.45-.77-.45-.77-3.4 1.13 1.88 2.4 6.6 1.02-.29-.11-.57-.3-.81-.51m3.42 3.3s.57.47-.61.83c-2.28.68-9.43.89-11.41.03-.71-.31.63-.74 1.05-.83.23-.06.46-.08.69-.08-.79-.54-5.13 1.1-2.19 1.56 7.97 1.3 14.54-.6 12.47-1.51m-2.74-4.86c.29-.19.6-.35.92-.49 0 0-1.51.26-3.02.4-1.6.16-3.21.18-4.81.06-2.35-.31 1.29-1.2 1.29-1.2-1.1 0-2.18.26-3.16.75-2.05 1 5.1 1.45 8.78.48m.9 2.42c-.02.04-.04.07-.08.1 5.01-1.31 3.17-4.64.77-3.81-.13.06-.24.14-.31.25.14-.05.28-.09.43-.12 1.2-.24 2.92 1.63-.81 3.58m.13 4.61c-3.01.52-6.09.56-9.12.14 0 0 .46.38 2.81.53 3.6.23 9.13-.13 9.26-1.83.03.01-.23.65-2.95 1.16"/></svg></span> <code>-</code> → <code>private</code>, <code>+</code> → <code>public</code>, triangle → <code>extends</code>.</p>
+</div>
+</div>
+<p>IntelliJ IDEA draws the diagram from the code (UD06).</p>
+</div>
+</div>
+<h2 class="uml-sequence" id="6-sequence-diagrams">6. Sequence diagrams<a class="headerlink" href="#6-sequence-diagrams" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2m0 14H5.2L4 17.2V4h16zM8 9v2h4.5l-1.8 1.8L12 14l4-4-4-4-1.2 1.2L12.5 9z"/></svg></span></p>
+</div>
+<p><strong>Who</strong> sends messages to <strong>whom</strong>, and in which order. Developers draw it to explain how a feature works.</p>
+<p>Notes: <a href="6.sequence.diagrams.html">6. Sequence diagrams</a></p>
+<h3 class="small" id="1-elements_2">1. Elements<a class="headerlink" href="#1-elements_2" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<pre class="mermaid"><code>sequenceDiagram
+    actor C as Customer
+    participant ATM as :ATM
+    participant B as :Bank
+    C-&gt;&gt;ATM: insertCard(card)
+    activate ATM
+    ATM-&gt;&gt;B: checkCard(card)
+    activate B
+    B--&gt;&gt;ATM: valid
+    deactivate B
+    ATM--&gt;&gt;C: askPin()
+    deactivate ATM</code></pre>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 4h6v8h4.84L12 19.84 4.16 12H9z"/></svg></span> Time goes <strong>down</strong>.</p>
+</div>
+<div>
+<div class="cards stack">
+<div class="uml-sequence">
+<p><img alt="Participant" class="symbol" src="img/symbols/seq-participant.svg" /> <strong>Participant</strong> <code>:Class</code> and its <strong>lifeline</strong>.</p>
+</div>
+<div class="uml-sequence">
+<p><img alt="Synchronous message" class="symbol" src="img/symbols/seq-sync.svg" /> <strong>Synchronous</strong>: waits for the answer.</p>
+</div>
+<div class="uml-sequence">
+<p><img alt="Reply message" class="symbol" src="img/symbols/seq-reply.svg" /> <strong>Reply</strong>: the return value.</p>
+</div>
+<div class="uml-sequence">
+<p><img alt="Asynchronous message" class="symbol" src="img/symbols/seq-async.svg" /> <strong>Asynchronous</strong>: does not wait.</p>
+</div>
+<div class="uml-sequence">
+<p><img alt="Activation" class="symbol" src="img/symbols/seq-activation.svg" /> <strong>Activation</strong>: the object is working.</p>
+</div>
+</div>
+</div>
+</div>
+<h3 id="1-sequence-diagrams-and-the-other-diagrams">1. Sequence diagrams and the other diagrams<a class="headerlink" href="#1-sequence-diagrams-and-the-other-diagrams" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div class="uml-usecase">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 5a3.5 3.5 0 0 0-3.5 3.5A3.5 3.5 0 0 0 12 12a3.5 3.5 0 0 0 3.5-3.5A3.5 3.5 0 0 0 12 5m0 2a1.5 1.5 0 0 1 1.5 1.5A1.5 1.5 0 0 1 12 10a1.5 1.5 0 0 1-1.5-1.5A1.5 1.5 0 0 1 12 7M5.5 8A2.5 2.5 0 0 0 3 10.5c0 .94.53 1.75 1.29 2.18.36.2.77.32 1.21.32s.85-.12 1.21-.32c.37-.21.68-.51.91-.87A5.42 5.42 0 0 1 6.5 8.5v-.28c-.3-.14-.64-.22-1-.22m13 0c-.36 0-.7.08-1 .22v.28c0 1.2-.39 2.36-1.12 3.31.12.19.25.34.4.49a2.482 2.482 0 0 0 1.72.7c.44 0 .85-.12 1.21-.32.76-.43 1.29-1.24 1.29-2.18A2.5 2.5 0 0 0 18.5 8M12 14c-2.34 0-7 1.17-7 3.5V19h14v-1.5c0-2.33-4.66-3.5-7-3.5m-7.29.55C2.78 14.78 0 15.76 0 17.5V19h3v-1.93c0-1.01.69-1.85 1.71-2.52m14.58 0c1.02.67 1.71 1.51 1.71 2.52V19h3v-1.5c0-1.74-2.78-2.72-4.71-2.95M12 16c1.53 0 3.24.5 4.23 1H7.77c.99-.5 2.7-1 4.23-1"/></svg></span> <strong>Use case</strong></p>
+<p>Each sequence diagram is <strong>one scenario</strong> of a use case: the main flow of <em>Withdraw money</em>.</p>
+</div>
+<div class="uml-class">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 13H7v5h5v2H5V10h2v1h5zM8 4v2H4V4zm2-2H2v6h8zm10 9v2h-4v-2zm2-2h-8v6h8zm-2 9v2h-4v-2zm2-2h-8v6h8z"/></svg></span> <strong>Classes</strong></p>
+<p>Participants are <strong>objects</strong> of the classes. Messages are their <strong>methods</strong>.</p>
+</div>
+</div>
+<p class="big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 15V9h8V4.16L19.84 12 12 19.84V15z"/></svg></span> <code>checkCard()</code> <small>the class <code>Bank</code> must have that method</small></p>
+<h3 id="2-a-complete-example-logging-in">2. A complete example: logging in<a class="headerlink" href="#2-a-complete-example-logging-in" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<pre class="mermaid"><code>sequenceDiagram
+    actor U as User
+    participant W as :LoginPage
+    participant S as :AuthService
+    participant D as :UserRepository
+    U-&gt;&gt;W: enter(email, password)
+    W-&gt;&gt;S: logIn(email, password)
+    S-&gt;&gt;D: findByEmail(email)
+    D--&gt;&gt;S: user
+    S-&gt;&gt;S: checkPassword(user, password)
+    S--&gt;&gt;W: true
+    W--&gt;&gt;U: show home page</code></pre>
+</div>
+<div>
+<p>Read it from <strong>top to bottom</strong>:</p>
+<ol>
+<li>The page calls <code>logIn()</code> and <strong>waits</strong>.</li>
+<li>The service asks for the user.</li>
+<li>It checks the password <strong>itself</strong> (self-message).</li>
+<li>It returns <code>true</code>.</li>
+</ol>
+</div>
+</div>
+<h3 id="3-combined-fragments">3. Combined fragments<a class="headerlink" href="#3-combined-fragments" title="Permanent link">&para;</a></h3>
+<p><img alt="Combined fragment alt with two parts separated by a dashed line" class="h-sm" src="img/symbols/seq-fragment.svg" /></p>
+<div class="cards grid-4">
+<div class="uml-sequence">
+<p><strong><code>alt</code></strong> alternatives</p>
+<p><code>if</code> / <code>else</code></p>
+</div>
+<div class="uml-sequence">
+<p><strong><code>opt</code></strong> option</p>
+<p><code>if</code> without <code>else</code></p>
+</div>
+<div class="uml-sequence">
+<p><strong><code>loop</code></strong> repetition</p>
+<p><code>for</code>, <code>while</code></p>
+</div>
+<div class="uml-sequence">
+<p><strong><code>par</code></strong> parallel</p>
+<p>threads</p>
+</div>
+</div>
+<h3 class="small" id="3-combined-fragments-an-example">3. Combined fragments: an example<a class="headerlink" href="#3-combined-fragments-an-example" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<pre class="mermaid"><code>sequenceDiagram
+    actor C as Customer
+    participant O as :Order
+    participant P as :PaymentGateway
+    participant E as :EmailService
+    C-&gt;&gt;O: confirm()
+    loop for each product in the order
+        O-&gt;&gt;O: checkStock(product)
+    end
+    O-&gt;&gt;P: pay(total)
+    P--&gt;&gt;O: result
+    alt payment accepted
+        O-)E: sendConfirmation(email)
+        O--&gt;&gt;C: order confirmed
+    else payment rejected
+        O--&gt;&gt;C: payment error
+    end</code></pre>
+</div>
+<div>
+<div class="cards stack">
+<div class="uml-sequence">
+<p><strong><code>loop</code></strong>: checks the stock of <strong>each</strong> product.</p>
+</div>
+<div class="uml-sequence">
+<p><strong><code>alt</code></strong>: confirms <strong>or</strong> shows an error.</p>
+</div>
+<div class="uml-sequence">
+<p><strong>Open arrow</strong>: the email is sent without waiting.</p>
+</div>
+</div>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 1: read the example</p>
+<ol>
+<li>Which object sends the confirmation email? Does the order wait until it has been sent?</li>
+<li>How many times is <code>checkStock()</code> called if the order has 3 products?</li>
+<li>In which case does the customer receive <em>payment error</em>?</li>
+<li>Which methods must <code>Order</code> and <code>PaymentGateway</code> have?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<ol>
+<li><code>Order</code>, and it does not wait (asynchronous). 2. Three (<code>loop</code>). 3. When the payment is rejected (<code>else</code>). 4. <code>Order</code>: <code>confirm()</code>, <code>checkStock()</code>. <code>PaymentGateway</code>: <code>pay()</code>.</li>
+</ol>
+</details>
+<h3 id="4-how-to-draw-a-sequence-diagram">4. How to draw a sequence diagram<a class="headerlink" href="#4-how-to-draw-a-sequence-diagram" title="Permanent link">&para;</a></h3>
+<div class="cards grid-3">
+<div class="uml-sequence">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 7v2h2v8h2V7zm2-5a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2"/></svg></span> <strong>One scenario</strong></p>
+<p>One flow of one use case.</p>
+</div>
+<div class="uml-sequence">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 7v2h4v2h-2a2 2 0 0 0-2 2v4h6v-2h-4v-2h2a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2zm3-5a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2"/></svg></span> <strong>Participants</strong></p>
+<p>Left to right: actor, screen, objects, external systems.</p>
+</div>
+<div class="uml-sequence">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 15v-1.5a1.5 1.5 0 0 0-1.5-1.5 1.5 1.5 0 0 0 1.5-1.5V9a2 2 0 0 0-2-2H9v2h4v2h-2v2h2v2H9v2h4a2 2 0 0 0 2-2M12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2"/></svg></span> <strong>Messages</strong></p>
+<p>Top to bottom, with method and parameters. Replies and fragments.</p>
+</div>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Typical mistakes</p>
+<p>Every scenario in one diagram. Arrows that do not start at the object that <strong>calls</strong>. Internal calculations: that is an activity diagram.</p>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 2: withdraw money</p>
+<p><em>The customer inserts the card. The <abbr title="Automated Teller Machine">ATM</abbr> asks for the <abbr title="Personal Identification Number">PIN</abbr> and the customer types it. The <abbr title="Automated Teller Machine">ATM</abbr> asks the bank to validate the card and the <abbr title="Personal Identification Number">PIN</abbr>. If they are valid, the <abbr title="Automated Teller Machine">ATM</abbr> asks for the amount, the customer chooses it, and the <abbr title="Automated Teller Machine">ATM</abbr> asks the bank to withdraw it. Then it gives the money and returns the card. If the <abbr title="Personal Identification Number">PIN</abbr> is not valid, the <abbr title="Automated Teller Machine">ATM</abbr> shows an error and returns the card.</em></p>
+<p>Draw it with <em>Customer</em>, <code>:ATM</code> and <code>:Bank</code>. The solution and exercises 3 and 4 are in the notes.</p>
+</div>
+<h3 id="5-communication-diagrams">5. Communication diagrams<a class="headerlink" href="#5-communication-diagrams" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 11h-3.18C14.4 9.84 13.3 9 12 9s-2.4.84-2.82 2H6c-.33 0-2-.1-2-2V8c0-1.83 1.54-2 2-2h10.18C16.6 7.16 17.7 8 19 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3c-1.3 0-2.4.84-2.82 2H6C4.39 4 2 5.06 2 8v1c0 2.94 2.39 4 4 4h3.18c.42 1.16 1.52 2 2.82 2s2.4-.84 2.82-2H18c.33 0 2 .1 2 2v1c0 1.83-1.54 2-2 2H7.82C7.4 16.84 6.3 16 5 16a3 3 0 0 0-3 3 3 3 0 0 0 3 3c1.3 0 2.4-.84 2.82-2H18c1.61 0 4-1.07 4-4v-1c0-2.93-2.39-4-4-4m1-7a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M5 20a1 1 0 0 1-1-1 1 1 0 0 1 1-1 1 1 0 0 1 1 1 1 1 0 0 1-1 1"/></svg></span></p>
+<p>The same messages, but the objects are placed <strong>freely</strong> and the order is given by <strong>numbers</strong>: <code>1: insertCard()</code>, <code>2: validate()</code>…</p>
+</div>
+<div>
+<div class="cards stack">
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></svg></span> Shows <strong>which objects are connected</strong>.</p>
+</div>
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></svg></span> Harder to follow <strong>in time</strong>. Sequence diagrams are much more used.</p>
+</div>
+</div>
+</div>
+</div>
+<h2 class="uml-state" id="7-state-machine-diagrams">7. State machine diagrams<a class="headerlink" href="#7-state-machine-diagrams" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.27 17.05A2.991 2.991 0 0 1 4 22c-1.66 0-3-1.34-3-3s1.34-3 3-3c.18 0 .36 0 .53.05l3.07-5.36-1.74-.99 4.09-1.12 1.12 4.09-1.74-.99zM20 16c-1.3 0-2.4.84-2.82 2H11v-2l-3 3 3 3v-2h6.18c.42 1.16 1.52 2 2.82 2 1.66 0 3-1.34 3-3s-1.34-3-3-3m-8-8c.18 0 .36 0 .53-.05l3.07 5.36-1.74.99 4.09 1.12 1.12-4.09-1.74.99-3.06-5.37A2.991 2.991 0 0 0 12 2c-1.66 0-3 1.34-3 3s1.34 3 3 3"/></svg></span></p>
+</div>
+<p>The <strong>states</strong> of an object during its life and the <strong>events</strong> that change them.</p>
+<p>Notes: <a href="7.state.diagrams.html">7. State machine diagrams</a></p>
+<h3 id="1-elements_3">1. Elements<a class="headerlink" href="#1-elements_3" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<pre class="mermaid"><code>stateDiagram-v2
+    direction LR
+    [*] --&gt; Closed
+    Closed --&gt; Open : open
+    Open --&gt; Closed : close
+    Closed --&gt; Locked : lock [has key]
+    Locked --&gt; Closed : unlock [has key]</code></pre>
+<p>No arrow from <em>Locked</em> to <em>Open</em>: a locked door cannot be opened.</p>
+</div>
+<div>
+<div class="cards stack">
+<div class="uml-state">
+<p><img alt="State" class="symbol" src="img/symbols/st-state.svg" /> <strong>State</strong>: lasts some time. <em>Closed</em>, <em>Paid</em>.</p>
+</div>
+<div class="uml-state">
+<p><img alt="Initial state" class="symbol" src="img/symbols/st-initial.svg" /> <img alt="Final state" class="symbol" src="img/symbols/st-final.svg" /> <strong>Initial</strong> and <strong>final</strong> state.</p>
+</div>
+<div class="uml-state">
+<p><img alt="Transition" class="symbol" src="img/symbols/st-transition.svg" /> <strong>Transition</strong>: a change of state.</p>
+</div>
+</div>
+</div>
+</div>
+<h3 id="1-transitions">1. Transitions<a class="headerlink" href="#1-transitions" title="Permanent link">&para;</a></h3>
+<p class="big"><code>event [guard] / action</code></p>
+<div class="cards">
+<div class="uml-state">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 9.47V11h3.76L13 14.53V13H9.24zM13 1 6 15h5v8l7-14h-5z"/></svg></span> <strong>Event</strong></p>
+<p>What causes the change: <code>pay</code>, <code>after 3 days</code>.</p>
+</div>
+<div class="uml-state">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 15.5h1.5V17H11zm1-8.55c2.7.11 3.87 2.83 2.28 4.86-.42.5-1.09.83-1.43 1.26-.35.43-.35.93-.35 1.43H11c0-.85 0-1.56.35-2.06.33-.5 1-.8 1.42-1.13 1.23-1.13.91-2.72-.77-2.85-.82 0-1.5.67-1.5 1.51H9c0-1.67 1.35-3.02 3-3.02M12 2c-.5 0-1 .19-1.41.59l-8 8c-.79.78-.79 2.04 0 2.82l8 8c.78.79 2.04.79 2.82 0l8-8c.79-.78.79-2.04 0-2.82l-8-8C13 2.19 12.5 2 12 2m0 2 8 8-8 8-8-8Z"/></svg></span> <strong>[Guard]</strong></p>
+<p>Only if it is true: <code>[amount &gt;= total]</code>.</p>
+</div>
+<div class="uml-state">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 2a2 2 0 0 0-2 2 2 2 0 0 0 2 2 2 2 0 0 0 2-2 2 2 0 0 0-2-2m-2 12c-.25 0-.46-.18-.5-.42l-.37-2.65c-.63-.25-1.17-.59-1.69-.99l-2.49 1.01c-.22.08-.49 0-.61-.22l-2-3.46a.493.493 0 0 1 .12-.64l2.11-1.66L4.5 12l.07-1-2.11-1.63a.493.493 0 0 1-.12-.64l2-3.46c.12-.22.39-.31.61-.22l2.49 1c.52-.39 1.06-.73 1.69-.98l.37-2.65c.04-.24.25-.42.5-.42h4c.25 0 .46.18.5.42l.37 2.65c.63.25 1.17.59 1.69.98l2.49-1c.22-.09.49 0 .61.22l2 3.46c.13.22.07.49-.12.64L19.43 11l.07 1-.07 1 2.11 1.63c.19.15.25.42.12.64l-2 3.46c-.12.22-.39.31-.61.22l-2.49-1c-.52.39-1.06.73-1.69.98l-.37 2.65c-.04.24-.25.42-.5.42zm1.25-18-.37 2.61c-1.2.25-2.26.89-3.03 1.78L5.44 7.35l-.75 1.3L6.8 10.2a5.55 5.55 0 0 0 0 3.6l-2.12 1.56.75 1.3 2.43-1.04c.77.88 1.82 1.52 3.01 1.76l.37 2.62h1.52l.37-2.61c1.19-.25 2.24-.89 3.01-1.77l2.43 1.04.75-1.3-2.12-1.55c.4-1.17.4-2.44 0-3.61l2.11-1.55-.75-1.3-2.41 1.04a5.42 5.42 0 0 0-3.03-1.77L12.75 4z"/></svg></span> <strong>/ Action</strong></p>
+<p>What the object does: <code>/ sendReceipt</code>.</p>
+</div>
+</div>
+<p>Every part is optional.</p>
+<h3 class="small" id="2-example-the-life-of-an-order">2. Example: the life of an order<a class="headerlink" href="#2-example-the-life-of-an-order" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>stateDiagram-v2
+    [*] --&gt; Pending : place order
+    Pending --&gt; Paid : pay [payment accepted] / send receipt
+    Pending --&gt; Cancelled : cancel
+    Pending --&gt; Cancelled : after 3 days
+    Paid --&gt; Shipped : ship / send tracking number
+    Paid --&gt; Cancelled : cancel / refund
+    Shipped --&gt; Delivered : deliver
+    Delivered --&gt; Returned : return [less than 30 days] / refund
+    Delivered --&gt; [*]
+    Returned --&gt; [*]
+    Cancelled --&gt; [*]</code></pre>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 1: read the order diagram</p>
+<ol>
+<li>Can a shipped order be cancelled?</li>
+<li>What happens if the payment is rejected?</li>
+<li>In which transitions is money returned?</li>
+<li>Can a customer return an order 45 days later?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<ol>
+<li>No: no transition from <em>Shipped</em> to <em>Cancelled</em>. 2. The guard is false: it stays <em>Pending</em>. 3. <em>Paid → Cancelled</em> and <em>Delivered → Returned</em> (<code>refund</code>). 4. No: <code>[less than 30 days]</code> is false.</li>
+</ol>
+</details>
+<h3 class="small" id="3-composite-states-and-choices">3. Composite states and choices<a class="headerlink" href="#3-composite-states-and-choices" title="Permanent link">&para;</a></h3>
+<div class="cols wide-right">
+<div>
+<pre class="mermaid"><code>stateDiagram-v2
+    state check &lt;&lt;choice&gt;&gt;
+    [*] --&gt; Off
+    Off --&gt; On : power button
+    state On {
+        [*] --&gt; Stopped
+        Stopped --&gt; Playing : play
+        Playing --&gt; Paused : pause
+        Paused --&gt; Playing : play
+        Playing --&gt; Stopped : stop
+    }
+    On --&gt; Off : power button
+    On --&gt; check : battery low
+    check --&gt; Off : [charger not connected]
+    check --&gt; On : [charger connected]</code></pre>
+</div>
+<div>
+<div class="cards stack">
+<div class="uml-state">
+<p><img alt="Composite state" class="symbol" src="img/symbols/st-composite.svg" /> <strong>Composite state</strong>: <em>power button</em> leaves <em>On</em> from <strong>any</strong> inner state.</p>
+</div>
+<div class="uml-state">
+<p><img alt="Choice" class="symbol" src="img/symbols/st-choice.svg" /> <strong>Choice</strong>: splits a transition by guards.</p>
+</div>
+</div>
+</div>
+</div>
+<h3 id="4-how-to-draw-a-state-diagram">4. How to draw a state diagram<a class="headerlink" href="#4-how-to-draw-a-state-diagram" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<ol>
+<li>Choose <strong>one class</strong> whose behaviour depends on its state.</li>
+<li>List its <strong>states</strong>.</li>
+<li>Decide the <strong>initial</strong> (and <strong>final</strong>) state.</li>
+<li>For each state: <em>which events can happen here, and where do they lead?</em></li>
+</ol>
+</div>
+<div>
+<div class="cards stack">
+<div class="uml-activity">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16v-3c0-1.11-.89-2-2-2h-6V8h2V2H9v6h2v3H5c-1.11 0-2 .89-2 2v3H1v6h6v-6H5v-3h6v3H9v6h6v-6h-2v-3h6v3h-2v6h6v-6zM11 4h2v2h-2zM5 20H3v-2h2zm8 0h-2v-2h2zm8 0h-2v-2h2z"/></svg></span> <strong>Activity</strong>: the boxes are <strong>actions</strong>. <em>Validate data</em>.</p>
+</div>
+<div class="uml-state">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.27 17.05A2.991 2.991 0 0 1 4 22c-1.66 0-3-1.34-3-3s1.34-3 3-3c.18 0 .36 0 .53.05l3.07-5.36-1.74-.99 4.09-1.12 1.12 4.09-1.74-.99zM20 16c-1.3 0-2.4.84-2.82 2H11v-2l-3 3 3 3v-2h6.18c.42 1.16 1.52 2 2.82 2 1.66 0 3-1.34 3-3s-1.34-3-3-3m-8-8c.18 0 .36 0 .53-.05l3.07 5.36-1.74.99 4.09 1.12 1.12-4.09-1.74.99-3.06-5.37A2.991 2.991 0 0 0 12 2c-1.66 0-3 1.34-3 3s1.34 3 3 3"/></svg></span> <strong>State</strong>: the boxes are <strong>states</strong>. <em>Validated</em>. It waits for an <strong>event</strong>.</p>
+</div>
+</div>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 2: a traffic light</p>
+<p>It starts in red; after 30 s it changes to green; after 25 s, to amber; after 5 s, back to red. The police can switch it to <strong>flashing amber</strong> at any time, and back to normal operation, which starts in red.</p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 2</summary>
+<pre class="mermaid"><code>stateDiagram-v2
+    direction LR
+    [*] --&gt; Normal
+    state Normal {
+        direction LR
+        [*] --&gt; Red
+        Red --&gt; Green : after 30 s
+        Green --&gt; Amber : after 25 s
+        Amber --&gt; Red : after 5 s
+    }
+    Normal --&gt; FlashingAmber : switch mode
+    FlashingAmber --&gt; Normal : switch mode</code></pre>
+</details>
+<h3 id="what-you-have-learnt">What you have learnt<a class="headerlink" href="#what-you-have-learnt" title="Permanent link">&para;</a></h3>
+<div class="cards grid-4">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-4.18C14.25 1.44 12.53.64 11 1.2c-.86.3-1.5.96-1.82 1.8H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m-7 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M7 7h10V5h2v14H5V5h2zm10 4H7V9h10zm-2 4H7v-2h8z"/></svg></span> <strong>Requirements</strong></p>
+<p>Functional, non-functional, system. Clear and verifiable.</p>
+</div>
+<div class="uml-usecase">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 5a3.5 3.5 0 0 0-3.5 3.5A3.5 3.5 0 0 0 12 12a3.5 3.5 0 0 0 3.5-3.5A3.5 3.5 0 0 0 12 5m0 2a1.5 1.5 0 0 1 1.5 1.5A1.5 1.5 0 0 1 12 10a1.5 1.5 0 0 1-1.5-1.5A1.5 1.5 0 0 1 12 7M5.5 8A2.5 2.5 0 0 0 3 10.5c0 .94.53 1.75 1.29 2.18.36.2.77.32 1.21.32s.85-.12 1.21-.32c.37-.21.68-.51.91-.87A5.42 5.42 0 0 1 6.5 8.5v-.28c-.3-.14-.64-.22-1-.22m13 0c-.36 0-.7.08-1 .22v.28c0 1.2-.39 2.36-1.12 3.31.12.19.25.34.4.49a2.482 2.482 0 0 0 1.72.7c.44 0 .85-.12 1.21-.32.76-.43 1.29-1.24 1.29-2.18A2.5 2.5 0 0 0 18.5 8M12 14c-2.34 0-7 1.17-7 3.5V19h14v-1.5c0-2.33-4.66-3.5-7-3.5m-7.29.55C2.78 14.78 0 15.76 0 17.5V19h3v-1.93c0-1.01.69-1.85 1.71-2.52m14.58 0c1.02.67 1.71 1.51 1.71 2.52V19h3v-1.5c0-1.74-2.78-2.72-4.71-2.95M12 16c1.53 0 3.24.5 4.23 1H7.77c.99-.5 2.7-1 4.23-1"/></svg></span> <strong>Use cases</strong></p>
+<p>Actors, use cases, include, extend.</p>
+</div>
+<div class="uml-activity">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16v-3c0-1.11-.89-2-2-2h-6V8h2V2H9v6h2v3H5c-1.11 0-2 .89-2 2v3H1v6h6v-6H5v-3h6v3H9v6h6v-6h-2v-3h6v3h-2v6h6v-6zM11 4h2v2h-2zM5 20H3v-2h2zm8 0h-2v-2h2zm8 0h-2v-2h2z"/></svg></span> <strong>Activity</strong></p>
+<p>Actions, decisions, fork and join.</p>
+</div>
+<div class="uml-class">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 13H7v5h5v2H5V10h2v1h5zM8 4v2H4V4zm2-2H2v6h8zm10 9v2h-4v-2zm2-2h-8v6h8zm-2 9v2h-4v-2zm2-2h-8v6h8z"/></svg></span> <strong>Classes</strong></p>
+<p>Attributes, methods, relationships, multiplicity.</p>
+</div>
+<div class="uml-sequence">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2m0 14H5.2L4 17.2V4h16zM8 9v2h4.5l-1.8 1.8L12 14l4-4-4-4-1.2 1.2L12.5 9z"/></svg></span> <strong>Sequence</strong></p>
+<p>Messages in order, fragments.</p>
+</div>
+<div class="uml-state">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.27 17.05A2.991 2.991 0 0 1 4 22c-1.66 0-3-1.34-3-3s1.34-3 3-3c.18 0 .36 0 .53.05l3.07-5.36-1.74-.99 4.09-1.12 1.12 4.09-1.74-.99zM20 16c-1.3 0-2.4.84-2.82 2H11v-2l-3 3 3 3v-2h6.18c.42 1.16 1.52 2 2.82 2 1.66 0 3-1.34 3-3s-1.34-3-3-3m-8-8c.18 0 .36 0 .53-.05l3.07 5.36-1.74.99 4.09 1.12 1.12-4.09-1.74.99-3.06-5.37A2.991 2.991 0 0 0 12 2c-1.66 0-3 1.34-3 3s1.34 3 3 3"/></svg></span> <strong>States</strong></p>
+<p><code>event [guard] / action</code>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 13.5v8H3v-8zm-2 2H5v4h4zM12 2l5.5 9h-11zm0 3.86L10.08 9h3.84zM17.5 13c2.5 0 4.5 2 4.5 4.5S20 22 17.5 22 13 20 13 17.5s2-4.5 4.5-4.5m0 2a2.5 2.5 0 0 0-2.5 2.5 2.5 2.5 0 0 0 2.5 2.5 2.5 2.5 0 0 0 2.5-2.5 2.5 2.5 0 0 0-2.5-2.5"/></svg></span> <strong>Tools</strong></p>
+<p>draw.io and PlantUML.</p>
+</div>
+</div>
+<p>Now: read the <a href="index.html">notes</a> and do all the exercises.</p>
+  </div>
+
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+    
+  <script id="slides-palette" type="application/json">[{"accent": "light blue", "primary": "deep purple", "scheme": "default", "toggle": {"icon": "material/weather-night", "name": "Switch to dark mode"}}, {"accent": "light blue", "primary": "deep purple", "scheme": "slate", "toggle": {"icon": "material/weather-sunny", "name": "Switch to light mode"}}]</script>
+  <script src="../reveal/dist/reveal.js"></script>
+  <script src="../reveal/plugin/notes/notes.js"></script>
+  <script src="../reveal/plugin/zoom/zoom.js"></script>
+  <script src="../js/mermaid-material.js"></script>
+  <script src="../js/slides.js"></script>
+
+  </body>
+</html>

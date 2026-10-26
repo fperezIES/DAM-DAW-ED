@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="A class is a mould: the class Customer is written once and describes the email and address that every customer has. Each object is one customer with its own values" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>A class is a mould: the class Customer is written once and describes the email and address that every customer has. Each object is one customer with its own values</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="320" rx="12" fill="#FFFFFF"/>
+<text x="140" y="30" text-anchor="middle" font-size="16" fill="#6A1B9A" font-weight="bold">Class: the mould</text>
+<rect x="30" y="50" width="220" height="116" rx="3" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2"/>
+<rect x="30" y="50" width="220" height="30" rx="3" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="140.0" y="71" text-anchor="middle" font-size="15" fill="#6A1B9A" font-weight="bold">Customer</text>
+<text x="42" y="100" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">- email: String</text>
+<text x="42" y="122" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">- address: String</text>
+<line x1="30" y1="134" x2="250" y2="134" stroke="#6A1B9A" stroke-width="2"/>
+<text x="42" y="154" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">+ logIn(): boolean</text>
+<text x="720" y="30" text-anchor="middle" font-size="16" fill="#2E7D32" font-weight="bold">Objects: the pieces</text>
+<rect x="560" y="45" width="320" height="72" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="720" y="67" text-anchor="middle" font-size="14" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" text-decoration="underline">ana : Customer</text>
+<text x="578" y="90" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">email = "ana@mail.com"</text>
+<text x="578" y="109" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">address = "Valencia"</text>
+<path d="M 252 125 C 400 125 420 81 554 81" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrG)"/>
+<rect x="560" y="130" width="320" height="72" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="720" y="152" text-anchor="middle" font-size="14" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" text-decoration="underline">luis : Customer</text>
+<text x="578" y="175" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">email = "luis@mail.com"</text>
+<text x="578" y="194" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">address = "Madrid"</text>
+<path d="M 252 125 C 400 125 420 166 554 166" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrG)"/>
+<rect x="560" y="215" width="320" height="72" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="720" y="237" text-anchor="middle" font-size="14" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" text-decoration="underline">eva : Customer</text>
+<text x="578" y="260" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">email = "eva@mail.com"</text>
+<text x="578" y="279" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">address = "Bilbao"</text>
+<path d="M 252 125 C 400 125 420 251 554 251" fill="none" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrG)"/>
+<text x="450" y="305" text-anchor="middle" font-size="14" fill="#616161" font-style="italic">One class, many objects: the same attributes, with different values.</text>
+</svg>

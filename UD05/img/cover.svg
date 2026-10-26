@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" aria-label="The customer explains what they need, the team writes the requirements and describes the system with UML diagrams: use case, activity, class, sequence and state machine" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>The customer explains what they need, the team writes the requirements and describes the system with UML diagrams: use case, activity, class, sequence and state machine</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="330" rx="12" fill="#FFFFFF"/>
+<defs><linearGradient id="bgE1F5FE" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E1F5FE"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
+<rect x="0" y="0" width="900" height="330" rx="12" fill="url(#bgE1F5FE)"/>
+<circle cx="840" cy="40" r="90" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="740" cy="10" r="40" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="40" cy="310" r="70" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="405.0" cy="360" r="80" fill="#FFFFFF" opacity="0.55"/>
+<rect x="0" y="0" width="900" height="330" rx="12" fill="none" stroke="#E1F5FE" stroke-width="2"/>
+<path d="M 25 40 Q 25 28 37 28 L 213 28 Q 225 28 225 40 L 225 98 Q 225 110 213 110 L 95 110 L 72 135 L 75 110 L 37 110 Q 25 110 25 98 z" fill="#FFFFFF" stroke="#B0BEC5" stroke-width="1.5"/>
+<text x="125" y="60" text-anchor="middle" font-size="14" fill="#212121" font-style="italic">“I want my clients</text>
+<text x="125" y="82" text-anchor="middle" font-size="14" fill="#212121" font-style="italic">to book courts online”</text>
+<g transform="translate(70 185) scale(2.1)">
+<circle cx="0" cy="-8" r="8" fill="#EF6C00"/>
+<path d="M -15 16 A 15 14 0 0 1 15 16 z" fill="#EF6C00"/>
+</g>
+<text x="70" y="245" text-anchor="middle" font-size="14" fill="#EF6C00" font-weight="bold">Customer</text>
+<path d="M 120 190 L 168 190" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="175" y="135" width="140" height="120" rx="8" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<circle cx="192" cy="160" r="7" fill="#2E7D32"/>
+<path d="M 188.5 160 L 191 162.5 L 195.5 157" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="206" y="165" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">FR-01 Book</text>
+<circle cx="192" cy="188" r="7" fill="#2E7D32"/>
+<path d="M 188.5 188 L 191 190.5 L 195.5 185" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="206" y="193" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">FR-02 Cancel</text>
+<circle cx="192" cy="216" r="7" fill="#2E7D32"/>
+<path d="M 188.5 216 L 191 218.5 L 195.5 213" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="206" y="221" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">NFR-01 &lt; 2 s</text>
+<text x="245" y="280" text-anchor="middle" font-size="14" fill="#2E7D32" font-weight="bold">Requirements</text>
+<path d="M 322 190 L 372 190" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="388" y="29" width="158" height="134" rx="10" fill="#000000" opacity="0.06"/>
+<rect x="385" y="24" width="158" height="134" rx="10" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<path d="M 385 130 L 543 130 L 543 148 Q 543 158 533 158 L 395 158 Q 385 158 385 148 z" fill="#E1F5FE"/>
+<text x="464.0" y="149" text-anchor="middle" font-size="13" fill="#0277BD" font-weight="bold">Use cases</text>
+<circle cx="409" cy="54" r="6" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<path d="M 409 60 L 409 80 M 398 67 L 420 67 M 409 80 L 400 94 M 409 80 L 418 94" stroke="#0277BD" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="437" y="36" width="94" height="88" rx="2" fill="none" stroke="#616161" stroke-width="1.5"/>
+<ellipse cx="484" cy="60" rx="36" ry="13" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<line x1="421" y1="74" x2="448" y2="60" stroke="#0277BD" stroke-width="1.5"/>
+<ellipse cx="484" cy="100" rx="36" ry="13" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<line x1="421" y1="74" x2="448" y2="100" stroke="#0277BD" stroke-width="1.5"/>
+<rect x="558" y="29" width="158" height="134" rx="10" fill="#000000" opacity="0.06"/>
+<rect x="555" y="24" width="158" height="134" rx="10" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<path d="M 555 130 L 713 130 L 713 148 Q 713 158 703 158 L 565 158 Q 555 158 555 148 z" fill="#E8F5E9"/>
+<text x="634.0" y="149" text-anchor="middle" font-size="13" fill="#2E7D32" font-weight="bold">Activity</text>
+<circle cx="634.0" cy="40" r="6" fill="#212121"/>
+<rect x="602.0" y="56" width="64" height="20" rx="10" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<path d="M 634.0 86 L 645.0 97 L 634.0 108 L 623.0 97 z" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<rect x="568.0" y="87" width="36" height="20" rx="10" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<line x1="623.0" y1="97" x2="604.0" y2="97" stroke="#2E7D32" stroke-width="1.5"/>
+<rect x="664.0" y="87" width="36" height="20" rx="10" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<line x1="645.0" y1="97" x2="664.0" y2="97" stroke="#2E7D32" stroke-width="1.5"/>
+<circle cx="634.0" cy="124" r="7" fill="#FFFFFF" stroke="#212121" stroke-width="1.5"/><circle cx="634.0" cy="124" r="4" fill="#212121"/>
+<line x1="634.0" y1="46" x2="634.0" y2="56" stroke="#2E7D32" stroke-width="1.5"/>
+<line x1="634.0" y1="76" x2="634.0" y2="86" stroke="#2E7D32" stroke-width="1.5"/>
+<path d="M 586.0 107 L 586.0 124 L 627.0 124 M 682.0 107 L 682.0 124 L 641.0 124" stroke="#2E7D32" stroke-width="1.5" fill="none"/>
+<rect x="728" y="29" width="158" height="134" rx="10" fill="#000000" opacity="0.06"/>
+<rect x="725" y="24" width="158" height="134" rx="10" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2"/>
+<path d="M 725 130 L 883 130 L 883 148 Q 883 158 873 158 L 735 158 Q 725 158 725 148 z" fill="#F3E5F5"/>
+<text x="804.0" y="149" text-anchor="middle" font-size="13" fill="#6A1B9A" font-weight="bold">Classes</text>
+<rect x="739" y="38" width="60" height="52" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2"/>
+<rect x="739" y="38" width="60" height="17" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="769" y="51" text-anchor="middle" font-size="10.5" fill="#6A1B9A" font-weight="bold">Court</text>
+<rect x="746" y="62" width="36" height="4" rx="2" fill="#6A1B9A" opacity="0.4"/><rect x="746" y="77" width="44" height="4" rx="2" fill="#6A1B9A" opacity="0.4"/>
+<rect x="811" y="74" width="60" height="52" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2"/>
+<rect x="811" y="74" width="60" height="17" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="841" y="87" text-anchor="middle" font-size="10.5" fill="#6A1B9A" font-weight="bold">Booking</text>
+<rect x="818" y="98" width="36" height="4" rx="2" fill="#6A1B9A" opacity="0.4"/><rect x="818" y="113" width="44" height="4" rx="2" fill="#6A1B9A" opacity="0.4"/>
+<path d="M 799 64 L 841 64 L 841 74" stroke="#6A1B9A" stroke-width="1.8" fill="none"/>
+<text x="805" y="59" text-anchor="start" font-size="10" fill="#6A1B9A">1</text>
+<text x="846" y="73" text-anchor="start" font-size="12" fill="#6A1B9A">*</text>
+<rect x="473" y="179" width="158" height="134" rx="10" fill="#000000" opacity="0.06"/>
+<rect x="470" y="174" width="158" height="134" rx="10" fill="#FFFFFF" stroke="#EF6C00" stroke-width="2"/>
+<path d="M 470 280 L 628 280 L 628 298 Q 628 308 618 308 L 480 308 Q 470 308 470 298 z" fill="#FFF3E0"/>
+<text x="549.0" y="299" text-anchor="middle" font-size="13" fill="#EF6C00" font-weight="bold">Sequence</text>
+<rect x="482" y="186" width="52" height="18" rx="3" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<line x1="508" y1="204" x2="508" y2="280" stroke="#616161" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="564" y="186" width="52" height="18" rx="3" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<line x1="590" y1="204" x2="590" y2="280" stroke="#616161" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="585" y="220" width="10" height="40" fill="#FFFFFF" stroke="#EF6C00" stroke-width="1.5"/>
+<path d="M 508 224 L 582 224" fill="none" stroke="#EF6C00" stroke-width="1.8" marker-end="url(#arrO)"/>
+<path d="M 585 256 L 512 256" fill="none" stroke="#EF6C00" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrO)"/>
+<rect x="643" y="179" width="158" height="134" rx="10" fill="#000000" opacity="0.06"/>
+<rect x="640" y="174" width="158" height="134" rx="10" fill="#FFFFFF" stroke="#00838F" stroke-width="2"/>
+<path d="M 640 280 L 798 280 L 798 298 Q 798 308 788 308 L 650 308 Q 640 308 640 298 z" fill="#E0F7FA"/>
+<text x="719.0" y="299" text-anchor="middle" font-size="13" fill="#00838F" font-weight="bold">States</text>
+<circle cx="658" cy="230" r="6" fill="#212121"/>
+<rect x="674" y="216" width="52" height="28" rx="12" fill="#E0F7FA" stroke="#00838F" stroke-width="2"/>
+<text x="700" y="234" text-anchor="middle" font-size="10.5" fill="#00838F" font-weight="bold">Free</text>
+<rect x="736" y="216" width="52" height="28" rx="12" fill="#E0F7FA" stroke="#00838F" stroke-width="2"/>
+<text x="762" y="234" text-anchor="middle" font-size="10.5" fill="#00838F" font-weight="bold">Booked</text>
+<line x1="664" y1="230" x2="671" y2="230" stroke="#212121" stroke-width="1.5"/>
+<path d="M 714 216 Q 732 192 748 214" stroke="#00838F" stroke-width="1.8" fill="none"/>
+<path d="M 748 244 Q 732 270 714 246" stroke="#00838F" stroke-width="1.8" fill="none"/>
+<path d="M 743 207 L 750 217 L 752 205 z" fill="#00838F"/><path d="M 719 253 L 712 243 L 710 255 z" fill="#00838F"/>
+</svg>

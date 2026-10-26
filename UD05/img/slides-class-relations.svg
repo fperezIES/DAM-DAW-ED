@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-label="Choosing a class relationship with a sentence: A uses B, dependency; A knows B, association; A has B, aggregation; A is made of B, composition; A is a B, generalisation; A implements B, realisation" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Choosing a class relationship with a sentence: A uses B, dependency; A knows B, association; A has B, aggregation; A is made of B, composition; A is a B, generalisation; A implements B, realisation</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="960" height="430" rx="12" fill="#FFFFFF"/>
+<text x="70" y="32" text-anchor="start" font-size="15" fill="#616161" font-weight="bold">If you can say…</text>
+<text x="415" y="32" text-anchor="middle" font-size="15" fill="#616161" font-weight="bold">draw</text>
+<text x="560" y="32" text-anchor="start" font-size="15" fill="#616161" font-weight="bold">Relationship</text>
+<text x="745" y="32" text-anchor="start" font-size="15" fill="#616161" font-weight="bold">Example</text>
+<rect x="60" y="50" width="880" height="52" rx="10" fill="#F5F5F5" stroke="#616161" stroke-width="1.5"/>
+<text x="80" y="74" text-anchor="start" font-size="17" fill="#616161" font-weight="bold">A uses B</text>
+<text x="80" y="93" text-anchor="start" font-size="12.5" fill="#616161" font-style="italic">for a moment</text>
+<path d="M 467 68 L 480 76 L 467 84" fill="none" stroke="#212121" stroke-width="2"/>
+<line x1="350" y1="76" x2="480" y2="76" stroke="#212121" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="336" y="81" text-anchor="middle" font-size="14" fill="#616161" font-weight="bold">A</text>
+<text x="494" y="81" text-anchor="middle" font-size="14" fill="#616161" font-weight="bold">B</text>
+<text x="560" y="82" text-anchor="start" font-size="17" fill="#616161" font-weight="bold">Dependency</text>
+<text x="745" y="82" text-anchor="start" font-size="13.5" fill="#212121" font-style="italic">Order uses a gateway</text>
+<rect x="60" y="111" width="880" height="52" rx="10" fill="#E1F5FE" stroke="#0277BD" stroke-width="1.5"/>
+<text x="80" y="135" text-anchor="start" font-size="17" fill="#0277BD" font-weight="bold">A knows B</text>
+<text x="80" y="154" text-anchor="start" font-size="12.5" fill="#616161" font-style="italic">and works with it</text>
+<line x1="350" y1="137" x2="480" y2="137" stroke="#212121" stroke-width="2"/>
+<text x="336" y="142" text-anchor="middle" font-size="14" fill="#616161" font-weight="bold">A</text>
+<text x="494" y="142" text-anchor="middle" font-size="14" fill="#616161" font-weight="bold">B</text>
+<text x="560" y="143" text-anchor="start" font-size="17" fill="#0277BD" font-weight="bold">Association</text>
+<text x="745" y="143" text-anchor="start" font-size="13.5" fill="#212121" font-style="italic">Customer places orders</text>
+<rect x="60" y="172" width="880" height="52" rx="10" fill="#E0F7FA" stroke="#00838F" stroke-width="1.5"/>
+<text x="80" y="196" text-anchor="start" font-size="17" fill="#00838F" font-weight="bold">A has B</text>
+<text x="80" y="215" text-anchor="start" font-size="12.5" fill="#616161" font-style="italic">B can live alone</text>
+<polygon points="350,198 363,190 376,198 363,206" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="376" y1="198" x2="480" y2="198" stroke="#212121" stroke-width="2"/>
+<text x="336" y="203" text-anchor="middle" font-size="14" fill="#616161" font-weight="bold">A</text>
+<text x="494" y="203" text-anchor="middle" font-size="14" fill="#616161" font-weight="bold">B</text>
+<text x="560" y="204" text-anchor="start" font-size="17" fill="#00838F" font-weight="bold">Aggregation</text>
+<text x="745" y="204" text-anchor="start" font-size="13.5" fill="#212121" font-style="italic">Team has players</text>
+<rect x="60" y="233" width="880" height="52" rx="10" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="1.5"/>
+<text x="80" y="257" text-anchor="start" font-size="17" fill="#6A1B9A" font-weight="bold">A is made of B</text>
+<text x="80" y="276" text-anchor="start" font-size="12.5" fill="#616161" font-style="italic">B dies with A</text>
+<polygon points="350,259 363,251 376,259 363,267" fill="#212121" stroke="#212121" stroke-width="2"/>
+<line x1="376" y1="259" x2="480" y2="259" stroke="#212121" stroke-width="2"/>
+<text x="336" y="264" text-anchor="middle" font-size="14" fill="#616161" font-weight="bold">A</text>
+<text x="494" y="264" text-anchor="middle" font-size="14" fill="#616161" font-weight="bold">B</text>
+<text x="560" y="265" text-anchor="start" font-size="17" fill="#6A1B9A" font-weight="bold">Composition</text>
+<text x="745" y="265" text-anchor="start" font-size="13.5" fill="#212121" font-style="italic">Invoice is made of lines</text>
+<rect x="60" y="294" width="880" height="52" rx="10" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.5"/>
+<text x="80" y="318" text-anchor="start" font-size="17" fill="#2E7D32" font-weight="bold">A is a B</text>
+<text x="80" y="337" text-anchor="start" font-size="12.5" fill="#616161" font-style="italic">inherits everything</text>
+<polygon points="480,320 463,310 463,330" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="350" y1="320" x2="463" y2="320" stroke="#212121" stroke-width="2"/>
+<text x="336" y="325" text-anchor="middle" font-size="14" fill="#616161" font-weight="bold">A</text>
+<text x="494" y="325" text-anchor="middle" font-size="14" fill="#616161" font-weight="bold">B</text>
+<text x="560" y="326" text-anchor="start" font-size="17" fill="#2E7D32" font-weight="bold">Generalisation</text>
+<text x="745" y="326" text-anchor="start" font-size="13.5" fill="#212121" font-style="italic">Car is a vehicle</text>
+<rect x="60" y="355" width="880" height="52" rx="10" fill="#FFF3E0" stroke="#EF6C00" stroke-width="1.5"/>
+<text x="80" y="379" text-anchor="start" font-size="17" fill="#EF6C00" font-weight="bold">A implements B</text>
+<text x="80" y="398" text-anchor="start" font-size="12.5" fill="#616161" font-style="italic">B is an interface</text>
+<polygon points="480,381 463,371 463,391" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="350" y1="381" x2="463" y2="381" stroke="#212121" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="336" y="386" text-anchor="middle" font-size="14" fill="#616161" font-weight="bold">A</text>
+<text x="494" y="386" text-anchor="middle" font-size="14" fill="#616161" font-weight="bold">B</text>
+<text x="560" y="387" text-anchor="start" font-size="17" fill="#EF6C00" font-weight="bold">Realisation</text>
+<text x="745" y="387" text-anchor="start" font-size="13.5" fill="#212121" font-style="italic">CreditCard is Payable</text>
+<path d="M 32 62 L 32 270" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="22" y="166" text-anchor="middle" font-size="13" fill="#616161" font-weight="bold" transform="rotate(-90 22 166)">stronger</text>
+</svg>

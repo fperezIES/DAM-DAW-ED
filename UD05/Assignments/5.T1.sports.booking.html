@@ -1,0 +1,1899 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/UD05/Assignments/5.T1.sports.booking.html">
+      
+      
+      
+      
+      <link rel="icon" href="../../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>Assignment 5.T1: Sports centre booking analysis - Development Environments</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#assignment-5t1-sports-centre-booking-analysis" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../index.html" title="Development Environments" class="md-header__button md-logo" aria-label="Development Environments" data-md-component="logo">
+      
+  <img src="../../img/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Development Environments
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Assignment 5.T1: Sports centre booking analysis
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../index.html" title="Development Environments" class="md-nav__button md-logo" aria-label="Development Environments" data-md-component="logo">
+      
+  <img src="../../img/logo.svg" alt="logo">
+
+    </a>
+    Development Environments
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Development Environments
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../UD01/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD01
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            UD01
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD01/1.software.and.languages.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Software, languages and compilers
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD01/2.first.steps.java.c.python.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. First steps with Java, C and Python
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../UD02/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD02
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            UD02
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD02/1.ide.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Integrated development environments
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD02/2.vscode.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Visual Studio Code
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD02/3.intellij.idea.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. IntelliJ IDEA
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD02/4.other.ides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Other IDEs
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../UD03/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD03
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            UD03
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD03/1.software.life.cycle.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Software life cycle
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD03/2.traditional.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Traditional methodologies
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD03/3.agile.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. Agile methodologies
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD03/4.scrum.and.kanban.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Scrum and Kanban
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD03/5.agile.tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    5. Agile project management tools
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../UD04/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD04
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            UD04
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD04/1.version.control.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Version control
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD04/2.git.basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Git basics
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD04/3.github.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. Remote repositories and GitHub
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD04/4.git.branches.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Branches
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD04/5.github.collaboration.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    5. Collaborating on GitHub
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD04/6.git.in.the.ide.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    6. Git in the IDE
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD05
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            UD05
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1.requirements.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Requirements
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2.uml.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Introduction to UML
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../3.use.case.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. Use case diagrams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../4.activity.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Activity diagrams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5.class.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    5. Class diagrams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../6.sequence.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    6. Sequence diagrams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../7.state.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    7. State machine diagrams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="assignment-5t1-sports-centre-booking-analysis">Assignment 5.T1: Sports centre booking analysis<a class="headerlink" href="#assignment-5t1-sports-centre-booking-analysis" title="Permanent link">¶</a></h1>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/5.T1-banner.svg" data-desc-position="bottom"><img alt="A client dossier with notes and emails next to a booking calendar of sports courts" src="../img/5.T1-banner.svg"></a></p>
+<p>The town council of <strong>Villanueva del Mar</strong> wants a new application to book the courts of its municipal sports centre. You are the analyst of the company that will develop it. Nobody will give you a clean list of requirements: you will receive the <strong>documents</strong> the client has sent, with information that is incomplete, scattered and sometimes contradictory, as in a real project. Your job is to turn them into a clear <strong>requirements specification</strong> and the <strong><abbr title="Unified Modeling Language">UML</abbr> diagrams</strong> that the developers will use.</p>
+<div class="grid cards">
+<ul>
+<li>
+<p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 2v2.07A8 8 0 0 0 4.07 11H2v2h2.07A8 8 0 0 0 11 19.93V22h2v-2.07A8 8 0 0 0 19.93 13H22v-2h-2.07A8 8 0 0 0 13 4.07V2m-2 4.08V8h2V6.09c2.5.41 4.5 2.41 4.92 4.91H16v2h1.91c-.41 2.5-2.41 4.5-4.91 4.92V16h-2v1.91C8.5 17.5 6.5 15.5 6.08 13H8v-2H6.09C6.5 8.5 8.5 6.5 11 6.08M12 11a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"></path></svg></span> <strong>Goal</strong></p>
+<hr>
+<p>Analyse a real-looking project: find gaps and contradictions, write the requirements and model the system with <abbr title="Unified Modeling Language">UML</abbr>.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5M12 8v11.5c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5m1 3.5c1.11-.68 2.6-1 4.5-1 .91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23q-2.655 0-4.5.84zm4.5.17c-1.71 0-3.21.26-4.5.79v1.69c1.11-.65 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23m2.5 2.9c-.87-.16-1.71-.24-2.5-.24-1.83 0-3.33.27-4.5.8v1.69c1.11-.66 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24z"></path></svg></span> <strong>Based on</strong></p>
+<hr>
+<p>All the pages of <a href="../index.html">UD05</a>. The repository part uses what you learnt in <a href="../../UD04/index.html">UD04</a>.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 4a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 10c4.42 0 8 1.79 8 4v2H4v-2c0-2.21 3.58-4 8-4"></path></svg></span> <strong>Individual work</strong></p>
+<hr>
+<p>Each student has a <strong>variant</strong> (A, B, C or D) with different business rules. Your variant is shown in <strong>Aules</strong>, in the section of this assignment.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m8.58 17.25.92-3.89-3-2.58 3.95-.37L12 6.8l1.55 3.65 3.95.33-3 2.58.92 3.89L12 15.19zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 2a8 8 0 0 0-8 8 8 8 0 0 0 8 8 8 8 0 0 0 8-8 8 8 0 0 0-8-8"></path></svg></span> <strong>Grade</strong></p>
+<hr>
+<p>10 points, with a yes/no rubric that you will also use to assess yourself.</p>
+</li>
+</ul>
+</div>
+<h2 id="1-before-you-start">1. Before you start<a class="headerlink" href="#1-before-you-start" title="Permanent link">¶</a></h2>
+<div class="admonition warning">
+<p class="admonition-title">Rules</p>
+<ul>
+<li>The assignment is <strong>individual</strong>. Variants change several business rules, so a copied analysis does not fit your variant and is easy to detect.</li>
+<li>Use only the information of the dossier and <strong>your variant</strong>. When something is missing or contradictory, do not invent it silently: write it down as a gap and make an explicit <strong>assumption</strong> (see part 1).</li>
+<li>Work in a <strong>local Git repository</strong> and commit as you progress (at least <strong>5 commits</strong> on different days). If you also push it to GitHub, make the repository <strong>private</strong>.</li>
+<li>You can use <abbr title="Artificial Intelligence">AI</abbr> tools to ask for explanations, but the analysis must be yours. In the exam of the block you will have to do a similar analysis without help.</li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Where is my variant?</p>
+<p>Open the section of this assignment in <strong>Aules</strong>: you will see a message with your letter. If you do not see any, write to the teacher before starting.</p>
+</div>
+<h3 id="11-writing-in-markdown">1.1. Writing in Markdown<a class="headerlink" href="#11-writing-in-markdown" title="Permanent link">¶</a></h3>
+<p>All the files of the assignment are <strong>Markdown</strong> (<code>.md</code>): plain text with a few symbols for the format. You saw the basics in <a href="../../UD04/3.github.html#21-the-readme-file">UD04, section 2.1 of GitHub</a>. Here you have what you need for this assignment.</p>
+<p><strong>Editor</strong>: use <strong>Visual Studio Code</strong> (UD02). It shows the result while you write:</p>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Windows / Linux</th>
+<th>macOS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Open the preview in a tab</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-v">V</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-v">V</kbd></span></td>
+</tr>
+<tr>
+<td>Open the preview next to the code</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-k">K</kbd></span>, release, then <span class="keys"><kbd class="key-v">V</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-k">K</kbd></span>, release, then <span class="keys"><kbd class="key-v">V</kbd></span></td>
+</tr>
+<tr>
+<td>Align the columns of a table (with <em>Markdown All in One</em>)</td>
+<td><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-f">F</kbd></span></td>
+<td><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-f">F</kbd></span></td>
+</tr>
+</tbody>
+</table>
+<p>You can also click the <strong>Open Preview to the Side</strong> button, at the top right of the editor, when a <code>.md</code> file is open.</p>
+<p><strong>Extensions</strong> (optional, but they help):</p>
+<ul>
+<li><a href="https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one">Markdown All in One</a>: shortcuts for bold and italics, automatic numbered lists and table formatting.</li>
+<li><a href="https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio">Draw.io Integration</a>: opens and edits <code>.drawio</code> files inside VS Code, so diagrams and text are in the same window.</li>
+<li><a href="https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml">PlantUML</a>: preview of <code>.puml</code> files, only if you draw your diagrams as code.</li>
+</ul>
+<p><strong>The elements you will use</strong>:</p>
+<div class="language-markdown highlight"><span class="filename">Example.md</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="gh"># 2. Software Requirements Specification      ← title (one per file)</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="gu">## 2.1. Functional requirements               ← section</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="gu">### Booking                                    ← subsection</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>Normal text, <span class="gs">**bold**</span>, <span class="ge">*italics*</span> and <span class="sb">`code`</span>.
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="k">-</span><span class="w"> </span>Bulleted list
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="k">-</span><span class="w"> </span>Another item
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="k">1.</span> Numbered list
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="k">2.</span> Another step
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>| ID    | Requirement                  | Priority |  ← header row
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>|-------|------------------------------|----------|  ← separator: required
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>| FR-01 | A user can book a court.     | Must     |
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>| FR-02 | Steps:&lt;br&gt;1. Choose&lt;br&gt;2. Pay | Should   |  ← &lt;br&gt; = new line inside a cell
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>![<span class="nt">Use case diagram</span>](<span class="na">diagrams/use-cases.png</span>)    ← image: relative path to the file
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>&lt;!-- A comment: it is not shown in the preview --&gt;
+</span></code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">Typical problems with tables</p>
+<ul>
+<li>Leave a <strong>blank line</strong> before the table, or it is shown as normal text.</li>
+<li>Each row must be on <strong>one line</strong>. To write several lines inside a cell (the main flow of a use case), use <code>&lt;br&gt;</code>.</li>
+<li>The text <code>|</code> inside a cell breaks the table: write it as <code>\|</code>.</li>
+<li>The columns do not need to be aligned in the code: <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-f">F</kbd></span> does it for you.</li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">References</p>
+<p><a href="https://www.markdownguide.org/basic-syntax/">Markdown Guide: basic syntax</a> and <a href="https://www.markdownguide.org/extended-syntax/#tables">tables</a>, <a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables">GitHub: organizing information with tables</a> and <a href="https://code.visualstudio.com/docs/languages/markdown">Markdown in VS Code</a>.</p>
+</div>
+<h2 id="2-the-client-dossier">2. The client dossier<a class="headerlink" href="#2-the-client-dossier" title="Permanent link">¶</a></h2>
+<p>These are the documents the client has sent to your company. Read all of them carefully: the information of each document complements, and sometimes contradicts, the others.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:4"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><input id="__tabbed_1_3" name="__tabbed_1" type="radio"><input id="__tabbed_1_4" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">1. Meeting transcript</label><label for="__tabbed_1_2">2. Emails</label><label for="__tabbed_1_3">3. Current spreadsheet</label><label for="__tabbed_1_4">4. Users' complaints</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p><strong>Kick-off meeting.</strong> Present: <strong>Marta Ruiz</strong> (councillor for sports, the person who signs the contract), <strong>Javier Soler</strong> (coordinator of the sports centre) and an analyst of your company.</p>
+<blockquote>
+<p><strong>Analyst:</strong> What do you need the application for?</p>
+<p><strong>Marta:</strong> Right now people book the courts by phone or at the reception desk, and Lucía writes everything in a spreadsheet. It's chaos. We want residents to book from their phone, whenever they want.</p>
+<p><strong>Analyst:</strong> Which facilities can be booked?</p>
+<p><strong>Javier:</strong> Four padel courts and two tennis courts outside, and the indoor futsal court in the sports hall. Every booking lasts one hour.</p>
+<p><strong>Marta:</strong> Well, padel is an hour and a half, Javier. People complain that an hour is too short.</p>
+<p><strong>Javier:</strong> True, padel is an hour and a half. Tennis and futsal, one hour.</p>
+<p><strong>Analyst:</strong> What are the opening hours?</p>
+<p><strong>Javier:</strong> From 8:00 to 22:00 on weekdays and from 9:00 to 14:00 at weekends. After 20:00 the outdoor courts need the lights on, and that costs one euro more.</p>
+<p><strong>Analyst:</strong> Who can book?</p>
+<p><strong>Marta:</strong> Anybody, but residents of the town pay less: four euros per hour instead of eight. The non-residents… we'll see.</p>
+<p><strong>Analyst:</strong> How do you know if someone is a resident?</p>
+<p><strong>Marta:</strong> That's in the town register. I don't know how you'll check it.</p>
+<p><strong>Javier:</strong> And remember the municipal sports schools: the football, padel and tennis classes use some courts every week at fixed times. Those hours must not be available to the public. Also, sometimes we close a court for maintenance.</p>
+<p><strong>Analyst:</strong> What happens when it rains?</p>
+<p><strong>Javier:</strong> The outdoor courts close. Now we cancel the bookings and send a WhatsApp to each person, one by one. It takes ages.</p>
+<p><strong>Marta:</strong> I'd also like to see statistics: which courts are used the most, at what times, how much money we collect each month… For the plenary sessions of the council.</p>
+<p><strong>Analyst:</strong> How far in advance can people book?</p>
+<p><strong>Marta:</strong> One week. Every Monday at 8:00 the next week opens, and the current website collapses every Monday.</p>
+<p><strong>Javier:</strong> The clubs book before everybody else, though.</p>
+<p><strong>Analyst:</strong> Which clubs?</p>
+<p><strong>Marta:</strong> We'll talk about that another day.</p>
+</blockquote>
+</div>
+<div class="tabbed-block">
+<blockquote>
+<p><strong>From:</strong> Pedro Gil (<abbr title="Information Technology">IT</abbr> department of the town council)</p>
+<p><strong>To:</strong> analyst</p>
+<p><strong>Subject:</strong> Technical aspects of the booking application</p>
+<p>Hello. Some points from the <abbr title="Information Technology">IT</abbr> department:</p>
+<ul>
+<li>Our servers run Linux with <strong>PostgreSQL</strong>. We would like the application to be installed on our servers, because the data of the citizens must stay under our control.</li>
+<li>We cannot maintain native apps for Android and iPhone. It should be a <strong>responsive website</strong> that works well on mobile phones.</li>
+<li>The council already has a contract with <strong>Redsys</strong> for card payments (virtual <abbr title="Point of Sale">POS</abbr>). If there are online payments, they must use it.</li>
+<li>It would be great if citizens could log in with <strong>Cl@ve</strong>, the identification system of the Spanish administration, but I don't know if it fits in the budget.</li>
+<li>We make backups every night of all our servers.</li>
+</ul>
+<p>Regards, Pedro.</p>
+</blockquote>
+<hr>
+<blockquote>
+<p><strong>From:</strong> Marta Ruiz</p>
+<p><strong>To:</strong> analyst</p>
+<p><strong>Subject:</strong> RE: Technical aspects of the booking application</p>
+<p>Pedro is always very cautious. I think it would be cheaper to put it <strong>in the cloud</strong> and forget about servers. Ah, and when I said "an app" in the meeting, I meant an <strong>app</strong>, the ones you download from the store. That's what young people use.</p>
+<p>Marta.</p>
+</blockquote>
+<hr>
+<blockquote>
+<p><strong>From:</strong> Lucía Pérez (reception of the sports centre)</p>
+<p><strong>To:</strong> analyst</p>
+<p><strong>Subject:</strong> A few things</p>
+<p>Hi! Javier asked me to write to you. Many of our users are older people who <strong>pay in cash</strong> at the reception desk and don't use the internet. Please don't forget about them: I should be able to make bookings for them from the reception computer.</p>
+<p>Another problem: people book and then <strong>don't show up</strong>, and the court stays empty while others wanted it.</p>
+<p>Thanks! Lucía.</p>
+</blockquote>
+</div>
+<div class="tabbed-block">
+<p>This is an extract of the spreadsheet that Lucía uses now:</p>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Time</th>
+<th>Court</th>
+<th>Name</th>
+<th>Phone</th>
+<th style="text-align: center;">Resident</th>
+<th style="text-align: center;">Paid</th>
+<th style="text-align: right;">Amount</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>03/11</td>
+<td>18:00</td>
+<td>Padel 1</td>
+<td>Antonio López</td>
+<td>600111222</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: right;">6.00</td>
+<td></td>
+</tr>
+<tr>
+<td>03/11</td>
+<td>18:00</td>
+<td>Padel 2</td>
+<td>Sara Gómez</td>
+<td>611222333</td>
+<td style="text-align: center;">N</td>
+<td style="text-align: center;">N</td>
+<td style="text-align: right;">12.00</td>
+<td>Pays at reception</td>
+</tr>
+<tr>
+<td>03/11</td>
+<td>19:00</td>
+<td>Tennis 1</td>
+<td>Club Tenis Villanueva</td>
+<td>622333444</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: right;">0.00</td>
+<td>Club, every Tuesday</td>
+</tr>
+<tr>
+<td>03/11</td>
+<td>19:30</td>
+<td>Padel 1</td>
+<td>Raúl Martín</td>
+<td>633444555</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: right;">6.00</td>
+<td></td>
+</tr>
+<tr>
+<td>03/11</td>
+<td>19:30</td>
+<td>Padel 1</td>
+<td>Elena Ruiz</td>
+<td>644555666</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: center;">N</td>
+<td style="text-align: right;">6.00</td>
+<td>Double booking!!</td>
+</tr>
+<tr>
+<td>03/11</td>
+<td>20:00</td>
+<td>Futsal</td>
+<td>Escuela Municipal</td>
+<td>—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: right;">0.00</td>
+<td>Class</td>
+</tr>
+<tr>
+<td>04/11</td>
+<td>20:30</td>
+<td>Tennis 2</td>
+<td>John Smith</td>
+<td>655666777</td>
+<td style="text-align: center;">N</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: right;">9.00</td>
+<td>Tourist. Lights</td>
+</tr>
+<tr>
+<td>05/11</td>
+<td>10:00</td>
+<td>Padel 3</td>
+<td>Antonio López</td>
+<td>600111222</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: right;">6.00</td>
+<td>Didn't show up</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tabbed-block">
+<p>Messages received in the council's suggestion box about the current system (phone and a basic web form):</p>
+<blockquote>
+<p><em>"I call to book and nobody answers. I've tried five times."</em></p>
+<p><em>"I booked through the form but nobody confirmed it. When I arrived, the court was taken."</em></p>
+<p><em>"The website is impossible to use on the phone, you have to zoom in on everything."</em></p>
+<p><em>"I am blind and use a screen reader. The booking form can't be used with it. This is a public service!"</em></p>
+<p><em>"Every Monday at 8:00 the website doesn't load. By the time it does, everything is booked."</em></p>
+<p><em>"I'm English and I live here half the year. Could it be in English?"</em></p>
+<p><em>"It's always the same people who get the courts at the best times."</em></p>
+</blockquote>
+</div>
+</div>
+</div>
+<h3 id="21-business-rules-of-your-variant">2.1. Business rules of your variant<a class="headerlink" href="#21-business-rules-of-your-variant" title="Permanent link">¶</a></h3>
+<p>After the meeting, Marta sent a last email with the rules that the council has approved. <strong>Each variant received a different email.</strong> Use <strong>only</strong> the one of your variant.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:4"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio"><input id="__tabbed_2_2" name="__tabbed_2" type="radio"><input id="__tabbed_2_3" name="__tabbed_2" type="radio"><input id="__tabbed_2_4" name="__tabbed_2" type="radio"><div class="tabbed-labels"><label for="__tabbed_2_1">Variant A</label><label for="__tabbed_2_2">Variant B</label><label for="__tabbed_2_3">Variant C</label><label for="__tabbed_2_4">Variant D</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<blockquote>
+<p><strong>From:</strong> Marta Ruiz · <strong>Subject:</strong> Approved rules</p>
+<ul>
+<li>Bookings are <strong>paid online by card when booking</strong>. The booking is not confirmed until it is paid. If it is not paid within <strong>15 minutes</strong>, the court is released.</li>
+<li>A booking can be <strong>cancelled up to 24 hours before</strong>, with a full refund.</li>
+<li>Each person can have <strong>at most 2 active bookings</strong>.</li>
+</ul>
+</blockquote>
+</div>
+<div class="tabbed-block">
+<blockquote>
+<p><strong>From:</strong> Marta Ruiz · <strong>Subject:</strong> Approved rules</p>
+<ul>
+<li>Bookings are <strong>paid at the reception desk</strong> before playing, in cash or by card.</li>
+<li>A booking can be <strong>cancelled up to 12 hours before</strong>.</li>
+<li>Each person can have <strong>at most 3 active bookings</strong>.</li>
+<li>If someone does not show up, reception marks the booking as a <strong>no-show</strong>. After <strong>3 no-shows</strong>, the user cannot book for <strong>one month</strong>.</li>
+</ul>
+</blockquote>
+</div>
+<div class="tabbed-block">
+<blockquote>
+<p><strong>From:</strong> Marta Ruiz · <strong>Subject:</strong> Approved rules</p>
+<ul>
+<li>Bookings are <strong>paid online by card when booking</strong>.</li>
+<li>A booking can be cancelled up to <strong>48 hours before</strong> with a full refund. Later cancellations are refunded only at <strong>50 %</strong>.</li>
+<li>When a court is full, users can join a <strong>waiting list</strong>. When a booking is cancelled, the first person on the list is notified and has <strong>2 hours</strong> to confirm and pay. If they don't, it goes to the next one.</li>
+</ul>
+</blockquote>
+</div>
+<div class="tabbed-block">
+<blockquote>
+<p><strong>From:</strong> Marta Ruiz · <strong>Subject:</strong> Approved rules</p>
+<ul>
+<li>Courts are not paid one by one: users buy <strong>vouchers of 10 uses</strong> online (residents 35 €, non-residents 70 €). Each booking consumes <strong>one use</strong>. Vouchers <strong>expire 6 months</strong> after purchase.</li>
+<li>Bookings <strong>cannot be cancelled</strong>, but staff can cancel them if a court closes (rain, maintenance), and then the use is returned to the voucher.</li>
+<li>Each person can have <strong>at most 2 active bookings</strong>.</li>
+</ul>
+</blockquote>
+</div>
+</div>
+</div>
+<h2 id="3-tasks">3. Tasks<a class="headerlink" href="#3-tasks" title="Permanent link">¶</a></h2>
+<p>Use the <strong>template repository</strong> as the starting point: <a href="assets/5.T1-template.zip">5.T1-template.zip</a>. Unzip it, rename the folder with your surname and name (<code>5.T1-garcia-ana</code>), run <code>git init</code> inside it and make your first commit. Each part goes in its own file, as shown below.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>5.T1-&lt;surname&gt;-&lt;name&gt;/
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>├── README.md              ← your name, your variant and an index of the files
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>├── 1-analysis.md          ← part 1
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>├── 2-srs.md               ← part 2
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>├── 3-use-cases.md         ← part 3 (and the image of the diagram)
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>├── 6-ai-review.md         ← part 6
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>├── self-assessment.md     ← rubric filled in by you
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>└── diagrams/              ← images (.png or .svg) and source files (.drawio or .puml)
+</span></code></pre></div>
+<h3 id="31-part-1-analysis-of-the-dossier-15-points">3.1. Part 1: Analysis of the dossier (1.5 points)<a class="headerlink" href="#31-part-1-analysis-of-the-dossier-15-points" title="Permanent link">¶</a></h3>
+<p>In <code>1-analysis.md</code>:</p>
+<ol>
+<li><strong>Contradictions</strong>: list the points where two documents (or two people) say different things. For each one, write who says what.</li>
+<li><strong>Gaps</strong>: list the information that is missing or not clear enough to develop the system.</li>
+<li>For each contradiction and gap, write the <strong>question</strong> you would ask the client, and <strong>who</strong> you would ask (Marta, Javier, Lucía or Pedro).</li>
+<li>Since you cannot ask them, write the <strong>assumption</strong> you take to continue, and why. Your requirements and diagrams must be consistent with these assumptions.</li>
+</ol>
+<div class="admonition example">
+<p class="admonition-title">Example</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Type</th>
+<th>Description</th>
+<th>Question (to whom)</th>
+<th>Assumption</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Gap</td>
+<td>Nobody explains who the "clubs" are or how they book.</td>
+<td>Marta: Which clubs can book in advance, how many days before and how many hours per week?</td>
+<td>Clubs are registered by staff and can book 2 weeks in advance. They do not pay online.</td>
+</tr>
+</tbody>
+</table>
+<p>Find at least <strong>six</strong> contradictions and gaps (there are more).</p>
+</div>
+<h3 id="32-part-2-requirements-specification-2-points">3.2. Part 2: Requirements specification (2 points)<a class="headerlink" href="#32-part-2-requirements-specification-2-points" title="Permanent link">¶</a></h3>
+<p>In <code>2-srs.md</code>, write the <abbr title="Software Requirements Specification">SRS</abbr> with three sections: <strong>functional</strong>, <strong>non-functional</strong> and <strong>system</strong> requirements. Write each section as a table:</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+<th>Priority</th>
+<th>Acceptance criterion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-05</td>
+<td>A user can cancel a booking up to 24 hours before its start.</td>
+<td>Must</td>
+<td>Trying to cancel 23 hours before shows an error and the booking stays active.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>ID</strong>: <code>FR-nn</code>, <code>NFR-nn</code> and <code>SR-nn</code>.</li>
+<li><strong>Priority</strong> with the <strong>MoSCoW</strong> method: <em>Must</em> (essential), <em>Should</em> (important), <em>Could</em> (desirable if there is time), <em>Won't</em> (agreed to leave out this time).</li>
+<li><strong>Acceptance criterion</strong>: how you would check it. Requirements must be <strong>verifiable</strong> (UD05, page 1).</li>
+<li>The rules of <strong>your variant</strong> must appear.</li>
+</ul>
+<h3 id="33-part-3-use-cases-2-points">3.3. Part 3: Use cases (2 points)<a class="headerlink" href="#33-part-3-use-cases-2-points" title="Permanent link">¶</a></h3>
+<p>In <code>3-use-cases.md</code>:</p>
+<ol>
+<li>The <strong>use case diagram</strong> of the whole system, with all the actors (including staff and external systems) and the <code>«include»</code> and <code>«extend»</code> relationships that make sense.</li>
+<li>The <strong>specification</strong> of two use cases: <strong>Book a court</strong> and one more of your choice that depends on your variant (for example, <em>Cancel booking</em>, <em>Register payment at reception</em>, <em>Join waiting list</em> or <em>Buy voucher</em>). Use the table of UD05, page 3: actors, preconditions, main flow, alternative flows and postconditions.</li>
+</ol>
+<h3 id="34-part-4-activity-diagram-1-point">3.4. Part 4: Activity diagram (1 point)<a class="headerlink" href="#34-part-4-activity-diagram-1-point" title="Permanent link">¶</a></h3>
+<p>In <code>diagrams/</code>, the <strong>activity diagram</strong> of the use case <strong>Book a court</strong>, consistent with its specification: same steps, same alternative flows, with decisions and guards. It must apply the rules of your variant (limit of bookings, payment…). Use partitions for the user and the system.</p>
+<h3 id="35-part-5-class-and-state-diagrams-25-points">3.5. Part 5: Class and state diagrams (2.5 points)<a class="headerlink" href="#35-part-5-class-and-state-diagrams-25-points" title="Permanent link">¶</a></h3>
+<p>In <code>diagrams/</code>:</p>
+<ol>
+<li>The <strong>class diagram</strong> of the system (1.5 points): classes, main attributes (the spreadsheet will help you), relationships and multiplicities. Methods are not required, but you can add the most important ones. Your variant needs some specific classes or attributes.</li>
+<li>The <strong>state machine diagram</strong> of a <strong>booking</strong> (1 point): from when it is created until it ends, with events, guards and actions. It depends a lot on your variant.</li>
+</ol>
+<h3 id="36-part-6-review-of-an-ai-generated-analysis-1-point">3.6. Part 6: Review of an <abbr title="Artificial Intelligence">AI</abbr>-generated analysis (1 point)<a class="headerlink" href="#36-part-6-review-of-an-ai-generated-analysis-1-point" title="Permanent link">¶</a></h3>
+<p>A colleague asked an <abbr title="Artificial Intelligence">AI</abbr> to analyse this project, and pasted the result below. It looks professional, but it contains <strong>12 errors</strong> of different kinds: wrongly classified requirements, requirements that cannot be verified, things the client never asked for, decisions that contradict the dossier, a security problem, and mistakes in the <abbr title="Unified Modeling Language">UML</abbr>.</p>
+<p>In <code>6-ai-review.md</code>, make a table with each error you find: <strong>where</strong> it is, <strong>why</strong> it is wrong and <strong>how</strong> you would correct it.</p>
+<details class="abstract">
+<summary><abbr title="Artificial Intelligence">AI</abbr>-generated analysis (click to open)</summary>
+<p><strong>Functional requirements</strong></p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-01</td>
+<td>Users can register, log in, book courts and cancel bookings.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-02</td>
+<td>All bookings last one hour.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-03</td>
+<td>The system must be fast and easy to use.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-04</td>
+<td>Users can search the available courts by date, time and sport.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-04</td>
+<td>If users forget their password, the system sends it to them by email.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-05</td>
+<td>Users can rate each court from 1 to 5 stars and write comments.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-06</td>
+<td>Staff can close a court and the system notifies the affected users.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Non-functional requirements</strong></p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><abbr title="Non-Functional Requirement">NFR</abbr>-01</td>
+<td>The data is stored in a PostgreSQL database on the council's servers.</td>
+</tr>
+<tr>
+<td><abbr title="Non-Functional Requirement">NFR</abbr>-02</td>
+<td>The application will be developed in Java 25 with Spring Boot and React.</td>
+</tr>
+<tr>
+<td><abbr title="Non-Functional Requirement">NFR</abbr>-03</td>
+<td>The application will be published in Google Play and the App Store.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>System requirements</strong></p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SR-01</td>
+<td>An internet connection.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Extract of the use case diagram (PlantUML)</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>actor User
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>User --&gt; (Cancel booking)
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>(Cancel booking) .&gt; (Refund money) : include
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>(Book court) &lt;.. (Log in) : extend
+</span></code></pre></div>
+<p><strong>Extract of the class diagram (Mermaid)</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>Booking "0..*" -- "1..*" Court : is for
+</span></code></pre></div>
+</details>
+<h3 id="37-self-assessment">3.7. Self-assessment<a class="headerlink" href="#37-self-assessment" title="Permanent link">¶</a></h3>
+<p>Fill in <code>self-assessment.md</code> with the rubric of section 4: for each indicator, mark <strong>Yes</strong>, <strong>Partly</strong> or <strong>No</strong> and say where the evidence is. The teacher will use the same rubric.</p>
+<h2 id="4-assessment">4. Assessment<a class="headerlink" href="#4-assessment" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Indicator</th>
+<th style="text-align: center;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Analysis</strong></td>
+<td>Finds at least 6 real contradictions or gaps of the dossier</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td></td>
+<td>Each one has a concrete question addressed to the right person</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td></td>
+<td>The assumptions are reasonable and are applied in the rest of the work</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td><strong>2. <abbr title="Software Requirements Specification">SRS</abbr></strong></td>
+<td>Requirements are classified correctly in the three types</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td></td>
+<td>All of them have an ID and a MoSCoW priority</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td></td>
+<td>They are verifiable and have an acceptance criterion</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td></td>
+<td>The rules of the variant are included correctly</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td><strong>3. Use cases</strong></td>
+<td>Correct actors (including staff and external systems) and system boundary</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td></td>
+<td><code>«include»</code>, <code>«extend»</code> and generalisation are used correctly</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td></td>
+<td>Two complete specifications, with alternative flows</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td><strong>4. Activity</strong></td>
+<td>Consistent with the specification of <em>Book a court</em>, with decisions, guards and partitions</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td></td>
+<td>Applies the rules of the variant</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td><strong>5. Class and state</strong></td>
+<td>Classes and attributes come from the dossier and the spreadsheet</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td></td>
+<td>Correct relationships and multiplicities</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td></td>
+<td>Includes the elements specific to the variant</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td></td>
+<td>State diagram of the booking: complete states, events and guards</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td></td>
+<td>The state diagram follows the rules of the variant</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td><strong>6. <abbr title="Artificial Intelligence">AI</abbr> review</strong></td>
+<td>0.1 points per error found and correctly explained and corrected (up to 1 point: 10 of the 12 errors)</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td style="text-align: center;"><strong>10</strong></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Penalties</p>
+<ul>
+<li>Working with a variant that is not yours: the indicators about the variant are 0.</li>
+<li>Repository without Git history, or with fewer than 5 commits: <strong>−1 point</strong>.</li>
+<li>Missing <code>self-assessment.md</code>: <strong>−0.5 points</strong>.</li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Checklist before submitting</p>
+<ul>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> <code>README.md</code> says your name and <strong>your variant</strong>.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> Every requirement has an ID, priority and acceptance criterion.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> Each diagram is in <code>diagrams/</code> as an image <strong>and</strong> as a source file (<code>.drawio</code> or <code>.puml</code>).</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> Activity diagram, specification and state diagram tell the same story.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> At least 5 commits on different days (<code>git log --oneline</code>).</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> Submit a <strong>zip of the whole folder, including the hidden <code>.git</code> folder</strong>, in Aules.</li>
+</ul>
+</div>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2026-2027 Francisco Pérez
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.instant", "navigation.top", "navigation.tracking", "toc.integrate", "toc.follow", "navigation.footer", "content.tooltips", "navigation.indexes", "content.code.annotate", "announce.dismiss", "content.code.copy"], "search": "../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.50899def.min.js"></script>
+      
+        <script src="../../js/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

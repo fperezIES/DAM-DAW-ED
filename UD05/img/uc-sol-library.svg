@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" width="820" height="460" role="img" aria-label="Solution: use case diagram of the cultural organisation" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Solution: use case diagram of the cultural organisation</title>
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#5E35B1" stroke-width="1.6"/></marker>
+<marker id="tri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" orient="auto"><path d="M1,1 L13,7 L1,13 z" fill="#FFFFFF" stroke="#212121" stroke-width="1.3"/></marker>
+</defs>
+<rect x="0" y="0" width="820" height="460" rx="12" fill="#FFFFFF"/>
+<rect x="190" y="20" width="610" height="420" rx="6" fill="#FAFAFA" stroke="#616161" stroke-width="1.8"/>
+<text x="202.0" y="44.0" text-anchor="start" font-size="15" fill="#212121" font-weight="bold">Loans application</text>
+<line x1="102.0" y1="125.0" x2="277.0" y2="101.3" stroke="#212121" stroke-width="1.6"/>
+<line x1="102.0" y1="132.1" x2="280.7" y2="165.3" stroke="#212121" stroke-width="1.6"/>
+<line x1="102.0" y1="139.9" x2="316.6" y2="256.5" stroke="#212121" stroke-width="1.6"/>
+<line x1="102.0" y1="333.4" x2="297.0" y2="293.1" stroke="#212121" stroke-width="1.6"/>
+<line x1="102.0" y1="340.9" x2="276.7" y2="364.0" stroke="#212121" stroke-width="1.6"/>
+<line x1="560.0" y1="280.0" x2="430.0" y2="280.0" stroke="#5E35B1" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<line x1="448.0" y1="180.0" x2="550.0" y2="180.0" stroke="#5E35B1" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<ellipse cx="360" cy="90" rx="88" ry="34" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="360.0" y="95.0" text-anchor="middle" font-size="14" fill="#212121">Search item</text>
+<ellipse cx="360" cy="180" rx="88" ry="34" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="360.0" y="185.0" text-anchor="middle" font-size="14" fill="#212121">Request loan</text>
+<ellipse cx="360" cy="280" rx="70" ry="30" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="360.0" y="285.0" text-anchor="middle" font-size="14" fill="#212121">Log in</text>
+<ellipse cx="360" cy="375" rx="88" ry="34" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="360.0" y="380.0" text-anchor="middle" font-size="14" fill="#212121">Add item</text>
+<ellipse cx="640" cy="180" rx="90" ry="32" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="640.0" y="185.0" text-anchor="middle" font-size="14" fill="#212121">Check loan limit</text>
+<ellipse cx="640" cy="280" rx="80" ry="34" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="640.0" y="276.0" text-anchor="middle" font-size="14" fill="#212121">Recover</text>
+<text x="640.0" y="294.0" text-anchor="middle" font-size="14" fill="#212121">password</text>
+<g stroke="#212121" stroke-width="2" fill="none"><circle cx="80" cy="100" r="10" fill="#FFFFFF"/><line x1="80" y1="110" x2="80" y2="140"/><line x1="62" y1="120" x2="98" y2="120"/><line x1="80" y1="140" x2="66" y2="162"/><line x1="80" y1="140" x2="94" y2="162"/></g>
+<text x="80.0" y="182.0" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">User</text>
+<g stroke="#212121" stroke-width="2" fill="none"><circle cx="80" cy="310" r="10" fill="#FFFFFF"/><line x1="80" y1="320" x2="80" y2="350"/><line x1="62" y1="330" x2="98" y2="330"/><line x1="80" y1="350" x2="66" y2="372"/><line x1="80" y1="350" x2="94" y2="372"/></g>
+<text x="80.0" y="392.0" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Employee</text>
+<rect x="459.6" y="269.0" width="70.8" height="20" rx="4" fill="#FFFFFF"/>
+<text x="495.0" y="284.0" text-anchor="middle" font-size="13" fill="#5E35B1" font-weight="bold">«extend»</text>
+<rect x="459.8" y="169.0" width="78.4" height="20" rx="4" fill="#FFFFFF"/>
+<text x="499.0" y="184.0" text-anchor="middle" font-size="13" fill="#5E35B1" font-weight="bold">«include»</text>
+</svg>

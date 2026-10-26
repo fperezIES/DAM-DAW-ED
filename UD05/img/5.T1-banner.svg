@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" role="img" aria-label="A client dossier with notes and emails next to a booking calendar of sports courts" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Sports centre booking analysis</title>
+<rect x="0" y="0" width="640" height="260" rx="12" fill="#FFFFFF"/>
+<!-- dossier -->
+<g transform="rotate(-6 120 130)">
+<rect x="40" y="40" width="160" height="190" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2.5"/>
+<rect x="40" y="40" width="160" height="30" rx="8" fill="#EF6C00"/>
+<text x="120" y="61" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">CLIENT DOSSIER</text>
+<rect x="58" y="86" width="124" height="8" rx="3" fill="#FFCC80"/>
+<rect x="58" y="102" width="100" height="8" rx="3" fill="#FFCC80"/>
+<rect x="58" y="118" width="116" height="8" rx="3" fill="#FFCC80"/>
+<rect x="58" y="134" width="84" height="8" rx="3" fill="#FFCC80"/>
+<rect x="58" y="158" width="124" height="8" rx="3" fill="#FFCC80"/>
+<rect x="58" y="174" width="96" height="8" rx="3" fill="#FFCC80"/>
+<text x="168" y="214" text-anchor="middle" font-size="34" font-weight="bold" fill="#C62828">?</text>
+</g>
+<!-- sticky note -->
+<g transform="rotate(5 250 80)">
+<rect x="200" y="38" width="96" height="70" fill="#FFF9C4" stroke="#F9A825" stroke-width="1.5"/>
+<text x="248" y="64" text-anchor="middle" font-size="12" fill="#5D4037" font-style="italic">24 h or 2 h?</text>
+<text x="248" y="84" text-anchor="middle" font-size="12" fill="#5D4037" font-style="italic">cash or card?</text>
+</g>
+<!-- arrow -->
+<path d="M290,150 C320,150 330,150 352,150" fill="none" stroke="#757575" stroke-width="3"/>
+<path d="M350,142 L364,150 L350,158 z" fill="#757575"/>
+<!-- calendar -->
+<rect x="380" y="40" width="230" height="190" rx="10" fill="#FFFFFF" stroke="#5E35B1" stroke-width="2.5"/>
+<path d="M380,50 a10,10 0 0 1 10,-10 h210 a10,10 0 0 1 10,10 v22 h-230 z" fill="#5E35B1"/>
+<text x="495" y="62" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Court bookings</text>
+<g font-size="11" fill="#616161" text-anchor="middle">
+<text x="451" y="90">Pádel 1</text><text x="511" y="90">Pádel 2</text><text x="571" y="90">Tennis</text>
+<text x="404" y="117">18:00</text><text x="404" y="152">19:00</text><text x="404" y="187">20:00</text>
+</g>
+<g stroke="#E0E0E0" stroke-width="1">
+<line x1="425" y1="98" x2="600" y2="98"/><line x1="425" y1="133" x2="600" y2="133"/><line x1="425" y1="168" x2="600" y2="168"/><line x1="425" y1="203" x2="600" y2="203"/>
+</g>
+<rect x="426" y="101" width="50" height="29" rx="5" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.5"/>
+<text x="451" y="120" text-anchor="middle" font-size="11" fill="#2E7D32" font-weight="bold">Paid</text>
+<rect x="486" y="136" width="50" height="29" rx="5" fill="#E1F5FE" stroke="#0277BD" stroke-width="1.5"/>
+<text x="511" y="155" text-anchor="middle" font-size="11" fill="#0277BD" font-weight="bold">Booked</text>
+<rect x="546" y="101" width="50" height="99" rx="5" fill="#FFEBEE" stroke="#C62828" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="571" y="148" text-anchor="middle" font-size="11" fill="#C62828" font-weight="bold">Closed</text>
+<text x="571" y="164" text-anchor="middle" font-size="16">🌧</text>
+<rect x="426" y="171" width="50" height="29" rx="5" fill="#EDE7F6" stroke="#5E35B1" stroke-width="1.5"/>
+<text x="451" y="190" text-anchor="middle" font-size="11" fill="#5E35B1" font-weight="bold">Class</text>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="The five UML diagrams of this unit and the question each one answers: use cases, who uses the system and what for; activity, which steps; classes, what the system is made of; sequence, who sends messages to whom; states, how an object changes" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>The five UML diagrams of this unit and the question each one answers: use cases, who uses the system and what for; activity, which steps; classes, what the system is made of; sequence, who sends messages to whom; states, how an object changes</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="960" height="300" rx="12" fill="#FFFFFF"/>
+<rect x="54.0" y="14" width="90" height="24" rx="12" fill="#F5F5F5" stroke="#616161" stroke-width="1.2"/>
+<text x="99.0" y="31" text-anchor="middle" font-size="12.5" fill="#616161" font-weight="bold">behaviour</text>
+<rect x="23" y="57" width="158" height="134" rx="10" fill="#000000" opacity="0.06"/>
+<rect x="20" y="52" width="158" height="134" rx="10" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<path d="M 20 158 L 178 158 L 178 176 Q 178 186 168 186 L 30 186 Q 20 186 20 176 z" fill="#E1F5FE"/>
+<text x="99.0" y="177" text-anchor="middle" font-size="13" fill="#0277BD" font-weight="bold">Use cases</text>
+<circle cx="44" cy="82" r="6" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<path d="M 44 88 L 44 108 M 33 95 L 55 95 M 44 108 L 35 122 M 44 108 L 53 122" stroke="#0277BD" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="72" y="64" width="94" height="88" rx="2" fill="none" stroke="#616161" stroke-width="1.5"/>
+<ellipse cx="119" cy="88" rx="36" ry="13" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<line x1="56" y1="102" x2="83" y2="88" stroke="#0277BD" stroke-width="1.5"/>
+<ellipse cx="119" cy="128" rx="36" ry="13" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<line x1="56" y1="102" x2="83" y2="128" stroke="#0277BD" stroke-width="1.5"/>
+<text x="99.0" y="222" text-anchor="middle" font-size="15" fill="#0277BD" font-weight="bold">Who uses it</text>
+<text x="99.0" y="243" text-anchor="middle" font-size="15" fill="#0277BD" font-weight="bold">and what for?</text>
+<text x="99.0" y="272" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">Notes, page 3</text>
+<rect x="244.0" y="14" width="90" height="24" rx="12" fill="#F5F5F5" stroke="#616161" stroke-width="1.2"/>
+<text x="289.0" y="31" text-anchor="middle" font-size="12.5" fill="#616161" font-weight="bold">behaviour</text>
+<rect x="213" y="57" width="158" height="134" rx="10" fill="#000000" opacity="0.06"/>
+<rect x="210" y="52" width="158" height="134" rx="10" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<path d="M 210 158 L 368 158 L 368 176 Q 368 186 358 186 L 220 186 Q 210 186 210 176 z" fill="#E8F5E9"/>
+<text x="289.0" y="177" text-anchor="middle" font-size="13" fill="#2E7D32" font-weight="bold">Activity</text>
+<circle cx="289.0" cy="68" r="6" fill="#212121"/>
+<rect x="257.0" y="84" width="64" height="20" rx="10" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<path d="M 289.0 114 L 300.0 125 L 289.0 136 L 278.0 125 z" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<rect x="223.0" y="115" width="36" height="20" rx="10" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<line x1="278.0" y1="125" x2="259.0" y2="125" stroke="#2E7D32" stroke-width="1.5"/>
+<rect x="319.0" y="115" width="36" height="20" rx="10" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<line x1="300.0" y1="125" x2="319.0" y2="125" stroke="#2E7D32" stroke-width="1.5"/>
+<circle cx="289.0" cy="152" r="7" fill="#FFFFFF" stroke="#212121" stroke-width="1.5"/><circle cx="289.0" cy="152" r="4" fill="#212121"/>
+<line x1="289.0" y1="74" x2="289.0" y2="84" stroke="#2E7D32" stroke-width="1.5"/>
+<line x1="289.0" y1="104" x2="289.0" y2="114" stroke="#2E7D32" stroke-width="1.5"/>
+<path d="M 241.0 135 L 241.0 152 L 282.0 152 M 337.0 135 L 337.0 152 L 296.0 152" stroke="#2E7D32" stroke-width="1.5" fill="none"/>
+<text x="289.0" y="222" text-anchor="middle" font-size="15" fill="#2E7D32" font-weight="bold">Which steps,</text>
+<text x="289.0" y="243" text-anchor="middle" font-size="15" fill="#2E7D32" font-weight="bold">in which order?</text>
+<text x="289.0" y="272" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">Notes, page 4</text>
+<rect x="434.0" y="14" width="90" height="24" rx="12" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="1.2"/>
+<text x="479.0" y="31" text-anchor="middle" font-size="12.5" fill="#6A1B9A" font-weight="bold">structure</text>
+<rect x="403" y="57" width="158" height="134" rx="10" fill="#000000" opacity="0.06"/>
+<rect x="400" y="52" width="158" height="134" rx="10" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2"/>
+<path d="M 400 158 L 558 158 L 558 176 Q 558 186 548 186 L 410 186 Q 400 186 400 176 z" fill="#F3E5F5"/>
+<text x="479.0" y="177" text-anchor="middle" font-size="13" fill="#6A1B9A" font-weight="bold">Classes</text>
+<rect x="414" y="66" width="60" height="52" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2"/>
+<rect x="414" y="66" width="60" height="17" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="444" y="79" text-anchor="middle" font-size="10.5" fill="#6A1B9A" font-weight="bold">Court</text>
+<rect x="421" y="90" width="36" height="4" rx="2" fill="#6A1B9A" opacity="0.4"/><rect x="421" y="105" width="44" height="4" rx="2" fill="#6A1B9A" opacity="0.4"/>
+<rect x="486" y="102" width="60" height="52" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2"/>
+<rect x="486" y="102" width="60" height="17" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="516" y="115" text-anchor="middle" font-size="10.5" fill="#6A1B9A" font-weight="bold">Booking</text>
+<rect x="493" y="126" width="36" height="4" rx="2" fill="#6A1B9A" opacity="0.4"/><rect x="493" y="141" width="44" height="4" rx="2" fill="#6A1B9A" opacity="0.4"/>
+<path d="M 474 92 L 516 92 L 516 102" stroke="#6A1B9A" stroke-width="1.8" fill="none"/>
+<text x="480" y="87" text-anchor="start" font-size="10" fill="#6A1B9A">1</text>
+<text x="521" y="101" text-anchor="start" font-size="12" fill="#6A1B9A">*</text>
+<text x="479.0" y="222" text-anchor="middle" font-size="15" fill="#6A1B9A" font-weight="bold">What is it</text>
+<text x="479.0" y="243" text-anchor="middle" font-size="15" fill="#6A1B9A" font-weight="bold">made of?</text>
+<text x="479.0" y="272" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">Notes, page 5</text>
+<rect x="624.0" y="14" width="90" height="24" rx="12" fill="#F5F5F5" stroke="#616161" stroke-width="1.2"/>
+<text x="669.0" y="31" text-anchor="middle" font-size="12.5" fill="#616161" font-weight="bold">behaviour</text>
+<rect x="593" y="57" width="158" height="134" rx="10" fill="#000000" opacity="0.06"/>
+<rect x="590" y="52" width="158" height="134" rx="10" fill="#FFFFFF" stroke="#EF6C00" stroke-width="2"/>
+<path d="M 590 158 L 748 158 L 748 176 Q 748 186 738 186 L 600 186 Q 590 186 590 176 z" fill="#FFF3E0"/>
+<text x="669.0" y="177" text-anchor="middle" font-size="13" fill="#EF6C00" font-weight="bold">Sequence</text>
+<rect x="602" y="64" width="52" height="18" rx="3" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<line x1="628" y1="82" x2="628" y2="158" stroke="#616161" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="684" y="64" width="52" height="18" rx="3" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<line x1="710" y1="82" x2="710" y2="158" stroke="#616161" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="705" y="98" width="10" height="40" fill="#FFFFFF" stroke="#EF6C00" stroke-width="1.5"/>
+<path d="M 628 102 L 702 102" fill="none" stroke="#EF6C00" stroke-width="1.8" marker-end="url(#arrO)"/>
+<path d="M 705 134 L 632 134" fill="none" stroke="#EF6C00" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrO)"/>
+<text x="669.0" y="222" text-anchor="middle" font-size="15" fill="#EF6C00" font-weight="bold">Who sends messages</text>
+<text x="669.0" y="243" text-anchor="middle" font-size="15" fill="#EF6C00" font-weight="bold">to whom?</text>
+<text x="669.0" y="272" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">Notes, page 6</text>
+<rect x="814.0" y="14" width="90" height="24" rx="12" fill="#F5F5F5" stroke="#616161" stroke-width="1.2"/>
+<text x="859.0" y="31" text-anchor="middle" font-size="12.5" fill="#616161" font-weight="bold">behaviour</text>
+<rect x="783" y="57" width="158" height="134" rx="10" fill="#000000" opacity="0.06"/>
+<rect x="780" y="52" width="158" height="134" rx="10" fill="#FFFFFF" stroke="#00838F" stroke-width="2"/>
+<path d="M 780 158 L 938 158 L 938 176 Q 938 186 928 186 L 790 186 Q 780 186 780 176 z" fill="#E0F7FA"/>
+<text x="859.0" y="177" text-anchor="middle" font-size="13" fill="#00838F" font-weight="bold">States</text>
+<circle cx="798" cy="108" r="6" fill="#212121"/>
+<rect x="814" y="94" width="52" height="28" rx="12" fill="#E0F7FA" stroke="#00838F" stroke-width="2"/>
+<text x="840" y="112" text-anchor="middle" font-size="10.5" fill="#00838F" font-weight="bold">Free</text>
+<rect x="876" y="94" width="52" height="28" rx="12" fill="#E0F7FA" stroke="#00838F" stroke-width="2"/>
+<text x="902" y="112" text-anchor="middle" font-size="10.5" fill="#00838F" font-weight="bold">Booked</text>
+<line x1="804" y1="108" x2="811" y2="108" stroke="#212121" stroke-width="1.5"/>
+<path d="M 854 94 Q 872 70 888 92" stroke="#00838F" stroke-width="1.8" fill="none"/>
+<path d="M 888 122 Q 872 148 854 124" stroke="#00838F" stroke-width="1.8" fill="none"/>
+<path d="M 883 85 L 890 95 L 892 83 z" fill="#00838F"/><path d="M 859 131 L 852 121 L 850 133 z" fill="#00838F"/>
+<text x="859.0" y="222" text-anchor="middle" font-size="15" fill="#00838F" font-weight="bold">How does an object</text>
+<text x="859.0" y="243" text-anchor="middle" font-size="15" fill="#00838F" font-weight="bold">change?</text>
+<text x="859.0" y="272" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">Notes, page 7</text>
+</svg>

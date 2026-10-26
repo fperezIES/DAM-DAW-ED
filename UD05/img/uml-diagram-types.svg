@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-label="The 14 UML diagram types grouped into structure and behaviour diagrams; interaction diagrams are a subgroup of behaviour diagrams" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Types of UML diagrams</title>
+<rect x="0" y="0" width="900" height="470" rx="12" fill="#FFFFFF"/>
+<rect x="350" y="16" width="200" height="44" rx="10" fill="#5E35B1"/><text x="450" y="45" text-anchor="middle" font-size="19" fill="#FFFFFF" font-weight="bold">UML diagrams</text>
+<path d="M450,60 V78 H215 V96 M450,78 H665 V96" fill="none" stroke="#757575" stroke-width="2.5"/>
+<rect x="20" y="96" width="390" height="355" rx="12" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/><text x="215" y="126" text-anchor="middle" font-size="19" fill="#5E35B1" font-weight="bold">Structure diagrams</text>
+<text x="215" y="148" text-anchor="middle" font-size="14" fill="#616161" font-style="italic">what the system is</text>
+<rect x="40" y="168" width="170" height="36" rx="18" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/>
+<text x="125.0" y="192" text-anchor="middle" font-size="15" fill="#212121" font-weight="bold">Class ★</text>
+<rect x="220" y="168" width="170" height="36" rx="18" fill="#E1F5FE" stroke="#0277BD" stroke-width="1.5"/>
+<text x="305.0" y="192" text-anchor="middle" font-size="15" fill="#212121">Object</text>
+<rect x="40" y="234" width="170" height="36" rx="18" fill="#E1F5FE" stroke="#0277BD" stroke-width="1.5"/>
+<text x="125.0" y="258" text-anchor="middle" font-size="15" fill="#212121">Component</text>
+<rect x="220" y="234" width="170" height="36" rx="18" fill="#E1F5FE" stroke="#0277BD" stroke-width="1.5"/>
+<text x="305.0" y="258" text-anchor="middle" font-size="15" fill="#212121">Deployment</text>
+<rect x="40" y="300" width="170" height="36" rx="18" fill="#E1F5FE" stroke="#0277BD" stroke-width="1.5"/>
+<text x="125.0" y="324" text-anchor="middle" font-size="15" fill="#212121">Package</text>
+<rect x="220" y="300" width="170" height="36" rx="18" fill="#E1F5FE" stroke="#0277BD" stroke-width="1.5"/>
+<text x="305.0" y="324" text-anchor="middle" font-size="15" fill="#212121">Composite structure</text>
+<rect x="40" y="366" width="170" height="36" rx="18" fill="#E1F5FE" stroke="#0277BD" stroke-width="1.5"/>
+<text x="125.0" y="390" text-anchor="middle" font-size="15" fill="#212121">Profile</text>
+<rect x="430" y="96" width="450" height="355" rx="12" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/><text x="655" y="126" text-anchor="middle" font-size="19" fill="#5E35B1" font-weight="bold">Behaviour diagrams</text>
+<text x="655" y="148" text-anchor="middle" font-size="14" fill="#616161" font-style="italic">what the system does</text>
+<rect x="448" y="166" width="135" height="36" rx="18" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/>
+<text x="515.5" y="190" text-anchor="middle" font-size="15" fill="#212121" font-weight="bold">Use case ★</text>
+<rect x="591" y="166" width="135" height="36" rx="18" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/>
+<text x="658.5" y="190" text-anchor="middle" font-size="15" fill="#212121" font-weight="bold">Activity ★</text>
+<rect x="734" y="166" width="135" height="36" rx="18" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/>
+<text x="801.5" y="190" text-anchor="middle" font-size="15" fill="#212121" font-weight="bold">State machine ★</text>
+<rect x="448" y="222" width="414" height="212" rx="10" fill="#FFFFFF" stroke="#5E35B1" stroke-width="1.5" stroke-dasharray="7 5"/><text x="655" y="250" text-anchor="middle" font-size="17" fill="#5E35B1" font-weight="bold">Interaction diagrams</text>
+<text x="655" y="270" text-anchor="middle" font-size="13.5" fill="#616161" font-style="italic">how objects exchange messages</text>
+<rect x="466" y="288" width="185" height="36" rx="18" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/>
+<text x="558.5" y="312" text-anchor="middle" font-size="15" fill="#212121" font-weight="bold">Sequence ★</text>
+<rect x="661" y="288" width="185" height="36" rx="18" fill="#E1F5FE" stroke="#0277BD" stroke-width="1.5"/>
+<text x="753.5" y="312" text-anchor="middle" font-size="15" fill="#212121">Communication</text>
+<rect x="466" y="354" width="185" height="36" rx="18" fill="#E1F5FE" stroke="#0277BD" stroke-width="1.5"/>
+<text x="558.5" y="378" text-anchor="middle" font-size="15" fill="#212121">Timing</text>
+<rect x="661" y="354" width="185" height="36" rx="18" fill="#E1F5FE" stroke="#0277BD" stroke-width="1.5"/>
+<text x="753.5" y="378" text-anchor="middle" font-size="15" fill="#212121">Interaction overview</text>
+</svg>

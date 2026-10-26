@@ -1,0 +1,1568 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/UD05/7.state.diagrams.html">
+      
+      
+        <link rel="prev" href="6.sequence.diagrams.html">
+      
+      
+      
+      <link rel="icon" href="../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>7. State machine diagrams - Development Environments</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  <link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#7-state-machine-diagrams" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../index.html" title="Development Environments" class="md-header__button md-logo" aria-label="Development Environments" data-md-component="logo">
+      
+  <img src="../img/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Development Environments
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              7. State machine diagrams
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Development Environments" class="md-nav__button md-logo" aria-label="Development Environments" data-md-component="logo">
+      
+  <img src="../img/logo.svg" alt="logo">
+
+    </a>
+    Development Environments
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Development Environments
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD01/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD01
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            UD01
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD01/1.software.and.languages.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Software, languages and compilers
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD01/2.first.steps.java.c.python.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. First steps with Java, C and Python
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD02/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD02
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            UD02
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/1.ide.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Integrated development environments
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/2.vscode.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Visual Studio Code
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/3.intellij.idea.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. IntelliJ IDEA
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/4.other.ides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Other IDEs
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD03/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD03
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            UD03
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/1.software.life.cycle.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Software life cycle
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/2.traditional.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Traditional methodologies
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/3.agile.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. Agile methodologies
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/4.scrum.and.kanban.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Scrum and Kanban
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/5.agile.tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    5. Agile project management tools
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD04/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD04
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            UD04
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/1.version.control.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Version control
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/2.git.basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Git basics
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/3.github.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. Remote repositories and GitHub
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/4.git.branches.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Branches
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/5.github.collaboration.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    5. Collaborating on GitHub
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/6.git.in.the.ide.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    6. Git in the IDE
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked="">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    UD05
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            UD05
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1.requirements.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    1. Requirements
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="2.uml.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    2. Introduction to UML
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="3.use.case.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. Use case diagrams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="4.activity.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    4. Activity diagrams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="5.class.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    5. Class diagrams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="6.sequence.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    6. Sequence diagrams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    7. State machine diagrams
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="7.state.diagrams.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    7. State machine diagrams
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-elements" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Elements
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-example-the-life-of-an-order" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Example: the life of an order
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-composite-states-and-choices" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Composite states and choices
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-how-to-draw-a-state-diagram" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. How to draw a state diagram
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. References
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="7-state-machine-diagrams">7. State machine diagrams<a class="headerlink" href="#7-state-machine-diagrams" title="Permanent link">¶</a></h1>
+<p>Some objects behave differently depending on their situation. An order can be cancelled while it is <em>pending</em>, but not once it has been <em>shipped</em>. A traffic light changes colour in a fixed order. A user account is <em>blocked</em> after three failed logins. A <strong>state machine diagram</strong> (or simply <strong>state diagram</strong>) shows the <strong>states</strong> an object can be in during its life and the <strong>events</strong> that make it change from one state to another.</p>
+<h2 id="1-elements">1. Elements<a class="headerlink" href="#1-elements" title="Permanent link">¶</a></h2>
+<pre class="mermaid"><code>stateDiagram-v2
+    direction LR
+    [*] --&gt; Closed
+    Closed --&gt; Open : open
+    Open --&gt; Closed : close
+    Closed --&gt; Locked : lock [has key]
+    Locked --&gt; Closed : unlock [has key]</code></pre>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Notation</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>State</strong></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/symbols/st-state.svg" data-desc-position="bottom"><img alt="State" src="img/symbols/st-state.svg"></a><br>Rounded rectangle with a name</td>
+<td>A situation in the life of the object that lasts some time: <em>Closed</em>, <em>Locked</em>, <em>Paid</em>. Name it with an adjective or a participle.</td>
+</tr>
+<tr>
+<td><strong>Initial state</strong></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/symbols/st-initial.svg" data-desc-position="bottom"><img alt="Initial state" src="img/symbols/st-initial.svg"></a><br>Filled black circle</td>
+<td>Where the life of the object starts. It points to the first state.</td>
+</tr>
+<tr>
+<td><strong>Final state</strong></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/symbols/st-final.svg" data-desc-position="bottom"><img alt="Final state" src="img/symbols/st-final.svg"></a><br>Circle with a black dot inside</td>
+<td>The object has finished its life (for example, the order is archived). Not all objects have one.</td>
+</tr>
+<tr>
+<td><strong>Transition</strong></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/symbols/st-transition.svg" data-desc-position="bottom"><img alt="Transition" src="img/symbols/st-transition.svg"></a><br>Arrow from one state to another</td>
+<td>A change of state.</td>
+</tr>
+<tr>
+<td><strong>Event</strong></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/symbols/st-label.svg" data-desc-position="bottom"><img alt="Transition with event, guard and action" src="img/symbols/st-label.svg"></a><br>Label of the transition: <code>event [guard] / action</code></td>
+<td>What causes the change: a message, an action of the user, the end of a time.</td>
+</tr>
+<tr>
+<td><strong>Guard</strong></td>
+<td><code>[condition]</code> after the event</td>
+<td>The transition happens only if the condition is true.</td>
+</tr>
+<tr>
+<td><strong>Action</strong></td>
+<td><code>/ action</code> after the event</td>
+<td>Something the object does when the transition happens.</td>
+</tr>
+<tr>
+<td><strong>Choice</strong></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/symbols/st-choice.svg" data-desc-position="bottom"><img alt="Choice" src="img/symbols/st-choice.svg"></a><br>Diamond</td>
+<td>Splits a transition depending on guards (section 3).</td>
+</tr>
+<tr>
+<td><strong>Composite state</strong></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/symbols/st-composite.svg" data-desc-position="bottom"><img alt="Composite state" src="img/symbols/st-composite.svg"></a><br>State that contains other states</td>
+<td>Groups states that share transitions (section 3).</td>
+</tr>
+</tbody>
+</table>
+<p>The complete label of a transition is <strong><code>event [guard] / action</code></strong>, and every part is optional. For example, <code>pay [amount &gt;= total] / sendReceipt</code>: when the <em>pay</em> event happens, if the amount is enough, the object changes state and sends a receipt.</p>
+<p>In the door above, the door starts <strong>closed</strong>. It can be opened and closed. When it is closed, it can be <strong>locked</strong> only if you have the key, and unlocked again in the same way. There is no arrow from <em>Locked</em> to <em>Open</em>: a locked door cannot be opened directly.</p>
+<div class="admonition note">
+<p class="admonition-title">States and activities</p>
+<p>A state can also show what the object does while it is in it: <code>entry / action</code> when it enters, <code>exit / action</code> when it leaves, and <code>do / activity</code> while it stays. For example, a <em>Heating</em> state of an oven: <code>entry / turn on heater</code>, <code>exit / turn off heater</code>.</p>
+</div>
+<h2 id="2-example-the-life-of-an-order">2. Example: the life of an order<a class="headerlink" href="#2-example-the-life-of-an-order" title="Permanent link">¶</a></h2>
+<pre class="mermaid"><code>stateDiagram-v2
+    [*] --&gt; Pending : place order
+    Pending --&gt; Paid : pay [payment accepted] / send receipt
+    Pending --&gt; Cancelled : cancel
+    Pending --&gt; Cancelled : after 3 days
+    Paid --&gt; Shipped : ship / send tracking number
+    Paid --&gt; Cancelled : cancel / refund
+    Shipped --&gt; Delivered : deliver
+    Delivered --&gt; Returned : return [less than 30 days] / refund
+    Delivered --&gt; [*]
+    Returned --&gt; [*]
+    Cancelled --&gt; [*]</code></pre>
+<ul>
+<li>An order is created <strong>pending</strong> when the customer places it.</li>
+<li>From <em>Pending</em> it can be <strong>paid</strong> (if the payment is accepted, a receipt is sent) or <strong>cancelled</strong>, by the customer or automatically after 3 days. <em>after 3 days</em> is a <strong>time event</strong>.</li>
+<li>A paid order can still be cancelled, with a refund, until it is <strong>shipped</strong>.</li>
+<li>A <strong>delivered</strong> order can be <strong>returned</strong> within 30 days.</li>
+<li>Once delivered, returned or cancelled, the life of the order ends.</li>
+</ul>
+<div class="admonition question">
+<p class="admonition-title">Exercise 1</p>
+<p>Answer using the order diagram:</p>
+<ol>
+<li>Can a shipped order be cancelled?</li>
+<li>What happens if the customer tries to pay but the payment is rejected?</li>
+<li>In which transitions is money returned to the customer?</li>
+<li>A customer receives an order and wants to return it 45 days later. Is it possible according to the diagram?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<ol>
+<li>No. There is no transition from <em>Shipped</em> to <em>Cancelled</em>.</li>
+<li>The guard <code>[payment accepted]</code> is false, so the transition does not happen: the order stays <em>Pending</em>.</li>
+<li><em>Paid → Cancelled</em> and <em>Delivered → Returned</em> (both with the action <code>refund</code>).</li>
+<li>No. The guard <code>[less than 30 days]</code> is false.</li>
+</ol>
+</details>
+<h2 id="3-composite-states-and-choices">3. Composite states and choices<a class="headerlink" href="#3-composite-states-and-choices" title="Permanent link">¶</a></h2>
+<p>A <strong>composite state</strong> contains other states inside. It is used when a group of states shares the same transitions. A <strong>choice</strong> (◇) splits a transition depending on guards, like a decision in an activity diagram.</p>
+<pre class="mermaid"><code>stateDiagram-v2
+    state check &lt;&lt;choice&gt;&gt;
+    [*] --&gt; Off
+    Off --&gt; On : power button
+    state On {
+        [*] --&gt; Stopped
+        Stopped --&gt; Playing : play
+        Playing --&gt; Paused : pause
+        Paused --&gt; Playing : play
+        Playing --&gt; Stopped : stop
+        Paused --&gt; Stopped : stop
+    }
+    On --&gt; Off : power button
+    On --&gt; check : battery low
+    check --&gt; Off : [charger not connected]
+    check --&gt; On : [charger connected]</code></pre>
+<p>The music player can be <em>Off</em> or <em>On</em>. Inside <em>On</em> there are three states: <em>Stopped</em>, <em>Playing</em> and <em>Paused</em>. The <strong>power button</strong> transition leaves the composite state from <strong>any</strong> of its inner states, so you do not need to draw it three times.</p>
+<h2 id="4-how-to-draw-a-state-diagram">4. How to draw a state diagram<a class="headerlink" href="#4-how-to-draw-a-state-diagram" title="Permanent link">¶</a></h2>
+<ol>
+<li>Choose <strong>one class</strong> whose behaviour depends on its state (orders, accounts, documents, devices…). Not every class needs a state diagram.</li>
+<li>List its <strong>states</strong>: situations that last some time and in which the object reacts differently.</li>
+<li>Decide the <strong>initial state</strong> and, if there is one, the <strong>final state</strong>.</li>
+<li>For each state, ask: <em>which events can happen here, and where do they lead?</em> Add the guards and actions.</li>
+<li>Check that every state can be reached and that there are no missing transitions (for example, a way out of every state, except final ones).</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">State diagram or activity diagram?</p>
+<p>An <strong>activity diagram</strong> describes the <strong>steps of a process</strong>: the boxes are <strong>actions</strong> (<em>Validate data</em>). A <strong>state diagram</strong> describes the <strong>situations of an object</strong>: the boxes are <strong>states</strong> (<em>Validated</em>), and it stays in them until an <strong>event</strong> happens.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Exercise 2</p>
+<p>Draw the state diagram of a <strong>traffic light</strong> for cars: it starts in red; after 30 seconds it changes to green; after 25 seconds, to amber; after 5 seconds, back to red. The police can switch it to a <strong>flashing amber</strong> mode at any time, and switch it back to normal operation, which starts in red.</p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 2</summary>
+<pre class="mermaid"><code>stateDiagram-v2
+    [*] --&gt; Normal
+    state Normal {
+        [*] --&gt; Red
+        Red --&gt; Green : after 30 s
+        Green --&gt; Amber : after 25 s
+        Amber --&gt; Red : after 5 s
+    }
+    Normal --&gt; FlashingAmber : switch mode
+    FlashingAmber --&gt; Normal : switch mode</code></pre>
+<p>The composite state <em>Normal</em> avoids drawing a <em>switch mode</em> transition from each colour. When it returns to <em>Normal</em>, it starts in its initial state, <em>Red</em>.</p>
+</details>
+<div class="admonition question">
+<p class="admonition-title">Exercise 3</p>
+<p>Draw the state diagram of a <strong>user account</strong>:</p>
+<p><em>When a user registers, the account is pending until they click the link in the confirmation email. Then it becomes active. If the user fails to log in 3 times in a row, the account is blocked; an administrator can unblock it. An active account can be deactivated by the user and reactivated later. An administrator can delete an account in any state, and then it disappears.</em></p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 3</summary>
+<pre class="mermaid"><code>stateDiagram-v2
+    [*] --&gt; Registered : register / send confirmation email
+    state Registered {
+        [*] --&gt; Pending
+        Pending --&gt; Active : confirm email
+        Active --&gt; Blocked : failed login [attempts == 3]
+        Blocked --&gt; Active : unblock / attempts = 0
+        Active --&gt; Deactivated : deactivate
+        Deactivated --&gt; Active : reactivate
+    }
+    Registered --&gt; [*] : delete</code></pre>
+<p>The composite state <em>Registered</em> groups the four states of an existing account, so a single <em>delete</em> transition works from any of them. To count the failed attempts, you could add a <strong>self-transition</strong> on <em>Active</em>: <code>failed login [attempts &lt; 3] / attempts++</code>.</p>
+</details>
+<div class="admonition question">
+<p class="admonition-title">Exercise 4</p>
+<p>In UD03 you used a Kanban board in GitHub Projects, and in UD04 you used pull requests. Draw the state diagram of a <strong>pull request</strong> on GitHub: it is created as a <strong>draft</strong> or as <strong>open</strong>; a draft can be marked as ready for review; an open <abbr title="Pull Request">PR</abbr> can be <strong>approved</strong> or have <strong>changes requested</strong> by a reviewer; when the author pushes new commits after changes are requested, it goes back to open; an approved <abbr title="Pull Request">PR</abbr> can be <strong>merged</strong>; a <abbr title="Pull Request">PR</abbr> can be <strong>closed</strong> without merging at any time before it is merged, and <strong>reopened</strong> later.</p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 4</summary>
+<pre class="mermaid"><code>stateDiagram-v2
+    [*] --&gt; Draft : create as draft
+    [*] --&gt; Open : create
+    Draft --&gt; Open : ready for review
+    Open --&gt; Approved : approve
+    Open --&gt; ChangesRequested : request changes
+    ChangesRequested --&gt; Open : push commits
+    Approved --&gt; Merged : merge
+    Draft --&gt; Closed : close
+    Open --&gt; Closed : close
+    ChangesRequested --&gt; Closed : close
+    Approved --&gt; Closed : close
+    Closed --&gt; Open : reopen
+    Merged --&gt; [*]</code></pre>
+</details>
+<h2 id="5-references">5. References<a class="headerlink" href="#5-references" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://www.uml-diagrams.org/state-machine-diagrams.html"><abbr title="Unified Modeling Language">UML</abbr> state machine diagrams</a> (uml-diagrams.org).</li>
+<li><a href="https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-state-machine-diagram/">State machine diagram tutorial</a> (Visual Paradigm).</li>
+<li><a href="https://mermaid.js.org/syntax/stateDiagram.html">State diagrams in Mermaid</a> and <a href="https://plantuml.com/state-diagram">in PlantUML</a>.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer">
+        
+          
+          <a href="6.sequence.diagrams.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. Sequence diagrams">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                6. Sequence diagrams
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2026-2027 Francisco Pérez
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["navigation.instant", "navigation.top", "navigation.tracking", "toc.integrate", "toc.follow", "navigation.footer", "content.tooltips", "navigation.indexes", "content.code.annotate", "announce.dismiss", "content.code.copy"], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.50899def.min.js"></script>
+      
+        <script src="../js/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

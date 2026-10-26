@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-label="Two families of UML tools: graphical editors, where you draw with the mouse (draw.io, Visual Paradigm, StarUML), and diagrams as code, where you write text and the tool draws it (PlantUML, Mermaid). draw.io can import PlantUML code" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Two families of UML tools: graphical editors, where you draw with the mouse (draw.io, Visual Paradigm, StarUML), and diagrams as code, where you write text and the tool draws it (PlantUML, Mermaid). draw.io can import PlantUML code</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="960" height="390" rx="12" fill="#FFFFFF"/>
+<rect x="20" y="20" width="440" height="270" rx="14" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<rect x="47" y="39" width="22" height="34" rx="11" fill="#FFFFFF" stroke="#0277BD" stroke-width="3"/>
+<path d="M 47 53 L 69 53 M 58 39 L 58 53" stroke="#0277BD" stroke-width="2.5"/>
+<rect x="56" y="44" width="4" height="6" rx="2" fill="#0277BD"/>
+<text x="84" y="63" text-anchor="start" font-size="18" fill="#0277BD" font-weight="bold">Graphical editors</text>
+<rect x="45" y="92" width="60" height="140" rx="6" fill="#FFFFFF" stroke="#616161" stroke-width="1.2"/>
+<circle cx="75" cy="104" r="6" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<path d="M 75 110 L 75 130 M 64 117 L 86 117 M 75 130 L 66 144 M 75 130 L 84 144" stroke="#0277BD" stroke-width="2" fill="none" stroke-linecap="round"/>
+<ellipse cx="75" cy="172" rx="22" ry="10" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<rect x="56" y="195" width="38" height="24" rx="2" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<rect x="135" y="92" width="300" height="140" rx="6" fill="#FFFFFF" stroke="#616161" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="175" cy="125" r="6" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<path d="M 175 131 L 175 151 M 164 138 L 186 138 M 175 151 L 166 165 M 175 151 L 184 165" stroke="#0277BD" stroke-width="2" fill="none" stroke-linecap="round"/>
+<ellipse cx="335" cy="150" rx="62" ry="22" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="335" y="155" text-anchor="middle" font-size="13" fill="#0277BD" font-weight="bold">Book court</text>
+<line x1="188" y1="150" x2="273" y2="150" stroke="#0277BD" stroke-width="2"/>
+<path d="M 98 172 Q 190 225 266 170" fill="none" stroke="#757575" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<text x="240" y="260" text-anchor="middle" font-size="15" fill="#212121" font-weight="bold">You draw with the mouse</text>
+<text x="240" y="280" text-anchor="middle" font-size="13" fill="#616161" font-style="italic">draw.io · Visual Paradigm · StarUML</text>
+<rect x="500" y="20" width="440" height="270" rx="14" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<path d="M 531 45 L 521 56 L 531 67 M 549 45 L 559 56 L 549 67 M 544 42 L 536 70" stroke="#6A1B9A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="570" y="63" text-anchor="start" font-size="18" fill="#6A1B9A" font-weight="bold">Diagrams as code</text>
+<rect x="518" y="92" width="236" height="140" rx="6" fill="#263238"/>
+<text x="530" y="124" text-anchor="start" font-size="12.5" fill="#80CBC4" font-family="Roboto Mono, Consolas, monospace">@startuml</text>
+<text x="530" y="150" text-anchor="start" font-size="12.5" fill="#ECEFF1" font-family="Roboto Mono, Consolas, monospace">actor Customer</text>
+<text x="530" y="176" text-anchor="start" font-size="12.5" fill="#ECEFF1" font-family="Roboto Mono, Consolas, monospace">Customer --&gt; (Book court)</text>
+<text x="530" y="202" text-anchor="start" font-size="12.5" fill="#80CBC4" font-family="Roboto Mono, Consolas, monospace">@enduml</text>
+<path d="M 760 162 L 786 162" fill="none" stroke="#6A1B9A" stroke-width="2.5" marker-end="url(#arrP)"/>
+<rect x="792" y="92" width="132" height="140" rx="6" fill="#FFFFFF" stroke="#616161" stroke-width="1.2"/>
+<circle cx="810" cy="125" r="6" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2"/>
+<path d="M 810 131 L 810 151 M 799 138 L 821 138 M 810 151 L 801 165 M 810 151 L 819 165" stroke="#6A1B9A" stroke-width="2" fill="none" stroke-linecap="round"/>
+<ellipse cx="878" cy="150" rx="38" ry="18" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="878" y="147" text-anchor="middle" font-size="11" fill="#6A1B9A" font-weight="bold">Book</text>
+<text x="878" y="160" text-anchor="middle" font-size="11" fill="#6A1B9A" font-weight="bold">court</text>
+<line x1="822" y1="150" x2="840" y2="150" stroke="#6A1B9A" stroke-width="2"/>
+<text x="720" y="260" text-anchor="middle" font-size="15" fill="#212121" font-weight="bold">You write text, the tool draws it</text>
+<text x="720" y="280" text-anchor="middle" font-size="13" fill="#616161" font-style="italic">PlantUML · Mermaid</text>
+<path d="M 720 294 Q 720 340 480 340 Q 240 340 240 300" fill="none" stroke="#EF6C00" stroke-width="2.5" marker-end="url(#arrO)"/>
+<rect x="275" y="326" width="410" height="30" rx="15" fill="#FFF3E0" stroke="#EF6C00" stroke-width="1.5"/>
+<text x="480" y="347" text-anchor="middle" font-size="14" fill="#EF6C00" font-weight="bold">draw.io imports PlantUML: write it, then arrange it</text>
+</svg>

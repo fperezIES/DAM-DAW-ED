@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" width="700" height="260" role="img" aria-label="Extend relationship: ask for an extra bed sometimes extends reserve room" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Extend relationship: ask for an extra bed sometimes extends reserve room</title>
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#5E35B1" stroke-width="1.6"/></marker>
+<marker id="tri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" orient="auto"><path d="M1,1 L13,7 L1,13 z" fill="#FFFFFF" stroke="#212121" stroke-width="1.3"/></marker>
+</defs>
+<rect x="0" y="0" width="700" height="260" rx="12" fill="#FFFFFF"/>
+<rect x="170" y="20" width="510" height="220" rx="6" fill="#FAFAFA" stroke="#616161" stroke-width="1.8"/>
+<text x="182.0" y="44.0" text-anchor="start" font-size="15" fill="#212121" font-weight="bold">Hotel booking</text>
+<line x1="97.0" y1="123.6" x2="220.1" y2="127.1" stroke="#212121" stroke-width="1.6"/>
+<line x1="483.0" y1="130.0" x2="420.0" y2="130.0" stroke="#5E35B1" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<ellipse cx="320" cy="130" rx="100" ry="58" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="320.0" y="108.0" text-anchor="middle" font-size="14" fill="#212121">Reserve room</text>
+<text x="320.0" y="126.0" text-anchor="middle" font-size="14" fill="#212121">—</text>
+<text x="320.0" y="144.0" text-anchor="middle" font-size="14" fill="#212121">extension points:</text>
+<text x="320.0" y="162.0" text-anchor="middle" font-size="14" fill="#212121">extra bed</text>
+<ellipse cx="565" cy="130" rx="82" ry="34" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="565.0" y="126.0" text-anchor="middle" font-size="14" fill="#212121">Ask for</text>
+<text x="565.0" y="144.0" text-anchor="middle" font-size="14" fill="#212121">extra bed</text>
+<g stroke="#212121" stroke-width="2" fill="none"><circle cx="75" cy="95" r="10" fill="#FFFFFF"/><line x1="75" y1="105" x2="75" y2="135"/><line x1="57" y1="115" x2="93" y2="115"/><line x1="75" y1="135" x2="61" y2="157"/><line x1="75" y1="135" x2="89" y2="157"/></g>
+<text x="75.0" y="177.0" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Guest</text>
+<rect x="416.1" y="101.0" width="70.8" height="20" rx="4" fill="#FFFFFF"/>
+<text x="451.5" y="116.0" text-anchor="middle" font-size="13" fill="#5E35B1" font-weight="bold">«extend»</text>
+</svg>
