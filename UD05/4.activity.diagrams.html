@@ -11,7 +11,7 @@
         <link rel="prev" href="3.use.case.diagrams.html">
       
       
-        <link rel="next" href="5.class.diagrams.html">
+        <link rel="next" href="5.state.diagrams.html">
       
       
       <link rel="icon" href="../img/logo.svg">
@@ -1124,6 +1124,21 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="1. Elements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-rules-for-a-correct-diagram" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.1. Rules for a correct diagram
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1211,12 +1226,12 @@
   
   
     <li class="md-nav__item">
-      <a href="5.class.diagrams.html" class="md-nav__link">
+      <a href="5.state.diagrams.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    5. Class diagrams
+    5. State machine diagrams
     
   </span>
   
@@ -1234,12 +1249,12 @@
   
   
     <li class="md-nav__item">
-      <a href="6.sequence.diagrams.html" class="md-nav__link">
+      <a href="6.class.diagrams.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    6. Sequence diagrams
+    6. Class diagrams
     
   </span>
   
@@ -1257,12 +1272,12 @@
   
   
     <li class="md-nav__item">
-      <a href="7.state.diagrams.html" class="md-nav__link">
+      <a href="7.sequence.diagrams.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    7. State machine diagrams
+    7. Sequence diagrams
     
   </span>
   
@@ -1364,10 +1379,127 @@
 </tr>
 </tbody>
 </table>
-<div class="admonition warning">
-<p class="admonition-title">Guards must cover every case</p>
-<p>The guards of a decision must be complete and must not overlap: if one output is <code>[age &gt;= 18]</code>, the other must be <code>[age &lt; 18]</code> (or <code>[else]</code>), never <code>[age &lt; 20]</code>.</p>
+<h3 id="11-rules-for-a-correct-diagram">1.1. Rules for a correct diagram<a class="headerlink" href="#11-rules-for-a-correct-diagram" title="Permanent link">¶</a></h3>
+<p>A diagram can look right and still mean something different from what you wanted. These rules make each diagram have <strong>only one possible reading</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Initial node</strong></td>
+<td>Exactly <strong>one</strong>. It has one outgoing flow and no incoming flows.</td>
+</tr>
+<tr>
+<td><strong>Final node</strong></td>
+<td>At least <strong>one</strong>. It has incoming flows and no outgoing flows. <strong>Every path</strong> must reach a final node: no dead ends.</td>
+</tr>
+<tr>
+<td><strong>Action</strong></td>
+<td>Only <strong>one outgoing</strong> flow. To choose a path, use a decision; to do things at the same time, a fork. It can have several incoming flows (for example, when a loop goes back to it).</td>
+</tr>
+<tr>
+<td><strong>Decision</strong></td>
+<td>One incoming flow and two or more outgoing flows. <strong>Each</strong> outgoing flow has a <strong>guard</strong>. The guards cover every case and do not overlap: <code>[age &gt;= 18]</code> and <code>[age &lt; 18]</code> (or <code>[else]</code>), never <code>[age &lt; 20]</code>.</td>
+</tr>
+<tr>
+<td><strong>Merge</strong></td>
+<td>Two or more incoming flows and one outgoing flow, without guards.</td>
+</tr>
+<tr>
+<td><strong>Fork and join</strong></td>
+<td>A fork has one incoming flow and several outgoing ones; a join, the opposite. Every fork is closed with a <strong>join</strong>; every decision, with a <strong>merge</strong> (or with final nodes).</td>
+</tr>
+<tr>
+<td><strong>Control flow</strong></td>
+<td>Always with an <strong>arrow</strong>. Guards appear only on the flows that leave a decision.</td>
+</tr>
+<tr>
+<td><strong>Partition</strong></td>
+<td>Each action is in exactly <strong>one</strong> partition.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Why only one flow out of an action?</p>
+<p>In <abbr title="Unified Modeling Language">UML</abbr>, if two flows leave an action, <strong>both</strong> paths start at the same time, as after a fork. If you want to <strong>choose</strong> one of them, you need a decision with its guards. This is the most common mistake in activity diagrams.</p>
 </div>
+<div class="admonition tip">
+<p class="admonition-title">Several flows into an action</p>
+<p>They are accepted, and many diagrams use them for loops. Strict <abbr title="Unified Modeling Language">UML</abbr> 2 reads them as "wait for all of them", so some tools and teams prefer to add a <strong>merge</strong> before the action to avoid any doubt.</p>
+</div>
+<figure>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/act-mistakes.svg" data-desc-position="bottom"><img alt="Four common mistakes in activity diagrams and how to correct them: an action with two exits, guards that do not cover every case, a decision closed with a join, and a path that does not reach a final node" src="img/act-mistakes.svg"></a></p>
+<figcaption>
+<p>On the left, the mistake; on the right, the correct version.</p>
+</figcaption>
+</figure>
+<div class="admonition question">
+<p class="admonition-title">Exercise 1</p>
+<p>This diagram describes how a shop processes an order. Find the <strong>four</strong> mistakes and explain how to correct each one.</p>
+<pre class="mermaid"><code>flowchart TD
+    start@{ shape: sm-circ }
+    A(Enter order)
+    B(Check stock)
+    C(Reserve products)
+    D(Show 'no stock')
+    E(Calculate total)
+    Q{ }
+    G(Free shipping)
+    H(Add shipping cost)
+    J@{ shape: fork }
+    K(Confirm order)
+    stop@{ shape: fr-circ }
+    start --&gt; A --&gt; B
+    B --&gt; C
+    B --&gt; D
+    C --&gt; E --&gt; Q
+    Q --&gt;|"[total &gt; 50]"| G --&gt; J
+    Q --&gt;|"[total &lt; 50]"| H --&gt; J
+    J --&gt; K --&gt; stop
+    classDef dot fill:#212121,stroke:#212121
+    classDef final fill:#212121,stroke:#fff
+    class start,J dot
+    class stop final</code></pre>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<ol>
+<li><em>Check stock</em> has <strong>two outgoing flows</strong>: both paths would start at the same time. Add a decision with the guards <code>[in stock]</code> and <code>[no stock]</code>.</li>
+<li><em>Show 'no stock'</em> is a <strong>dead end</strong>. Connect it to a final node.</li>
+<li>The guards <code>[total &gt; 50]</code> and <code>[total &lt; 50]</code> <strong>do not cover every case</strong>: what happens if the total is exactly 50? Use <code>[total &gt; 50]</code> and <code>[else]</code> (or <code>[total &lt;= 50]</code>).</li>
+<li>The decision is closed with a <strong>join</strong>, which waits for both paths: only one arrives, so the order is never confirmed. Use a <strong>merge</strong>.</li>
+</ol>
+<pre class="mermaid"><code>flowchart TD
+    start@{ shape: sm-circ }
+    A(Enter order)
+    B(Check stock)
+    S{ }
+    C(Reserve products)
+    D(Show 'no stock')
+    E(Calculate total)
+    Q{ }
+    G(Free shipping)
+    H(Add shipping cost)
+    M{ }
+    K(Confirm order)
+    stop@{ shape: fr-circ }
+    stop2@{ shape: fr-circ }
+    start --&gt; A --&gt; B --&gt; S
+    S --&gt;|"[in stock]"| C
+    S --&gt;|"[no stock]"| D --&gt; stop2
+    C --&gt; E --&gt; Q
+    Q --&gt;|"[total &gt; 50]"| G --&gt; M
+    Q --&gt;|"[else]"| H --&gt; M
+    M --&gt; K --&gt; stop
+    classDef dot fill:#212121,stroke:#212121
+    classDef final fill:#212121,stroke:#fff
+    class start dot
+    class stop,stop2 final</code></pre>
+</details>
 <h2 id="2-examples">2. Examples<a class="headerlink" href="#2-examples" title="Permanent link">¶</a></h2>
 <h3 id="21-validate-user-and-password">2.1. Validate user and password<a class="headerlink" href="#21-validate-user-and-password" title="Permanent link">¶</a></h3>
 <pre class="mermaid"><code>flowchart TD
@@ -1466,7 +1598,7 @@
     class start dot
     class stop final</code></pre>
 <div class="admonition question">
-<p class="admonition-title">Exercise 1</p>
+<p class="admonition-title">Exercise 2</p>
 <p>Read the diagram of section 2.3 and answer:</p>
 <ol>
 <li>Can the order be shipped before the invoice is issued? Why?</li>
@@ -1475,7 +1607,7 @@
 </ol>
 </div>
 <details class="success">
-<summary>Solution: Exercise 1</summary>
+<summary>Solution: Exercise 2</summary>
 <ol>
 <li>No. <em>Ship order</em> comes after the <strong>join</strong>, which waits until <em>Prepare package</em> and <em>Issue invoice</em> have both finished.</li>
 <li>After 3 days without payment, the order is cancelled and the process ends.</li>
@@ -1540,7 +1672,7 @@
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="p">}</span><span class="w">                                     </span><span class="c1">// Merge</span>
 </span></code></pre></div>
 <div class="admonition question">
-<p class="admonition-title">Exercise 2</p>
+<p class="admonition-title">Exercise 3</p>
 <p>Draw the activity diagram of each program:</p>
 <ol>
 <li>It asks for numbers until the user types an odd number.</li>
@@ -1549,7 +1681,7 @@
 </ol>
 </div>
 <details class="success">
-<summary>Solution: Exercise 2</summary>
+<summary>Solution: Exercise 3</summary>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:3"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><input id="__tabbed_1_3" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">1. Until odd</label><label for="__tabbed_1_2">2. Positives and negatives</label><label for="__tabbed_1_3">3. Three attempts</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
@@ -1612,11 +1744,11 @@
 </div>
 </details>
 <div class="admonition question">
-<p class="admonition-title">Exercise 3</p>
+<p class="admonition-title">Exercise 4</p>
 <p>Draw the activity diagram of the use case <em>Request loan</em> of the cultural organisation (exercise 5 of the use case page), including the alternative flows. Use two partitions: <em>User</em> and <em>System</em>.</p>
 </div>
 <details class="success">
-<summary>Solution: Exercise 3</summary>
+<summary>Solution: Exercise 4</summary>
 <pre class="mermaid"><code>flowchart TD
     subgraph User
         start@{ shape: sm-circ }
@@ -1701,13 +1833,13 @@
         
         
           
-          <a href="5.class.diagrams.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. Class diagrams">
+          <a href="5.state.diagrams.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. State machine diagrams">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                5. Class diagrams
+                5. State machine diagrams
               </div>
             </div>
             <div class="md-footer__button md-icon">

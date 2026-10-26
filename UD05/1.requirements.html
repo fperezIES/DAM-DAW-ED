@@ -1244,12 +1244,12 @@
   
   
     <li class="md-nav__item">
-      <a href="5.class.diagrams.html" class="md-nav__link">
+      <a href="5.state.diagrams.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    5. Class diagrams
+    5. State machine diagrams
     
   </span>
   
@@ -1267,12 +1267,12 @@
   
   
     <li class="md-nav__item">
-      <a href="6.sequence.diagrams.html" class="md-nav__link">
+      <a href="6.class.diagrams.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    6. Sequence diagrams
+    6. Class diagrams
     
   </span>
   
@@ -1290,12 +1290,12 @@
   
   
     <li class="md-nav__item">
-      <a href="7.state.diagrams.html" class="md-nav__link">
+      <a href="7.sequence.diagrams.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    7. State machine diagrams
+    7. Sequence diagrams
     
   </span>
   
@@ -1609,7 +1609,40 @@
 </tr>
 </tbody>
 </table>
-<p>Each requirement gets an <strong>identifier</strong> so it can be referenced from the design, the code and the tests: <code>FR-01</code>, <code>FR-02</code>… for functional requirements and <code>NFR-01</code>… for non-functional ones. Following a requirement from its origin to the code and the tests that check it is called <strong>traceability</strong>.</p>
+<p>Each requirement gets an <strong>identifier</strong> so it can be referenced from the design, the code and the tests: <code>FR-01</code>, <code>FR-02</code>… for functional requirements, <code>NFR-01</code>… for non-functional ones and <code>SR-01</code>… for system requirements. Following a requirement from its origin to the code and the tests that check it is called <strong>traceability</strong>.</p>
+<p>There is rarely time to build everything at once, so each requirement also gets a <strong>priority</strong>. A common method is <strong>MoSCoW</strong>, from the initials of its four levels:</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Must</strong></td>
+<td>Essential: without it, the system is useless.</td>
+<td><em>Customers can pay by card.</em></td>
+</tr>
+<tr>
+<td><strong>Should</strong></td>
+<td>Important, but the system works without it.</td>
+<td><em>Customers receive an email when the order is shipped.</em></td>
+</tr>
+<tr>
+<td><strong>Could</strong></td>
+<td>Desirable, only if there is time.</td>
+<td><em>Customers can save products in a wish list.</em></td>
+</tr>
+<tr>
+<td><strong>Won't</strong></td>
+<td>Agreed to leave it out this time.</td>
+<td><em>Payment with cryptocurrencies.</em></td>
+</tr>
+</tbody>
+</table>
+<p>Finally, a verifiable requirement can include its <strong>acceptance criterion</strong>: the check that proves it is met. For example, <em><abbr title="Functional Requirement">FR</abbr>-07. Customers can cancel an order until it is shipped</em> has the criterion <em>trying to cancel a shipped order shows an error and the order does not change</em>.</p>
 <figure>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/traceability.svg" data-desc-position="bottom"><img alt="Traceability: the requirement FR-03 is linked to its design, its code and its test, in both directions" src="img/traceability.svg"></a></p>
 <figcaption>

@@ -1085,12 +1085,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../5.class.diagrams.html" class="md-nav__link">
+      <a href="../5.state.diagrams.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    5. Class diagrams
+    5. State machine diagrams
     
   </span>
   
@@ -1108,12 +1108,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../6.sequence.diagrams.html" class="md-nav__link">
+      <a href="../6.class.diagrams.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    6. Sequence diagrams
+    6. Class diagrams
     
   </span>
   
@@ -1131,12 +1131,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../7.state.diagrams.html" class="md-nav__link">
+      <a href="../7.sequence.diagrams.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    7. State machine diagrams
+    7. Sequence diagrams
     
   </span>
   
@@ -1581,22 +1581,23 @@
 <ul>
 <li><strong>ID</strong>: <code>FR-nn</code>, <code>NFR-nn</code> and <code>SR-nn</code>.</li>
 <li><strong>Priority</strong> with the <strong>MoSCoW</strong> method: <em>Must</em> (essential), <em>Should</em> (important), <em>Could</em> (desirable if there is time), <em>Won't</em> (agreed to leave out this time).</li>
-<li><strong>Acceptance criterion</strong>: how you would check it. Requirements must be <strong>verifiable</strong> (UD05, page 1).</li>
-<li>The rules of <strong>your variant</strong> must appear.</li>
+<li><strong>Acceptance criterion</strong>: how you would check it. Requirements must be <strong>verifiable</strong>.</li>
 </ul>
+<p>Identifiers, MoSCoW and acceptance criteria are explained in <a href="../1.requirements.html#4-writing-good-requirements">UD05, page 1, section 4</a>.
+- The rules of <strong>your variant</strong> must appear.</p>
 <h3 id="33-part-3-use-cases-2-points">3.3. Part 3: Use cases (2 points)<a class="headerlink" href="#33-part-3-use-cases-2-points" title="Permanent link">¶</a></h3>
 <p>In <code>3-use-cases.md</code>:</p>
 <ol>
 <li>The <strong>use case diagram</strong> of the whole system, with all the actors (including staff and external systems) and the <code>«include»</code> and <code>«extend»</code> relationships that make sense.</li>
-<li>The <strong>specification</strong> of two use cases: <strong>Book a court</strong> and one more of your choice that depends on your variant (for example, <em>Cancel booking</em>, <em>Register payment at reception</em>, <em>Join waiting list</em> or <em>Buy voucher</em>). Use the table of UD05, page 3: actors, preconditions, main flow, alternative flows and postconditions.</li>
+<li>The <strong>specification</strong> of two use cases: <strong>Book a court</strong> and one more of your choice that depends on your variant (for example, <em>Cancel booking</em>, <em>Register payment at reception</em>, <em>Join waiting list</em> or <em>Buy voucher</em>). Use the table of <a href="../3.use.case.diagrams.html#3-describing-a-use-case">UD05, page 3</a>: actors, preconditions, main flow, alternative flows and postconditions.</li>
 </ol>
 <h3 id="34-part-4-activity-diagram-1-point">3.4. Part 4: Activity diagram (1 point)<a class="headerlink" href="#34-part-4-activity-diagram-1-point" title="Permanent link">¶</a></h3>
 <p>In <code>diagrams/</code>, the <strong>activity diagram</strong> of the use case <strong>Book a court</strong>, consistent with its specification: same steps, same alternative flows, with decisions and guards. It must apply the rules of your variant (limit of bookings, payment…). Use partitions for the user and the system.</p>
-<h3 id="35-part-5-class-and-state-diagrams-25-points">3.5. Part 5: Class and state diagrams (2.5 points)<a class="headerlink" href="#35-part-5-class-and-state-diagrams-25-points" title="Permanent link">¶</a></h3>
+<h3 id="35-part-5-state-and-class-diagrams-25-points">3.5. Part 5: State and class diagrams (2.5 points)<a class="headerlink" href="#35-part-5-state-and-class-diagrams-25-points" title="Permanent link">¶</a></h3>
 <p>In <code>diagrams/</code>:</p>
 <ol>
+<li>The <strong>state machine diagram</strong> of a <strong>booking</strong> (1 point): from when it is created until it ends, with events, guards and actions (<code>event [guard] / action</code>). It depends a lot on your variant.</li>
 <li>The <strong>class diagram</strong> of the system (1.5 points): classes, main attributes (the spreadsheet will help you), relationships and multiplicities. Methods are not required, but you can add the most important ones. Your variant needs some specific classes or attributes.</li>
-<li>The <strong>state machine diagram</strong> of a <strong>booking</strong> (1 point): from when it is created until it ends, with events, guards and actions. It depends a lot on your variant.</li>
 </ol>
 <h3 id="36-part-6-review-of-an-ai-generated-analysis-1-point">3.6. Part 6: Review of an <abbr title="Artificial Intelligence">AI</abbr>-generated analysis (1 point)<a class="headerlink" href="#36-part-6-review-of-an-ai-generated-analysis-1-point" title="Permanent link">¶</a></h3>
 <p>A colleague asked an <abbr title="Artificial Intelligence">AI</abbr> to analyse this project, and pasted the result below. It looks professional, but it contains <strong>12 errors</strong> of different kinds: wrongly classified requirements, requirements that cannot be verified, things the client never asked for, decisions that contradict the dossier, a security problem, and mistakes in the <abbr title="Unified Modeling Language">UML</abbr>.</p>
@@ -1763,7 +1764,17 @@
 <td style="text-align: center;">0.5</td>
 </tr>
 <tr>
-<td><strong>5. Class and state</strong></td>
+<td><strong>5. State and class</strong></td>
+<td>State diagram of the booking: complete states, events, guards and actions</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td></td>
+<td>The state diagram follows the rules of the variant</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td></td>
 <td>Classes and attributes come from the dossier and the spreadsheet</td>
 <td style="text-align: center;">0.5</td>
 </tr>
@@ -1775,16 +1786,6 @@
 <tr>
 <td></td>
 <td>Includes the elements specific to the variant</td>
-<td style="text-align: center;">0.5</td>
-</tr>
-<tr>
-<td></td>
-<td>State diagram of the booking: complete states, events and guards</td>
-<td style="text-align: center;">0.5</td>
-</tr>
-<tr>
-<td></td>
-<td>The state diagram follows the rules of the variant</td>
 <td style="text-align: center;">0.5</td>
 </tr>
 <tr>

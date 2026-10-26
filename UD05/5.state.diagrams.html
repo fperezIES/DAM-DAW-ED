@@ -5,11 +5,13 @@
       
       
       
-        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/UD05/7.state.diagrams.html">
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/UD05/5.state.diagrams.html">
       
       
-        <link rel="prev" href="6.sequence.diagrams.html">
+        <link rel="prev" href="4.activity.diagrams.html">
       
+      
+        <link rel="next" href="6.class.diagrams.html">
       
       
       <link rel="icon" href="../img/logo.svg">
@@ -17,7 +19,7 @@
     
     
       
-        <title>7. State machine diagrams - Development Environments</title>
+        <title>5. State machine diagrams - Development Environments</title>
       
     
     
@@ -83,7 +85,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#7-state-machine-diagrams" class="md-skip">
+        <a href="#5-state-machine-diagrams" class="md-skip">
           Skip to content
         </a>
       
@@ -118,7 +120,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              7. State machine diagrams
+              5. State machine diagrams
             
           </span>
         </div>
@@ -1086,52 +1088,6 @@
                 
   
   
-  
-  
-    <li class="md-nav__item">
-      <a href="5.class.diagrams.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    5. Class diagrams
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="6.sequence.diagrams.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    6. Sequence diagrams
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
     
   
   
@@ -1149,7 +1105,7 @@
   
   
   <span class="md-ellipsis">
-    7. State machine diagrams
+    5. State machine diagrams
     
   </span>
   
@@ -1157,12 +1113,12 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="7.state.diagrams.html" class="md-nav__link md-nav__link--active">
+      <a href="5.state.diagrams.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
-    7. State machine diagrams
+    5. State machine diagrams
     
   </span>
   
@@ -1238,6 +1194,52 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="6.class.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    6. Class diagrams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="7.sequence.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    7. Sequence diagrams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1261,8 +1263,12 @@
 
 
 
-<h1 id="7-state-machine-diagrams">7. State machine diagrams<a class="headerlink" href="#7-state-machine-diagrams" title="Permanent link">¶</a></h1>
-<p>Some objects behave differently depending on their situation. An order can be cancelled while it is <em>pending</em>, but not once it has been <em>shipped</em>. A traffic light changes colour in a fixed order. A user account is <em>blocked</em> after three failed logins. A <strong>state machine diagram</strong> (or simply <strong>state diagram</strong>) shows the <strong>states</strong> an object can be in during its life and the <strong>events</strong> that make it change from one state to another.</p>
+<h1 id="5-state-machine-diagrams">5. State machine diagrams<a class="headerlink" href="#5-state-machine-diagrams" title="Permanent link">¶</a></h1>
+<p>Some elements of a system behave differently depending on their situation. An order can be cancelled while it is <em>pending</em>, but not once it has been <em>shipped</em>. A traffic light changes colour in a fixed order. A user account is <em>blocked</em> after three failed logins. A <strong>state machine diagram</strong> (or simply <strong>state diagram</strong>) shows the <strong>states</strong> an element can be in during its life and the <strong>events</strong> that make it change from one state to another.</p>
+<div class="admonition note">
+<p class="admonition-title">Objects</p>
+<p>In <abbr title="Unified Modeling Language">UML</abbr>, each of these elements (one order, one user account, one door) is called an <strong>object</strong>. You do not need to know object-oriented programming for this page: think of an object as one specific thing the system keeps track of. You will learn more about objects and classes in the next page.</p>
+</div>
 <h2 id="1-elements">1. Elements<a class="headerlink" href="#1-elements" title="Permanent link">¶</a></h2>
 <pre class="mermaid"><code>stateDiagram-v2
     direction LR
@@ -1393,7 +1399,7 @@
 <p>The music player can be <em>Off</em> or <em>On</em>. Inside <em>On</em> there are three states: <em>Stopped</em>, <em>Playing</em> and <em>Paused</em>. The <strong>power button</strong> transition leaves the composite state from <strong>any</strong> of its inner states, so you do not need to draw it three times.</p>
 <h2 id="4-how-to-draw-a-state-diagram">4. How to draw a state diagram<a class="headerlink" href="#4-how-to-draw-a-state-diagram" title="Permanent link">¶</a></h2>
 <ol>
-<li>Choose <strong>one class</strong> whose behaviour depends on its state (orders, accounts, documents, devices…). Not every class needs a state diagram.</li>
+<li>Choose <strong>one type of element</strong> whose behaviour depends on its state (orders, accounts, documents, devices…). Not every type of element needs a state diagram.</li>
 <li>List its <strong>states</strong>: situations that last some time and in which the object reacts differently.</li>
 <li>Decide the <strong>initial state</strong> and, if there is one, the <strong>final state</strong>.</li>
 <li>For each state, ask: <em>which events can happen here, and where do they lead?</em> Add the guards and actions.</li>
@@ -1503,7 +1509,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer">
         
           
-          <a href="6.sequence.diagrams.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. Sequence diagrams">
+          <a href="4.activity.diagrams.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. Activity diagrams">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
@@ -1513,11 +1519,27 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                6. Sequence diagrams
+                4. Activity diagrams
               </div>
             </div>
           </a>
         
+        
+          
+          <a href="6.class.diagrams.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. Class diagrams">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                6. Class diagrams
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
         
       </nav>
     
