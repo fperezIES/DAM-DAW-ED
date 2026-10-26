@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" aria-label="Types of IDEs by the languages they support, by licence and by where they run" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Types of IDEs by the languages they support, by licence and by where they run</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="330" rx="12" fill="#FFFFFF"/>
+<rect x="20" y="20" width="270" height="290" rx="12" fill="#F5F5F5" stroke="#616161" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="155" y="50" text-anchor="middle" font-size="17" fill="#EF6C00" font-weight="bold">By languages</text>
+<rect x="35" y="70" width="240" height="105" rx="10" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<circle cx="75" cy="122" r="26" fill="#FFFFFF" stroke="#EF6C00" stroke-width="2"/>
+<g transform="translate(75 122) scale(0.85)">
+<path d="M -14 -12 L -4 -12 A 5 5 0 1 1 4 -12 L 14 -12 L 14 -3 A 5 5 0 1 1 14 5 L 14 14 L -14 14 z" fill="#EF6C00"/>
+</g>
+<text x="112" y="116" text-anchor="start" font-size="16" fill="#EF6C00" font-weight="bold">General-purpose</text>
+<text x="112" y="140" text-anchor="start" font-size="12.5" fill="#212121">VS Code, Eclipse,</text>
+<text x="112" y="158" text-anchor="start" font-size="12.5" fill="#212121">Geany</text>
+<rect x="35" y="190" width="240" height="105" rx="10" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<circle cx="75" cy="242" r="26" fill="#FFFFFF" stroke="#EF6C00" stroke-width="2"/>
+<g transform="translate(75 242) scale(0.85)">
+<circle cx="0" cy="0" r="17" fill="#EF6C00" stroke="#EF6C00" stroke-width="2"/>
+<circle cx="0" cy="0" r="11.5" fill="#FFFFFF" stroke="#EF6C00" stroke-width="2"/>
+<circle cx="0" cy="0" r="6" fill="#EF6C00" stroke="#EF6C00" stroke-width="2"/>
+</g>
+<text x="112" y="236" text-anchor="start" font-size="16" fill="#EF6C00" font-weight="bold">Specific</text>
+<text x="112" y="260" text-anchor="start" font-size="12.5" fill="#212121">IntelliJ IDEA, Visual Studio</text>
+<rect x="315" y="20" width="270" height="290" rx="12" fill="#F5F5F5" stroke="#616161" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="450" y="50" text-anchor="middle" font-size="17" fill="#2E7D32" font-weight="bold">By licence</text>
+<rect x="330" y="70" width="240" height="105" rx="10" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<circle cx="370" cy="122" r="26" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<g transform="translate(370 122) scale(0.85)">
+<path d="M -8 -2 L -8 -10 A 8 8 0 0 1 8 -10 L 8 -8" stroke="#2E7D32" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<rect x="-13" y="-3" width="26" height="19" rx="4" fill="#2E7D32"/>
+<circle cx="0" cy="5" r="2.6" fill="#FFFFFF"/>
+<line x1="0" y1="6" x2="0" y2="11" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+<text x="407" y="116" text-anchor="start" font-size="16" fill="#2E7D32" font-weight="bold">Open source</text>
+<text x="407" y="140" text-anchor="start" font-size="12.5" fill="#212121">VS Code, Eclipse,</text>
+<text x="407" y="158" text-anchor="start" font-size="12.5" fill="#212121">NetBeans</text>
+<rect x="330" y="190" width="240" height="105" rx="10" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<circle cx="370" cy="242" r="26" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<g transform="translate(370 242) scale(0.85)">
+<path d="M -8 -2 L -8 -8 A 8 8 0 0 1 8 -8 L 8 -2" stroke="#2E7D32" stroke-width="3.5" fill="none"/>
+<rect x="-13" y="-3" width="26" height="19" rx="4" fill="#2E7D32"/>
+<circle cx="0" cy="5" r="2.6" fill="#FFFFFF"/>
+<line x1="0" y1="6" x2="0" y2="11" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+<text x="407" y="236" text-anchor="start" font-size="16" fill="#2E7D32" font-weight="bold">Proprietary</text>
+<text x="407" y="260" text-anchor="start" font-size="12.5" fill="#212121">Visual Studio, Xcode</text>
+<rect x="610" y="20" width="270" height="290" rx="12" fill="#F5F5F5" stroke="#616161" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="745" y="50" text-anchor="middle" font-size="17" fill="#0277BD" font-weight="bold">By where they run</text>
+<rect x="625" y="70" width="240" height="105" rx="10" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<circle cx="665" cy="122" r="26" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<g transform="translate(665 122) scale(0.85)">
+<rect x="-18" y="-15" width="36" height="24" rx="3" fill="#0277BD"/>
+<rect x="-14" y="-11" width="28" height="16" rx="1.5" fill="#FFFFFF"/>
+<rect x="-3" y="9" width="6" height="5" fill="#0277BD"/>
+<rect x="-10" y="14" width="20" height="3.5" rx="1.5" fill="#0277BD"/>
+</g>
+<text x="702" y="116" text-anchor="start" font-size="16" fill="#0277BD" font-weight="bold">Desktop</text>
+<text x="702" y="140" text-anchor="start" font-size="12.5" fill="#212121">Installed on your computer</text>
+<rect x="625" y="190" width="240" height="105" rx="10" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<circle cx="665" cy="242" r="26" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<g transform="translate(665 242) scale(0.85)">
+<path d="M -14 12 A 9 9 0 0 1 -15 -5 A 12 12 0 0 1 6 -10 A 9 9 0 0 1 15 12 z" fill="#0277BD"/>
+</g>
+<text x="702" y="236" text-anchor="start" font-size="16" fill="#0277BD" font-weight="bold">Cloud</text>
+<text x="702" y="260" text-anchor="start" font-size="12.5" fill="#212121">Codespaces, Replit</text>
+</svg>

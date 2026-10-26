@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="VS Code settings: workspace settings override user settings, and user settings override the default ones" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>VS Code settings: workspace settings override user settings, and user settings override the default ones</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="300" rx="12" fill="#FFFFFF"/>
+<rect x="40" y="205" width="560" height="70" rx="10" fill="#F5F5F5" stroke="#616161" stroke-width="2"/>
+<text x="60" y="235" text-anchor="start" font-size="17" fill="#616161" font-weight="bold">Default settings</text>
+<text x="60" y="257" text-anchor="start" font-size="13" fill="#616161">built into VS Code</text>
+<text x="580" y="235" text-anchor="end" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">"editor.fontSize": 14</text>
+<rect x="40" y="120" width="560" height="70" rx="10" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="60" y="150" text-anchor="start" font-size="17" fill="#0277BD" font-weight="bold">User settings</text>
+<text x="60" y="172" text-anchor="start" font-size="13" fill="#616161">all your projects  (Ctrl+,)</text>
+<text x="580" y="150" text-anchor="end" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">"editor.fontSize": 16</text>
+<rect x="40" y="35" width="560" height="70" rx="10" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="60" y="65" text-anchor="start" font-size="17" fill="#2E7D32" font-weight="bold">Workspace settings</text>
+<text x="60" y="87" text-anchor="start" font-size="13" fill="#616161">.vscode/settings.json  (shared in the repository)</text>
+<text x="580" y="65" text-anchor="end" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">"editor.fontSize": 18</text>
+<path d="M625,260 L625,40" fill="none" stroke="#2E7D32" stroke-width="3" marker-end="url(#arrG)"/>
+<text x="638" y="155" text-anchor="start" font-size="15" fill="#2E7D32" font-weight="bold">overrides</text>
+<rect x="730" y="95" width="150" height="110" rx="10" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="805" y="128" text-anchor="middle" font-size="15" fill="#2E7D32" font-weight="bold">Result</text>
+<text x="805" y="160" text-anchor="middle" font-size="13" fill="#616161">font size</text>
+<text x="805" y="188" text-anchor="middle" font-size="26" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">18</text>
+</svg>

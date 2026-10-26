@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Eclipse: a workspace folder holds your projects; a perspective is an arrangement of views for a task, such as Java or Debug" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Eclipse: a workspace folder holds your projects; a perspective is an arrangement of views for a task, such as Java or Debug</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="300" rx="12" fill="#FFFFFF"/>
+<rect x="20" y="20" width="250" height="260" rx="12" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<g transform="translate(60 58) scale(0.8)">
+<path d="M -18 -10 L -7 -10 L -3 -6 L 18 -6 L 18 14 L -18 14 z" fill="#EF6C00"/>
+<path d="M 0 -2 L 0 9 M -5 4 L 0 9 L 5 4" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<text x="90" y="54" text-anchor="start" font-size="17" fill="#EF6C00" font-weight="bold">Workspace</text>
+<text x="90" y="74" text-anchor="start" font-size="12" fill="#616161" font-family="Roboto Mono, Consolas, monospace">~/eclipse-workspace</text>
+<rect x="40" y="110" width="210" height="40" rx="6" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="145" y="135" text-anchor="middle" font-size="13.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">hello-java</text>
+<rect x="40" y="162" width="210" height="40" rx="6" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="145" y="187" text-anchor="middle" font-size="13.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">exercises-ud02</text>
+<rect x="40" y="214" width="210" height="40" rx="6" fill="#F5F5F5" stroke="#616161" stroke-width="2"/>
+<text x="145" y="239" text-anchor="middle" font-size="13.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">.metadata (settings)</text>
+<rect x="300" y="20" width="290" height="260" rx="12" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<g transform="translate(335 50) scale(0.7)">
+<rect x="-18" y="-15" width="36" height="30" rx="3" fill="#FFFFFF" stroke="#0277BD" stroke-width="3"/>
+<path d="M -6 -15 L -6 15 M -6 4 L 18 4" stroke="#0277BD" stroke-width="2.5"/>
+</g>
+<text x="362" y="56" text-anchor="start" font-size="17" fill="#0277BD" font-weight="bold">Java perspective</text>
+<rect x="315" y="80" width="260" height="185" rx="6" fill="#FFFFFF" stroke="#B0BEC5"/>
+<rect x="320" y="85" width="80" height="175" rx="3" fill="#E1F5FE" stroke="#0277BD" stroke-width="1"/>
+<text x="360.0" y="168.5" text-anchor="middle" font-size="12" fill="#212121">Package</text>
+<text x="360.0" y="184.5" text-anchor="middle" font-size="12" fill="#212121">Explorer</text>
+<rect x="405" y="85" width="165" height="115" rx="3" fill="#E1F5FE" stroke="#0277BD" stroke-width="1"/>
+<text x="487.5" y="146.5" text-anchor="middle" font-size="12" fill="#212121">Editor</text>
+<rect x="405" y="205" width="165" height="55" rx="3" fill="#E1F5FE" stroke="#0277BD" stroke-width="1"/>
+<text x="487.5" y="236.5" text-anchor="middle" font-size="12" fill="#212121">Console · Problems</text>
+<rect x="600" y="20" width="290" height="260" rx="12" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<g transform="translate(635 50) scale(0.7)">
+<rect x="-18" y="-15" width="36" height="30" rx="3" fill="#FFFFFF" stroke="#2E7D32" stroke-width="3"/>
+<path d="M -6 -15 L -6 15 M -6 4 L 18 4" stroke="#2E7D32" stroke-width="2.5"/>
+</g>
+<text x="662" y="56" text-anchor="start" font-size="17" fill="#2E7D32" font-weight="bold">Debug perspective</text>
+<rect x="615" y="80" width="260" height="185" rx="6" fill="#FFFFFF" stroke="#B0BEC5"/>
+<rect x="620" y="85" width="120" height="70" rx="3" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1"/>
+<text x="680.0" y="124.0" text-anchor="middle" font-size="12" fill="#212121">Debug (threads)</text>
+<rect x="745" y="85" width="125" height="70" rx="3" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1"/>
+<text x="807.5" y="124.0" text-anchor="middle" font-size="12" fill="#212121">Variables</text>
+<rect x="620" y="160" width="250" height="100" rx="3" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1"/>
+<text x="745.0" y="214.0" text-anchor="middle" font-size="12" fill="#212121">Editor</text>
+</svg>

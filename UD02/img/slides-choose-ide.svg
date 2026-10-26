@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-label="Criteria to choose an IDE: languages, operating system, resources, price and licence, community and plugins, and what the team uses" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Criteria to choose an IDE: languages, operating system, resources, price and licence, community and plugins, and what the team uses</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="360" rx="12" fill="#FFFFFF"/>
+<line x1="450" y1="180" x2="150" y2="70" stroke="#BDBDBD" stroke-width="2"/>
+<line x1="450" y1="180" x2="450" y2="50" stroke="#BDBDBD" stroke-width="2"/>
+<line x1="450" y1="180" x2="750" y2="70" stroke="#BDBDBD" stroke-width="2"/>
+<line x1="450" y1="180" x2="150" y2="290" stroke="#BDBDBD" stroke-width="2"/>
+<line x1="450" y1="180" x2="450" y2="310" stroke="#BDBDBD" stroke-width="2"/>
+<line x1="450" y1="180" x2="750" y2="290" stroke="#BDBDBD" stroke-width="2"/>
+<circle cx="450" cy="180" r="58" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2.5"/>
+<g transform="translate(450 166) scale(1.1)">
+<circle cx="0" cy="0" r="16" fill="#6A1B9A"/>
+<path d="M -5.5 -5 A 5.5 5.5 0 1 1 1.5 0.5 C 0 1.5, 0 3, 0 5" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="0" cy="10" r="2" fill="#FFFFFF"/>
+</g>
+<text x="450" y="212" text-anchor="middle" font-size="15" fill="#6A1B9A" font-weight="bold">Which IDE?</text>
+<rect x="35" y="38" width="230" height="64" rx="32" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<circle cx="67" cy="70" r="24" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<g transform="translate(67 70) scale(0.75)">
+<path d="M -9 -11 L -19 0 L -9 11 M 9 -11 L 19 0 L 9 11 M 4 -14 L -4 14" stroke="#0277BD" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<text x="100" y="66" text-anchor="start" font-size="15" fill="#0277BD" font-weight="bold">Languages</text>
+<text x="100" y="85" text-anchor="start" font-size="12" fill="#616161">of the project</text>
+<rect x="335" y="18" width="230" height="64" rx="32" fill="#F5F5F5" stroke="#616161" stroke-width="2"/>
+<circle cx="367" cy="50" r="24" fill="#FFFFFF" stroke="#616161" stroke-width="2"/>
+<g transform="translate(367 50) scale(0.75)">
+<rect x="-18" y="-15" width="36" height="24" rx="3" fill="#616161"/>
+<rect x="-14" y="-11" width="28" height="16" rx="1.5" fill="#FFFFFF"/>
+<rect x="-3" y="9" width="6" height="5" fill="#616161"/>
+<rect x="-10" y="14" width="20" height="3.5" rx="1.5" fill="#616161"/>
+</g>
+<text x="400" y="46" text-anchor="start" font-size="15" fill="#616161" font-weight="bold">Operating system</text>
+<text x="400" y="65" text-anchor="start" font-size="12" fill="#616161">Windows, Linux, macOS</text>
+<rect x="635" y="38" width="230" height="64" rx="32" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<circle cx="667" cy="70" r="24" fill="#FFFFFF" stroke="#EF6C00" stroke-width="2"/>
+<g transform="translate(667 70) scale(0.75)">
+<path d="M -10.5 -19 L -10.5 19 M -19 -10.5 L 19 -10.5" stroke="#EF6C00" stroke-width="2.5"/>
+<path d="M -3.5 -19 L -3.5 19 M -19 -3.5 L 19 -3.5" stroke="#EF6C00" stroke-width="2.5"/>
+<path d="M 3.5 -19 L 3.5 19 M -19 3.5 L 19 3.5" stroke="#EF6C00" stroke-width="2.5"/>
+<path d="M 10.5 -19 L 10.5 19 M -19 10.5 L 19 10.5" stroke="#EF6C00" stroke-width="2.5"/>
+<rect x="-14" y="-14" width="28" height="28" rx="3" fill="#EF6C00"/>
+<rect x="-7" y="-7" width="14" height="14" rx="1.5" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+</g>
+<text x="700" y="66" text-anchor="start" font-size="15" fill="#EF6C00" font-weight="bold">Resources</text>
+<text x="700" y="85" text-anchor="start" font-size="12" fill="#616161">RAM of your computer</text>
+<rect x="35" y="258" width="230" height="64" rx="32" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<circle cx="67" cy="290" r="24" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<g transform="translate(67 290) scale(0.75)">
+<path d="M -20 -13 L -13 -13 L -8 6 L 13 6 L 17 -7 L -11 -7" stroke="#2E7D32" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="-5" cy="13" r="3.2" fill="#2E7D32"/>
+<circle cx="10" cy="13" r="3.2" fill="#2E7D32"/>
+</g>
+<text x="100" y="286" text-anchor="start" font-size="15" fill="#2E7D32" font-weight="bold">Price and licence</text>
+<text x="100" y="305" text-anchor="start" font-size="12" fill="#616161">free, paid, students</text>
+<rect x="335" y="278" width="230" height="64" rx="32" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<circle cx="367" cy="310" r="24" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2"/>
+<g transform="translate(367 310) scale(0.75)">
+<path d="M -14 -12 L -4 -12 A 5 5 0 1 1 4 -12 L 14 -12 L 14 -3 A 5 5 0 1 1 14 5 L 14 14 L -14 14 z" fill="#6A1B9A"/>
+</g>
+<text x="400" y="306" text-anchor="start" font-size="15" fill="#6A1B9A" font-weight="bold">Community</text>
+<text x="400" y="325" text-anchor="start" font-size="12" fill="#616161">plugins, tutorials</text>
+<rect x="635" y="258" width="230" height="64" rx="32" fill="#FFEBEE" stroke="#C62828" stroke-width="2"/>
+<circle cx="667" cy="290" r="24" fill="#FFFFFF" stroke="#C62828" stroke-width="2"/>
+<g transform="translate(667 290) scale(0.75)">
+<circle cx="0" cy="-8" r="8" fill="#C62828"/>
+<path d="M -15 16 A 15 14 0 0 1 15 16 z" fill="#C62828"/>
+</g>
+<text x="700" y="286" text-anchor="start" font-size="15" fill="#C62828" font-weight="bold">Your team</text>
+<text x="700" y="305" text-anchor="start" font-size="12" fill="#616161">everybody the same</text>
+</svg>

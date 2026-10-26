@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" aria-label="VS Code does not include compilers: its extensions use the JDK, GCC or Python that you installed, and the output appears in the terminal" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>VS Code does not include compilers: its extensions use the JDK, GCC or Python that you installed, and the output appears in the terminal</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="330" rx="12" fill="#FFFFFF"/>
+<text x="140" y="34" text-anchor="middle" font-size="15" fill="#616161" font-weight="bold">Your file</text>
+<text x="370" y="34" text-anchor="middle" font-size="15" fill="#6A1B9A" font-weight="bold">VS Code extension</text>
+<text x="600" y="34" text-anchor="middle" font-size="15" fill="#2E7D32" font-weight="bold">Tool you installed (UD01)</text>
+<text x="805" y="34" text-anchor="middle" font-size="15" fill="#616161" font-weight="bold">Terminal</text>
+<rect x="60" y="55" width="160" height="60" rx="8" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<g transform="translate(90 85) scale(0.6)">
+<path d="M -13 -17 L 5 -17 L 13 -9 L 13 17 L -13 17 z" fill="#FFFFFF" stroke="#0277BD" stroke-width="3" stroke-linejoin="round"/>
+<path d="M 5 -17 L 5 -9 L 13 -9" fill="none" stroke="#0277BD" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="-7" y1="-3.0" x2="7" y2="-3.0" stroke="#0277BD" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="-7" y1="3.5" x2="7" y2="3.5" stroke="#0277BD" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="-7" y1="10.0" x2="7" y2="10.0" stroke="#0277BD" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<text x="155" y="91" text-anchor="middle" font-size="15" fill="#212121" font-family="Roboto Mono, Consolas, monospace">Test.java</text>
+<rect x="270" y="55" width="200" height="60" rx="8" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<g transform="translate(292 85) scale(0.55)">
+<path d="M -14 -12 L -4 -12 A 5 5 0 1 1 4 -12 L 14 -12 L 14 -3 A 5 5 0 1 1 14 5 L 14 14 L -14 14 z" fill="#6A1B9A"/>
+</g>
+<text x="390" y="90" text-anchor="middle" font-size="13" fill="#212121">Extension Pack for Java</text>
+<rect x="510" y="55" width="180" height="60" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<g transform="translate(536 85) scale(0.6)">
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(0 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(45 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(90 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(135 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(180 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(225 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(270 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(315 0 0)"/>
+<circle cx="0" cy="0" r="11" fill="#2E7D32"/>
+<circle cx="0" cy="0" r="4.5" fill="#FFFFFF"/>
+</g>
+<text x="612" y="91" text-anchor="middle" font-size="13.5" fill="#212121">JDK: javac + java</text>
+<path d="M220,85 L266,85" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M470,85 L506,85" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M690,85 L730,85" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="60" y="140" width="160" height="60" rx="8" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<g transform="translate(90 170) scale(0.6)">
+<path d="M -13 -17 L 5 -17 L 13 -9 L 13 17 L -13 17 z" fill="#FFFFFF" stroke="#0277BD" stroke-width="3" stroke-linejoin="round"/>
+<path d="M 5 -17 L 5 -9 L 13 -9" fill="none" stroke="#0277BD" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="-7" y1="-3.0" x2="7" y2="-3.0" stroke="#0277BD" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="-7" y1="3.5" x2="7" y2="3.5" stroke="#0277BD" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="-7" y1="10.0" x2="7" y2="10.0" stroke="#0277BD" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<text x="155" y="176" text-anchor="middle" font-size="15" fill="#212121" font-family="Roboto Mono, Consolas, monospace">test.c</text>
+<rect x="270" y="140" width="200" height="60" rx="8" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<g transform="translate(292 170) scale(0.55)">
+<path d="M -14 -12 L -4 -12 A 5 5 0 1 1 4 -12 L 14 -12 L 14 -3 A 5 5 0 1 1 14 5 L 14 14 L -14 14 z" fill="#6A1B9A"/>
+</g>
+<text x="390" y="175" text-anchor="middle" font-size="13" fill="#212121">C/C++</text>
+<rect x="510" y="140" width="180" height="60" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<g transform="translate(536 170) scale(0.6)">
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(0 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(45 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(90 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(135 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(180 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(225 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(270 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(315 0 0)"/>
+<circle cx="0" cy="0" r="11" fill="#2E7D32"/>
+<circle cx="0" cy="0" r="4.5" fill="#FFFFFF"/>
+</g>
+<text x="612" y="176" text-anchor="middle" font-size="13.5" fill="#212121">GCC: gcc</text>
+<path d="M220,170 L266,170" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M470,170 L506,170" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M690,170 L730,170" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="60" y="225" width="160" height="60" rx="8" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<g transform="translate(90 255) scale(0.6)">
+<path d="M -13 -17 L 5 -17 L 13 -9 L 13 17 L -13 17 z" fill="#FFFFFF" stroke="#0277BD" stroke-width="3" stroke-linejoin="round"/>
+<path d="M 5 -17 L 5 -9 L 13 -9" fill="none" stroke="#0277BD" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="-7" y1="-3.0" x2="7" y2="-3.0" stroke="#0277BD" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="-7" y1="3.5" x2="7" y2="3.5" stroke="#0277BD" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="-7" y1="10.0" x2="7" y2="10.0" stroke="#0277BD" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<text x="155" y="261" text-anchor="middle" font-size="15" fill="#212121" font-family="Roboto Mono, Consolas, monospace">test.py</text>
+<rect x="270" y="225" width="200" height="60" rx="8" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<g transform="translate(292 255) scale(0.55)">
+<path d="M -14 -12 L -4 -12 A 5 5 0 1 1 4 -12 L 14 -12 L 14 -3 A 5 5 0 1 1 14 5 L 14 14 L -14 14 z" fill="#6A1B9A"/>
+</g>
+<text x="390" y="260" text-anchor="middle" font-size="13" fill="#212121">Python</text>
+<rect x="510" y="225" width="180" height="60" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<g transform="translate(536 255) scale(0.6)">
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(0 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(45 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(90 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(135 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(180 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(225 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(270 0 0)"/>
+<rect x="-3.5" y="-17" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(315 0 0)"/>
+<circle cx="0" cy="0" r="11" fill="#2E7D32"/>
+<circle cx="0" cy="0" r="4.5" fill="#FFFFFF"/>
+</g>
+<text x="612" y="261" text-anchor="middle" font-size="13.5" fill="#212121">Python interpreter</text>
+<path d="M220,255 L266,255" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M470,255 L506,255" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M690,255 L730,255" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="735" y="55" width="145" height="230" rx="8" fill="#263238"/>
+<text x="748" y="90" font-family="Roboto Mono, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#90A4AE">&gt; </tspan><tspan fill="#A5D6A7">Hello, Java</tspan></text>
+<text x="748" y="175" font-family="Roboto Mono, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#90A4AE">&gt; </tspan><tspan fill="#A5D6A7">Hello, C</tspan></text>
+<text x="748" y="260" font-family="Roboto Mono, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#90A4AE">&gt; </tspan><tspan fill="#A5D6A7">Hello, Python</tspan></text>
+<text x="450" y="315" text-anchor="middle" font-size="14" fill="#616161" font-style="italic">VS Code does not include compilers: install them first, then the extension.</text>
+</svg>

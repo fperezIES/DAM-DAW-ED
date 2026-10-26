@@ -154,3 +154,40 @@ h6 {
 .md-typeset .tabbed-set > .tabbed-labels {
   padding-left: 0.4rem;
 }
+
+/* Logotipos de IDE con su color de marca (iconos de Material y Simple Icons):
+   :simple-eclipseide:{ .logo-eclipse }. Con .ide-logo, el logotipo grande flota a la derecha
+   del párrafo: :material-microsoft-visual-studio-code:{ .ide-logo .logo-vscode } */
+.md-typeset .twemoji.logo-vscode { color: #007ACC; }
+.md-typeset .twemoji.logo-intellij { color: #FE315D; }
+.md-typeset .twemoji.logo-eclipse { color: #2C2255; }
+.md-typeset .twemoji.logo-visualstudio { color: #5C2D91; }
+.md-typeset .twemoji.logo-netbeans { color: #1B6AC6; }
+.md-typeset .twemoji.logo-androidstudio { color: #3DDC84; }
+.md-typeset .twemoji.logo-xcode { color: #147EFB; }
+.md-typeset .twemoji.logo-sublimetext { color: #FF9800; }
+.md-typeset .twemoji.logo-vim { color: #019733; }
+.md-typeset .twemoji.logo-neovim { color: #57A143; }
+.md-typeset .twemoji.logo-zed { color: #084CCF; }
+.md-typeset .twemoji.logo-replit { color: #F26207; }
+
+/* Los colores oscuros se aclaran en el modo oscuro para que se vean sobre el fondo */
+[data-md-color-scheme="slate"] .md-typeset .twemoji.logo-eclipse { color: #9C8FE0; }
+[data-md-color-scheme="slate"] .md-typeset .twemoji.logo-visualstudio { color: #B48AE0; }
+[data-md-color-scheme="slate"] .md-typeset .twemoji.logo-zed { color: #5C8DF0; }
+
+.md-typeset .twemoji.ide-logo {
+  float: right;
+  height: 4rem;
+  margin: 0.2rem 0 0.5rem 1rem;
+}
+
+.md-typeset .twemoji.ide-logo svg {
+  width: 4rem;
+  max-height: 4rem;
+}
+
+/* El párrafo crece hasta contener el logotipo, para que no se meta en el apartado siguiente */
+.md-typeset p:has(> .twemoji.ide-logo) {
+  display: flow-root;
+}

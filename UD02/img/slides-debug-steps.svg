@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-label="Debugger controls: Step Over runs the line, Step Into enters the method, Step Out returns to the caller and Resume runs until the next breakpoint" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Debugger controls: Step Over runs the line, Step Into enters the method, Step Out returns to the caller and Resume runs until the next breakpoint</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="360" rx="12" fill="#FFFFFF"/>
+<rect x="20" y="20" width="400" height="200" rx="10" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="40" y="46" text-anchor="start" font-size="14" fill="#0277BD" font-weight="bold">main</text>
+<text x="90" y="80" font-family="Roboto Mono, Consolas, monospace" font-size="15" xml:space="preserve"><tspan fill="#0D47A1">int </tspan><tspan fill="#212121">a = 2, b = 3;</tspan></text>
+<rect x="22" y="94" width="396" height="30" fill="#FFF9C4"/>
+<circle cx="72" cy="109" r="7" fill="#C62828"/>
+<text x="90" y="114" font-family="Roboto Mono, Consolas, monospace" font-size="15" xml:space="preserve"><tspan fill="#0D47A1">int </tspan><tspan fill="#212121">r = </tspan><tspan fill="#212121">sum</tspan><tspan fill="#212121">(a, b);</tspan></text>
+<text x="90" y="148" font-family="Roboto Mono, Consolas, monospace" font-size="15" xml:space="preserve"><tspan fill="#212121">System.out.println(r);</tspan></text>
+<text x="90" y="182" font-family="Roboto Mono, Consolas, monospace" font-size="15" xml:space="preserve"><tspan fill="#212121">System.out.println(</tspan><tspan fill="#2E7D32">"End"</tspan><tspan fill="#212121">);</tspan></text>
+<rect x="520" y="60" width="360" height="130" rx="10" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="540" y="86" text-anchor="start" font-size="14" fill="#EF6C00" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">sum(int x, int y)</text>
+<text x="545" y="122" font-family="Roboto Mono, Consolas, monospace" font-size="15" xml:space="preserve"><tspan fill="#0D47A1">int </tspan><tspan fill="#212121">total = x + y;</tspan></text>
+<text x="545" y="156" font-family="Roboto Mono, Consolas, monospace" font-size="15" xml:space="preserve"><tspan fill="#0D47A1">return </tspan><tspan fill="#212121">total;</tspan></text>
+<path d="M418,108 C470,108 480,117 535,117" fill="none" stroke="#EF6C00" stroke-width="3" marker-end="url(#arrO)"/>
+<text x="470" y="100" text-anchor="middle" font-size="14" fill="#EF6C00" font-weight="bold">F7</text>
+<path d="M60,108 C38,114 38,134 80,140" fill="none" stroke="#0277BD" stroke-width="3" marker-end="url(#arrB)"/>
+<text x="36" y="128" text-anchor="middle" font-size="13" fill="#0277BD" font-weight="bold">F8</text>
+<path d="M700,190 C700,240 330,240 330,152" fill="none" stroke="#6A1B9A" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#arrP)"/>
+<text x="700" y="232" text-anchor="middle" font-size="14" fill="#6A1B9A" font-weight="bold">Shift+F8</text>
+<rect x="20" y="268" width="92" height="34" rx="6" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="66" y="291" text-anchor="middle" font-size="14" fill="#0277BD" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">F8</text>
+<text x="126" y="283" text-anchor="start" font-size="14" fill="#0277BD" font-weight="bold">Step Over</text>
+<text x="126" y="299" text-anchor="start" font-size="12.5" fill="#616161">run this line, stop at the next one</text>
+<rect x="460" y="268" width="92" height="34" rx="6" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="506" y="291" text-anchor="middle" font-size="14" fill="#EF6C00" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">F7</text>
+<text x="566" y="283" text-anchor="start" font-size="14" fill="#EF6C00" font-weight="bold">Step Into</text>
+<text x="566" y="299" text-anchor="start" font-size="12.5" fill="#616161">enter the method of this line</text>
+<rect x="20" y="314" width="92" height="34" rx="6" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="66" y="337" text-anchor="middle" font-size="14" fill="#6A1B9A" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">Shift+F8</text>
+<text x="126" y="329" text-anchor="start" font-size="14" fill="#6A1B9A" font-weight="bold">Step Out</text>
+<text x="126" y="345" text-anchor="start" font-size="12.5" fill="#616161">finish the method, back to the caller</text>
+<rect x="460" y="314" width="92" height="34" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="506" y="337" text-anchor="middle" font-size="14" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">F9</text>
+<text x="566" y="329" text-anchor="start" font-size="14" fill="#2E7D32" font-weight="bold">Resume</text>
+<text x="566" y="345" text-anchor="start" font-size="12.5" fill="#616161">run until the next breakpoint</text>
+</svg>

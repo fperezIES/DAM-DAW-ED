@@ -1,0 +1,493 @@
+/* Presentaciones reveal.js con los colores y estilos de Material (plantilla overrides/slides.html).
+   Los colores salen de las variables CSS de Material (--md-...), así que siguen la paleta
+   de mkdocs.yml y cambian con el tema claro/oscuro. */
+
+/* Material cambia el tamaño de la fuente raíz según el ancho de la ventana.
+   En las diapositivas el lienzo es fijo (1280 × 720) y reveal.js lo escala. */
+html {
+  font-size: 20px !important;
+}
+
+/* reveal.js pinta su propio fondo (blanco) en body.reveal-viewport: usar el del tema */
+body,
+body.reveal-viewport {
+  overflow: hidden;
+  background: var(--md-default-bg-color);
+  --r-background-color: var(--md-default-bg-color);
+}
+
+.reveal {
+  position: fixed;
+  inset: 0;
+  font-family: var(--md-text-font-family);
+  color: var(--md-typeset-color);
+}
+
+/* Contenido medido fuera de pantalla mientras se dibujan los diagramas Mermaid */
+.slides-measuring {
+  position: absolute;
+  left: -10000px;
+  top: 0;
+  width: 1180px;
+  visibility: hidden;
+}
+
+/* Diapositivas ---------------------------------------------------------- */
+
+.reveal .slides {
+  text-align: left;
+}
+
+.reveal .slides section.md-typeset {
+  box-sizing: border-box;
+  height: 100%;
+  padding: 24px 40px;
+  font-size: 28px;
+  line-height: 1.5;
+  color: var(--md-typeset-color);
+}
+
+.reveal .slides section.md-typeset.small {
+  font-size: 23px;
+}
+
+.reveal .slides section.md-typeset.smaller {
+  font-size: 19px;
+}
+
+/* extra.css justifica los párrafos de los apuntes y se carga después: aquí, a la izquierda */
+.reveal .md-typeset p,
+.reveal .md-typeset li {
+  text-align: left;
+}
+
+.md-typeset h3 {
+  margin: 0 0 0.7em;
+  padding-bottom: 0.2em;
+  font-size: 1.4em;
+  font-weight: 700;
+  color: var(--md-typeset-a-color);
+  border-bottom: 0.12em solid var(--md-accent-fg-color);
+}
+
+.md-typeset > :last-child {
+  margin-bottom: 0;
+}
+
+/* Diapositivas de título (h1, h2): fondo con el color principal.
+   js/slides.js lee --title-bg; con una clase de IDE en el título se usan sus colores de marca */
+.reveal .slides section.title-slide {
+  --title-bg: var(--md-primary-fg-color);
+  padding: 40px 80px;
+  color: var(--md-primary-bg-color);
+}
+
+.reveal .slides section.title-slide.vscode {
+  --title-bg: #007ACC;
+}
+
+.reveal .slides section.title-slide.intellij {
+  --title-bg: linear-gradient(135deg, #087CFA 0%, #FE315D 60%, #FC801D 100%);
+}
+
+.reveal .slides section.title-slide.other-ides {
+  --title-bg: linear-gradient(135deg, #2C2255 0%, #5C2D91 50%, #1B6AC6 100%);
+}
+
+/* Diagramas UML (UD05): cada tipo tiene su color, el mismo que en los SVG de la unidad */
+.reveal .slides section.title-slide.uml-usecase {
+  --title-bg: linear-gradient(135deg, #01579B 0%, #0288D1 100%);
+}
+
+.reveal .slides section.title-slide.uml-activity {
+  --title-bg: linear-gradient(135deg, #1B5E20 0%, #388E3C 100%);
+}
+
+.reveal .slides section.title-slide.uml-class {
+  --title-bg: linear-gradient(135deg, #4A148C 0%, #7B1FA2 100%);
+}
+
+.reveal .slides section.title-slide.uml-sequence {
+  --title-bg: linear-gradient(135deg, #BF360C 0%, #EF6C00 100%);
+}
+
+.reveal .slides section.title-slide.uml-state {
+  --title-bg: linear-gradient(135deg, #004D40 0%, #00838F 100%);
+}
+
+.reveal .slides section.title-slide h1,
+.reveal .slides section.title-slide h2 {
+  margin: 0 0 0.5em;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--md-primary-bg-color);
+}
+
+.reveal .slides section.title-slide h1 {
+  font-size: 2.2em;
+}
+
+.reveal .slides section.title-slide h2 {
+  font-size: 1.9em;
+}
+
+.reveal .slides section.title-slide p,
+.reveal .slides section.title-slide li {
+  color: var(--md-primary-bg-color--light);
+}
+
+.reveal .slides section.title-slide a {
+  color: var(--md-primary-bg-color);
+  text-decoration: underline;
+}
+
+.reveal .slides section.title-slide img {
+  border-radius: 0.4em;
+}
+
+/* Elementos de Material con tamaños en rem: se pasan a em para que crezcan con la diapositiva */
+
+.md-typeset table:not([class]) {
+  display: table;
+  width: 100%;
+  font-size: 0.82em;
+}
+
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td {
+  padding: 0.4em 0.8em;
+}
+
+.md-typeset .admonition,
+.md-typeset details {
+  font-size: 0.8em;
+  margin: 0.9em 0;
+}
+
+.md-typeset .tabbed-labels > label {
+  font-size: 0.8em;
+}
+
+.md-typeset .tabbed-set {
+  margin: 0.5em 0;
+}
+
+.md-typeset pre > code {
+  font-size: 0.8em;
+}
+
+.md-typeset figure {
+  margin: 0.5em auto;
+}
+
+.md-typeset figcaption {
+  max-width: none;
+  font-size: 0.65em;
+}
+
+.md-typeset img {
+  max-height: 460px;
+}
+
+/* Altura máxima de una imagen concreta: ![...](img/x.svg){ .h-sm } */
+.md-typeset img.h-sm {
+  max-height: 320px;
+}
+
+.md-typeset img.h-md {
+  max-height: 400px;
+}
+
+/* Los diagramas SVG ocupan todo el ancho disponible (hasta la altura máxima) */
+.md-typeset img[src$=".svg"] {
+  display: block;
+  width: 100%;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+/* Símbolo UML pequeño dentro del texto o de una tarjeta: ![Actor](img/symbols/uc-actor.svg){ .symbol } */
+.md-typeset img.symbol {
+  display: inline-block;
+  width: auto;
+  height: 2.4em;
+  margin: 0 0.2em 0 0;
+  vertical-align: middle;
+  border-radius: 0.2em;
+}
+
+.md-typeset .mermaid {
+  --mermaid-max-height: 540px;
+  text-align: center;
+}
+
+/* Altura máxima de un diagrama Mermaid concreto: <div class="h-md" markdown> alrededor del bloque */
+.md-typeset .h-sm .mermaid {
+  --mermaid-max-height: 320px;
+}
+
+.md-typeset .h-md .mermaid {
+  --mermaid-max-height: 400px;
+}
+
+/* Maquetación ------------------------------------------------------------- */
+
+/* <div class="cols" markdown> con un <div markdown> por columna */
+.md-typeset .cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2em;
+  align-items: start;
+}
+
+.md-typeset .cols.cols-3 {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.md-typeset .cols.wide-left {
+  grid-template-columns: 3fr 2fr;
+}
+
+.md-typeset .cols.wide-right {
+  grid-template-columns: 2fr 3fr;
+}
+
+.md-typeset .cols > div > :first-child {
+  margin-top: 0;
+}
+
+/* Tarjetas: <div class="cards" markdown> con un <div markdown> por tarjeta */
+.md-typeset .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  grid-auto-flow: column;
+  gap: 0.8em;
+}
+
+.md-typeset .cards > div {
+  padding: 0.6em 0.8em;
+  font-size: 0.85em;
+  border-top: 0.25em solid var(--md-primary-fg-color);
+  border-radius: 0.3em;
+  background-color: var(--md-code-bg-color);
+}
+
+.md-typeset .cards > div > :first-child {
+  margin-top: 0;
+}
+
+.md-typeset .cards > div > :last-child {
+  margin-bottom: 0;
+}
+
+/* Tarjetas en rejilla de tres columnas (varias filas) y apiladas (una columna) */
+.md-typeset .cards.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-flow: row;
+}
+
+.md-typeset .cards.stack {
+  grid-template-columns: 1fr;
+  grid-auto-flow: row;
+}
+
+.md-typeset .cards.grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-flow: row;
+}
+
+/* Color de una tarjeta: <div class="uml-class" markdown> (diagramas de UD05), good / bad (ejemplos) */
+.md-typeset .uml-usecase { --card-color: #0277BD; }
+.md-typeset .uml-activity { --card-color: #2E7D32; }
+.md-typeset .uml-class { --card-color: #7B1FA2; }
+.md-typeset .uml-sequence { --card-color: #EF6C00; }
+.md-typeset .uml-state { --card-color: #00838F; }
+.md-typeset .good { --card-color: #2E7D32; }
+.md-typeset .bad { --card-color: #C62828; }
+
+[data-md-color-scheme="slate"] .md-typeset .uml-usecase { --card-color: #4FC3F7; }
+[data-md-color-scheme="slate"] .md-typeset .uml-activity { --card-color: #81C784; }
+[data-md-color-scheme="slate"] .md-typeset .uml-class { --card-color: #CE93D8; }
+[data-md-color-scheme="slate"] .md-typeset .uml-sequence { --card-color: #FFB74D; }
+[data-md-color-scheme="slate"] .md-typeset .uml-state { --card-color: #4DD0E1; }
+[data-md-color-scheme="slate"] .md-typeset .good { --card-color: #81C784; }
+[data-md-color-scheme="slate"] .md-typeset .bad { --card-color: #EF9A9A; }
+
+.md-typeset .cards > div[class] {
+  border-top-color: var(--card-color);
+}
+
+/* Solo el título de la tarjeta: en el primer párrafo, o en el siguiente si el primero es solo el icono */
+.md-typeset .cards > div[class] .twemoji.card-icon,
+.md-typeset .cards > div[class] > :first-child strong:first-of-type,
+.md-typeset .cards > div[class] > p:has(> .twemoji.card-icon:only-child) + p strong:first-of-type {
+  color: var(--card-color);
+}
+
+/* Palabras resaltadas en un texto: <span class="hl-noun">…</span> (sustantivo), hl-verb (verbo) */
+.md-typeset .hl-noun,
+.md-typeset .hl-verb {
+  padding: 0 0.15em;
+  border-radius: 0.2em;
+  font-weight: 700;
+}
+
+.md-typeset .hl-noun {
+  color: #6A1B9A;
+  background-color: #F3E5F5;
+}
+
+.md-typeset .hl-verb {
+  color: #BF360C;
+  background-color: #FFF3E0;
+}
+
+/* Iconos de Material (:material-...:) ------------------------------------- */
+
+/* Icono de una tarjeta o de un apartado: :material-bug:{ .card-icon } */
+.md-typeset .twemoji.card-icon {
+  height: 1.5em;
+  vertical-align: middle;
+  color: var(--md-primary-fg-color);
+}
+
+.md-typeset .twemoji.card-icon svg {
+  width: 1.5em;
+  max-height: 1.5em;
+}
+
+.md-typeset p:has(> .twemoji.card-icon:only-child) {
+  margin: 0 0 0.2em;
+}
+
+/* Icono grande de las diapositivas de título: <div class="slide-icon" markdown>:material-...:</div> */
+.md-typeset .slide-icon {
+  margin-bottom: 0.3em;
+  line-height: 1;
+}
+
+.md-typeset .slide-icon p {
+  margin: 0;
+}
+
+.md-typeset .slide-icon .twemoji,
+.md-typeset .slide-icon .twemoji svg {
+  width: 3.2em;
+  height: 3.2em;
+  max-height: none;
+}
+
+.md-typeset .title-slide .slide-icon {
+  color: var(--md-primary-bg-color);
+}
+
+.md-typeset section:not(.title-slide) .slide-icon,
+.md-typeset:not(.title-slide) > .slide-icon {
+  float: right;
+  color: var(--md-accent-fg-color);
+  opacity: 0.8;
+}
+
+/* Frase destacada en grande (por ejemplo, un atajo de teclado clave) */
+.md-typeset .big {
+  margin: 0.8em 0;
+  font-size: 1.6em;
+  text-align: center;
+}
+
+.md-typeset .big small {
+  font-size: 0.6em;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .big .twemoji {
+  color: var(--md-accent-fg-color);
+}
+
+/* Controles de reveal.js con los colores del tema ------------------------- */
+
+.reveal .controls {
+  color: var(--md-primary-fg-color);
+}
+
+.reveal .progress {
+  height: 5px;
+  color: var(--md-accent-fg-color);
+}
+
+/* Número de diapositiva a la izquierda de los controles (el pie ocupa la esquina izquierda) */
+.reveal .slide-number {
+  right: 130px;
+  bottom: 14px;
+  font-family: var(--md-text-font-family);
+  font-size: 14px;
+  color: var(--md-default-fg-color--light);
+  background-color: transparent;
+}
+
+/* Sobre el fondo de color de las diapositivas de título, controles y número en blanco */
+.reveal-viewport.on-title-slide .reveal:not(.overview) .controls,
+.reveal-viewport.on-title-slide .reveal:not(.overview) .slide-number {
+  color: var(--md-primary-bg-color);
+}
+
+/* Pie: enlace al apartado de los apuntes que resume la diapositiva */
+.reveal .slides-footer {
+  position: absolute;
+  left: 14px;
+  bottom: 12px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  max-width: calc(100% - 260px);
+  overflow: hidden;
+  font-family: var(--md-text-font-family);
+  font-size: 14px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: var(--md-typeset-a-color);
+  text-decoration: none;
+}
+
+.reveal .slides-footer:hover {
+  text-decoration: underline;
+}
+
+.reveal .slides-footer svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.reveal-viewport.on-title-slide .slides-footer,
+.reveal.overview .slides-footer {
+  display: none;
+}
+
+.reveal.overview .slides section:not(.stack) {
+  outline: 2px solid var(--md-default-fg-color--lightest);
+}
+
+.reveal.overview .slides section.present:not(.stack) {
+  outline: 4px solid var(--md-accent-fg-color);
+}
+
+/* Material quita todas las transiciones con «Reducir movimiento» del sistema
+   (@media (prefers-reduced-motion) { * { transition: none !important } }):
+   se recuperan las de reveal.js para que se vea de dónde llega cada diapositiva.
+   Al abrir y cerrar la vista general (Esc) no hay animación, como en reveal.js */
+.reveal:not(.overview):not(.overview-deactivating) .slides > section,
+.reveal:not(.overview):not(.overview-deactivating) .slides > section > section {
+  transition: transform-origin 0.8s cubic-bezier(0.26, 0.86, 0.44, 0.985), transform 0.8s cubic-bezier(0.26, 0.86, 0.44, 0.985),
+    visibility 0.8s cubic-bezier(0.26, 0.86, 0.44, 0.985), opacity 0.8s cubic-bezier(0.26, 0.86, 0.44, 0.985) !important;
+}
+
+.reveal:not(.overview):not(.overview-deactivating) .slide-background {
+  transition: all 0.8s cubic-bezier(0.26, 0.86, 0.44, 0.985) !important;
+}
+
+.reveal .progress span {
+  transition: transform 0.8s cubic-bezier(0.26, 0.86, 0.44, 0.985) !important;
+}
