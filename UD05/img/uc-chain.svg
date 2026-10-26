@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 475" width="960" height="475" role="img" aria-label="A use case diagram is not a flowchart: on the left, a wrong diagram with a chain of use cases that are the steps of buying; on the right, the correct diagram, with the goals that each actor can reach" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>A use case diagram is not a flowchart: on the left, a wrong diagram with a chain of use cases that are the steps of buying; on the right, the correct diagram, with the goals that each actor can reach</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="960" height="475" rx="12" fill="#FFFFFF"/>
+<rect x="20" y="15" width="450" height="445" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.5"/>
+<circle cx="54" cy="45" r="16" fill="#C62828"/>
+<path d="M 48 39 L 60 51 M 60 39 L 48 51" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+<text x="80" y="51" text-anchor="start" font-size="16" fill="#212121" font-weight="bold">A chain of steps</text>
+<rect x="140" y="75" width="310" height="330" rx="4" fill="#FAFAFA" stroke="#616161" stroke-width="1.5"/>
+<text x="152" y="96" text-anchor="start" font-size="14" fill="#212121" font-weight="bold">Online shop</text>
+<text x="245" y="440" text-anchor="middle" font-size="13" fill="#C62828" font-style="italic">This is a flowchart, not a use case diagram</text>
+<ellipse cx="305" cy="132" rx="78" ry="20" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="305" y="137" text-anchor="middle" font-size="14" fill="#212121">Log in</text>
+<ellipse cx="305" cy="196" rx="78" ry="20" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="305" y="201" text-anchor="middle" font-size="14" fill="#212121">Search product</text>
+<path d="M 305 153 L 305 174" fill="none" stroke="#C62828" stroke-width="2.5" marker-end="url(#arrR)"/>
+<ellipse cx="305" cy="260" rx="78" ry="20" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="305" y="265" text-anchor="middle" font-size="14" fill="#212121">Add to cart</text>
+<path d="M 305 217 L 305 238" fill="none" stroke="#C62828" stroke-width="2.5" marker-end="url(#arrR)"/>
+<ellipse cx="305" cy="324" rx="78" ry="20" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="305" y="329" text-anchor="middle" font-size="14" fill="#212121">Pay order</text>
+<path d="M 305 281 L 305 302" fill="none" stroke="#C62828" stroke-width="2.5" marker-end="url(#arrR)"/>
+<ellipse cx="305" cy="388" rx="78" ry="20" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="305" y="393" text-anchor="middle" font-size="14" fill="#212121">Get email</text>
+<path d="M 305 345 L 305 366" fill="none" stroke="#C62828" stroke-width="2.5" marker-end="url(#arrR)"/>
+<circle cx="70" cy="230" r="6" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<path d="M 70 236 L 70 256 M 59 243 L 81 243 M 70 256 L 61 270 M 70 256 L 79 270" stroke="#212121" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="70" y="290" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Customer</text>
+<line x1="82" y1="252" x2="227" y2="132" stroke="#212121" stroke-width="1.6"/>
+<rect x="490" y="15" width="450" height="445" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.5"/>
+<circle cx="524" cy="45" r="16" fill="#2E7D32"/>
+<path d="M 516 45 L 522 51 L 533 39" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="550" y="51" text-anchor="start" font-size="16" fill="#212121" font-weight="bold">What each actor can do</text>
+<rect x="610" y="75" width="310" height="330" rx="4" fill="#FAFAFA" stroke="#616161" stroke-width="1.5"/>
+<text x="622" y="96" text-anchor="start" font-size="14" fill="#212121" font-weight="bold">Online shop</text>
+<text x="715" y="440" text-anchor="middle" font-size="13" fill="#2E7D32" font-style="italic">Each use case is a goal; its steps go in the specification</text>
+<ellipse cx="775" cy="135" rx="78" ry="20" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="775" y="140" text-anchor="middle" font-size="14" fill="#212121">Search product</text>
+<ellipse cx="775" cy="195" rx="78" ry="20" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="775" y="200" text-anchor="middle" font-size="14" fill="#212121">Buy products</text>
+<ellipse cx="775" cy="255" rx="78" ry="20" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="775" y="260" text-anchor="middle" font-size="14" fill="#212121">Track order</text>
+<ellipse cx="775" cy="335" rx="78" ry="20" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="775" y="340" text-anchor="middle" font-size="14" fill="#212121">Manage catalogue</text>
+<circle cx="540" cy="160" r="6" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<path d="M 540 166 L 540 186 M 529 173 L 551 173 M 540 186 L 531 200 M 540 186 L 549 200" stroke="#212121" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="540" y="220" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Customer</text>
+<circle cx="540" cy="300" r="6" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<path d="M 540 306 L 540 326 M 529 313 L 551 313 M 540 326 L 531 340 M 540 326 L 549 340" stroke="#212121" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="540" y="360" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold">Administrator</text>
+<line x1="552" y1="182" x2="697" y2="135" stroke="#212121" stroke-width="1.6"/>
+<line x1="552" y1="182" x2="697" y2="195" stroke="#212121" stroke-width="1.6"/>
+<line x1="552" y1="182" x2="697" y2="255" stroke="#212121" stroke-width="1.6"/>
+<line x1="552" y1="322" x2="697" y2="335" stroke="#212121" stroke-width="1.6"/>
+</svg>

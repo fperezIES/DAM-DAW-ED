@@ -1547,7 +1547,14 @@
 </ul>
 <div class="admonition warning">
 <p class="admonition-title">A use case diagram is not a flowchart</p>
-<p>The diagram does not show the <strong>order</strong> of the use cases (first insert money, then choose sugar…) and does not show decisions. That information goes in the use case specification or in an activity diagram.</p>
+<p>The diagram does not show the <strong>order</strong> of the use cases (first insert money, then choose sugar…) and does not show decisions. It shows <strong>what each actor can do</strong> with the system, not <strong>in what order</strong> they do it. That information goes in the use case specification or in an activity diagram.</p>
+<p>The most common mistake is to draw the steps of one task as a <strong>chain of use cases</strong> joined by arrows (log in → search product → add to cart → pay…). Those steps are one goal (<em>Buy products</em>): draw one use case and write the steps in its main flow.</p>
+<figure>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/uc-chain.svg" data-desc-position="bottom"><img alt="On the left, a wrong diagram with the steps of a purchase as a chain of use cases. On the right, the correct diagram with the goals of each actor" src="img/uc-chain.svg"></a></p>
+<figcaption>
+<p>Left: a chain of steps (wrong). Right: what each actor can do (correct).</p>
+</figcaption>
+</figure>
 </div>
 <div class="admonition question">
 <p class="admonition-title">Exercise 3</p>
