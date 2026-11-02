@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 96" width="300" height="96" role="img" aria-label="Two partitions, Customer and Shop, with one action in each and an arrow between them" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Two partitions, Customer and Shop, with one action in each and an arrow between them</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="300" height="96" rx="12" fill="#FFFFFF"/>
+<rect x="10" y="6" width="280" height="84" fill="#FFFFFF" stroke="#616161" stroke-width="1.5"/>
+<line x1="10" y1="30" x2="290" y2="30" stroke="#616161" stroke-width="1.5"/>
+<line x1="150" y1="6" x2="150" y2="90" stroke="#616161" stroke-width="1.5"/>
+<text x="80" y="23" text-anchor="middle" font-size="13" fill="#212121" font-weight="bold">Customer</text>
+<text x="220" y="23" text-anchor="middle" font-size="13" fill="#212121" font-weight="bold">Shop</text>
+<rect x="30.0" y="46" width="100" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="80" y="64.5" text-anchor="middle" font-size="12" fill="#212121">Place order</text>
+<rect x="170.0" y="46" width="100" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="220" y="64.5" text-anchor="middle" font-size="12" fill="#212121">Send order</text>
+<path d="M 130 60 L 168 60" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+</svg>

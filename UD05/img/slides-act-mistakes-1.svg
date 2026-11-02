@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 315" width="960" height="315" role="img" aria-label="Four common mistakes in activity diagrams and how to correct them: an action with two exits, guards that do not cover every case, a decision closed with a join, and a path that does not reach a final node" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Four common mistakes in activity diagrams and how to correct them: an action with two exits, guards that do not cover every case, a decision closed with a join, and a path that does not reach a final node</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="960" height="315" rx="12" fill="#FFFFFF"/>
+<rect x="20" y="15" width="450" height="285" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.5"/>
+<text x="245" y="43" text-anchor="middle" font-size="15.5" fill="#212121" font-weight="bold">1. One flow out of each action</text>
+<line x1="245" y1="57" x2="245" y2="277" stroke="#E0E0E0" stroke-width="1.5"/>
+<circle cx="44" cy="73" r="16" fill="#C62828"/>
+<path d="M 38 67 L 50 79 M 50 67 L 38 79" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="269" cy="73" r="16" fill="#2E7D32"/>
+<path d="M 261 73 L 267 79 L 278 67" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="132" y="291" text-anchor="middle" font-size="11.5" fill="#C62828" font-style="italic">Two exits: both happen at once</text>
+<text x="357" y="291" text-anchor="middle" font-size="11.5" fill="#2E7D32" font-style="italic">A decision chooses one path</text>
+<rect x="84.0" y="86" width="96" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="132" y="104.5" text-anchor="middle" font-size="12" fill="#212121">Check age</text>
+<rect x="29.0" y="211" width="96" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="77" y="229.5" text-anchor="middle" font-size="12" fill="#212121">Sell ticket</text>
+<rect x="139.0" y="211" width="96" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="187" y="229.5" text-anchor="middle" font-size="12" fill="#212121">Show error</text>
+<path d="M 117 114 L 82 208" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 147 114 L 182 208" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="309.0" y="81" width="96" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="357" y="99.5" text-anchor="middle" font-size="12" fill="#212121">Check age</text>
+<path d="M 357 137 L 370 150 L 357 163 L 344 150 z" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<rect x="254.0" y="216" width="96" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="302" y="234.5" text-anchor="middle" font-size="12" fill="#212121">Sell ticket</text>
+<rect x="364.0" y="216" width="96" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="412" y="234.5" text-anchor="middle" font-size="12" fill="#212121">Show error</text>
+<path d="M 357 109 L 357 134" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 348 159 L 307 213" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 366 159 L 407 213" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="317" y="183" text-anchor="end" font-size="11" fill="#616161">[age &gt;= 18]</text>
+<text x="397" y="183" text-anchor="start" font-size="11" fill="#616161">[else]</text>
+<rect x="490" y="15" width="450" height="285" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.5"/>
+<text x="715" y="43" text-anchor="middle" font-size="15.5" fill="#212121" font-weight="bold">2. Guards cover every case</text>
+<line x1="715" y1="57" x2="715" y2="277" stroke="#E0E0E0" stroke-width="1.5"/>
+<circle cx="514" cy="73" r="16" fill="#C62828"/>
+<path d="M 508 67 L 520 79 M 520 67 L 508 79" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="739" cy="73" r="16" fill="#2E7D32"/>
+<path d="M 731 73 L 737 79 L 748 67" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="602" y="291" text-anchor="middle" font-size="11.5" fill="#C62828" font-style="italic">And if the total is exactly 50?</text>
+<text x="827" y="291" text-anchor="middle" font-size="11.5" fill="#2E7D32" font-style="italic">[else] covers the rest</text>
+<rect x="547.0" y="81" width="110" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="602" y="99.5" text-anchor="middle" font-size="12" fill="#212121">Calculate total</text>
+<path d="M 602 137 L 615 150 L 602 163 L 589 150 z" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<rect x="497.0" y="216" width="100" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="547" y="234.5" text-anchor="middle" font-size="12" fill="#212121">Free shipping</text>
+<rect x="607.0" y="216" width="100" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="657" y="234.5" text-anchor="middle" font-size="12" fill="#212121">Add shipping</text>
+<path d="M 602 109 L 602 134" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 593 159 L 552 213" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 611 159 L 652 213" fill="none" stroke="#C62828" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="568" y="183" text-anchor="end" font-size="11" fill="#616161">[total &gt; 50]</text>
+<text x="636" y="183" text-anchor="start" font-size="11" fill="#C62828" font-weight="bold">[total &lt; 50]</text>
+<rect x="772.0" y="81" width="110" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="827" y="99.5" text-anchor="middle" font-size="12" fill="#212121">Calculate total</text>
+<path d="M 827 137 L 840 150 L 827 163 L 814 150 z" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<rect x="722.0" y="216" width="100" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="772" y="234.5" text-anchor="middle" font-size="12" fill="#212121">Free shipping</text>
+<rect x="832.0" y="216" width="100" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="882" y="234.5" text-anchor="middle" font-size="12" fill="#212121">Add shipping</text>
+<path d="M 827 109 L 827 134" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 818 159 L 777 213" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 836 159 L 877 213" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="793" y="183" text-anchor="end" font-size="11" fill="#616161">[total &gt; 50]</text>
+<text x="861" y="183" text-anchor="start" font-size="11" fill="#2E7D32" font-weight="bold">[else]</text>
+</svg>

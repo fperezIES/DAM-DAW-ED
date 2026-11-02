@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 96" width="300" height="96" role="img" aria-label="Two paths that start in a decision and end in a merge" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Two paths that start in a decision and end in a merge</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="300" height="96" rx="12" fill="#FFFFFF"/>
+<path d="M 8 48 L 24 48" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 38 35 L 51 48 L 38 61 L 25 48 z" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<path d="M 47 40 L 90 27" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 47 56 L 90 69" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="90.0" y="8" width="96" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="138" y="26.5" text-anchor="middle" font-size="12" fill="#212121">Pay by card</text>
+<rect x="90.0" y="60" width="96" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="138" y="78.5" text-anchor="middle" font-size="12" fill="#212121">Pay in cash</text>
+<path d="M 186 27 L 230 42" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 186 69 L 230 54" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 240 35 L 253 48 L 240 61 L 227 48 z" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<path d="M 253 48 L 290 48" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+</svg>

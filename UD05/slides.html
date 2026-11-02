@@ -526,7 +526,15 @@
 </div>
 </div>
 <h3 id="12-actors">1.2. Actors<a class="headerlink" href="#12-actors" title="Permanent link">&para;</a></h3>
+<div class="cols wide-right">
+<div>
+<p><img alt="Actor: a stick figure with the name of the role below" class="h-sm" src="img/symbols/uc-actor.svg" /></p>
+</div>
+<div>
 <p>An <strong>actor</strong> is a <strong>role</strong> outside the system, not a specific person.</p>
+<p>Drawn as a <strong>stick figure</strong> with the name of the role below.</p>
+</div>
+</div>
 <div class="cards">
 <div class="uml-usecase">
 <p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 4a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 2a2 2 0 0 0-2 2 2 2 0 0 0 2 2 2 2 0 0 0 2-2 2 2 0 0 0-2-2m0 7c2.67 0 8 1.33 8 4v3H4v-3c0-2.67 5.33-4 8-4m0 1.9c-2.97 0-6.1 1.46-6.1 2.1v1.1h12.2V17c0-.64-3.13-2.1-6.1-2.1"/></svg></span> <strong>People</strong></p>
@@ -543,7 +551,15 @@
 </div>
 <p>The <strong>primary</strong> actor starts the use case. <strong>Secondary</strong> actors help (the bank that authorises a payment).</p>
 <h3 id="13-use-cases">1.3. Use cases<a class="headerlink" href="#13-use-cases" title="Permanent link">&para;</a></h3>
+<div class="cols wide-right">
+<div>
+<p><img alt="Use case: an ellipse with its name inside" class="h-sm" src="img/symbols/uc-usecase.svg" /></p>
+</div>
+<div>
 <p>A <strong>use case</strong> is a function that gives a <strong>result of value</strong> to an actor.</p>
+<p>Drawn as an <strong>ellipse</strong> with its name inside.</p>
+</div>
+</div>
 <p class="big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.06 18a4 4 0 0 1-.2-.89c-.67.7-1.48 1.05-2.41 1.05-.83 0-1.52-.24-2.05-.71-.53-.45-.8-1.06-.8-1.79 0-.88.33-1.56 1-2.05s1.61-.73 2.83-.73h1.4v-.64q0-.735-.45-1.17c-.3-.29-.75-.43-1.33-.43-.52 0-.95.12-1.3.36-.35.25-.52.54-.52.89h-1.46c0-.43.15-.84.45-1.24.28-.4.71-.71 1.22-.94.51-.21 1.06-.35 1.69-.35.98 0 1.74.24 2.29.73s.84 1.16.86 2.02V16c0 .8.1 1.42.3 1.88V18zm-2.4-1.12c.45 0 .88-.11 1.29-.32.4-.21.7-.49.88-.83v-1.57H18.7c-1.77 0-2.66.47-2.66 1.41 0 .43.15.73.46.96.3.23.68.35 1.16.35m-12.2-3.17h4.07L7.5 8.29zM6.64 6h1.72l4.71 12h-1.93l-.97-2.57H4.82L3.86 18H1.93z"/></svg></span> verb + object <small>from the point of view of the actor</small></p>
 <div class="cards">
 <div class="good">
@@ -556,6 +572,8 @@
 </div>
 </div>
 <hr />
+<div class="cols">
+<div>
 <div class="admonition question">
 <p class="admonition-title">Exercise 1: read the hospital diagram</p>
 <ol>
@@ -564,6 +582,11 @@
 <li>A receptionist can make appointments by phone. How would you change the diagram?</li>
 <li>Is <em>Click "Save"</em> a good use case? Why?</li>
 </ol>
+</div>
+</div>
+<div>
+<p><img alt="Use case diagram of a hospital" src="img/uc-hospital.svg" /></p>
+</div>
 </div>
 <details class="success">
 <summary>Solution: Exercise 1</summary>
@@ -599,11 +622,13 @@
 <div class="uml-usecase">
 <p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 17H7v-3l-4 4 4 4v-3h12v-6h-2M7 7h10v3l4-4-4-4v3H5v6h2z"/></svg></span> <strong><code>«include»</code>: always</strong></p>
 <p><em>Withdraw money</em> <strong>includes</strong> <em>Authenticate</em>.</p>
+<p><img alt="Withdraw money includes Authenticate" src="img/slides-include-arrow.svg" /></p>
 <p>The base is <strong>incomplete</strong> without it.</p>
 </div>
 <div class="uml-usecase">
 <p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 15.5h1.5V17H11zm1-8.55c2.7.11 3.87 2.83 2.28 4.86-.42.5-1.09.83-1.43 1.26-.35.43-.35.93-.35 1.43H11c0-.85 0-1.56.35-2.06.33-.5 1-.8 1.42-1.13 1.23-1.13.91-2.72-.77-2.85-.82 0-1.5.67-1.5 1.51H9c0-1.67 1.35-3.02 3-3.02M12 2c-.5 0-1 .19-1.41.59l-8 8c-.79.78-.79 2.04 0 2.82l8 8c.78.79 2.04.79 2.82 0l8-8c.79-.78.79-2.04 0-2.82l-8-8C13 2.19 12.5 2 12 2m0 2 8 8-8 8-8-8Z"/></svg></span> <strong><code>«extend»</code>: sometimes</strong></p>
 <p><em>Ask for extra bed</em> <strong>extends</strong> <em>Reserve room</em>.</p>
+<p><img alt="Ask for extra bed extends Reserve room" src="img/slides-extend-arrow.svg" /></p>
 <p>The base is <strong>complete</strong> without it.</p>
 </div>
 </div>
@@ -704,8 +729,8 @@
 </div>
 <p><strong>How</strong> a process works: steps, decisions, loops and tasks at the same time. The <abbr title="Unified Modeling Language">UML</abbr> version of the <strong>flowchart</strong>.</p>
 <p>Notes: <a href="4.activity.diagrams.html">4. Activity diagrams</a></p>
-<h3 class="small" id="1-elements_1">1. Elements<a class="headerlink" href="#1-elements_1" title="Permanent link">&para;</a></h3>
-<div class="cards grid-4">
+<h3 id="1-elements_1">1. Elements<a class="headerlink" href="#1-elements_1" title="Permanent link">&para;</a></h3>
+<div class="cards grid-4 symbols-lg">
 <div class="uml-activity">
 <p><img alt="Initial node" class="symbol" src="img/symbols/act-initial.svg" /></p>
 <p><strong>Initial node</strong>: the start.</p>
@@ -743,34 +768,54 @@
 <div class="cards grid-3">
 <div class="uml-activity">
 <p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></svg></span> <strong>One initial node</strong></p>
+<p><img alt="One initial node with one outgoing flow" src="img/slides-act-rule-initial.svg" /></p>
 <p>With one outgoing flow.</p>
 </div>
 <div class="uml-activity">
 <p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 2a8 8 0 0 1 8 8 8 8 0 0 1-8 8 8 8 0 0 1-8-8 8 8 0 0 1 8-8m0 5a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3"/></svg></span> <strong>At least one final node</strong></p>
+<p><img alt="Each path ends in a final node" src="img/slides-act-rule-final.svg" /></p>
 <p>Every path reaches one: no dead ends.</p>
 </div>
 <div class="uml-activity">
 <p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 15V9h8V4.16L19.84 12 12 19.84V15z"/></svg></span> <strong>One flow out of an action</strong></p>
+<p><img alt="An action with one flow to a decision" src="img/slides-act-rule-one-flow.svg" /></p>
 <p>Two exits = both at the same time. To choose, a decision.</p>
 </div>
 <div class="uml-activity">
 <p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 15.5h1.5V17H11zm1-8.55c2.7.11 3.87 2.83 2.28 4.86-.42.5-1.09.83-1.43 1.26-.35.43-.35.93-.35 1.43H11c0-.85 0-1.56.35-2.06.33-.5 1-.8 1.42-1.13 1.23-1.13.91-2.72-.77-2.85-.82 0-1.5.67-1.5 1.51H9c0-1.67 1.35-3.02 3-3.02M12 2c-.5 0-1 .19-1.41.59l-8 8c-.79.78-.79 2.04 0 2.82l8 8c.78.79 2.04.79 2.82 0l8-8c.79-.78.79-2.04 0-2.82l-8-8C13 2.19 12.5 2 12 2m0 2 8 8-8 8-8-8Z"/></svg></span> <strong>A guard on each exit</strong></p>
+<p><img alt="A decision with the guards [total &gt; 50] and [else]" src="img/slides-act-rule-guards.svg" /></p>
 <p>Of every decision. They cover every case: <code>[else]</code>.</p>
 </div>
 <div class="uml-activity">
 <p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 20.41 18.41 19 15 15.59 13.59 17M7.5 8H11v5.59L5.59 19 7 20.41l6-6V8h3.5L12 3.5"/></svg></span> <strong>Close what you open</strong></p>
+<p><img alt="A decision closed with a merge" src="img/slides-act-rule-close.svg" /></p>
 <p>A decision with a merge, a fork with a join.</p>
 </div>
 <div class="uml-activity">
 <p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v13h17V5zm10 2v9h-3V7zM6 7h3v9H6zm13 9h-3V7h3z"/></svg></span> <strong>One partition per action</strong></p>
+<p><img alt="Two partitions with one action each" src="img/slides-act-rule-partition.svg" /></p>
 <p>Arrows on every flow.</p>
 </div>
 </div>
 <h3 id="11-common-mistakes">1.1. Common mistakes<a class="headerlink" href="#11-common-mistakes" title="Permanent link">&para;</a></h3>
-<p><img alt="Four common mistakes in activity diagrams and how to correct them" src="img/act-mistakes.svg" /></p>
+<p><img alt="Common mistakes: an action with two exits and guards that do not cover every case" src="img/slides-act-mistakes-1.svg" /></p>
+<h3 id="11-common-mistakes-2">1.1. Common mistakes (2)<a class="headerlink" href="#11-common-mistakes-2" title="Permanent link">&para;</a></h3>
+<p><img alt="Common mistakes: a decision closed with a join and a path that does not reach a final node" src="img/slides-act-mistakes-2.svg" /></p>
 <hr />
-<div class="cols wide-right">
-<div class="h-md">
+<div class="cols wide-left">
+<div>
+<div class="admonition question">
+<p class="admonition-title">Exercise 1: find the four mistakes</p>
+<p>A shop processes an order. Find the <strong>four</strong> mistakes and say how to correct each one.</p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<ol>
+<li><em>Check stock</em> has two exits: add a decision <code>[in stock]</code> / <code>[no stock]</code>. 2. <em>Show 'no stock'</em> is a dead end: add a final node. 3. A total of exactly 50 is not covered: use <code>[else]</code>. 4. The join waits for both paths: use a merge.</li>
+</ol>
+</details>
+</div>
+<div class="h-lg">
 <pre class="mermaid"><code>flowchart TD
     start@{ shape: sm-circ }
     A(Enter order)
@@ -796,19 +841,7 @@
     class start,J dot
     class stop final</code></pre>
 </div>
-<div>
-<div class="admonition question">
-<p class="admonition-title">Exercise 1: find the four mistakes</p>
-<p>A shop processes an order. Find the <strong>four</strong> mistakes and say how to correct each one.</p>
 </div>
-</div>
-</div>
-<details class="success">
-<summary>Solution: Exercise 1</summary>
-<ol>
-<li><em>Check stock</em> has two exits: add a decision <code>[in stock]</code> / <code>[no stock]</code>. 2. <em>Show 'no stock'</em> is a dead end: add a final node. 3. A total of exactly 50 is not covered: use <code>[else]</code>. 4. The join waits for both paths: use a merge.</li>
-</ol>
-</details>
 <h3 id="21-validate-user-and-password">2.1. Validate user and password<a class="headerlink" href="#21-validate-user-and-password" title="Permanent link">&para;</a></h3>
 <div class="cols wide-right">
 <div>

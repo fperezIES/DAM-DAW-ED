@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 315" width="960" height="315" role="img" aria-label="Four common mistakes in activity diagrams and how to correct them: an action with two exits, guards that do not cover every case, a decision closed with a join, and a path that does not reach a final node" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Four common mistakes in activity diagrams and how to correct them: an action with two exits, guards that do not cover every case, a decision closed with a join, and a path that does not reach a final node</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="960" height="315" rx="12" fill="#FFFFFF"/>
+<rect x="20" y="15" width="450" height="285" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.5"/>
+<text x="245" y="43" text-anchor="middle" font-size="15.5" fill="#212121" font-weight="bold">3. Close a decision with a merge</text>
+<line x1="245" y1="57" x2="245" y2="277" stroke="#E0E0E0" stroke-width="1.5"/>
+<circle cx="44" cy="73" r="16" fill="#C62828"/>
+<path d="M 38 67 L 50 79 M 50 67 L 38 79" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="269" cy="73" r="16" fill="#2E7D32"/>
+<path d="M 261 73 L 267 79 L 278 67" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="132" y="291" text-anchor="middle" font-size="11.5" fill="#C62828" font-style="italic">The join waits for both: blocked</text>
+<text x="357" y="291" text-anchor="middle" font-size="11.5" fill="#2E7D32" font-style="italic">The merge lets the path taken go on</text>
+<path d="M 132 82 L 145 95 L 132 108 L 119 95 z" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<rect x="31.0" y="136" width="92" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="77" y="154.5" text-anchor="middle" font-size="12" fill="#212121">Pay by card</text>
+<rect x="141.0" y="136" width="92" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="187" y="154.5" text-anchor="middle" font-size="12" fill="#212121">Pay in cash</text>
+<path d="M 123 104 L 82 135" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 141 104 L 182 135" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="94" y="115" text-anchor="end" font-size="11" fill="#616161">[card]</text>
+<text x="170" y="115" text-anchor="start" font-size="11" fill="#616161">[cash]</text>
+<rect x="77.0" y="201" width="110" height="8" rx="2" fill="#212121"/>
+<path d="M 77 164 L 102 199" fill="none" stroke="#C62828" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 187 164 L 162 199" fill="none" stroke="#C62828" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 132 209 L 132 235" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="80.0" y="237" width="104" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="132" y="255.5" text-anchor="middle" font-size="12" fill="#212121">Print receipt</text>
+<path d="M 357 82 L 370 95 L 357 108 L 344 95 z" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<rect x="256.0" y="136" width="92" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="302" y="154.5" text-anchor="middle" font-size="12" fill="#212121">Pay by card</text>
+<rect x="366.0" y="136" width="92" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="412" y="154.5" text-anchor="middle" font-size="12" fill="#212121">Pay in cash</text>
+<path d="M 348 104 L 307 135" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 366 104 L 407 135" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="319" y="115" text-anchor="end" font-size="11" fill="#616161">[card]</text>
+<text x="395" y="115" text-anchor="start" font-size="11" fill="#616161">[cash]</text>
+<path d="M 357 192 L 370 205 L 357 218 L 344 205 z" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<path d="M 302 164 L 346 201" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 412 164 L 368 201" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 357 218 L 357 235" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="305.0" y="237" width="104" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="357" y="255.5" text-anchor="middle" font-size="12" fill="#212121">Print receipt</text>
+<rect x="490" y="15" width="450" height="285" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.5"/>
+<text x="715" y="43" text-anchor="middle" font-size="15.5" fill="#212121" font-weight="bold">4. Every path reaches a final node</text>
+<line x1="715" y1="57" x2="715" y2="277" stroke="#E0E0E0" stroke-width="1.5"/>
+<circle cx="514" cy="73" r="16" fill="#C62828"/>
+<path d="M 508 67 L 520 79 M 520 67 L 508 79" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="739" cy="73" r="16" fill="#2E7D32"/>
+<path d="M 731 73 L 737 79 L 748 67" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="602" y="291" text-anchor="middle" font-size="11.5" fill="#C62828" font-style="italic">Dead end: where does it go?</text>
+<text x="827" y="291" text-anchor="middle" font-size="11.5" fill="#2E7D32" font-style="italic">Each path ends in a final node</text>
+<circle cx="602" cy="85" r="8" fill="#212121"/>
+<path d="M 602 107 L 615 120 L 602 133 L 589 120 z" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<rect x="501.0" y="161" width="92" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="547" y="179.5" text-anchor="middle" font-size="12" fill="#212121">Save order</text>
+<rect x="611.0" y="161" width="92" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="657" y="179.5" text-anchor="middle" font-size="12" fill="#212121">Show error</text>
+<path d="M 602 93 L 602 105" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 593 129 L 552 160" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 611 129 L 652 160" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="564" y="140" text-anchor="end" font-size="11" fill="#616161">[valid]</text>
+<text x="640" y="140" text-anchor="start" font-size="11" fill="#616161">[else]</text>
+<path d="M 547 189 L 547 233" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<circle cx="547" cy="245" r="10" fill="#FFFFFF" stroke="#212121" stroke-width="2"/><circle cx="547" cy="245" r="6" fill="#212121"/>
+<text x="657" y="220" text-anchor="middle" font-size="26" fill="#C62828" font-weight="bold">?</text>
+<circle cx="827" cy="85" r="8" fill="#212121"/>
+<path d="M 827 107 L 840 120 L 827 133 L 814 120 z" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<rect x="726.0" y="161" width="92" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="772" y="179.5" text-anchor="middle" font-size="12" fill="#212121">Save order</text>
+<rect x="836.0" y="161" width="92" height="28" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="882" y="179.5" text-anchor="middle" font-size="12" fill="#212121">Show error</text>
+<path d="M 827 93 L 827 105" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 818 129 L 777 160" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M 836 129 L 877 160" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="789" y="140" text-anchor="end" font-size="11" fill="#616161">[valid]</text>
+<text x="865" y="140" text-anchor="start" font-size="11" fill="#616161">[else]</text>
+<path d="M 772 189 L 772 233" fill="none" stroke="#757575" stroke-width="1.8" marker-end="url(#arr)"/>
+<circle cx="772" cy="245" r="10" fill="#FFFFFF" stroke="#212121" stroke-width="2"/><circle cx="772" cy="245" r="6" fill="#212121"/>
+<path d="M 882 189 L 882 233" fill="none" stroke="#2E7D32" stroke-width="1.8" marker-end="url(#arr)"/>
+<circle cx="882" cy="245" r="10" fill="#FFFFFF" stroke="#212121" stroke-width="2"/><circle cx="882" cy="245" r="6" fill="#212121"/>
+</svg>

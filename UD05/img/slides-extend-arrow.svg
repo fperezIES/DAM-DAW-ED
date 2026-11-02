@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 130" width="640" height="130" role="img" aria-label="Ask for extra bed extends Reserve room" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Ask for extra bed extends Reserve room</title>
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#5E35B1" stroke-width="1.6"/></marker></defs>
+<rect x="0" y="0" width="640" height="130" rx="12" fill="#FFFFFF"/>
+<line x1="440.0" y1="58" x2="200.0" y2="58" stroke="#5E35B1" stroke-width="2.2" stroke-dasharray="9 6" marker-end="url(#open)"/>
+<text x="320.0" y="44.0" text-anchor="middle" font-size="16" fill="#5E35B1" font-weight="bold">«extend»</text>
+<ellipse cx="534" cy="58" rx="92" ry="32" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="534.0" y="64.0" text-anchor="middle" font-size="16" fill="#212121">Ask for extra bed</text>
+<text x="534.0" y="116.0" text-anchor="middle" font-size="15" fill="#616161" font-weight="bold">extension</text>
+<ellipse cx="106" cy="58" rx="92" ry="32" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="106.0" y="64.0" text-anchor="middle" font-size="16" fill="#212121">Reserve room</text>
+<text x="106.0" y="116.0" text-anchor="middle" font-size="15" fill="#616161" font-weight="bold">base</text>
+</svg>

@@ -225,6 +225,13 @@ body.reveal-viewport {
   border-radius: 0.2em;
 }
 
+/* Símbolos más grandes en una rejilla de tarjetas: <div class="cards grid-4 symbols-lg" markdown> */
+.md-typeset .symbols-lg img.symbol {
+  display: block;
+  height: 4.2em;
+  margin: 0 auto 0.3em;
+}
+
 .md-typeset .mermaid {
   --mermaid-max-height: 540px;
   text-align: center;
@@ -237,6 +244,11 @@ body.reveal-viewport {
 
 .md-typeset .h-md .mermaid {
   --mermaid-max-height: 400px;
+}
+
+/* Diagrama vertical que ocupa casi toda la diapositiva (sin título ni texto debajo) */
+.md-typeset .h-lg .mermaid {
+  --mermaid-max-height: 620px;
 }
 
 /* Diagrama Mermaid pequeño (gitGraph, grafos cortos) ampliado: <div class="zoom" markdown> alrededor */
