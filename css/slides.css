@@ -94,6 +94,15 @@ body.reveal-viewport {
   --title-bg: linear-gradient(135deg, #2C2255 0%, #5C2D91 50%, #1B6AC6 100%);
 }
 
+/* Git y GitHub (UD03, UD04) */
+.reveal .slides section.title-slide.git {
+  --title-bg: linear-gradient(135deg, #B7351A 0%, #F05032 100%);
+}
+
+.reveal .slides section.title-slide.github {
+  --title-bg: linear-gradient(135deg, #0D1117 0%, #24292F 60%, #57606A 100%);
+}
+
 /* Diagramas UML (UD05): cada tipo tiene su color, el mismo que en los SVG de la unidad */
 .reveal .slides section.title-slide.uml-usecase {
   --title-bg: linear-gradient(135deg, #01579B 0%, #0288D1 100%);
@@ -228,6 +237,11 @@ body.reveal-viewport {
 
 .md-typeset .h-md .mermaid {
   --mermaid-max-height: 400px;
+}
+
+/* Diagrama Mermaid pequeño (gitGraph, grafos cortos) ampliado: <div class="zoom" markdown> alrededor */
+.md-typeset .zoom .mermaid {
+  zoom: 1.5;
 }
 
 /* Maquetación ------------------------------------------------------------- */

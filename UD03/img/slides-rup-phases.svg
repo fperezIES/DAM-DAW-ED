@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" width="920" height="250" role="img" aria-label="The four phases of RUP, each with one or more iterations and a milestone at the end: Inception, Elaboration, Construction and Transition" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>The four phases of RUP, each with one or more iterations and a milestone at the end: Inception, Elaboration, Construction and Transition</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="920" height="250" rx="12" fill="#FFFFFF"/>
+<path d="M 20 40 L 168 40 L 190 87.5 L 168 135 L 20 135 L 42 87.5 z" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="111.0" y="74" text-anchor="middle" font-size="17" fill="#0277BD" font-weight="bold">Inception</text>
+<rect x="94.0" y="90" width="34" height="24" rx="5" fill="#FFFFFF" stroke="#0277BD" stroke-width="1.2"/>
+<g transform="translate(111.0 102) scale(0.38)">
+<path d="M -14 -2 A 14 14 0 0 1 11 -9" stroke="#0277BD" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M 6 -15 L 16 -12 L 10 -3 z" fill="#0277BD"/>
+<path d="M 14 2 A 14 14 0 0 1 -11 9" stroke="#0277BD" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M -6 15 L -16 12 L -10 3 z" fill="#0277BD"/>
+</g>
+<text x="111.0" y="165" text-anchor="middle" font-size="13.5" fill="#212121">Is it worth doing?</text>
+<path d="M 186 187 L 195 196 L 186 205 L 177 196 z" fill="#0277BD"/>
+<line x1="186" y1="137" x2="186" y2="185" stroke="#0277BD" stroke-width="1.2"/>
+<text x="172" y="201" text-anchor="end" font-size="12.5" fill="#0277BD" font-weight="bold">Objectives</text>
+<path d="M 198 40 L 386 40 L 408 87.5 L 386 135 L 198 135 L 220 87.5 z" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="309.0" y="74" text-anchor="middle" font-size="17" fill="#6A1B9A" font-weight="bold">Elaboration</text>
+<rect x="272.0" y="90" width="34" height="24" rx="5" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="1.2"/>
+<g transform="translate(289.0 102) scale(0.38)">
+<path d="M -14 -2 A 14 14 0 0 1 11 -9" stroke="#6A1B9A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M 6 -15 L 16 -12 L 10 -3 z" fill="#6A1B9A"/>
+<path d="M 14 2 A 14 14 0 0 1 -11 9" stroke="#6A1B9A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M -6 15 L -16 12 L -10 3 z" fill="#6A1B9A"/>
+</g>
+<rect x="312.0" y="90" width="34" height="24" rx="5" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="1.2"/>
+<g transform="translate(329.0 102) scale(0.38)">
+<path d="M -14 -2 A 14 14 0 0 1 11 -9" stroke="#6A1B9A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M 6 -15 L 16 -12 L 10 -3 z" fill="#6A1B9A"/>
+<path d="M 14 2 A 14 14 0 0 1 -11 9" stroke="#6A1B9A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M -6 15 L -16 12 L -10 3 z" fill="#6A1B9A"/>
+</g>
+<text x="309.0" y="165" text-anchor="middle" font-size="13.5" fill="#212121">Define and test</text>
+<path d="M 404 187 L 413 196 L 404 205 L 395 196 z" fill="#6A1B9A"/>
+<line x1="404" y1="137" x2="404" y2="185" stroke="#6A1B9A" stroke-width="1.2"/>
+<text x="390" y="201" text-anchor="end" font-size="12.5" fill="#6A1B9A" font-weight="bold">Architecture</text>
+<path d="M 416 40 L 674 40 L 696 87.5 L 674 135 L 416 135 L 438 87.5 z" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="562.0" y="74" text-anchor="middle" font-size="17" fill="#EF6C00" font-weight="bold">Construction</text>
+<rect x="505.0" y="90" width="34" height="24" rx="5" fill="#FFFFFF" stroke="#EF6C00" stroke-width="1.2"/>
+<g transform="translate(522.0 102) scale(0.38)">
+<path d="M -14 -2 A 14 14 0 0 1 11 -9" stroke="#EF6C00" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M 6 -15 L 16 -12 L 10 -3 z" fill="#EF6C00"/>
+<path d="M 14 2 A 14 14 0 0 1 -11 9" stroke="#EF6C00" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M -6 15 L -16 12 L -10 3 z" fill="#EF6C00"/>
+</g>
+<rect x="545.0" y="90" width="34" height="24" rx="5" fill="#FFFFFF" stroke="#EF6C00" stroke-width="1.2"/>
+<g transform="translate(562.0 102) scale(0.38)">
+<path d="M -14 -2 A 14 14 0 0 1 11 -9" stroke="#EF6C00" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M 6 -15 L 16 -12 L 10 -3 z" fill="#EF6C00"/>
+<path d="M 14 2 A 14 14 0 0 1 -11 9" stroke="#EF6C00" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M -6 15 L -16 12 L -10 3 z" fill="#EF6C00"/>
+</g>
+<rect x="585.0" y="90" width="34" height="24" rx="5" fill="#FFFFFF" stroke="#EF6C00" stroke-width="1.2"/>
+<g transform="translate(602.0 102) scale(0.38)">
+<path d="M -14 -2 A 14 14 0 0 1 11 -9" stroke="#EF6C00" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M 6 -15 L 16 -12 L 10 -3 z" fill="#EF6C00"/>
+<path d="M 14 2 A 14 14 0 0 1 -11 9" stroke="#EF6C00" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M -6 15 L -16 12 L -10 3 z" fill="#EF6C00"/>
+</g>
+<text x="562.0" y="165" text-anchor="middle" font-size="13.5" fill="#212121">Build in iterations</text>
+<path d="M 692 187 L 701 196 L 692 205 L 683 196 z" fill="#EF6C00"/>
+<line x1="692" y1="137" x2="692" y2="185" stroke="#EF6C00" stroke-width="1.2"/>
+<text x="678" y="201" text-anchor="end" font-size="12.5" fill="#EF6C00" font-weight="bold">Beta version</text>
+<path d="M 704 40 L 852 40 L 874 87.5 L 852 135 L 704 135 L 726 87.5 z" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="795.0" y="74" text-anchor="middle" font-size="17" fill="#2E7D32" font-weight="bold">Transition</text>
+<rect x="778.0" y="90" width="34" height="24" rx="5" fill="#FFFFFF" stroke="#2E7D32" stroke-width="1.2"/>
+<g transform="translate(795.0 102) scale(0.38)">
+<path d="M -14 -2 A 14 14 0 0 1 11 -9" stroke="#2E7D32" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M 6 -15 L 16 -12 L 10 -3 z" fill="#2E7D32"/>
+<path d="M 14 2 A 14 14 0 0 1 -11 9" stroke="#2E7D32" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M -6 15 L -16 12 L -10 3 z" fill="#2E7D32"/>
+</g>
+<text x="795.0" y="165" text-anchor="middle" font-size="13.5" fill="#212121">Deliver to users</text>
+<path d="M 870 187 L 879 196 L 870 205 L 861 196 z" fill="#2E7D32"/>
+<line x1="870" y1="137" x2="870" y2="185" stroke="#2E7D32" stroke-width="1.2"/>
+<text x="856" y="201" text-anchor="end" font-size="12.5" fill="#2E7D32" font-weight="bold">Release</text>
+<text x="20" y="24" text-anchor="start" font-size="13" fill="#616161" font-style="italic">Each phase: one or more iterations</text>
+<path d="M 712 12 L 720 20 L 712 28 L 704 20 z" fill="#757575"/>
+<text x="900" y="24" text-anchor="end" font-size="13" fill="#616161" font-style="italic">milestone: continue or not?</text>
+</svg>

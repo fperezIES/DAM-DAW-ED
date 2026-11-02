@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="A Scrum Sprint: the Product Backlog feeds Sprint Planning, which creates the Sprint Backlog; the Developers work with a Daily Scrum every day and build an Increment, which is shown in the Sprint Review; the Retrospective closes the Sprint and the next one starts" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>A Scrum Sprint: the Product Backlog feeds Sprint Planning, which creates the Sprint Backlog; the Developers work with a Daily Scrum every day and build an Increment, which is shown in the Sprint Review; the Retrospective closes the Sprint and the next one starts</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="920" height="340" rx="12" fill="#FFFFFF"/>
+<rect x="15" y="92" width="130" height="150" rx="10" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<g transform="translate(80 127) scale(1.0)">
+<circle cx="-12" cy="-11" r="3.2" fill="#0277BD"/>
+<rect x="-5" y="-13.5" width="20" height="5" rx="2.5" fill="#0277BD"/>
+<circle cx="-12" cy="0" r="3.2" fill="#0277BD"/>
+<rect x="-5" y="-2.5" width="20" height="5" rx="2.5" fill="#0277BD"/>
+<circle cx="-12" cy="11" r="3.2" fill="#0277BD"/>
+<rect x="-5" y="8.5" width="20" height="5" rx="2.5" fill="#0277BD"/>
+</g>
+<text x="80" y="172" text-anchor="middle" font-size="15" fill="#0277BD" font-weight="bold">Product</text>
+<text x="80" y="190" text-anchor="middle" font-size="15" fill="#0277BD" font-weight="bold">Backlog</text>
+<text x="80" y="215" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">ordered by the</text>
+<text x="80" y="230" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">Product Owner</text>
+<rect x="180" y="50" width="725" height="275" rx="16" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="885" y="285" text-anchor="end" font-size="18" fill="#2E7D32" font-weight="bold">Sprint</text>
+<text x="885" y="307" text-anchor="end" font-size="13" fill="#616161" font-style="italic">1–4 weeks, fixed length</text>
+<path d="M 826.0 70 L 826.0 22 L 277.0 22 L 277.0 69" fill="none" stroke="#2E7D32" stroke-width="2.5" marker-end="url(#arrG)"/>
+<rect x="411.5" y="11" width="280" height="22" fill="#FFFFFF"/>
+<text x="551.5" y="27" text-anchor="middle" font-size="14" fill="#2E7D32" font-weight="bold">the next Sprint starts right away</text>
+<rect x="202" y="72" width="150" height="112" rx="10" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<circle cx="277.0" cy="106" r="23" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2"/>
+<g transform="translate(277.0 106) scale(0.75)">
+<rect x="-16" y="-13" width="32" height="29" rx="4" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="3"/>
+<rect x="-16" y="-13" width="32" height="9" rx="3" fill="#6A1B9A"/>
+<line x1="-8" y1="-18" x2="-8" y2="-10" stroke="#6A1B9A" stroke-width="3" stroke-linecap="round"/>
+<line x1="8" y1="-18" x2="8" y2="-10" stroke="#6A1B9A" stroke-width="3" stroke-linecap="round"/>
+<rect x="-11" y="0" width="5" height="4" fill="#6A1B9A"/>
+<rect x="-3" y="0" width="5" height="4" fill="#6A1B9A"/>
+<rect x="5" y="0" width="5" height="4" fill="#6A1B9A"/>
+<rect x="-11" y="6" width="5" height="4" fill="#6A1B9A"/>
+<rect x="-3" y="6" width="5" height="4" fill="#6A1B9A"/>
+<rect x="5" y="6" width="5" height="4" fill="#6A1B9A"/>
+</g>
+<text x="277.0" y="152" text-anchor="middle" font-size="14.5" fill="#6A1B9A" font-weight="bold">Sprint Planning</text>
+<text x="277.0" y="171" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">what and how</text>
+<rect x="385" y="72" width="150" height="112" rx="10" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<circle cx="460.0" cy="106" r="23" fill="#FFFFFF" stroke="#EF6C00" stroke-width="2"/>
+<g transform="translate(460.0 106) scale(0.75)">
+<path d="M -14 -2 A 14 14 0 0 1 11 -9" stroke="#EF6C00" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M 6 -15 L 16 -12 L 10 -3 z" fill="#EF6C00"/>
+<path d="M 14 2 A 14 14 0 0 1 -11 9" stroke="#EF6C00" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M -6 15 L -16 12 L -10 3 z" fill="#EF6C00"/>
+</g>
+<text x="460.0" y="152" text-anchor="middle" font-size="14.5" fill="#EF6C00" font-weight="bold">Daily Scrum</text>
+<text x="460.0" y="171" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">every day, 15 min</text>
+<rect x="568" y="72" width="150" height="112" rx="10" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<circle cx="643.0" cy="106" r="23" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<g transform="translate(643.0 106) scale(0.75)">
+<rect x="-18" y="-15" width="36" height="24" rx="3" fill="#0277BD"/>
+<rect x="-14" y="-11" width="28" height="16" rx="1.5" fill="#FFFFFF"/>
+<rect x="-3" y="9" width="6" height="5" fill="#0277BD"/>
+<rect x="-10" y="14" width="20" height="3.5" rx="1.5" fill="#0277BD"/>
+</g>
+<text x="643.0" y="152" text-anchor="middle" font-size="14.5" fill="#0277BD" font-weight="bold">Sprint Review</text>
+<text x="643.0" y="171" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">show the increment</text>
+<rect x="751" y="72" width="150" height="112" rx="10" fill="#FFEBEE" stroke="#C62828" stroke-width="2"/>
+<circle cx="826.0" cy="106" r="23" fill="#FFFFFF" stroke="#C62828" stroke-width="2"/>
+<g transform="translate(826.0 106) scale(0.75)">
+<line x1="0.0" y1="-22.72" x2="0" y2="-28" stroke="#C62828" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="-13.26" y1="-17.259999999999998" x2="-17" y2="-21" stroke="#C62828" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="13.26" y1="-17.259999999999998" x2="17" y2="-21" stroke="#C62828" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="-17.94" y1="-4.0" x2="-23" y2="-4" stroke="#C62828" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="17.94" y1="-4.0" x2="23" y2="-4" stroke="#C62828" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="0" cy="-4" r="11" fill="#C62828"/>
+<rect x="-6" y="6" width="12" height="9" rx="2" fill="#C62828"/>
+<line x1="-5" y1="10.5" x2="5" y2="10.5" stroke="#FFFFFF" stroke-width="1.5"/>
+</g>
+<text x="826.0" y="152" text-anchor="middle" font-size="14.5" fill="#C62828" font-weight="bold">Retrospective</text>
+<text x="826.0" y="171" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">how to improve</text>
+<path d="M 354 128.0 L 382 128.0" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M 537 128.0 L 565 128.0" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M 720 128.0 L 748 128.0" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M 147 167 C 165 167, 165 128.0, 199 128.0" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="192.0" y="229" width="220" height="62" rx="31" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2"/>
+<g transform="translate(222.0 260) scale(0.7)">
+<circle cx="-12" cy="-11" r="3.2" fill="#6A1B9A"/>
+<rect x="-5" y="-13.5" width="20" height="5" rx="2.5" fill="#6A1B9A"/>
+<circle cx="-12" cy="0" r="3.2" fill="#6A1B9A"/>
+<rect x="-5" y="-2.5" width="20" height="5" rx="2.5" fill="#6A1B9A"/>
+<circle cx="-12" cy="11" r="3.2" fill="#6A1B9A"/>
+<rect x="-5" y="8.5" width="20" height="5" rx="2.5" fill="#6A1B9A"/>
+</g>
+<text x="248.0" y="256" text-anchor="start" font-size="15" fill="#6A1B9A" font-weight="bold">Sprint Backlog</text>
+<text x="248.0" y="275" text-anchor="start" font-size="12" fill="#616161" font-style="italic">+ Sprint Goal</text>
+<rect x="436.5" y="229" width="220" height="62" rx="31" fill="#FFFFFF" stroke="#EF6C00" stroke-width="2"/>
+<g transform="translate(466.5 260) scale(0.7)">
+<path d="M 0 -16 L 16 -8 L 16 10 L 0 18 L -16 10 L -16 -8 z" fill="#EF6C00"/>
+<path d="M -16 -8 L 0 0 L 16 -8 M 0 0 L 0 18" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+<path d="M -8 -12 L 8 -4" stroke="#FFFFFF" stroke-width="2"/>
+</g>
+<text x="492.5" y="256" text-anchor="start" font-size="15" fill="#EF6C00" font-weight="bold">Increment</text>
+<text x="492.5" y="275" text-anchor="start" font-size="12" fill="#616161" font-style="italic">meets the Definition of Done</text>
+<path d="M 277.0 186 L 277.0 226" fill="none" stroke="#6A1B9A" stroke-width="2" marker-end="url(#arrP)"/>
+<path d="M 460.0 186 L 485.0 226" fill="none" stroke="#EF6C00" stroke-width="2" marker-end="url(#arrO)"/>
+<path d="M 611.5 233 L 643.0 187" fill="none" stroke="#EF6C00" stroke-width="2" marker-end="url(#arrO)"/>
+</svg>

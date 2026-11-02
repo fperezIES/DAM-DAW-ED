@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="920" height="270" role="img" aria-label="The six stages of software development: requirements analysis, design, implementation, testing, deployment and maintenance, each with its question and its deliverable" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>The six stages of software development: requirements analysis, design, implementation, testing, deployment and maintenance, each with its question and its deliverable</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="920" height="270" rx="12" fill="#FFFFFF"/>
+<rect x="15" y="20" width="132" height="165" rx="10" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<circle cx="81.0" cy="56" r="25" fill="#FFFFFF" stroke="#EF6C00" stroke-width="2"/>
+<g transform="translate(81.0 56) scale(0.85)">
+<path d="M -13 -17 L 5 -17 L 13 -9 L 13 17 L -13 17 z" fill="#FFFFFF" stroke="#EF6C00" stroke-width="3" stroke-linejoin="round"/>
+<path d="M 5 -17 L 5 -9 L 13 -9" fill="none" stroke="#EF6C00" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="-7" y1="-3.0" x2="7" y2="-3.0" stroke="#EF6C00" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="-7" y1="3.5" x2="7" y2="3.5" stroke="#EF6C00" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="-7" y1="10.0" x2="7" y2="10.0" stroke="#EF6C00" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<text x="81.0" y="106" text-anchor="middle" font-size="15" fill="#EF6C00" font-weight="bold">Requirements</text>
+<text x="81.0" y="128" text-anchor="middle" font-size="13.5" fill="#212121">What?</text>
+<rect x="25" y="147" width="112" height="26" rx="13" fill="#FFFFFF" stroke="#EF6C00" stroke-width="1.2"/>
+<text x="81.0" y="165" text-anchor="middle" font-size="12" fill="#EF6C00" font-style="italic">Specification</text>
+<rect x="165" y="20" width="132" height="165" rx="10" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<circle cx="231.0" cy="56" r="25" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2"/>
+<g transform="translate(231.0 56) scale(0.85)">
+<rect x="-17.0" y="-15.0" width="34" height="30" rx="2" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2.5"/>
+<rect x="-17.0" y="-15.0" width="34" height="9.9" rx="2" fill="#6A1B9A"/>
+<line x1="-17.0" y1="4.800000000000001" x2="17.0" y2="4.800000000000001" stroke="#6A1B9A" stroke-width="1.8"/>
+</g>
+<text x="231.0" y="106" text-anchor="middle" font-size="15" fill="#6A1B9A" font-weight="bold">Design</text>
+<text x="231.0" y="128" text-anchor="middle" font-size="13.5" fill="#212121">How?</text>
+<rect x="175" y="147" width="112" height="26" rx="13" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="1.2"/>
+<text x="231.0" y="165" text-anchor="middle" font-size="12" fill="#6A1B9A" font-style="italic">Diagrams, data</text>
+<path d="M 149 56 L 162 56" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="315" y="20" width="132" height="165" rx="10" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<circle cx="381.0" cy="56" r="25" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<g transform="translate(381.0 56) scale(0.85)">
+<path d="M -9 -11 L -19 0 L -9 11 M 9 -11 L 19 0 L 9 11 M 4 -14 L -4 14" stroke="#0277BD" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<text x="381.0" y="106" text-anchor="middle" font-size="15" fill="#0277BD" font-weight="bold">Implementation</text>
+<text x="381.0" y="128" text-anchor="middle" font-size="13.5" fill="#212121">Build it</text>
+<rect x="325" y="147" width="112" height="26" rx="13" fill="#FFFFFF" stroke="#0277BD" stroke-width="1.2"/>
+<text x="381.0" y="165" text-anchor="middle" font-size="12" fill="#0277BD" font-style="italic">Source code</text>
+<path d="M 299 56 L 312 56" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="465" y="20" width="132" height="165" rx="10" fill="#FFEBEE" stroke="#C62828" stroke-width="2"/>
+<circle cx="531.0" cy="56" r="25" fill="#FFFFFF" stroke="#C62828" stroke-width="2"/>
+<g transform="translate(531.0 56) scale(0.85)">
+<path d="M -15 -9.600000000000001 L -7 -6 M 15 -9.600000000000001 L 7 -6" stroke="#C62828" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+<line x1="-16" y1="-2" x2="16" y2="2" stroke="#C62828" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M -15 9.600000000000001 L -7 6 M 15 9.600000000000001 L 7 6" stroke="#C62828" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+<ellipse cx="0" cy="2" rx="9" ry="12" fill="#C62828"/>
+<circle cx="0" cy="-12" r="5.5" fill="#C62828"/>
+<path d="M -3 -16 L -8 -23 M 3 -16 L 8 -23" stroke="#C62828" stroke-width="2" stroke-linecap="round" fill="none"/>
+<line x1="0" y1="-8" x2="0" y2="13" stroke="#FFFFFF" stroke-width="1.5"/>
+</g>
+<text x="531.0" y="106" text-anchor="middle" font-size="15" fill="#C62828" font-weight="bold">Testing</text>
+<text x="531.0" y="128" text-anchor="middle" font-size="13.5" fill="#212121">Does it work?</text>
+<rect x="475" y="147" width="112" height="26" rx="13" fill="#FFFFFF" stroke="#C62828" stroke-width="1.2"/>
+<text x="531.0" y="165" text-anchor="middle" font-size="12" fill="#C62828" font-style="italic">Test report</text>
+<path d="M 449 56 L 462 56" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="615" y="20" width="132" height="165" rx="10" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<circle cx="681.0" cy="56" r="25" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<g transform="translate(681.0 56) scale(0.85)">
+<path d="M -15 4 L -15 14 L 15 14 L 15 4" stroke="#2E7D32" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="0" y1="6" x2="0" y2="-12" stroke="#2E7D32" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M -8 -6 L 0 -16 L 8 -6" stroke="#2E7D32" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="681.0" y="106" text-anchor="middle" font-size="15" fill="#2E7D32" font-weight="bold">Deployment</text>
+<text x="681.0" y="128" text-anchor="middle" font-size="13.5" fill="#212121">Put it to work</text>
+<rect x="625" y="147" width="112" height="26" rx="13" fill="#FFFFFF" stroke="#2E7D32" stroke-width="1.2"/>
+<text x="681.0" y="165" text-anchor="middle" font-size="12" fill="#2E7D32" font-style="italic">Installed system</text>
+<path d="M 599 56 L 612 56" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="765" y="20" width="132" height="165" rx="10" fill="#F5F5F5" stroke="#616161" stroke-width="3"/>
+<circle cx="831.0" cy="56" r="25" fill="#FFFFFF" stroke="#616161" stroke-width="2"/>
+<g transform="translate(831.0 56) scale(0.85)">
+<line x1="-13" y1="13" x2="4" y2="-4" stroke="#616161" stroke-width="7" stroke-linecap="round"/>
+<circle cx="8" cy="-8" r="10" fill="#616161"/>
+<rect x="7" y="-22" width="9" height="12" fill="#FFFFFF" transform="rotate(45 11 -16)"/>
+</g>
+<text x="831.0" y="106" text-anchor="middle" font-size="15" fill="#616161" font-weight="bold">Maintenance</text>
+<text x="831.0" y="128" text-anchor="middle" font-size="13.5" fill="#212121">Keep it useful</text>
+<rect x="775" y="147" width="112" height="26" rx="13" fill="#FFFFFF" stroke="#616161" stroke-width="1.2"/>
+<text x="831.0" y="165" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">New versions</text>
+<path d="M 749 56 L 762 56" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M 760 203 L 902 203" stroke="#616161" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="902" y="230" text-anchor="end" font-size="13.5" fill="#616161" font-style="italic">The longest stage: most of the total cost</text>
+<text x="15" y="230" text-anchor="start" font-size="13.5" fill="#616161" font-style="italic">Each deliverable is the input of the next stage</text>
+</svg>

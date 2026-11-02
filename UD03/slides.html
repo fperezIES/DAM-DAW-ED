@@ -1,0 +1,1622 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/UD03/slides.html">
+      
+      
+      
+      
+      <link rel="icon" href="../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>UD03 slides - Development Environments</title>
+      
+    
+    
+  
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+  <link rel="stylesheet" href="../reveal/dist/reveal.css">
+  <link rel="stylesheet" href="../css/slides.css">
+
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ud03-software-life-cycle-and-methodologies" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+          <script>if (typeof document$ !== "undefined") location.reload()</script>
+  <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+  <div class="reveal">
+    <div class="slides"></div>
+  </div>
+  <div id="slides-source" hidden>
+    <h1 id="ud03-software-life-cycle-and-methodologies">UD03. Software life cycle and methodologies<a class="headerlink" href="#ud03-software-life-cycle-and-methodologies" title="Permanent link">&para;</a></h1>
+<p>Development Environments · <abbr title="Desarrollo de Aplicaciones Multiplataforma (Multiplatform Application Development)">DAM</abbr> / <abbr title="Desarrollo de Aplicaciones Web (Web Application Development)">DAW</abbr></p>
+<p><img alt="From the traditional waterfall model to agile methodologies: sprints with the whole team and a Kanban board" class="h-sm" src="img/cover.svg" /></p>
+<h3 class="small" id="what-you-will-learn">What you will learn<a class="headerlink" href="#what-you-will-learn" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 6h7v3h-4v4h-4v4h-4v4H3v-3h4v-4h4v-4h4zM4.83 8.34l5.51-5.51 1.83 1.83-5.51 5.51L8.5 12H3V6.5z"/></svg></span></p>
+<p><strong>1. Life cycle</strong></p>
+<p>Stages of development and the classic models.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16 0H8C6.9 0 6 .9 6 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V6zm4 18H8V2h7v5h5zM4 4v18h16v2H4c-1.1 0-2-.9-2-2V4zm6 6v2h8v-2zm0 4v2h5v-2z"/></svg></span></p>
+<p><strong>2. Traditional</strong></p>
+<p>Methodologies with a detailed plan: <abbr title="Rational Unified Process">RUP</abbr> and <abbr title="Microsoft Solutions Framework">MSF</abbr>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.5 5.5a2 2 0 0 0 2-2 2 2 0 0 0-2-2 2 2 0 0 0-2 2 2 2 0 0 0 2 2m-3.6 13.9 1-4.4 2.1 2v6h2v-7.5l-2.1-2 .6-3A7.3 7.3 0 0 0 22 13v-2c-1.76.03-3.4-.89-4.3-2.4l-1-1.6c-.36-.6-1-1-1.7-1-.3 0-.5.1-.8.1L9 8.3V13h2V9.6l1.8-.7-1.6 8.1-4.9-1-.4 2zM4 9a1 1 0 0 1-1-1 1 1 0 0 1 1-1h3v2zm1-4a1 1 0 0 1-1-1 1 1 0 0 1 1-1h5v2zm-2 8a1 1 0 0 1-1-1 1 1 0 0 1 1-1h4v2z"/></svg></span></p>
+<p><strong>3. Agile</strong></p>
+<p>Agile Manifesto, user stories, <abbr title="Test-Driven Development">TDD</abbr>, <abbr title="Extreme Programming">XP</abbr>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v13h17V5zm10 2v9h-3V7zM6 7h3v9H6zm13 9h-3V7h3z"/></svg></span></p>
+<p><strong>4. Scrum and Kanban</strong></p>
+<p>Sprints, roles, events and boards.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon logo-github"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span></p>
+<p><strong>5. Tools</strong></p>
+<p>A board in GitHub Projects. Jira.</p>
+</div>
+</div>
+<p>Each column of slides is one page of the <a href="index.html">notes</a>: read it and do its exercises after the session.</p>
+<div class="admonition tip">
+<p class="admonition-title"><span class="keys"><kbd class="key-arrow-left">Left</kbd></span> <span class="keys"><kbd class="key-arrow-right">Right</kbd></span> move · <span class="keys"><kbd class="key-escape">Esc</kbd></span> overview · <span class="keys"><kbd class="key-t">T</kbd></span> light / dark · <span class="keys"><kbd class="key-f">F</kbd></span> full screen · <span class="keys"><kbd class="key-question">?</kbd></span> help</p>
+</div>
+<h2 id="1-software-life-cycle">1. Software life cycle<a class="headerlink" href="#1-software-life-cycle" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 6h7v3h-4v4h-4v4h-4v4H3v-3h4v-4h4v-4h4zM4.83 8.34l5.51-5.51 1.83 1.83-5.51 5.51L8.5 12H3V6.5z"/></svg></span></p>
+</div>
+<p>Building software is more than writing code: understand the need, design, build, test, install and keep it running for years.</p>
+<p>Notes: <a href="1.software.life.cycle.html">1. Software life cycle</a></p>
+<h3 id="1-software-engineering">1. Software engineering<a class="headerlink" href="#1-software-engineering" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<div class="cards stack">
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2 1 21h22M12 6l7.53 13H4.47M11 10v4h2v-4m-2 6v2h2v-2"/></svg></span> <strong>The software crisis</strong> (late 1960s)</p>
+<p>Projects late, far over budget or simply failed.</p>
+</div>
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 2a2 2 0 0 0-2 2 2 2 0 0 0 2 2 2 2 0 0 0 2-2 2 2 0 0 0-2-2m-2 12c-.25 0-.46-.18-.5-.42l-.37-2.65c-.63-.25-1.17-.59-1.69-.99l-2.49 1.01c-.22.08-.49 0-.61-.22l-2-3.46a.493.493 0 0 1 .12-.64l2.11-1.66L4.5 12l.07-1-2.11-1.63a.493.493 0 0 1-.12-.64l2-3.46c.12-.22.39-.31.61-.22l2.49 1c.52-.39 1.06-.73 1.69-.98l.37-2.65c.04-.24.25-.42.5-.42h4c.25 0 .46.18.5.42l.37 2.65c.63.25 1.17.59 1.69.98l2.49-1c.22-.09.49 0 .61.22l2 3.46c.13.22.07.49-.12.64L19.43 11l.07 1-.07 1 2.11 1.63c.19.15.25.42.12.64l-2 3.46c-.12.22-.39.31-.61.22l-2.49-1c-.52.39-1.06.73-1.69.98l-.37 2.65c-.04.24-.25.42-.5.42zm1.25-18-.37 2.61c-1.2.25-2.26.89-3.03 1.78L5.44 7.35l-.75 1.3L6.8 10.2a5.55 5.55 0 0 0 0 3.6l-2.12 1.56.75 1.3 2.43-1.04c.77.88 1.82 1.52 3.01 1.76l.37 2.62h1.52l.37-2.61c1.19-.25 2.24-.89 3.01-1.77l2.43 1.04.75-1.3-2.12-1.55c.4-1.17.4-2.44 0-3.61l2.11-1.55-.75-1.3-2.41 1.04a5.42 5.42 0 0 0-3.03-1.77L12.75 4z"/></svg></span> <strong>Software engineering</strong></p>
+<p>Develop software like other engineering work: <strong>plan it</strong>, divide it into <strong>stages</strong> and <strong>control</strong> each one.</p>
+</div>
+</div>
+</div>
+<div>
+<p class="big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m23 12-2.4-2.8.3-3.7-3.6-.8-1.9-3.2L12 3 8.6 1.5 6.7 4.7l-3.6.8.3 3.7L1 12l2.4 2.8-.3 3.7 3.6.8 1.9 3.2L12 21l3.4 1.5 1.9-3.2 3.6-.8-.3-3.7zm-4.3 4.9-2.7.6-1.4 2.4-2.6-1.1-2.6 1.1L8 17.5l-2.7-.6.2-2.8L3.7 12l1.8-2.1-.2-2.8L8 6.5l1.4-2.4L12 5.2l2.6-1.1L16 6.5l2.7.6-.2 2.8 1.8 2.1-1.8 2.1zm-2.1-9.3L18 9l-8 8-4-4 1.4-1.4 2.6 2.6z"/></svg></span> Quality <small>on time and within budget</small></p>
+<p>A systematic, measurable approach to <strong>develop</strong>, <strong>run</strong> and <strong>maintain</strong> software.</p>
+</div>
+</div>
+<h3 id="11-stages-of-software-development">1.1. Stages of software development<a class="headerlink" href="#11-stages-of-software-development" title="Permanent link">&para;</a></h3>
+<p><img alt="The six stages of development: requirements (what?), design (how?), implementation, testing, deployment and maintenance, each with its deliverable" src="img/slides-dev-stages.svg" /></p>
+<p>A <strong>deliverable</strong> is any product of a stage: a document, a diagram, code, a test report…</p>
+<h3 id="11-three-kinds-of-maintenance">1.1. Three kinds of maintenance<a class="headerlink" href="#11-three-kinds-of-maintenance" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 7h-2.81c-.45-.8-1.07-1.5-1.82-2L16 3.41 14.59 2l-2.17 2.17a6 6 0 0 0-2.83 0L7.41 2 6 3.41 7.62 5c-.75.5-1.36 1.21-1.81 2H3v2h2.09c-.06.33-.09.66-.09 1v1H3v2h2v1c0 .34.03.67.09 1H3v2h2.81A6 6 0 0 0 13 19.65V19c0-.57.09-1.14.25-1.69-.66.45-1.45.69-2.25.69-2.21 0-4-1.79-4-4v-4c0-2.21 1.79-4 4-4s4 1.79 4 4v4c0 .19 0 .39-.05.58.59-.54 1.29-.96 2.05-1.23V13h2v-2h-2v-1c0-.34-.03-.67-.09-1H19zm2.34 9-3.59 3.59L16.16 18 15 19.16l2.75 3 4.75-4.75zM13 9v2H9V9zm0 4v2H9v-2z"/></svg></span> <strong>Corrective</strong></p>
+<p>Fix the bugs that users find.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 10.12h-6.78l2.74-2.82c-2.73-2.7-7.15-2.8-9.88-.1a6.887 6.887 0 0 0 0 9.8c2.73 2.7 7.15 2.7 9.88 0 1.36-1.35 2.04-2.92 2.04-4.9h2c0 1.98-.88 4.55-2.64 6.29-3.51 3.48-9.21 3.48-12.72 0-3.5-3.47-3.53-9.11-.02-12.58a8.987 8.987 0 0 1 12.65 0L21 3zM12.5 8v4.25l3.5 2.08-.72 1.21L11 13V8z"/></svg></span> <strong>Adaptive</strong></p>
+<p>Adapt to a new operating system, law or database version.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8m0-18A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m1 5h-2v4H7v2h4v4h2v-4h4v-2h-4z"/></svg></span> <strong>Perfective</strong></p>
+<p>Add features or improve performance.</p>
+</div>
+</div>
+<p class="big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2h12v6l-4 4 4 4v6H6v-6l4-4-4-4zm10 14.5-4-4-4 4V20h8zm-4-5 4-4V4H8v3.5zM10 6h4v.75l-2 2-2-2z"/></svg></span> 1 year to build, 10 years in use <small>most of the cost is maintenance</small></p>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 1: in which stage? An online booking app for a hairdresser</p>
+<ol>
+<li>They choose MySQL with three tables.</li>
+<li>The owner explains that customers can cancel up to 24 hours before.</li>
+<li>A tester books two appointments at once with one hairdresser, and it works.</li>
+<li>The app is uploaded to a hosting service.</li>
+<li>Six months later, the owner asks for online payment.</li>
+<li>A new operating system breaks the emails, and the team fixes it.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<ol>
+<li>Design. 2. Requirements. 3. Testing. 4. Deployment. 5. Maintenance (perfective). 6. Maintenance (adaptive).</li>
+</ol>
+</details>
+<h3 id="2-life-cycle-models">2. Life cycle models<a class="headerlink" href="#2-life-cycle-models" title="Permanent link">&para;</a></h3>
+<div class="cards grid-4">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18a6 6 0 0 1-6-6c0-1 .25-1.97.7-2.8L5.24 7.74A7.93 7.93 0 0 0 4 12a8 8 0 0 0 8 8v3l4-4-4-4m0-11V1L8 5l4 4V6a6 6 0 0 1 6 6c0 1-.25 1.97-.7 2.8l1.46 1.46A7.93 7.93 0 0 0 20 12a8 8 0 0 0-8-8"/></svg></span> <strong>Life cycle</strong></p>
+<p>The whole life of a product: from the idea until nobody uses it.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16v-3c0-1.11-.89-2-2-2h-6V8h2V2H9v6h2v3H5c-1.11 0-2 .89-2 2v3H1v6h6v-6H5v-3h6v3H9v6h6v-6h-2v-3h6v3h-2v6h6v-6zM11 4h2v2h-2zM5 20H3v-2h2zm8 0h-2v-2h2zm8 0h-2v-2h2z"/></svg></span> <strong>Model</strong></p>
+<p>How the stages are organised in time: order, overlap, repetition.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 7v4H5.83l3.58-3.59L8 6l-6 6 6 6 1.41-1.42L5.83 13H21V7z"/></svg></span> <strong>Feedback</strong></p>
+<p>Going back to a previous stage when a problem is found.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 17H7v-3l-4 4 4 4v-3h12v-6h-2M7 7h10v3l4-4-4-4v3H5v6h2z"/></svg></span> <strong>Iteration</strong></p>
+<p>Each repetition of the whole sequence of stages.</p>
+</div>
+</div>
+<p class="big">There is no "best" model <small>each one suits a different kind of project</small></p>
+<h3 id="21-waterfall-model">2.1. Waterfall model<a class="headerlink" href="#21-waterfall-model" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<p><img alt="Waterfall model: six stages placed like steps, each one starting when the previous one ends" src="img/waterfall-model.svg" /></p>
+<p>A stage starts when the previous one <strong>has finished</strong> and its deliverables are approved.</p>
+</div>
+<div>
+<div class="cards stack">
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></svg></span> Simple, clear deliverables, full documentation.</p>
+</div>
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></svg></span> All the requirements at the start. The customer sees nothing until the end. Errors found <strong>late</strong>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 2v2.07A8 8 0 0 0 4.07 11H2v2h2.07A8 8 0 0 0 11 19.93V22h2v-2.07A8 8 0 0 0 19.93 13H22v-2h-2.07A8 8 0 0 0 13 4.07V2m-2 4.08V8h2V6.09c2.5.41 4.5 2.41 4.92 4.91H16v2h1.91c-.41 2.5-2.41 4.5-4.91 4.92V16h-2v1.91C8.5 17.5 6.5 15.5 6.08 13H8v-2H6.09C6.5 8.5 8.5 6.5 11 6.08M12 11a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"/></svg></span> Small projects with <strong>stable</strong> requirements.</p>
+</div>
+</div>
+</div>
+</div>
+<h3 id="21-sashimi-model">2.1. Sashimi model<a class="headerlink" href="#21-sashimi-model" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><img alt="Sashimi model: the six stages placed like steps, each one overlapping with the next" src="img/sashimi-model.svg" /></p>
+</div>
+<div>
+<p>A variant of the waterfall: consecutive stages <strong>overlap</strong>, like slices of sashimi.</p>
+<div class="cards stack">
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></svg></span> Less waiting; problems in the design can still change the requirements.</p>
+</div>
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></svg></span> Harder to know when a stage has really finished.</p>
+</div>
+</div>
+</div>
+</div>
+<h3 id="22-v-model">2.2. V model<a class="headerlink" href="#22-v-model" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<p><img alt="V model: each design stage on the left is linked to a testing level on the right" src="img/v-model.svg" /></p>
+</div>
+<div>
+<p>Each stage on the left <strong>plans the tests</strong> on the right.</p>
+<div class="cards stack">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m-7 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M7 7h10V5h2v14H5V5h2zm.5 6.5L9 12l2 2 4.5-4.5L17 11l-6 6z"/></svg></span> <strong>Verification</strong></p>
+<p><em>Are we building the product right?</em></p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m21.1 12.5 1.4 1.41-6.53 6.59L12.5 17l1.4-1.41 2.07 2.08zM11 4a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 2a2 2 0 0 0-2 2 2 2 0 0 0 2 2 2 2 0 0 0 2-2 2 2 0 0 0-2-2m0 7c.68 0 1.5.09 2.41.26l-1.67 1.67-.74-.03c-2.97 0-6.1 1.46-6.1 2.1v1.1h6.2L13 20H3v-3c0-2.66 5.33-4 8-4"/></svg></span> <strong>Validation</strong></p>
+<p><em>Are we building the right product?</em></p>
+</div>
+</div>
+<p>Used where <strong>reliability</strong> is critical: cars, planes, medical devices.</p>
+</div>
+</div>
+<h3 id="23-iterative-and-incremental-models">2.3. Iterative and incremental models<a class="headerlink" href="#23-iterative-and-incremental-models" title="Permanent link">&para;</a></h3>
+<p><img alt="Iterative model: each iteration repeats analysis, design, coding and testing and produces a version that the customer reviews" class="h-sm" src="img/iterative-model.svg" /></p>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.65 6.35A7.96 7.96 0 0 0 12 4a8 8 0 0 0-8 8 8 8 0 0 0 8 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0 1 12 18a6 6 0 0 1-6-6 6 6 0 0 1 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4z"/></svg></span> <strong>Iterative</strong></p>
+<p>The same parts are revisited and improved.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 14h2v3h3v2h-3v3h-2v-3h-3v-2h3zm-6 2L2 9l9-7 9 7zm0 2.54 1-.79V18c0 .71.12 1.39.35 2L11 21.07l-9-7 1.62-1.26z"/></svg></span> <strong>Incremental</strong></p>
+<p>Each iteration adds new parts: login → cart → payment.</p>
+</div>
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 9a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3m0-4.5c5 0 9.27 3.11 11 7.5-1.73 4.39-6 7.5-11 7.5S2.73 16.39 1 12c1.73-4.39 6-7.5 11-7.5M3.18 12a9.821 9.821 0 0 0 17.64 0 9.821 9.821 0 0 0-17.64 0"/></svg></span> <strong>Early feedback</strong></p>
+<p>The customer tries working versions soon.</p>
+</div>
+</div>
+<h3 id="23-prototypes">2.3. Prototypes<a class="headerlink" href="#23-prototypes" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 19a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1c0-.21-.07-.41-.18-.57L13 8.35V4h-2v4.35L5.18 18.43c-.11.16-.18.36-.18.57m1 3a3 3 0 0 1-3-3c0-.6.18-1.16.5-1.63L9 7.81V6a1 1 0 0 1-1-1V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1v1.81l5.5 9.56c.32.47.5 1.03.5 1.63a3 3 0 0 1-3 3zm7-6 1.34-1.34L16.27 18H7.73l2.66-4.61zm-.5-4a.5.5 0 0 1 .5.5.5.5 0 0 1-.5.5.5.5 0 0 1-.5-.5.5.5 0 0 1 .5-.5"/></svg></span></p>
+<p>A <strong>prototype</strong> is a quick, simplified version used to check an idea with the customer.</p>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 19a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7H6zM8 9h8v10H8zm7.5-5-1-1h-5l-1 1H5v2h14V4z"/></svg></span> <strong>Throwaway</strong></p>
+<p>Clarifies requirements, then it is discarded.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m16 6 2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z"/></svg></span> <strong>Evolutionary</strong></p>
+<p>Improved step by step until it is the product.</p>
+</div>
+</div>
+</div>
+<div>
+<div class="admonition warning">
+<p class="admonition-title">Risks</p>
+<p>The customer may think the prototype is <strong>almost finished</strong>, or the team may keep poor prototype code in the final product.</p>
+</div>
+</div>
+</div>
+<h3 id="24-spiral-model">2.4. Spiral model<a class="headerlink" href="#24-spiral-model" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><img alt="Spiral model: four sectors and a spiral growing from the centre" src="img/spiral-model.svg" /></p>
+</div>
+<div>
+<p>Barry Boehm, 1986: iterations + <strong>risk analysis</strong>.</p>
+<ol>
+<li>Determine <strong>objectives</strong>.</li>
+<li>Evaluate alternatives and <strong>resolve risks</strong> (a prototype…).</li>
+<li><strong>Develop and test</strong> the next version.</li>
+<li><strong>Plan</strong> the next turn with the customer.</li>
+</ol>
+<p>Each turn costs more: good for <strong>large, risky</strong> projects, too expensive for small ones.</p>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 2: Yes or No for waterfall, V, iterative and spiral?</p>
+<p>Copy the table from the notes and fill it: simple to manage, intermediate versions, unclear requirements, explicit risk analysis, tests planned from the first stage.</p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 2</summary>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Waterfall</th>
+<th>V</th>
+<th>Iterative</th>
+<th>Spiral</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Simple and easy to manage</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Intermediate versions</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Unclear requirements</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Evaluates risks explicitly</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Tests planned from the first stage</td>
+<td>No</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+</details>
+<h3 id="25-choosing-a-model">2.5. Choosing a model<a class="headerlink" href="#25-choosing-a-model" title="Permanent link">&para;</a></h3>
+<div class="cards grid-4">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 17a2 2 0 0 1-2-2c0-1.11.89-2 2-2a2 2 0 0 1 2 2 2 2 0 0 1-2 2m6 3V10H6v10zm0-12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V10c0-1.11.89-2 2-2h1V6a5 5 0 0 1 5-5 5 5 0 0 1 5 5v2zm-6-5a3 3 0 0 0-3 3v2h6V6a3 3 0 0 0-3-3"/></svg></span> <strong>Clear, stable requirements?</strong></p>
+<p>Waterfall or V.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 11c0 5.55-3.84 10.74-9 12-5.16-1.26-9-6.45-9-12V5l9-4 9 4zm-9 10c3.75-1 7-5.46 7-9.78V6.3l-7-3.12L5 6.3v4.92C5 15.54 8.25 20 12 21m-2-4-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9"/></svg></span> <strong>Safety or money at risk?</strong></p>
+<p>V model.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 9a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3m0-4.5c5 0 9.27 3.11 11 7.5-1.73 4.39-6 7.5-11 7.5S2.73 16.39 1 12c1.73-4.39 6-7.5 11-7.5M3.18 12a9.821 9.821 0 0 0 17.64 0 9.821 9.821 0 0 0-17.64 0"/></svg></span> <strong>Results soon, unclear needs?</strong></p>
+<p>Iterative / incremental.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2 1 21h22M12 6l7.53 13H4.47M11 10v4h2v-4m-2 6v2h2v-2"/></svg></span> <strong>Large or unknown technology?</strong></p>
+<p>Spiral (never for small projects).</p>
+</div>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">What companies use today</p>
+<p>Most teams work in short iterations with <strong>agile</strong> methodologies (page 3). Waterfall and V are still used in public contracts, safety-critical systems and fixed-price projects.</p>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercises 3 and 4: which models fit? Which ones do not?</p>
+<ol>
+<li>Accounting for a cinema company. The customer does not know exactly what they expect, and we want a very new technology that nobody in the team masters.</li>
+<li>A small program to correct multiple-choice tests. The teacher knows exactly what they want from the start. A few weeks of work.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercises 3 and 4</summary>
+<ol>
+<li>Not waterfall or V (unclear requirements). <strong>Spiral</strong> is the best (the new technology is a big risk); iterative is also acceptable.</li>
+<li><strong>Waterfall</strong> or <strong>V</strong> (clear requirements, small project; V also plans the tests). Never spiral: too expensive.</li>
+</ol>
+</details>
+<h2 id="2-traditional-methodologies">2. Traditional methodologies<a class="headerlink" href="#2-traditional-methodologies" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16 0H8C6.9 0 6 .9 6 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V6zm4 18H8V2h7v5h5zM4 4v18h16v2H4c-1.1 0-2-.9-2-2V4zm6 6v2h8v-2zm0 4v2h5v-2z"/></svg></span></p>
+</div>
+<p>A model says which stages there are. A methodology also says <strong>who</strong> does each task, <strong>how</strong> and with <strong>which documents</strong>.</p>
+<p>Notes: <a href="2.traditional.methodologies.html">2. Traditional methodologies</a></p>
+<h3 id="1-what-is-a-methodology">1. What is a methodology?<a class="headerlink" href="#1-what-is-a-methodology" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<div class="cards stack">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 6h7v3h-4v4h-4v4h-4v4H3v-3h4v-4h4v-4h4zM4.83 8.34l5.51-5.51 1.83 1.83-5.51 5.51L8.5 12H3V6.5z"/></svg></span> <strong>Life cycle model</strong></p>
+<p><em>Which</em> stages and <em>in what order</em>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5M12 8v11.5c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5m1 3.5c1.11-.68 2.6-1 4.5-1 .91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23q-2.655 0-4.5.84zm4.5.17c-1.71 0-3.21.26-4.5.79v1.69c1.11-.65 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23m2.5 2.9c-.87-.16-1.71-.24-2.5-.24-1.83 0-3.33.27-4.5.8v1.69c1.11-.66 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24z"/></svg></span> <strong>Methodology</strong></p>
+<p>The model + roles, activities, techniques, tools and deliverables.</p>
+</div>
+</div>
+</div>
+<div>
+<div class="admonition example">
+<p class="admonition-title">Waterfall model + methodology</p>
+<p><em>"The analyst writes the requirements document using template X; the customer must sign it before the design starts."</em></p>
+</div>
+</div>
+</div>
+<h3 id="11-elements-of-a-methodology">1.1. Elements of a methodology<a class="headerlink" href="#11-elements-of-a-methodology" title="Permanent link">&para;</a></h3>
+<div class="cards grid-3">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 5a3.5 3.5 0 0 0-3.5 3.5A3.5 3.5 0 0 0 12 12a3.5 3.5 0 0 0 3.5-3.5A3.5 3.5 0 0 0 12 5m0 2a1.5 1.5 0 0 1 1.5 1.5A1.5 1.5 0 0 1 12 10a1.5 1.5 0 0 1-1.5-1.5A1.5 1.5 0 0 1 12 7M5.5 8A2.5 2.5 0 0 0 3 10.5c0 .94.53 1.75 1.29 2.18.36.2.77.32 1.21.32s.85-.12 1.21-.32c.37-.21.68-.51.91-.87A5.42 5.42 0 0 1 6.5 8.5v-.28c-.3-.14-.64-.22-1-.22m13 0c-.36 0-.7.08-1 .22v.28c0 1.2-.39 2.36-1.12 3.31.12.19.25.34.4.49a2.482 2.482 0 0 0 1.72.7c.44 0 .85-.12 1.21-.32.76-.43 1.29-1.24 1.29-2.18A2.5 2.5 0 0 0 18.5 8M12 14c-2.34 0-7 1.17-7 3.5V19h14v-1.5c0-2.33-4.66-3.5-7-3.5m-7.29.55C2.78 14.78 0 15.76 0 17.5V19h3v-1.93c0-1.01.69-1.85 1.71-2.52m14.58 0c1.02.67 1.71 1.51 1.71 2.52V19h3v-1.5c0-1.74-2.78-2.72-4.71-2.95M12 16c1.53 0 3.24.5 4.23 1H7.77c.99-.5 2.7-1 4.23-1"/></svg></span> <strong>Roles</strong></p>
+<p>Analyst, programmer, tester, project manager.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 5h6v6H3zm2 2v2h2V7zm6 0h10v2H11zm0 8h10v2H11zm-6 5-3.5-3.5 1.41-1.41L5 17.17l4.59-4.58L11 14z"/></svg></span> <strong>Stages and activities</strong></p>
+<p><em>Design the database</em>, <em>write the user manual</em>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg></span> <strong>Deliverables</strong></p>
+<p>Requirements document, code, test report.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m21.71 20.29-1.42 1.42a1 1 0 0 1-1.41 0L7 9.85A3.8 3.8 0 0 1 6 10a4 4 0 0 1-3.78-5.3l2.54 2.54.53-.53 1.42-1.42.53-.53L4.7 2.22A4 4 0 0 1 10 6a3.8 3.8 0 0 1-.15 1l11.86 11.88a1 1 0 0 1 0 1.41M2.29 18.88a1 1 0 0 0 0 1.41l1.42 1.42a1 1 0 0 0 1.41 0l5.47-5.46-2.83-2.83M20 2l-4 2v2l-2.17 2.17 2 2L18 8h2l2-4Z"/></svg></span> <strong>Techniques and tools</strong></p>
+<p><abbr title="Unified Modeling Language">UML</abbr>, <abbr title="Integrated Development Environment">IDE</abbr>, version control, planning tool.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m-7 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M7 7h10V5h2v14H5V5h2zm.5 6.5L9 12l2 2 4.5-4.5L17 11l-6 6z"/></svg></span> <strong>Evaluation criteria</strong></p>
+<p>Milestone reviews, acceptance tests.</p>
+</div>
+</div>
+<h3 id="2-traditional-methodologies_1">2. Traditional methodologies<a class="headerlink" href="#2-traditional-methodologies_1" title="Permanent link">&para;</a></h3>
+<p><em>Heavyweight</em> or <em>plan-driven</em>: they try to control every part of the process.</p>
+<div class="cards grid-4">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 19H5V8h14m0-5h-1V1h-2v2H8V1H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m-2.47 8.06L15.47 10l-4.88 4.88-2.12-2.12-1.06 1.06L10.59 17z"/></svg></span> <strong>Detailed plan</strong></p>
+<p>Scope, cost and dates fixed early.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16 0H8C6.9 0 6 .9 6 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V6zm4 18H8V2h7v5h5zM4 4v18h16v2H4c-1.1 0-2-.9-2-2V4z"/></svg></span> <strong>Documents</strong></p>
+<p>Each stage produces formal, approved documents.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m2.3 20.28 9.6-9.6-1.4-1.42-.72.71a.996.996 0 0 1-1.41 0l-.71-.71a.996.996 0 0 1 0-1.41l5.66-5.66a.996.996 0 0 1 1.41 0l.71.71c.39.39.39 1.02 0 1.41l-.71.69 1.42 1.43a.996.996 0 0 1 1.41 0c.39.39.39 1.03 0 1.42l1.41 1.41.71-.71c.39-.39 1.03-.39 1.42 0l.7.71c.39.39.39 1.03 0 1.42l-5.65 5.65c-.39.39-1.03.39-1.42 0l-.7-.7a.99.99 0 0 1 0-1.42l.7-.71-1.41-1.41-9.61 9.61a.996.996 0 0 1-1.41 0c-.39-.39-.39-1.03 0-1.42M20 19a2 2 0 0 1 2 2v1H12v-1a2 2 0 0 1 2-2z"/></svg></span> <strong>Change control</strong></p>
+<p>Every change is reviewed and approved.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 3h-3v2h3v16H7V5h3V3H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m-5 4a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m4 8H8v-1c0-1.33 2.67-2 4-2s4 .67 4 2zm0 3H8v-1h8zm-4 2H8v-1h4zm1-15h-2V1h2z"/></svg></span> <strong>Fixed roles</strong></p>
+<p>Analyst, designer, programmer, tester…</p>
+</div>
+</div>
+<p class="big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 15h-2v2h2m0-6h-2v2h2m2 6h-8v-2h2v-2h-2v-2h2v-2h-2V9h8M10 7H8V5h2m0 6H8V9h2m0 6H8v-2h2m0 6H8v-2h2M6 7H4V5h2m0 6H4V9h2m0 6H4v-2h2m0 6H4v-2h2m6-10V3H2v18h20V7z"/></svg></span> Large teams, fixed-price contracts, legal documentation</p>
+<h3 id="21-rup-rational-unified-process">2.1. <abbr title="Rational Unified Process">RUP</abbr> (Rational Unified Process)<a class="headerlink" href="#21-rup-rational-unified-process" title="Permanent link">&para;</a></h3>
+<p>Rational Software, late 1990s (IBM since 2003). Closely linked to <strong><abbr title="Unified Modeling Language">UML</abbr></strong>.</p>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16h-4v2h4v2l3-3-3-3zM11 4C8.8 4 7 5.8 7 8s1.8 4 4 4 4-1.8 4-4-1.8-4-4-4m0 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2m0 7c-2.7 0-8 1.3-8 4v3h9.5c-.3-.6-.4-1.2-.5-1.9H4.9V17c0-.6 3.1-2.1 6.1-2.1.5 0 1 .1 1.5.1.3-.6.6-1.2 1.1-1.7-1-.2-1.9-.3-2.6-.3"/></svg></span> <strong>Use-case driven</strong></p>
+<p>Requirements as interactions with the system: <em>Withdraw cash</em>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 2v2.26l2 1.33V4h10v15h-5v2h7V2zM7.5 5 0 10v11h15V10zM14 6v.93L15.61 8H16V6zm4 0v2h2V6zM7.5 7.5 13 11v8h-3v-6H5v6H2v-8zM18 10v2h2v-2zm0 4v2h2v-2z"/></svg></span> <strong>Architecture-centric</strong></p>
+<p>The main structure is defined and tested early.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 17H7v-3l-4 4 4 4v-3h12v-6h-2M7 7h10v3l4-4-4-4v3H5v6h2z"/></svg></span> <strong>Iterative and incremental</strong></p>
+<p>Each iteration produces an executable version.</p>
+</div>
+</div>
+<p>Building blocks: <strong>roles</strong> (who), <strong>work products</strong> (what) and <strong>tasks</strong> (how).</p>
+<h3 id="21-rup-phases">2.1. <abbr title="Rational Unified Process">RUP</abbr> phases<a class="headerlink" href="#21-rup-phases" title="Permanent link">&para;</a></h3>
+<p><img alt="The four phases of RUP: Inception, is it worth doing?; Elaboration, define and test the architecture; Construction, build in several iterations; Transition, deliver to users. Each one ends with a milestone" src="img/slides-rup-phases.svg" /></p>
+<p>In every iteration the team works on <strong>disciplines</strong> (requirements, design, implementation, testing…) with different intensity.</p>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 1: the diagrams of <abbr title="Unified Modeling Language">UML</abbr> 2</p>
+<p>Search the Internet for the types of diagrams of <abbr title="Unified Modeling Language">UML</abbr> 2. Name at least three <strong>structure diagrams</strong> and three <strong>behaviour diagrams</strong>, and say in one sentence what each one shows.</p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<p><strong>Structure</strong>: class, object, component, deployment, package. <strong>Behaviour</strong>: use case, activity, state machine and interaction diagrams (sequence, communication…). You will study five of them in UD05.</p>
+</details>
+<h3 id="22-msf-microsoft-solutions-framework">2.2. <abbr title="Microsoft Solutions Framework">MSF</abbr> (Microsoft Solutions Framework)<a class="headerlink" href="#22-msf-microsoft-solutions-framework" title="Permanent link">&para;</a></h3>
+<p>Microsoft, 1994. Iterative, also for <abbr title="Information Technology">IT</abbr> projects (networks, infrastructure). Five phases, each one with a milestone:</p>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m21.9 8.9-1.7 1-4-6.9 1.7-1zm-12.1-1 3 5.2 6.1-3.5-3-5.2zm1.6 4.8-2-3.5-4.3 2.5 2 3.5zm-9.3 1.9 1 1.7 2.6-1.5-1-1.7zm10-.6-.3-.4-4.3 2.5.3.4c.2.3.5.6.8.8L7 22h2l1.4-4.3h.1L12 22h2l-1.9-5.6c.5-.7.5-1.6 0-2.4"/></svg></span> <strong>Envisioning</strong></p>
+<p>Vision, scope, risks.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5v-2H5V8h14v1h2V5a2 2 0 0 0-2-2m2.7 10.35-1 1-2.05-2 1-1c.2-.21.54-.22.77 0l1.28 1.28c.19.2.19.52 0 .72M12 18.94l6.07-6.06 2.05 2L14.06 21H12z"/></svg></span> <strong>Planning</strong></p>
+<p>Architecture, tasks, schedule.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8 3a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2H3v2h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h2v-2H8v-5a2 2 0 0 0-2-2 2 2 0 0 0 2-2V5h2V3m6 0a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1v2h-1a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-2v-2h2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5h-2V3z"/></svg></span> <strong>Developing</strong></p>
+<p>Build, intermediate versions.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 7h-2.81c-.45-.8-1.07-1.5-1.82-2L16 3.41 14.59 2l-2.17 2.17a6 6 0 0 0-2.83 0L7.41 2 6 3.41 7.62 5c-.75.5-1.36 1.21-1.81 2H3v2h2.09c-.06.33-.09.66-.09 1v1H3v2h2v1c0 .34.03.67.09 1H3v2h2.81A6 6 0 0 0 13 19.65V19c0-.57.09-1.14.25-1.69-.66.45-1.45.69-2.25.69-2.21 0-4-1.79-4-4v-4c0-2.21 1.79-4 4-4s4 1.79 4 4v4c0 .19 0 .39-.05.58.59-.54 1.29-.96 2.05-1.23V13h2v-2h-2v-1c0-.34-.03-.67-.09-1H19zm2.34 9-3.59 3.59L16.16 18 15 19.16l2.75 3 4.75-4.75zM13 9v2H9V9zm0 4v2H9v-2z"/></svg></span> <strong>Stabilizing</strong></p>
+<p>Test and fix bugs.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m13.13 22.19-1.63-3.83c1.57-.58 3.04-1.36 4.4-2.27zM5.64 12.5l-3.83-1.63 6.1-2.77C7 9.46 6.22 10.93 5.64 12.5M19.22 4c.28 0 .53 0 .74.05.17 1.39-.02 4.25-3.3 7.53-1.7 1.71-3.73 3.02-6.01 3.89l-2.15-2.1c.92-2.31 2.23-4.34 3.92-6.03C15.18 4.58 17.64 4 19.22 4m0-2c-1.98 0-4.98.69-8.22 3.93-2.19 2.19-3.5 4.6-4.35 6.71-.28.75-.09 1.57.46 2.13l2.13 2.12c.38.38.89.61 1.42.61.23 0 .47-.06.7-.15A19.1 19.1 0 0 0 18.07 13c5.66-5.66 3.54-10.61 3.54-10.61S20.7 2 19.22 2m-4.68 7.46c-.78-.78-.78-2.05 0-2.83s2.05-.78 2.83 0c.77.78.78 2.05 0 2.83s-2.05.78-2.83 0m-5.66 7.07-1.41-1.41zM6.24 22l3.64-3.64c-.34-.09-.67-.24-.97-.45L4.83 22zM2 22h1.41l4.77-4.76-1.42-1.41L2 20.59zm0-2.83 4.09-4.08c-.21-.3-.36-.62-.45-.97L2 17.76z"/></svg></span> <strong>Deploying</strong></p>
+<p>Install and hand over.</p>
+</div>
+</div>
+<div class="admonition note">
+<p class="admonition-title"><abbr title="Microsoft Solutions Framework">MSF</abbr> today</p>
+<p>Microsoft no longer maintains it. Its ideas live on in <strong>Azure DevOps</strong> and its process templates: <em>Agile</em>, <em>Scrum</em>, <em><abbr title="Capability Maturity Model Integration">CMMI</abbr></em>.</p>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 2: match each <abbr title="Microsoft Solutions Framework">MSF</abbr> phase with the most similar <abbr title="Rational Unified Process">RUP</abbr> phase</p>
+<p><abbr title="Microsoft Solutions Framework">MSF</abbr>: Envisioning, Planning, Developing, Stabilizing, Deploying.</p>
+<p><abbr title="Rational Unified Process">RUP</abbr>: Inception, Elaboration, Construction, Transition.</p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 2</summary>
+<p>Envisioning → Inception. Planning → Elaboration. Developing → Construction. Stabilizing → end of Construction / start of Transition. Deploying → Transition.</p>
+</details>
+<h3 id="23-advantages-and-disadvantages">2.3. Advantages and disadvantages<a class="headerlink" href="#23-advantages-and-disadvantages" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<div class="cards stack">
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></svg></span> <strong>Predictable</strong>: cost, scope and dates known from the start.</p>
+</div>
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></svg></span> <strong>Complete documentation</strong> for maintenance and audits.</p>
+</div>
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></svg></span> <strong>Large teams</strong>, even in different companies.</p>
+</div>
+</div>
+</div>
+<div>
+<div class="cards stack">
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></svg></span> <strong>Slow</strong> to react to changes.</p>
+</div>
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></svg></span> More time <strong>writing documents</strong> than building software.</p>
+</div>
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></svg></span> The customer appears at the <strong>beginning and the end</strong>.</p>
+</div>
+</div>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 3: is a traditional methodology a good choice?</p>
+<p>A regional government wants a system for medical appointments in all its hospitals. Fixed price and a deadline of two years. By law, every design decision must be documented, and a public authority must approve the system. About 60 people from three companies. Give at least three reasons.</p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 3</summary>
+<p>Yes: fixed price and deadline (detailed plan), legal documentation, formal approval (milestones and deliverables), a large team from three companies (clear roles). Iterations inside each phase, as in <abbr title="Rational Unified Process">RUP</abbr>, would reduce risks.</p>
+</details>
+<h2 id="3-agile-methodologies">3. Agile methodologies<a class="headerlink" href="#3-agile-methodologies" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.5 5.5a2 2 0 0 0 2-2 2 2 0 0 0-2-2 2 2 0 0 0-2 2 2 2 0 0 0 2 2m-3.6 13.9 1-4.4 2.1 2v6h2v-7.5l-2.1-2 .6-3A7.3 7.3 0 0 0 22 13v-2c-1.76.03-3.4-.89-4.3-2.4l-1-1.6c-.36-.6-1-1-1.7-1-.3 0-.5.1-.8.1L9 8.3V13h2V9.6l1.8-.7-1.6 8.1-4.9-1-.4 2zM4 9a1 1 0 0 1-1-1 1 1 0 0 1 1-1h3v2zm1-4a1 1 0 0 1-1-1 1 1 0 0 1 1-1h5v2zm-2 8a1 1 0 0 1-1-1 1 1 0 0 1 1-1h4v2z"/></svg></span></p>
+</div>
+<p>Small projects, tight deadlines, requirements that change every few weeks: long documents and rigid plans slow the team down.</p>
+<p>Notes: <a href="3.agile.methodologies.html">3. Agile methodologies</a></p>
+<h3 id="1-what-does-agile-mean">1. What does "agile" mean?<a class="headerlink" href="#1-what-does-agile-mean" title="Permanent link">&para;</a></h3>
+<div class="cards grid-3">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20a7 7 0 0 1-7-7 7 7 0 0 1 7-7 7 7 0 0 1 7 7 7 7 0 0 1-7 7m7.03-12.61 1.42-1.42c-.45-.51-.9-.97-1.41-1.41L17.62 6c-1.55-1.26-3.5-2-5.62-2a9 9 0 0 0-9 9 9 9 0 0 0 9 9c5 0 9-4.03 9-9 0-2.12-.74-4.07-1.97-5.61M11 14h2V8h-2m4-7H9v2h6z"/></svg></span> <strong>Short iterations</strong></p>
+<p>1 to 4 weeks. A <strong>timebox</strong>: when time is over, the iteration ends.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c-.2 0-.4.1-.6.2L3.5 6.6c-.3.2-.5.5-.5.9v9c0 .4.2.7.5.9l7.9 4.4c.2.1.4.2.6.2s.4-.1.6-.2l.9-.5c-.3-.6-.4-1.3-.5-2v-6.7l6-3.4V13c.7 0 1.4.1 2 .3V7.5c0-.4-.2-.7-.5-.9l-7.9-4.4c-.2-.1-.4-.2-.6-.2m0 2.2 6 3.3-2 1.1-5.9-3.4zM8.1 6.3 14 9.8l-2 1.1-6-3.4zM5 9.2l6 3.4v6.7l-6-3.4zm16.3 6.6-3.6 3.6-1.6-1.6L15 19l2.8 3 4.8-4.8z"/></svg></span> <strong>Working software</strong></p>
+<p>Every iteration delivers an increment that works.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.71 8.71c1.25-1.25.68-2.71 0-3.42l-3-3c-1.26-1.25-2.71-.68-3.42 0L13.59 4H11C9.1 4 8 5 7.44 6.15L3 10.59v4l-.71.7c-1.25 1.26-.68 2.71 0 3.42l3 3c.54.54 1.12.74 1.67.74.71 0 1.36-.35 1.75-.74l2.7-2.71H15c1.7 0 2.56-1.06 2.87-2.1 1.13-.3 1.75-1.16 2-2C21.42 14.5 22 13.03 22 12V9h-.59zM20 12c0 .45-.19 1-1 1h-1v1c0 .45-.19 1-1 1h-1v1c0 .45-.19 1-1 1h-4.41l-3.28 3.28c-.31.29-.49.12-.6.01l-2.99-2.98c-.29-.31-.12-.49-.01-.6L5 15.41v-4l2-2V11c0 1.21.8 3 3 3s3-1.79 3-3h7zm.29-4.71L18.59 9H11v2c0 .45-.19 1-1 1s-1-.55-1-1V8c0-.46.17-2 2-2h3.41l2.28-2.28c.31-.29.49-.12.6-.01l2.99 2.98c.29.31.12.49.01.6"/></svg></span> <strong>The customer</strong></p>
+<p>Works with the team and gives feedback all the time.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 5a3.5 3.5 0 0 0-3.5 3.5A3.5 3.5 0 0 0 12 12a3.5 3.5 0 0 0 3.5-3.5A3.5 3.5 0 0 0 12 5m0 2a1.5 1.5 0 0 1 1.5 1.5A1.5 1.5 0 0 1 12 10a1.5 1.5 0 0 1-1.5-1.5A1.5 1.5 0 0 1 12 7M5.5 8A2.5 2.5 0 0 0 3 10.5c0 .94.53 1.75 1.29 2.18.36.2.77.32 1.21.32s.85-.12 1.21-.32c.37-.21.68-.51.91-.87A5.42 5.42 0 0 1 6.5 8.5v-.28c-.3-.14-.64-.22-1-.22m13 0c-.36 0-.7.08-1 .22v.28c0 1.2-.39 2.36-1.12 3.31.12.19.25.34.4.49a2.482 2.482 0 0 0 1.72.7c.44 0 .85-.12 1.21-.32.76-.43 1.29-1.24 1.29-2.18A2.5 2.5 0 0 0 18.5 8M12 14c-2.34 0-7 1.17-7 3.5V19h14v-1.5c0-2.33-4.66-3.5-7-3.5m-7.29.55C2.78 14.78 0 15.76 0 17.5V19h3v-1.93c0-1.01.69-1.85 1.71-2.52m14.58 0c1.02.67 1.71 1.51 1.71 2.52V19h3v-1.5c0-1.74-2.78-2.72-4.71-2.95M12 16c1.53 0 3.24.5 4.23 1H7.77c.99-.5 2.7-1 4.23-1"/></svg></span> <strong>Small teams</strong></p>
+<p>Fewer than ten people, <strong>self-organised</strong>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zm4 18H6V4h7v5h5z"/></svg></span> <strong>Just enough documents</strong></p>
+<p>Only when they are useful.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 17H7v-3l-4 4 4 4v-3h12v-6h-2M7 7h10v3l4-4-4-4v3H5v6h2z"/></svg></span> <strong>Based on</strong></p>
+<p>The iterative and incremental models (page 1).</p>
+</div>
+</div>
+<h3 id="2-the-agile-manifesto">2. The Agile Manifesto<a class="headerlink" href="#2-the-agile-manifesto" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14 6-3.75 5 2.85 3.8-1.6 1.2C9.81 13.75 7 10 7 10l-6 8h22z"/></svg></span></p>
+<p><strong>February 2001</strong>, Utah (USA): seventeen developers look for lighter ways of developing software.</p>
+<p>They write the <strong>Manifesto for Agile Software Development</strong>.</p>
+<p><a href="https://agilemanifesto.org/">agilemanifesto.org</a></p>
+</div>
+<div>
+<p class="big"><strong>4</strong> <small>values</small></p>
+<p class="big"><strong>12</strong> <small>principles</small></p>
+</div>
+</div>
+<h3 id="21-the-four-values">2.1. The four values<a class="headerlink" href="#21-the-four-values" title="Permanent link">&para;</a></h3>
+<p><img alt="The four values: individuals and interactions over processes and tools, working software over comprehensive documentation, customer collaboration over contract negotiation, responding to change over following a plan" class="h-md" src="img/slides-agile-values.svg" /></p>
+<div class="admonition warning">
+<p class="admonition-title">Agile does not mean <em>no documentation</em> or <em>no planning</em>: they are short and updated often.</p>
+</div>
+<h3 id="22-the-twelve-principles">2.2. The twelve principles<a class="headerlink" href="#22-the-twelve-principles" title="Permanent link">&para;</a></h3>
+<div class="cards grid-3">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 18.5c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5-1.5.67-1.5 1.5.67 1.5 1.5 1.5m1.5-9H17V12h4.46zM6 18.5c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5-1.5.67-1.5 1.5.67 1.5 1.5 1.5M20 8l3 4v5h-2c0 1.66-1.34 3-3 3s-3-1.34-3-3H9c0 1.66-1.34 3-3 3s-3-1.34-3-3H1V6c0-1.11.89-2 2-2h14v4zM3 6v9h.76c.55-.61 1.35-1 2.24-1s1.69.39 2.24 1H15V6zm7 1 3.5 3.5L10 14v-2.5H5v-2h5z"/></svg></span> <strong>Delivery</strong></p>
+<p>Early and frequent. Working software measures progress.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m21 9-4-4v3h-7v2h7v3M7 11l-4 4 4 4v-3h7v-2H7z"/></svg></span> <strong>Change</strong></p>
+<p>Welcome, even late in the project.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 5a3.5 3.5 0 0 0-3.5 3.5A3.5 3.5 0 0 0 12 12a3.5 3.5 0 0 0 3.5-3.5A3.5 3.5 0 0 0 12 5m0 2a1.5 1.5 0 0 1 1.5 1.5A1.5 1.5 0 0 1 12 10a1.5 1.5 0 0 1-1.5-1.5A1.5 1.5 0 0 1 12 7M5.5 8A2.5 2.5 0 0 0 3 10.5c0 .94.53 1.75 1.29 2.18.36.2.77.32 1.21.32s.85-.12 1.21-.32c.37-.21.68-.51.91-.87A5.42 5.42 0 0 1 6.5 8.5v-.28c-.3-.14-.64-.22-1-.22m13 0c-.36 0-.7.08-1 .22v.28c0 1.2-.39 2.36-1.12 3.31.12.19.25.34.4.49a2.482 2.482 0 0 0 1.72.7c.44 0 .85-.12 1.21-.32.76-.43 1.29-1.24 1.29-2.18A2.5 2.5 0 0 0 18.5 8M12 14c-2.34 0-7 1.17-7 3.5V19h14v-1.5c0-2.33-4.66-3.5-7-3.5m-7.29.55C2.78 14.78 0 15.76 0 17.5V19h3v-1.93c0-1.01.69-1.85 1.71-2.52m14.58 0c1.02.67 1.71 1.51 1.71 2.52V19h3v-1.5c0-1.74-2.78-2.72-4.71-2.95M12 16c1.53 0 3.24.5 4.23 1H7.77c.99-.5 2.7-1 4.23-1"/></svg></span> <strong>People</strong></p>
+<p>Business and developers every day. Motivated, trusted, face to face.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 1.38 9.14 12.06c-.34 1.04-.1 2.23.72 3.06a3.01 3.01 0 0 0 4.25 0c.79-.79 1.05-1.92.78-2.91m-.29-8.86.62 2.33A7.99 7.99 0 0 1 20 13c0 2.21-.89 4.21-2.34 5.65h-.01a.996.996 0 0 0 0 1.41c.39.39 1.03.39 1.42.01A9.97 9.97 0 0 0 22 13c0-4.62-3.14-8.5-7.4-9.65m-5.2.01C5.15 4.5 2 8.4 2 13c0 2.76 1.12 5.26 2.93 7.07.39.38 1.02.38 1.41-.01a.996.996 0 0 0 0-1.41A7.95 7.95 0 0 1 4 13c0-3.35 1.94-6.14 4.79-7.35"/></svg></span> <strong>Pace</strong></p>
+<p>Sustainable: no endless overtime.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16 9h3l-5 7m-4-7h4l-2 8M5 9h3l2 7m5-12h2l2 3h-3m-5-3h2l1 3h-4M7 4h2L8 7H5m1-5L2 8l10 14L22 8l-4-6z"/></svg></span> <strong>Quality</strong></p>
+<p>Technical excellence. Simplicity: <em>maximise the work not done</em>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m16 6 2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z"/></svg></span> <strong>Improvement</strong></p>
+<p>Reflect regularly and adjust.</p>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 1: which value does each situation go against?</p>
+<ol>
+<li>Three months writing a 200-page design document before any code.</li>
+<li>A small change in a screen: "the contract is signed; lawyers must negotiate it".</li>
+<li>Developers cannot talk directly: every question goes through the ticketing tool.</li>
+<li>The market changes, but the team refuses a new feature: "it is not in the plan".</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<ol>
+<li>Working software over documentation. 2. Customer collaboration over contract negotiation. 3. Individuals and interactions over processes and tools. 4. Responding to change over following a plan.</li>
+</ol>
+</details>
+<h3 id="31-user-stories">3.1. User stories<a class="headerlink" href="#31-user-stories" title="Permanent link">&para;</a></h3>
+<p class="big">As a <strong>&lt;user&gt;</strong>, I want <strong>&lt;goal&gt;</strong> so that <strong>&lt;benefit&gt;</strong></p>
+<div class="cols">
+<div>
+<div class="admonition example">
+<p class="admonition-title">Online shop</p>
+<p>As a <strong>customer</strong>, I want to <strong>save products in a wish list</strong> so that <strong>I can buy them later</strong>.</p>
+</div>
+</div>
+<div>
+<p><strong>Acceptance criteria</strong>: when is it done?</p>
+<ul>
+<li>The customer must be logged in.</li>
+<li>A product cannot appear twice.</li>
+<li>The list is kept after logging out.</li>
+</ul>
+</div>
+</div>
+<p>A story is not a specification: it is a reminder for a <strong>conversation</strong>.</p>
+<h3 id="31-a-good-story-invest">3.1. A good story: <abbr title="Independent, Negotiable, Valuable, Estimable, Small, Testable">INVEST</abbr><a class="headerlink" href="#31-a-good-story-invest" title="Permanent link">&para;</a></h3>
+<div class="cards grid-3">
+<div>
+<p><strong>I</strong>ndependent</p>
+<p>Developed without depending on others.</p>
+</div>
+<div>
+<p><strong>N</strong>egotiable</p>
+<p>Details can be discussed.</p>
+</div>
+<div>
+<p><strong>V</strong>aluable</p>
+<p>Gives value to the user.</p>
+</div>
+<div>
+<p><strong>E</strong>stimable</p>
+<p>The team can estimate its effort.</p>
+</div>
+<div>
+<p><strong>S</strong>mall</p>
+<p>Fits in one iteration.</p>
+</div>
+<div>
+<p><strong>T</strong>estable</p>
+<p>You can check that it is done.</p>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 2: rewrite as user stories with two acceptance criteria each</p>
+<ol>
+<li><em>"The system will send a reminder email."</em> (Appointments at a dentist.)</li>
+<li><em>"Add a search bar."</em> (Website of a public library.)</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 2</summary>
+<ol>
+<li>As a <strong>patient</strong>, I want to <strong>receive a reminder the day before</strong> so that <strong>I do not forget my appointment</strong>. Sent 24 h before; includes date, time and a link to cancel.</li>
+<li>As a <strong>library user</strong>, I want to <strong>search books by title or author</strong> so that <strong>I know if the library has them</strong>. Works with partial words; shows if each book is available.</li>
+</ol>
+</details>
+<h3 id="32-estimation-with-story-points">3.2. Estimation with story points<a class="headerlink" href="#32-estimation-with-story-points" title="Permanent link">&para;</a></h3>
+<div class="cols wide-right">
+<div>
+<div class="cards grid-3">
+<div>
+<p><strong>1</strong></p>
+</div>
+<div>
+<p><strong>2</strong></p>
+</div>
+<div>
+<p><strong>3</strong></p>
+</div>
+<div>
+<p><strong>5</strong></p>
+</div>
+<div>
+<p><strong>8</strong></p>
+</div>
+<div>
+<p><strong>13</strong></p>
+</div>
+</div>
+<p><strong>Story points</strong>: relative size. 8 points ≈ four times 2 points.</p>
+</div>
+<div>
+<p><strong>Planning poker</strong></p>
+<ol>
+<li>The customer's representative explains a story.</li>
+<li>Everyone chooses a card <strong>secretly</strong>; all are shown at once.</li>
+<li>Very different? The highest and lowest explain why. Vote again.</li>
+</ol>
+<p><strong>Velocity</strong>: points the team completes per iteration. It tells how much fits in the next one.</p>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 3: plan the next iteration</p>
+<p>The team completed 21, 18 and 24 points in its last three iterations. Pending stories, in order of priority: 5, 8, 3, 13, 2 and 8 points.</p>
+<ol>
+<li>What is the average velocity?</li>
+<li>Which stories fit in the next iteration?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 3</summary>
+<ol>
+<li>(21 + 18 + 24) / 3 = <strong>21 points</strong>. 2. 5 + 8 + 3 = 16; adding 13 gives 29, too much. Skip it and add the 2: <strong>18 points</strong>. Better ask the customer before skipping a high-priority story.</li>
+</ol>
+</details>
+<h3 id="33-pair-programming">3.3. Pair programming<a class="headerlink" href="#33-pair-programming" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 2h16v10H4zm1 1v2h2V8zm3 0v2h2V8zm3 0v2h2V8zm3 0v2h2V8zm3 0v2h2V8zM5 11v2h2v-2zm3 0v2h2v-2zm3 0v2h2v-2zm3 0v2h2v-2zm3 0v2h2v-2zm-9 3v2h8v-2z"/></svg></span> <strong>Driver</strong></p>
+<p>Writes the code.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m7 17 3.2-6.8L17 7l-3.2 6.8zm5-5.9a.9.9 0 0 0-.9.9.9.9 0 0 0 .9.9.9.9 0 0 0 .9-.9.9.9 0 0 0-.9-.9M12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 2a8 8 0 0 0-8 8 8 8 0 0 0 8 8 8 8 0 0 0 8-8 8 8 0 0 0-8-8"/></svg></span> <strong>Navigator</strong></p>
+<p>Reviews each line, thinks about the design.</p>
+</div>
+</div>
+<p>They <strong>swap roles</strong> every 20–30 minutes. Remotely: VS Code Live Share.</p>
+</div>
+<div>
+<div class="cards stack">
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></svg></span> Fewer bugs, better design. Knowledge spreads in the team.</p>
+</div>
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></svg></span> Looks more expensive. Tiring for some people.</p>
+</div>
+</div>
+</div>
+</div>
+<h3 id="34-test-driven-development-tdd">3.4. Test-driven development (<abbr title="Test-Driven Development">TDD</abbr>)<a class="headerlink" href="#34-test-driven-development-tdd" title="Permanent link">&para;</a></h3>
+<div class="cols wide-right">
+<div>
+<p><img alt="TDD cycle: write a failing test (red), make it pass (green) and improve the code (refactor), then start again" src="img/tdd-cycle.svg" /></p>
+</div>
+<div>
+<p>Write an <strong>automatic test</strong> <em>before</em> the code.</p>
+<ol>
+<li><strong>Red</strong>: a test for a small new behaviour. It fails.</li>
+<li><strong>Green</strong>: the simplest code that passes it.</li>
+<li><strong>Refactor</strong>: improve the code without changing what it does. All tests still pass.</li>
+</ol>
+<p>Every feature has tests, bugs appear immediately, no code that is not needed.</p>
+</div>
+</div>
+<h3 class="small" id="34-tdd-with-java-and-junit">3.4. <abbr title="Test-Driven Development">TDD</abbr> with Java and JUnit<a class="headerlink" href="#34-tdd-with-java-and-junit" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><span class="twemoji" style="color: #C62828"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></svg></span> <strong>Red</strong>: the test first. It fails, <code>LeapYear</code> does not exist.</p>
+<div class="language-java highlight"><span class="filename">LeapYearTest.java</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kd">class</span> <span class="nc">LeapYearTest</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">    </span><span class="nd">@Test</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">yearDivisibleBy4IsLeap</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">        </span><span class="n">assertTrue</span><span class="p">(</span><span class="n">LeapYear</span><span class="p">.</span><span class="na">isLeap</span><span class="p">(</span><span class="mi">2024</span><span class="p">));</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="p">}</span>
+</span></code></pre></div>
+</div>
+<div>
+<p><span class="twemoji" style="color: #2E7D32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></svg></span> <strong>Green</strong>: the minimum code to pass it.</p>
+<div class="language-java highlight"><span class="filename">LeapYear.java</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">LeapYear</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="nf">isLeap</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">year</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">year</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="mi">4</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="p">}</span>
+</span></code></pre></div>
+</div>
+</div>
+<p>Next test: <code>assertFalse(LeapYear.isLeap(1900))</code>. Red again → change the code → green… You will write JUnit tests in UD11.</p>
+<h3 id="35-continuous-integration">3.5. Continuous integration<a class="headerlink" href="#35-continuous-integration" title="Permanent link">&para;</a></h3>
+<p><strong>Integrate</strong>: join the work of several developers in one version of the product.</p>
+<div class="cards">
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 1v2H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14c1.11 0 2-.89 2-2V5a2 2 0 0 0-2-2h-1V1h-2v2H8V1zM5 8h14v11H5zm6 1v5h2V9zm0 7v2h2v-2z"/></svg></span> <strong>Once a month</strong></p>
+<p>Many conflicts and errors at the end.</p>
+</div>
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 10h5v5H7m12 4H5V8h14m0-5h-1V1h-2v2H8V1H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2"/></svg></span> <strong>At least once a day</strong></p>
+<p>An automatic system <strong>compiles</strong> and runs <strong>all the tests</strong>. If something fails, fix it now.</p>
+</div>
+</div>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon logo-git"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M23.546 10.93 13.067.452a1.55 1.55 0 0 0-2.188 0L8.708 2.627l2.76 2.76a1.838 1.838 0 0 1 2.327 2.341l2.658 2.66a1.838 1.838 0 0 1 1.9 3.039 1.837 1.837 0 0 1-2.6 0 1.85 1.85 0 0 1-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348a1.85 1.85 0 0 1 0 2.6 1.844 1.844 0 0 1-2.609 0 1.834 1.834 0 0 1 0-2.598c.182-.18.387-.316.605-.406V8.835a1.834 1.834 0 0 1-.996-2.41L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477a1.545 1.545 0 0 0 2.186 0l10.43-10.43a1.544 1.544 0 0 0 0-2.187"/></svg></span> <strong>Version control</strong></p>
+<p>Git, to share and join the code (UD04).</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.984 13.836a.5.5 0 0 1-.353-.146l-.745-.743a.5.5 0 1 1 .706-.708l.392.391 1.181-1.18a.5.5 0 0 1 .708.707l-1.535 1.533a.5.5 0 0 1-.354.146m9.353-.147 1.534-1.532a.5.5 0 0 0-.707-.707l-1.181 1.18-.392-.391a.5.5 0 1 0-.706.708l.746.743a.497.497 0 0 0 .706-.001M4.527 7.452l2.557-1.585A1 1 0 0 0 7.09 4.17L4.533 2.56A1 1 0 0 0 3 3.406v3.196a1.001 1.001 0 0 0 1.527.85m2.03-2.436L4 6.602V3.406zM24 12.5c0 1.93-1.57 3.5-3.5 3.5a3.5 3.5 0 0 1-3.46-3h-2.08a3.5 3.5 0 0 1-3.46 3 3.5 3.5 0 0 1-3.46-3h-.558c-.972 0-1.85-.399-2.482-1.042V17c0 1.654 1.346 3 3 3h.04c.244-1.693 1.7-3 3.46-3 1.93 0 3.5 1.57 3.5 3.5S13.43 24 11.5 24a3.5 3.5 0 0 1-3.46-3H8c-2.206 0-4-1.794-4-4V9.899A5.01 5.01 0 0 1 0 5c0-2.757 2.243-5 5-5s5 2.243 5 5a5.005 5.005 0 0 1-4.952 4.998A2.48 2.48 0 0 0 7.482 12h.558c.244-1.693 1.7-3 3.46-3a3.5 3.5 0 0 1 3.46 3h2.08a3.5 3.5 0 0 1 3.46-3c1.93 0 3.5 1.57 3.5 3.5m-15 8c0 1.378 1.122 2.5 2.5 2.5s2.5-1.122 2.5-2.5-1.122-2.5-2.5-2.5S9 19.122 9 20.5M5 9c2.206 0 4-1.794 4-4S7.206 1 5 1 1 2.794 1 5s1.794 4 4 4m9 3.5c0-1.378-1.122-2.5-2.5-2.5S9 11.122 9 12.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5m9 0c0-1.378-1.122-2.5-2.5-2.5S18 11.122 18 12.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5m-13 8a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0m2 0a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0m12 0c0 1.93-1.57 3.5-3.5 3.5a3.5 3.5 0 0 1-3.46-3.002q-.01.003-.021.005l-.506.017h-.017a.5.5 0 0 1-.016-.999l.506-.017c.018-.002.035.006.052.007A3.5 3.5 0 0 1 20.5 17c1.93 0 3.5 1.57 3.5 3.5m-1 0c0-1.378-1.122-2.5-2.5-2.5S18 19.122 18 20.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5"/></svg></span> <strong><abbr title="Continuous Integration">CI</abbr> service</strong></p>
+<p>GitHub Actions, Jenkins: build and test automatically.</p>
+</div>
+</div>
+<h3 id="4-extreme-programming-xp">4. Extreme Programming (<abbr title="Extreme Programming">XP</abbr>)<a class="headerlink" href="#4-extreme-programming-xp" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.66 11.2c-.23-.3-.51-.56-.77-.82-.67-.6-1.43-1.03-2.07-1.66C13.33 7.26 13 4.85 13.95 3c-.95.23-1.78.75-2.49 1.32-2.59 2.08-3.61 5.75-2.39 8.9.04.1.08.2.08.33 0 .22-.15.42-.35.5-.23.1-.47.04-.66-.12a.6.6 0 0 1-.14-.17c-1.13-1.43-1.31-3.48-.55-5.12C5.78 10 4.87 12.3 5 14.47c.06.5.12 1 .29 1.5.14.6.41 1.2.71 1.73 1.08 1.73 2.95 2.97 4.96 3.22 2.14.27 4.43-.12 6.07-1.6 1.83-1.66 2.47-4.32 1.53-6.6l-.13-.26c-.21-.46-.77-1.26-.77-1.26m-3.16 6.3c-.28.24-.74.5-1.1.6-1.12.4-2.24-.16-2.9-.82 1.19-.28 1.9-1.16 2.11-2.05.17-.8-.15-1.46-.28-2.23-.12-.74-.1-1.37.17-2.06.19.38.39.76.63 1.06.77 1 1.98 1.44 2.24 2.8.04.14.06.28.06.43.03.82-.33 1.72-.93 2.27"/></svg></span></p>
+<p>Kent Beck, late 1990s. Centred on <strong>programming practices</strong>, taken to the extreme:</p>
+<ul>
+<li>Reviews are good → review all the time: <strong>pair programming</strong>.</li>
+<li>Testing is good → test all the time: <strong><abbr title="Test-Driven Development">TDD</abbr></strong>.</li>
+</ul>
+</div>
+<div>
+<p><strong>Values</strong></p>
+<div class="cards stack">
+<div>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 4v7H5.17L4 12.17V4zm1-2H3a1 1 0 0 0-1 1v14l4-4h10a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1m5 4h-2v9H6v2a1 1 0 0 0 1 1h11l4 4V7a1 1 0 0 0-1-1"/></svg></span> Communication · <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 2s-7.64-.37-13.66 7.88C3.72 16.21 2 22 2 22l1.94-1c1.44-2.5 2.19-3.53 3.6-5 2.53.74 5.17.65 7.46-2-2-.56-3.6-.43-5.96-.19C11.69 12 13.5 11.6 16 12l1-2c-1.8-.34-3-.37-4.78.04C14.19 8.65 15.56 7.87 18 8l1.21-1.93c-1.56-.11-2.5.06-4.29.5 1.61-1.46 3.08-2.12 5.22-2.25 0 0 1.05-1.89 1.86-2.32"/></svg></span> Simplicity</p>
+</div>
+<div>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 11h9v2H9zm9-4H6v2h12zm4-3v18l-4-4H4a2 2 0 0 1-2-2V4c0-1.1.9-2 2-2h16a2 2 0 0 1 2 2m-2 0H4v12h14.83L20 17.17z"/></svg></span> Feedback · <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 7.76v8.49h4.08l.6-.91c1.16-1.79 3.25-2.59 4.79-2.59.53 0 .98.09 1.32.25.91.41 1.16 1.18 1.21 1.74.08 1.13-.5 2.29-1.5 2.97-.9.62-3.06 1.29-5.63 1.29-1.75 0-4.26-.31-6.75-1.7.29-2.45.88-6.42 1.88-9.54M7 3C4 7.09 3 18.34 3 18.34 5.9 20.31 9.08 21 11.87 21c2.99 0 5.52-.79 6.77-1.64 3-2.04 3.3-6.65 0-8.18-.64-.29-1.38-.43-2.17-.43-2.3 0-4.97 1.21-6.47 3.5H9V7.09h2L12 4z"/></svg></span> Courage</p>
+</div>
+<div>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16 3.23Q17.065 2 18.7 2c.91 0 1.67.33 2.3 1s.96 1.43 1 2.3c0 .7-.33 1.51-1 2.46s-1.32 1.74-1.97 2.39q-.975.96-3.03 2.85-2.085-1.89-3.06-2.85c-.975-.96-1.31-1.44-1.97-2.39S10 6 10 5.3c0-.91.32-1.67.97-2.3s1.43-.96 2.34-1c1.07 0 1.96.41 2.69 1.23M22 19v1l-8 2.5-7-1.94V22H1V11h7.97l6.16 2.3A2.89 2.89 0 0 1 17 16h2c1.66 0 3 1.34 3 3M5 20v-7H3v7zm14.9-1.43c-.16-.33-.51-.57-.9-.57h-5.35c-.54 0-1.07-.08-1.58-.25l-2.38-.79.63-1.9 2.38.79c.3.1 2.3.15 2.3.15 0-.37-.23-.7-.57-.83L8.61 13H7v5.5l6.97 1.91z"/></svg></span> Respect</p>
+</div>
+</div>
+</div>
+</div>
+<h3 class="small" id="4-xp-practices">4. <abbr title="Extreme Programming">XP</abbr> practices<a class="headerlink" href="#4-xp-practices" title="Permanent link">&para;</a></h3>
+<div class="cards grid-4">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.19 2.25c.78.01 1.52.48 1.81 1.25l5 11.95c.09.26.14.55.13.8a2.02 2.02 0 0 1-1.23 1.8L9.53 21.1c-.26.12-.53.15-.79.15A2 2 0 0 1 6.93 20L1.97 8.05c-.42-1.01.07-2.18 1.09-2.6l7.36-3.05c.25-.09.51-.15.77-.15m3.48 0h1.45a2 2 0 0 1 2 2v6.35zm5.46 1.54 1.34.57a1.99 1.99 0 0 1 1.09 2.6l-2.43 5.86zm-8.94.43L3.8 7.29 8.77 19.3l7.4-3.06zM8.65 8.54l3.23 2.41-.44 4.01-3.23-2.42z"/></svg></span> <strong>Planning game</strong></p>
+<p>Customer and team choose stories.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M.75 7.5h9.75l.75 1.5H1.5zm1 3h9.75l.75 1.5H2.5zm16.25 8c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5-1.5.67-1.5 1.5.67 1.5 1.5 1.5m1.5-9H17V12h4.46zM8 18.5c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5-1.5.67-1.5 1.5.67 1.5 1.5 1.5M20 8l3 4v5h-2c0 1.66-1.34 3-3 3s-3-1.34-3-3h-4c0 1.66-1.35 3-3 3-1.66 0-3-1.34-3-3H3v-3.5h2V15h.76c.55-.61 1.35-1 2.24-1s1.69.39 2.24 1H15V6H3c0-1.11.89-2 2-2h12v4z"/></svg></span> <strong>Small releases</strong></p>
+<p>New versions very often.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 3v4.59L7.59 15H3v6h6v-4.58L16.42 9H21V3m-4 2h2v2h-2M5 17h2v2H5"/></svg></span> <strong>Simple design</strong></p>
+<p>Only what is needed now.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 2v2h1v14a4 4 0 0 0 4 4 4 4 0 0 0 4-4V4h1V2zm4 14c-.6 0-1-.4-1-1s.4-1 1-1 1 .4 1 1-.4 1-1 1m2-4c-.6 0-1-.4-1-1s.4-1 1-1 1 .4 1 1-.4 1-1 1m1-5h-4V4h4z"/></svg></span> <strong><abbr title="Test-Driven Development">TDD</abbr></strong></p>
+<p>Tests before the code.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7.5 5.6 5 7l1.4-2.5L5 2l2.5 1.4L10 2 8.6 4.5 10 7zm12 9.8L22 14l-1.4 2.5L22 19l-2.5-1.4L17 19l1.4-2.5L17 14zM22 2l-1.4 2.5L22 7l-2.5-1.4L17 7l1.4-2.5L17 2l2.5 1.4zm-8.66 10.78 2.44-2.44-2.12-2.12-2.44 2.44zm1.03-5.49 2.34 2.34c.39.37.39 1.02 0 1.41L5.04 22.71c-.39.39-1.04.39-1.41 0l-2.34-2.34c-.39-.37-.39-1.02 0-1.41L12.96 7.29c.39-.39 1.04-.39 1.41 0"/></svg></span> <strong>Refactoring</strong></p>
+<p>Improve the code continuously.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.07 10.41a5 5 0 0 0 0-5.82A3.4 3.4 0 0 1 15 4a3.5 3.5 0 0 1 0 7 3.4 3.4 0 0 1-1.93-.59M5.5 7.5A3.5 3.5 0 1 1 9 11a3.5 3.5 0 0 1-3.5-3.5m2 0A1.5 1.5 0 1 0 9 6a1.5 1.5 0 0 0-1.5 1.5M16 17v2H2v-2s0-4 7-4 7 4 7 4m-2 0c-.14-.78-1.33-2-5-2s-4.93 1.31-5 2m11.95-4A5.32 5.32 0 0 1 18 17v2h4v-2s0-3.63-6.06-4Z"/></svg></span> <strong>Pair programming</strong></p>
+<p>All production code.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 5a3.5 3.5 0 0 0-3.5 3.5A3.5 3.5 0 0 0 12 12a3.5 3.5 0 0 0 3.5-3.5A3.5 3.5 0 0 0 12 5m0 2a1.5 1.5 0 0 1 1.5 1.5A1.5 1.5 0 0 1 12 10a1.5 1.5 0 0 1-1.5-1.5A1.5 1.5 0 0 1 12 7M5.5 8A2.5 2.5 0 0 0 3 10.5c0 .94.53 1.75 1.29 2.18.36.2.77.32 1.21.32s.85-.12 1.21-.32c.37-.21.68-.51.91-.87A5.42 5.42 0 0 1 6.5 8.5v-.28c-.3-.14-.64-.22-1-.22m13 0c-.36 0-.7.08-1 .22v.28c0 1.2-.39 2.36-1.12 3.31.12.19.25.34.4.49a2.482 2.482 0 0 0 1.72.7c.44 0 .85-.12 1.21-.32.76-.43 1.29-1.24 1.29-2.18A2.5 2.5 0 0 0 18.5 8M12 14c-2.34 0-7 1.17-7 3.5V19h14v-1.5c0-2.33-4.66-3.5-7-3.5m-7.29.55C2.78 14.78 0 15.76 0 17.5V19h3v-1.93c0-1.01.69-1.85 1.71-2.52m14.58 0c1.02.67 1.71 1.51 1.71 2.52V19h3v-1.5c0-1.74-2.78-2.72-4.71-2.95M12 16c1.53 0 3.24.5 4.23 1H7.77c.99-.5 2.7-1 4.23-1"/></svg></span> <strong>Collective ownership</strong></p>
+<p>Anyone can change any code.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 3a3 3 0 0 1 3 3c0 1.29-.81 2.39-1.96 2.81.54 5 5.04 5.96 7.15 6.15A2.985 2.985 0 0 1 18 13a3 3 0 0 1 3 3 3 3 0 0 1-3 3c-1.31 0-2.43-.84-2.84-2-4.25-.2-5.72-1.81-7.16-3.61v1.78c1.17.41 2 1.52 2 2.83a3 3 0 0 1-3 3 3 3 0 0 1-3-3c0-1.31.83-2.42 2-2.83V8.83A2.99 2.99 0 0 1 4 6a3 3 0 0 1 3-3m0 2a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0 12a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m11-2a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"/></svg></span> <strong>Continuous integration</strong></p>
+<p>Several times a day.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M23 12h-6v-2l3.39-4H17V4h6v2l-3.38 4H23zm-8 4H9v-2l3.39-4H9V8h6v2l-3.38 4H15zm-8 4H1v-2l3.39-4H1v-2h6v2l-3.38 4H7z"/></svg></span> <strong>Sustainable pace</strong></p>
+<p>No long overtime.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.36 12.76C18.31 13.42 20 14.5 20 16v5H4v-5c0-1.5 1.69-2.58 3.65-3.24L8.27 14l.23.5c-1.5.46-2.6 1.12-2.6 1.5v3.1h4.22l.88-5.07-.94-1.88c.62-.07 1.27-.12 1.94-.12s1.32.05 1.94.12L13 14.03l.88 5.07h4.22V16c0-.38-1.1-1.04-2.6-1.5l.23-.5zM12 5c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2m0 6c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4"/></svg></span> <strong>On-site customer</strong></p>
+<p>Works with the team daily.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 3h18v2H3zm0 4h12v2H3zm0 4h18v2H3zm0 4h12v2H3zm0 4h18v2H3z"/></svg></span> <strong>Coding standards</strong></p>
+<p>Same style rules.</p>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 4: which <abbr title="Extreme Programming">XP</abbr> practices does the team apply? Which ones does it break?</p>
+<p><em>"Lucía and Pablo always program together at the same computer. Before coding a feature, they write the tests. Each developer is responsible for their own classes, and nobody else may change them. We deliver a new version every two weeks. This month we have worked until 10 p.m. every day. We merge our code into the main branch only at the end of each month."</em></p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 4</summary>
+<p><strong>Applies</strong>: pair programming, <abbr title="Test-Driven Development">TDD</abbr>, small releases. <strong>Breaks</strong>: collective code ownership, sustainable pace, continuous integration.</p>
+</details>
+<h2 id="4-scrum-and-kanban">4. Scrum and Kanban<a class="headerlink" href="#4-scrum-and-kanban" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v13h17V5zm10 2v9h-3V7zM6 7h3v9H6zm13 9h-3V7h3z"/></svg></span></p>
+</div>
+<p>The two most used agile approaches. <strong>Scrum</strong> works in fixed iterations; <strong>Kanban</strong>, in a continuous flow.</p>
+<p>Notes: <a href="4.scrum.and.kanban.html">4. Scrum and Kanban</a></p>
+<h3 id="1-scrum">1. Scrum<a class="headerlink" href="#1-scrum" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.22 16.22c2.03-2.03 3.11-4.72 3.23-8.02-1.09 2.41-2.64 4.61-4.64 6.61s-4.2 3.55-6.61 4.64c3.3-.09 5.96-1.17 8.02-3.23M7.78 7.78C5.75 9.81 4.67 12.5 4.55 15.8c.45-1 1.15-2.15 2.06-3.45.89-1.3 1.77-2.35 2.58-3.16 2-2 4.2-3.55 6.61-4.64-3.3.09-5.96 1.17-8.02 3.23M20.5 3.5c.5.55.84 1.61.97 3.2.12 1.6-.12 3.46-.73 5.6-.61 2.15-1.63 3.93-3.07 5.37C16.36 19 14.8 19.95 13 20.55c-1.79.61-3.56.92-5.31.92-2.13 0-3.52-.33-4.19-.97-.5-.55-.84-1.61-.97-3.2-.12-1.6.12-3.46.73-5.6.61-2.15 1.63-3.93 3.07-5.37C7.64 5 9.2 4.05 11 3.45c1.79-.61 3.56-.92 5.31-.92 2.13 0 3.52.33 4.19.97"/></svg></span></p>
+<p>A lightweight <strong>framework</strong>: a basic structure with a few rules that each team completes. Schwaber and Sutherland, 1990s. Official definition: the <a href="https://scrumguides.org/scrum-guide.html">Scrum Guide</a> (2020).</p>
+<p>In rugby, a <em>scrum</em> is the whole team pushing together.</p>
+</div>
+<div>
+<p><strong>Empiricism</strong>: decide from what you observe.</p>
+<div class="cards stack">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 9a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3m0-4.5c5 0 9.27 3.11 11 7.5-1.73 4.39-6 7.5-11 7.5S2.73 16.39 1 12c1.73-4.39 6-7.5 11-7.5M3.18 12a9.821 9.821 0 0 0 17.64 0 9.821 9.821 0 0 0-17.64 0"/></svg></span> <strong>Transparency</strong>: everyone sees the work.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg></span> <strong>Inspection</strong>: check product and process often.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8 13c-1.86 0-3.41 1.28-3.86 3H2v2h2.14c.45 1.72 2 3 3.86 3s3.41-1.28 3.86-3H22v-2H11.86c-.45-1.72-2-3-3.86-3m0 6c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2M19.86 6c-.45-1.72-2-3-3.86-3s-3.41 1.28-3.86 3H2v2h10.14c.45 1.72 2 3 3.86 3s3.41-1.28 3.86-3H22V6zM16 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2"/></svg></span> <strong>Adaptation</strong>: change what goes wrong, soon.</p>
+</div>
+</div>
+</div>
+</div>
+<h3 id="11-the-scrum-team">1.1. The Scrum Team<a class="headerlink" href="#11-the-scrum-team" title="Permanent link">&para;</a></h3>
+<p>Ten people or fewer, <strong>no hierarchy</strong>, three accountabilities:</p>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 4a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 1.9A2.1 2.1 0 0 0 12.9 8a2.1 2.1 0 0 0 2.1 2.1 2.1 2.1 0 1 0 0-4.2m0 7.1c2.67 0 8 1.33 8 4v3H7v-3c0-2.67 5.33-4 8-4m0 1.9c-3 0-6.1 1.46-6.1 2.1v1.1h12.2V17c0-.64-3.13-2.1-6.1-2.1M5 13.28l-2.5 1.49.68-2.81L1 10.08l2.87-.25L5 7.19l1.11 2.64 2.89.25-2.2 1.88.65 2.81z"/></svg></span> <strong>Product Owner</strong></p>
+<p>Represents the customer. Decides <strong>what</strong> and in what order: orders the Product Backlog. One person, never a committee.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m5 15-.6-.5C2.4 12.6 1 11.4 1 9.9c0-1.2 1-2.2 2.2-2.2.7 0 1.4.3 1.8.8.4-.5 1.1-.8 1.8-.8C8 7.7 9 8.6 9 9.9c0 1.5-1.4 2.7-3.4 4.6zM15 4a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 6.1A2.1 2.1 0 0 1 12.9 8 2.1 2.1 0 0 1 15 5.9a2.1 2.1 0 1 1 0 4.2m0 2.9c-2.67 0-8 1.33-8 4v3h16v-3c0-2.67-5.33-4-8-4m6.1 5.1H8.9V17c0-.64 3.1-2.1 6.1-2.1 2.97 0 6.1 1.46 6.1 2.1z"/></svg></span> <strong>Scrum Master</strong></p>
+<p>Helps the team apply Scrum, removes <strong>impediments</strong>, protects it from interruptions. Does not give orders.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 5a3.5 3.5 0 0 0-3.5 3.5A3.5 3.5 0 0 0 12 12a3.5 3.5 0 0 0 3.5-3.5A3.5 3.5 0 0 0 12 5m0 2a1.5 1.5 0 0 1 1.5 1.5A1.5 1.5 0 0 1 12 10a1.5 1.5 0 0 1-1.5-1.5A1.5 1.5 0 0 1 12 7M5.5 8A2.5 2.5 0 0 0 3 10.5c0 .94.53 1.75 1.29 2.18.36.2.77.32 1.21.32s.85-.12 1.21-.32c.37-.21.68-.51.91-.87A5.42 5.42 0 0 1 6.5 8.5v-.28c-.3-.14-.64-.22-1-.22m13 0c-.36 0-.7.08-1 .22v.28c0 1.2-.39 2.36-1.12 3.31.12.19.25.34.4.49a2.482 2.482 0 0 0 1.72.7c.44 0 .85-.12 1.21-.32.76-.43 1.29-1.24 1.29-2.18A2.5 2.5 0 0 0 18.5 8M12 14c-2.34 0-7 1.17-7 3.5V19h14v-1.5c0-2.33-4.66-3.5-7-3.5m-7.29.55C2.78 14.78 0 15.76 0 17.5V19h3v-1.93c0-1.01.69-1.85 1.71-2.52m14.58 0c1.02.67 1.71 1.51 1.71 2.52V19h3v-1.5c0-1.74-2.78-2.72-4.71-2.95M12 16c1.53 0 3.24.5 4.23 1H7.77c.99-.5 2.7-1 4.23-1"/></svg></span> <strong>Developers</strong></p>
+<p>Programmers, testers, designers… Decide <strong>how</strong> to do the work.</p>
+</div>
+</div>
+<h3 id="12-scrum-artifacts">1.2. Scrum artifacts<a class="headerlink" href="#12-scrum-artifacts" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 13v-2h14v2zm0 6v-2h14v2zM7 7V5h14v2zM3 8V5H2V4h2v4zm-1 9v-1h3v4H2v-1h2v-.5H3v-1h1V17zm2.25-7a.75.75 0 0 1 .75.75c0 .2-.08.39-.21.52L3.12 13H5v1H2v-.92L4 11H2v-1z"/></svg></span> <strong>Product Backlog</strong></p>
+<p>Ordered list of everything the product might need.</p>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.36 6 .4 2H18v6h-3.36l-.4-2H7V6zM14 4H5v17h2v-7h5.6l.4 2h7V6h-5.6"/></svg></span> <em>Product Goal</em></p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2m-7 0c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1M7 7h10V5h2v14H5V5h2zm5 10v-2h5v2zm0-6V9h5v2zm-4 1V9H7V8h2v4zm1.25 2c.41 0 .75.34.75.75 0 .2-.08.39-.21.52L8.12 17H10v1H7v-.92L9 15H7v-1z"/></svg></span> <strong>Sprint Backlog</strong></p>
+<p>Items chosen for the Sprint + the plan. Belongs to the Developers.</p>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.36 6 .4 2H18v6h-3.36l-.4-2H7V6zM14 4H5v17h2v-7h5.6l.4 2h7V6h-5.6"/></svg></span> <em>Sprint Goal</em></p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 19.3v-6.7l6-3.4V13c.7 0 1.4.1 2 .4V7.5c0-.4-.2-.7-.5-.9l-7.9-4.4c-.2-.1-.4-.2-.6-.2s-.4.1-.6.2L3.5 6.6c-.3.2-.5.5-.5.9v9c0 .4.2.7.5.9l7.9 4.4c.2.1.4.2.6.2s.4-.1.6-.2l.9-.5c-.3-.6-.4-1.3-.5-2M12 4.2l6 3.3-2 1.1-5.9-3.4zm-1 15.1-6-3.4V9.2l6 3.4zm1-8.5L6 7.5l2-1.2 6 3.5zm8 4.2v3h3v2h-3v3h-2v-3h-3v-2h3v-3z"/></svg></span> <strong>Increment</strong></p>
+<p>A usable step towards the Product Goal, added to the previous ones.</p>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.36 6 .4 2H18v6h-3.36l-.4-2H7V6zM14 4H5v17h2v-7h5.6l.4 2h7V6h-5.6"/></svg></span> <em>Definition of Done</em></p>
+</div>
+</div>
+<p>Each artifact has a <strong>commitment</strong> (<span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.36 6 .4 2H18v6h-3.36l-.4-2H7V6zM14 4H5v17h2v-7h5.6l.4 2h7V6h-5.6"/></svg></span>), a goal that gives it direction.</p>
+<h3 id="12-definition-of-done">1.2. Definition of Done<a class="headerlink" href="#12-definition-of-done" title="Permanent link">&para;</a></h3>
+<div class="cols wide-right">
+<div>
+<p class="big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 19H5V5h10V3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-8h-2m-11.09-.92L6.5 11.5 11 16 21 6l-1.41-1.42L11 13.17z"/></svg></span> <small>an item is not <strong>done</strong> until it meets every condition</small></p>
+<p>A checklist that the <strong>whole team</strong> agrees on.</p>
+</div>
+<div>
+<div class="admonition example">
+<p class="admonition-title">A Definition of Done</p>
+<ul>
+<li>The code compiles without warnings.</li>
+<li>All automatic tests pass.</li>
+<li>Another developer has reviewed the code.</li>
+<li>The code is merged into the main branch.</li>
+<li>The user manual is updated.</li>
+</ul>
+</div>
+</div>
+</div>
+<h3 id="13-scrum-events">1.3. Scrum events<a class="headerlink" href="#13-scrum-events" title="Permanent link">&para;</a></h3>
+<p><img alt="A Sprint of one to four weeks: the Product Backlog feeds Sprint Planning, which creates the Sprint Backlog and the Sprint Goal; the Developers work with a Daily Scrum every day and build an Increment that is shown in the Sprint Review; the Retrospective closes the Sprint and the next one starts right away" src="img/slides-scrum-sprint.svg" /></p>
+<h3 class="small" id="13-who-when-and-how-long">1.3. Who, when and how long<a class="headerlink" href="#13-who-when-and-how-long" title="Permanent link">&para;</a></h3>
+<div class="cards grid-4">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M2 14h2v3h5v-3l4 4-4 4v-3H4v3H2zm17 5V8H5v4H3V5c0-1.11.89-2 2-2h1V.998h2V3h8V.998h2V3h1a2 2 0 0 1 2 2v14c0 1.1-.9 2-2 2h-6.17l2-2z"/></svg></span> <strong>Sprint Planning</strong></p>
+<p>Start of the Sprint. Whole Scrum Team. <em>Why</em>, <em>what</em> and <em>how</em>.</p>
+<p><strong>Max. 8 h</strong></p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M1.5 4v1.5c0 4.15 2.21 7.78 5.5 9.8V20h15v-2c0-2.66-5.33-4-8-4h-.25C9 14 5 10 5 5.5V4m9 0a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"/></svg></span> <strong>Daily Scrum</strong></p>
+<p>Every day, same time and place. Developers. Adapt the plan.</p>
+<p><strong>15 min</strong></p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M2 3h8a2 2 0 0 1 2-2 2 2 0 0 1 2 2h8v2h-1v11h-5.75L17 22h-2l-1.75-6h-2.5L9 22H7l1.75-6H3V5H2zm3 2v9h14V5z"/></svg></span> <strong>Sprint Review</strong></p>
+<p>End of the Sprint. Team + <strong>stakeholders</strong>. Show the increment, get feedback.</p>
+<p><strong>Max. 4 h</strong></p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11h3v2h-3zM1 11h3v2H1zM13 1v3h-2V1zM4.92 3.5l2.13 2.14-1.42 1.41L3.5 4.93zm12.03 2.13 2.12-2.13 1.43 1.43-2.13 2.12zM12 6a6 6 0 0 1 6 6c0 2.22-1.21 4.16-3 5.2V19a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-1.8c-1.79-1.04-3-2.98-3-5.2a6 6 0 0 1 6-6m2 15v1a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-1zm-3-3h2v-2.13c1.73-.44 3-2.01 3-3.87a4 4 0 0 0-4-4 4 4 0 0 0-4 4c0 1.86 1.27 3.43 3 3.87z"/></svg></span> <strong>Retrospective</strong></p>
+<p>After the Review. Scrum Team. How to work better.</p>
+<p><strong>Max. 3 h</strong></p>
+</div>
+</div>
+<p>Maximum lengths for a one-month Sprint; shorter Sprints, shorter events. During the Sprint, nothing that puts the <strong>Sprint Goal</strong> at risk: new ideas go to the Product Backlog.</p>
+<h3 id="13-typical-mistakes">1.3. Typical mistakes<a class="headerlink" href="#13-typical-mistakes" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></svg></span> <strong>The Daily Scrum is a status report for the boss</strong></p>
+<p>It is a short meeting of the Developers to coordinate.</p>
+</div>
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></svg></span> <strong>The Scrum Master is the team leader</strong></p>
+<p>They help the team, but do not assign tasks.</p>
+</div>
+<div class="bad">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></svg></span> <strong>The Product Owner decides how much work fits</strong></p>
+<p>They order the backlog; the <strong>Developers</strong> decide how much they can take.</p>
+</div>
+</div>
+<h3 id="14-measuring-progress-burndown-charts">1.4. Measuring progress: burndown charts<a class="headerlink" href="#14-measuring-progress-burndown-charts" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<p><img alt="Burndown chart of a 10-day Sprint with an ideal line and the actual remaining work" src="img/burndown-chart.svg" /></p>
+</div>
+<div>
+<p>Remaining work, day by day.</p>
+<ul>
+<li><strong>Ideal line</strong>: from the total to zero on the last day.</li>
+<li><strong>Actual line</strong>: the real remaining work.</li>
+</ul>
+<p class="big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 20H9v-8H4.16L12 4.16 19.84 12H15z"/></svg></span> behind <small>above the ideal line</small></p>
+<p class="big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 4h6v8h4.84L12 19.84 4.16 12H9z"/></svg></span> ahead <small>below the ideal line</small></p>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 1: watch <a href="https://www.youtube.com/watch?v=XU0llRltyFM">Intro to Scrum in Under 10 Minutes</a></p>
+<ol>
+<li>What is a <em>sprint</em>?</li>
+<li>Who orders the items in the Product Backlog?</li>
+<li>Who decides how many items go into a sprint?</li>
+<li>How can the team see whether it will finish on time?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 1</summary>
+<ol>
+<li>A fixed-length iteration that ends with a usable increment. 2. The <strong>Product Owner</strong>. 3. The <strong>Developers</strong>, in Sprint Planning. 4. With a <strong>burndown chart</strong>.</li>
+</ol>
+</details>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 2: find the accountabilities, events and artifacts</p>
+<p><em>"Every two weeks, Marta, who represents the bank that hired us, meets with the five programmers. She explains the most important stories in her list and the programmers choose the ones they can finish, agreeing on a goal. Every morning at 9:00, the programmers meet standing up for ten minutes. On the last Friday, they show the bank's managers the new features working. Then, without Marta, the team talks with Iván, who helps them follow the method, about how to work better. Iván also spoke with <abbr title="Information Technology">IT</abbr> when the test server was down."</em></p>
+</div>
+<details class="success">
+<summary>Solution: Exercise 2</summary>
+<p><strong>Accountabilities</strong>: Marta (Product Owner), the programmers (Developers), Iván (Scrum Master). <strong>Events</strong>: the two weeks (Sprint), choosing stories (Planning), 9:00 meeting (Daily Scrum), showing features (Review), how to work better (Retrospective). <strong>Artifacts</strong>: Marta's list (Product Backlog), the chosen stories (Sprint Backlog), the new features (Increment).</p>
+</details>
+<h3 id="2-kanban">2. Kanban<a class="headerlink" href="#2-kanban" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.5 5c-.66 0-1.22.42-1.42 1L3 12v8a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1h5.3a7 7 0 0 1-.3-2 7 7 0 0 1 3.41-6H5l1.5-4.5h11l1.18 3.53a7 7 0 0 1 1.79.43L18.92 6c-.2-.58-.76-1-1.42-1zM17 12a.26.26 0 0 0-.26.21l-.19 1.32c-.3.13-.59.29-.85.47l-1.24-.5c-.11 0-.24 0-.31.13l-1 1.73c-.06.11-.04.24.06.32l1.06.82a4.2 4.2 0 0 0 0 1l-1.06.82a.26.26 0 0 0-.06.32l1 1.73c.06.13.19.13.31.13l1.24-.5c.26.18.54.35.85.47l.19 1.32c.02.12.12.21.26.21h2c.11 0 .22-.09.24-.21l.19-1.32c.3-.13.57-.29.84-.47l1.23.5c.13 0 .26 0 .33-.13l1-1.73a.26.26 0 0 0-.06-.32l-1.07-.82c.02-.17.04-.33.04-.5s-.01-.33-.04-.5l1.06-.82a.26.26 0 0 0 .06-.32l-1-1.73c-.06-.13-.19-.13-.32-.13l-1.23.5c-.27-.18-.54-.35-.85-.47l-.19-1.32A.236.236 0 0 0 19 12zM6.5 13A1.5 1.5 0 0 1 8 14.5 1.5 1.5 0 0 1 6.5 16 1.5 1.5 0 0 1 5 14.5 1.5 1.5 0 0 1 6.5 13M18 15.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5c-.84 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5"/></svg></span></p>
+<p>Japanese for <em>visual card</em>. Toyota factories, late 1940s: cards signal when a station needs more parts.</p>
+<p>Adapted to software by David J. Anderson in the 2000s.</p>
+</div>
+<div>
+<p class="big"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 12h2v2h-2c-1.38 0-2.74-.35-4-1-2.5 1.3-5.5 1.3-8 0-1.26.65-2.63 1-4 1H2v-2h2c1.39 0 2.78-.47 4-1.33 2.44 1.71 5.56 1.71 8 0 1.22.86 2.61 1.33 4 1.33m0-6h2v2h-2c-1.38 0-2.74-.35-4-1-2.5 1.3-5.5 1.3-8 0-1.26.65-2.63 1-4 1H2V6h2c1.39 0 2.78-.47 4-1.33 2.44 1.71 5.56 1.71 8 0C17.22 5.53 18.61 6 20 6m0 12h2v2h-2c-1.38 0-2.74-.35-4-1-2.5 1.3-5.5 1.3-8 0-1.26.65-2.63 1-4 1H2v-2h2c1.39 0 2.78-.47 4-1.33 2.44 1.71 5.56 1.71 8 0 1.22.86 2.61 1.33 4 1.33"/></svg></span> Continuous flow <small>no iterations: tasks enter and leave all the time</small></p>
+</div>
+</div>
+<h3 id="21-the-kanban-board">2.1. The Kanban board<a class="headerlink" href="#21-the-kanban-board" title="Permanent link">&para;</a></h3>
+<p><img alt="Kanban board with five columns and WIP limits" class="h-md" src="img/kanban-board.svg" /></p>
+<p>Each <strong>column</strong> is a state; each <strong>card</strong> is a work item. Cards move from left to right. Physical or digital (GitHub Projects, Jira, Trello…).</p>
+<h3 id="22-kanban-practices">2.2. Kanban practices<a class="headerlink" href="#22-kanban-practices" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<ol>
+<li><strong>Visualise</strong> the workflow.</li>
+<li><strong>Actively manage</strong> the items: limit the work in progress, watch blocked items.</li>
+<li><strong>Improve</strong> the workflow with data.</li>
+</ol>
+<p><strong><abbr title="Work In Progress">WIP</abbr> limit</strong>: maximum number of cards in a column.</p>
+</div>
+<div>
+<p class="big">Stop starting, <br>start finishing</p>
+<div class="cards stack">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17 15 1 4h3v3H3v-3h3l1-4zm-2-7 1 4H8l1-4zm-2-7 1 4h-4l1-4z"/></svg></span> <strong>Bottlenecks</strong> become visible.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 7a2.5 2.5 0 0 0-2.5-2.5c-.17 0-.34 0-.5.05V4a2.5 2.5 0 0 0-3.17-2.41A2.51 2.51 0 0 0 12.5 0c-1.23 0-2.25.89-2.46 2.06C9.87 2 9.69 2 9.5 2A2.5 2.5 0 0 0 7 4.5v5.89c-.34-.31-.76-.54-1.22-.66L5 9.5c-.82-.21-1.69.11-2.18.85-.38.57-.4 1.31-.15 1.95l2.56 6.43A8.36 8.36 0 0 0 13 24c4.42 0 8-3.58 8-8zm-2 9c0 3.31-2.69 6-6 6a6.36 6.36 0 0 1-5.91-4L4.5 11.45l.5.14c.5.12.85.46 1 .91L7 15h2V4.5c0-.28.22-.5.5-.5s.5.22.5.5V12h2V2.5c0-.28.22-.5.5-.5s.5.22.5.5V12h2V4c0-.28.22-.5.5-.5s.5.22.5.5v8h2V7c0-.28.22-.5.5-.5s.5.22.5.5z"/></svg></span> Work is <strong>pulled</strong>, not pushed.</p>
+</div>
+</div>
+</div>
+</div>
+<h3 id="23-kanban-metrics">2.3. Kanban metrics<a class="headerlink" href="#23-kanban-metrics" title="Permanent link">&para;</a></h3>
+<div class="cards grid-4">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 2.03v2.02c4.39.54 7.5 4.53 6.96 8.92-.46 3.64-3.32 6.53-6.96 6.96v2c5.5-.55 9.5-5.43 8.95-10.93-.45-4.75-4.22-8.5-8.95-8.97m-2 .03c-1.95.19-3.81.94-5.33 2.2L7.1 5.74c1.12-.9 2.47-1.48 3.9-1.68zM4.26 5.67A9.9 9.9 0 0 0 2.05 11h2c.19-1.42.75-2.77 1.64-3.9zM2.06 13c.2 1.96.97 3.81 2.21 5.33l1.42-1.43A8 8 0 0 1 4.06 13zm5.04 5.37-1.43 1.37A10 10 0 0 0 11 22v-2a8 8 0 0 1-3.9-1.63m9.72-3.18-4.11-4.11c.41-1.04.18-2.26-.68-3.11-.9-.91-2.25-1.09-3.34-.59l1.94 1.94-1.35 1.36-1.99-1.95c-.54 1.09-.29 2.44.59 3.35.86.86 2.08 1.08 3.12.68l4.11 4.1c.18.19.45.19.63 0l1.04-1.03c.22-.18.22-.5.04-.64"/></svg></span> <strong><abbr title="Work In Progress">WIP</abbr></strong></p>
+<p>Items started, not finished.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 16a3 3 0 0 1-3-3c0-1.12.61-2.1 1.5-2.61l9.71-5.62-5.53 9.58c-.5.98-1.51 1.65-2.68 1.65m0-13c1.81 0 3.5.5 4.97 1.32l-2.1 1.21C14 5.19 13 5 12 5a8 8 0 0 0-8 8c0 2.21.89 4.21 2.34 5.65h.01c.39.39.39 1.02 0 1.41s-1.03.39-1.42.01A9.97 9.97 0 0 1 2 13 10 10 0 0 1 12 3m10 10c0 2.76-1.12 5.26-2.93 7.07-.39.38-1.02.38-1.41-.01a.996.996 0 0 1 0-1.41A7.95 7.95 0 0 0 20 13c0-1-.19-2-.54-2.9L20.67 8C21.5 9.5 22 11.18 22 13"/></svg></span> <strong>Throughput</strong></p>
+<p>Items finished per week.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20a7 7 0 0 1-7-7 7 7 0 0 1 7-7 7 7 0 0 1 7 7 7 7 0 0 1-7 7m7.03-12.61 1.42-1.42c-.45-.51-.9-.97-1.41-1.41L17.62 6c-1.55-1.26-3.5-2-5.62-2a9 9 0 0 0-9 9 9 9 0 0 0 9 9c5 0 9-4.03 9-9 0-2.12-.74-4.07-1.97-5.61M11 14h2V8h-2m4-7H9v2h6z"/></svg></span> <strong>Cycle time</strong></p>
+<p>From start to finish of an item.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 7v6l5.2 3.1.8-1.2-4.5-2.7V7zm9 5v6h2v-6zm0 8v2h2v-2zm-2 0c-1.7 1.3-3.7 2-6 2-5.5 0-10-4.5-10-10S6.5 2 12 2c4.8 0 8.9 3.4 9.8 8h-2.1c-.9-3.4-4-6-7.7-6-4.4 0-8 3.6-8 8s3.6 8 8 8c2.4 0 4.5-1.1 6-2.7z"/></svg></span> <strong>Work item age</strong></p>
+<p>Time since an unfinished item started.</p>
+</div>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Where is Kanban used?</p>
+<p>Work that arrives continuously and unpredictably: technical support, maintenance, operations (DevOps), bug fixing. Waiting two weeks for the next sprint would make no sense.</p>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 3: watch <a href="https://www.youtube.com/watch?v=R8dYLbJiTUE">Intro to Kanban in Under 5 Minutes</a></p>
+<ol>
+<li>What is the purpose of <abbr title="Work In Progress">WIP</abbr> limits?</li>
+<li>What should the team do when a column has reached its <abbr title="Work In Progress">WIP</abbr> limit?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 3</summary>
+<ol>
+<li>Keep the work flowing: avoid starting too many tasks and show bottlenecks. 2. Do not add cards to it: help to finish the items that are already there.</li>
+</ol>
+</details>
+<hr />
+<div class="cols">
+<div>
+<p><img alt="Kanban board with five columns and WIP limits" src="img/kanban-board.svg" /></p>
+</div>
+<div>
+<div class="admonition question">
+<p class="admonition-title">Exercise 4: look at the board</p>
+<ol>
+<li>Luis moves the payment <abbr title="Application Programming Interface">API</abbr> to <em>Review</em>. Can Ana then move the cart to <em>Review</em>?</li>
+<li>Marta waits for a review. Can she start the <em>Login form</em>?</li>
+<li>Which column would you watch first?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 4</summary>
+<ol>
+<li>No: <em>Review</em> has reached its limit of 2. 2. Yes: <em>In progress</em> now has 1 card. 3. The one that fills first, such as <em>Review</em>: help with reviews.</li>
+</ol>
+</details>
+</div>
+</div>
+<h3 class="small" id="3-scrum-vs-kanban">3. Scrum vs Kanban<a class="headerlink" href="#3-scrum-vs-kanban" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Aspect</th>
+<th><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.22 16.22c2.03-2.03 3.11-4.72 3.23-8.02-1.09 2.41-2.64 4.61-4.64 6.61s-4.2 3.55-6.61 4.64c3.3-.09 5.96-1.17 8.02-3.23M7.78 7.78C5.75 9.81 4.67 12.5 4.55 15.8c.45-1 1.15-2.15 2.06-3.45.89-1.3 1.77-2.35 2.58-3.16 2-2 4.2-3.55 6.61-4.64-3.3.09-5.96 1.17-8.02 3.23M20.5 3.5c.5.55.84 1.61.97 3.2.12 1.6-.12 3.46-.73 5.6-.61 2.15-1.63 3.93-3.07 5.37C16.36 19 14.8 19.95 13 20.55c-1.79.61-3.56.92-5.31.92-2.13 0-3.52-.33-4.19-.97-.5-.55-.84-1.61-.97-3.2-.12-1.6.12-3.46.73-5.6.61-2.15 1.63-3.93 3.07-5.37C7.64 5 9.2 4.05 11 3.45c1.79-.61 3.56-.92 5.31-.92 2.13 0 3.52.33 4.19.97"/></svg></span> Scrum</th>
+<th><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v13h17V5zm10 2v9h-3V7zM6 7h3v9H6zm13 9h-3V7h3z"/></svg></span> Kanban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rhythm</td>
+<td>Fixed-length Sprints</td>
+<td>Continuous flow</td>
+</tr>
+<tr>
+<td>Roles</td>
+<td>Product Owner, Scrum Master, Developers</td>
+<td>None required</td>
+</tr>
+<tr>
+<td>Planning</td>
+<td>At the start of each Sprint</td>
+<td>When there is free capacity</td>
+</tr>
+<tr>
+<td>Changes</td>
+<td>Not if they risk the Sprint Goal</td>
+<td>At any moment</td>
+</tr>
+<tr>
+<td>Limits work through…</td>
+<td>The work selected for the Sprint</td>
+<td><abbr title="Work In Progress">WIP</abbr> limits per column</td>
+</tr>
+<tr>
+<td>Main metric</td>
+<td>Velocity</td>
+<td>Cycle time, throughput</td>
+</tr>
+<tr>
+<td>Delivery</td>
+<td>At least at the end of each Sprint</td>
+<td>When an item is finished</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Scrumban</strong>: Scrum's events + Kanban's flow and <abbr title="Work In Progress">WIP</abbr> limits for daily work.</p>
+<h3 id="4-hybrid-methodologies">4. Hybrid methodologies<a class="headerlink" href="#4-hybrid-methodologies" title="Permanent link">&para;</a></h3>
+<p>Real companies rarely apply a methodology <em>by the book</em>.</p>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 20c-1.39 0-2.78-.47-4-1.33-2.44 1.71-5.56 1.71-8 0C6.78 19.53 5.39 20 4 20H2v2h2c1.37 0 2.74-.35 4-1 2.5 1.3 5.5 1.3 8 0 1.26.65 2.62 1 4 1h2v-2m-2-4c-1.39 0-2.78-.47-4-1.33-2.44 1.71-5.56 1.71-8 0C6.78 15.53 5.39 16 4 16H2v2h2c1.37 0 2.74-.35 4-1 2.5 1.3 5.5 1.3 8 0 1.26.65 2.62 1 4 1h2v-2m0-14H2v2h4v12h12V4h4M9 4h2v6H9m4-2h2v6h-2Z"/></svg></span> <strong>Water-Scrum-Fall</strong></p>
+<p>Traditional start (scope, budget, architecture), Scrum Sprints, formal acceptance and deployment.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3v18h-6v-3.5h-2V21H5V3zm-4 4h2V5h-2zm-4 0h2V5h-2zM7 7h2V5H7zm8 4h2V9h-2zm-4 0h2V9h-2zm-4 0h2V9H7zm8 4h2v-2h-2zm-4 0h2v-2h-2zm-4 0h2v-2H7zm8 4h2v-2h-2zm-8 0h2v-2H7zM21 1H3v22h18z"/></svg></span> <strong>Agile teams, traditional company</strong></p>
+<p>Scrum or Kanban teams; yearly budgets and formal reports.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 1a2.5 2.5 0 0 0-2.5 2.5A2.5 2.5 0 0 0 11 5.79V7H7a2 2 0 0 0-2 2v.71A2.5 2.5 0 0 0 3.5 12 2.5 2.5 0 0 0 5 14.29V15H4a2 2 0 0 0-2 2v1.21A2.5 2.5 0 0 0 .5 20.5 2.5 2.5 0 0 0 3 23a2.5 2.5 0 0 0 2.5-2.5A2.5 2.5 0 0 0 4 18.21V17h4v1.21a2.5 2.5 0 0 0-1.5 2.29A2.5 2.5 0 0 0 9 23a2.5 2.5 0 0 0 2.5-2.5 2.5 2.5 0 0 0-1.5-2.29V17a2 2 0 0 0-2-2H7v-.71A2.5 2.5 0 0 0 8.5 12 2.5 2.5 0 0 0 7 9.71V9h10v.71A2.5 2.5 0 0 0 15.5 12a2.5 2.5 0 0 0 1.5 2.29V15h-1a2 2 0 0 0-2 2v1.21a2.5 2.5 0 0 0-1.5 2.29A2.5 2.5 0 0 0 15 23a2.5 2.5 0 0 0 2.5-2.5 2.5 2.5 0 0 0-1.5-2.29V17h4v1.21a2.5 2.5 0 0 0-1.5 2.29A2.5 2.5 0 0 0 21 23a2.5 2.5 0 0 0 2.5-2.5 2.5 2.5 0 0 0-1.5-2.29V17a2 2 0 0 0-2-2h-1v-.71A2.5 2.5 0 0 0 20.5 12 2.5 2.5 0 0 0 19 9.71V9a2 2 0 0 0-2-2h-4V5.79a2.5 2.5 0 0 0 1.5-2.29A2.5 2.5 0 0 0 12 1m0 1.5a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M6 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1m12 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M3 19.5a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1m6 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1m6 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1m6 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1"/></svg></span> <strong>Scaled agile</strong></p>
+<p><abbr title="Scaled Agile Framework">SAFe</abbr> coordinates dozens of agile teams on one product.</p>
+</div>
+</div>
+<h3 id="5-choosing-a-methodology">5. Choosing a methodology<a class="headerlink" href="#5-choosing-a-methodology" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<div class="cards stack">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16 0H8C6.9 0 6 .9 6 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V6zm4 18H8V2h7v5h5zM4 4v18h16v2H4c-1.1 0-2-.9-2-2V4zm6 6v2h8v-2zm0 4v2h5v-2z"/></svg></span> <strong>More traditional</strong></p>
+<p>Clear, stable requirements. Large team from several companies. Customer only at the start and the end. Fixed price and scope. Strict regulation.</p>
+</div>
+</div>
+</div>
+<div>
+<div class="cards stack">
+<div class="good">
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.5 5.5a2 2 0 0 0 2-2 2 2 0 0 0-2-2 2 2 0 0 0-2 2 2 2 0 0 0 2 2m-3.6 13.9 1-4.4 2.1 2v6h2v-7.5l-2.1-2 .6-3A7.3 7.3 0 0 0 22 13v-2c-1.76.03-3.4-.89-4.3-2.4l-1-1.6c-.36-.6-1-1-1.7-1-.3 0-.5.1-.8.1L9 8.3V13h2V9.6l1.8-.7-1.6 8.1-4.9-1-.4 2zM4 9a1 1 0 0 1-1-1 1 1 0 0 1 1-1h3v2zm1-4a1 1 0 0 1-1-1 1 1 0 0 1 1-1h5v2zm-2 8a1 1 0 0 1-1-1 1 1 0 0 1 1-1h4v2z"/></svg></span> <strong>More agile</strong></p>
+<p>Unclear or changing requirements. Small team working closely. Customer available often. Flexible scope. Light regulation.</p>
+</div>
+</div>
+</div>
+</div>
+<p class="big">New product → <strong>Scrum</strong> · continuous work, support → <strong>Kanban</strong></p>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 5: traditional, Scrum, Kanban or hybrid? Why?</p>
+<ol>
+<li>A start-up of four people: a mobile app in two months, then changes from users' opinions.</li>
+<li>Three people maintain internal apps: incidents and small changes every day.</li>
+<li>A bank replaces its core system: fixed scope and price, delivered in parts over two years.</li>
+<li>Software for a medical device that a health authority must certify.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 5</summary>
+<ol>
+<li><strong>Scrum</strong>: small team, new product, changing requirements. 2. <strong>Kanban</strong>: continuous, unpredictable work. 3. <strong>Hybrid</strong>: traditional start for scope and price, then Sprints. 4. <strong>Traditional</strong> (V model): certification needs full documentation and formal testing.</li>
+</ol>
+</details>
+<h2 class="github" id="5-agile-project-management-tools">5. Agile project management tools<a class="headerlink" href="#5-agile-project-management-tools" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span></p>
+</div>
+<p>A whiteboard with sticky notes works in one room. Remote and hybrid teams use digital boards.</p>
+<p>Notes: <a href="5.agile.tools.html">5. Agile project management tools</a></p>
+<h3 id="1-what-do-these-tools-offer">1. What do these tools offer?<a class="headerlink" href="#1-what-do-these-tools-offer" title="Permanent link">&para;</a></h3>
+<div class="cards grid-3">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 13v-2h14v2zm0 6v-2h14v2zM7 7V5h14v2zM3 8V5H2V4h2v4zm-1 9v-1h3v4H2v-1h2v-.5H3v-1h1V17zm2.25-7a.75.75 0 0 1 .75.75c0 .2-.08.39-.21.52L3.12 13H5v1H2v-.92L4 11H2v-1z"/></svg></span> <strong>Backlog</strong></p>
+<p>Ordered list of stories, tasks and bugs.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v13h17V5zm10 2v9h-3V7zM6 7h3v9H6zm13 9h-3V7h3z"/></svg></span> <strong>Boards</strong></p>
+<p>Kanban columns and cards.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 10H7v2h2zm4 0h-2v2h2zm4 0h-2v2h2zm2-7h-1V1h-2v2H8V1H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 16H5V8h14z"/></svg></span> <strong>Iterations</strong></p>
+<p>Sprints with start and end dates.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 7h5v10h-5v2a1 1 0 0 0 1 1h2v2h-2.5c-.55 0-1.5-.45-1.5-1 0 .55-.95 1-1.5 1H12v-2h2a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1h-2V2h2.5c.55 0 1.5.45 1.5 1 0-.55.95-1 1.5-1H20v2h-2a1 1 0 0 0-1 1zM2 7h11v2H4v6h9v2H2zm18 8V9h-3v6z"/></svg></span> <strong>Custom fields</strong></p>
+<p>Priority, estimate, assignee, labels.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m16 11.78 4.24-7.33 1.73 1-5.23 9.05-6.51-3.75L5.46 19H22v2H2V3h2v14.54L9.5 8z"/></svg></span> <strong>Reports</strong></p>
+<p>Burndown, velocity, cycle time.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 12a5 5 0 0 1-4 4.9V21h-2v-4.1a5 5 0 0 1 0-9.8V3h2v4.1a5 5 0 0 1 4 4.9m-5-3a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3"/></svg></span> <strong>Code</strong></p>
+<p>Links to commits, branches, pull requests.</p>
+</div>
+</div>
+<h3 id="1-popular-tools">1. Popular tools<a class="headerlink" href="#1-popular-tools" title="Permanent link">&para;</a></h3>
+<div class="cards grid-3">
+<div>
+<p><span class="twemoji card-icon logo-github"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span> <strong>GitHub Projects</strong></p>
+<p>Integrated with repositories and issues. Free.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon logo-jira"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.571 11.513H0a5.22 5.22 0 0 0 5.232 5.215h2.13v2.057A5.215 5.215 0 0 0 12.575 24V12.518a1.005 1.005 0 0 0-1.005-1.005zm5.723-5.756H5.736a5.215 5.215 0 0 0 5.215 5.214h2.129v2.058a5.22 5.22 0 0 0 5.215 5.214V6.758a1 1 0 0 0-1.001-1.001M23.013 0H11.455a5.215 5.215 0 0 0 5.215 5.215h2.129v2.057A5.215 5.215 0 0 0 24 12.483V1.005A1 1 0 0 0 23.013 0"/></svg></span> <strong>Jira</strong></p>
+<p>The most widespread in companies.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m23.6 9.593-.033-.086L20.3.98a.85.85 0 0 0-.336-.405.875.875 0 0 0-1 .054.88.88 0 0 0-.29.44L16.47 7.818H7.537L5.333 1.07a.86.86 0 0 0-.29-.441.875.875 0 0 0-1-.054.86.86 0 0 0-.336.405L.433 9.502l-.032.086a6.066 6.066 0 0 0 2.012 7.01l.01.009.03.021 4.977 3.727 2.462 1.863 1.5 1.132a1.01 1.01 0 0 0 1.22 0l1.499-1.132 2.461-1.863 5.006-3.75.013-.01a6.07 6.07 0 0 0 2.01-7.002"/></svg></span> <strong>GitLab issue boards</strong></p>
+<p>Integrated with GitLab repositories.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m22 18-5 4-8-3v3l-4.19-5.75 12.91 1.05V6.34L22 5.65zM4.81 16.25V8.96l12.91-2.62L10.6 2v2.84L3.97 6.76 2 9.38v5.69z"/></svg></span> <strong>Azure Boards</strong></p>
+<p>Part of Azure DevOps.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.147 0H2.853A2.86 2.86 0 0 0 0 2.853v18.294A2.86 2.86 0 0 0 2.853 24h18.294A2.86 2.86 0 0 0 24 21.147V2.853A2.86 2.86 0 0 0 21.147 0M10.34 17.287a.953.953 0 0 1-.953.953h-4a.954.954 0 0 1-.954-.953V5.38a.953.953 0 0 1 .954-.953h4a.954.954 0 0 1 .953.953zm9.233-5.467a.944.944 0 0 1-.953.947h-4a.947.947 0 0 1-.953-.947V5.38a.953.953 0 0 1 .953-.953h4a.954.954 0 0 1 .953.953z"/></svg></span> <strong>Trello</strong></p>
+<p>Very simple boards, not only for software.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15.41 22h-.19a.46.46 0 0 1-.26-.27l-2.22-5.8c-.09-.24.03-.51.26-.61.71-.26 1.28-.82 1.58-1.49.64-1.43 0-3.1-1.43-3.74s-3.1 0-3.74 1.41c-.3.71-.32 1.5-.05 2.19.3.74.89 1.31 1.64 1.59.24.09.37.36.28.61L9 21.69c-.04.12-.13.22-.25.27-.12.04-.25.04-.36 0C3.24 19.97.67 14.18 2.66 9.03s7.78-7.72 12.93-5.73c2.47.96 4.46 2.85 5.54 5.27a9.9 9.9 0 0 1 .2 7.65c-1.01 2.66-3.1 4.78-5.75 5.78zM12 3.59c-4.97-.13-9.1 3.8-9.23 8.77a9.01 9.01 0 0 0 5.55 8.54l1.89-4.9c-1.83-1-2.52-3.28-1.53-5.11a3.784 3.784 0 0 1 5.11-1.53 3.775 3.775 0 0 1 0 6.64l1.89 4.93a9.11 9.11 0 0 0 4.76-5c1.84-4.62-.4-9.85-5.02-11.7A9.1 9.1 0 0 0 12 3.59"/></svg></span> <strong>Taiga</strong></p>
+<p>Open source, for Scrum and Kanban.</p>
+</div>
+</div>
+<h3 id="2-github-projects">2. GitHub Projects<a class="headerlink" href="#2-github-projects" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p>A <strong>project</strong> is a table or a board. Its items can be:</p>
+<div class="cards stack">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 10h5.5L14 4.5zM5 3h10l6 6v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5c0-1.11.89-2 2-2m0 2v14h14v-7h-7V5z"/></svg></span> <strong>Draft issues</strong>: notes that only exist in the project.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 2a8 8 0 0 1 8 8 8 8 0 0 1-8 8 8 8 0 0 1-8-8 8 8 0 0 1 8-8m0 5a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3"/></svg></span> <strong>Issues</strong>: tasks, bugs or ideas of a repository.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 3a3 3 0 0 1 3 3c0 1.31-.83 2.42-2 2.83v6.34c1.17.41 2 1.52 2 2.83a3 3 0 0 1-3 3 3 3 0 0 1-3-3c0-1.31.83-2.42 2-2.83V8.83A2.99 2.99 0 0 1 3 6a3 3 0 0 1 3-3m0 2a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0 12a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m15 1a3 3 0 0 1-3 3 3 3 0 0 1-3-3c0-1.31.83-2.42 2-2.83V7h-2v3.25L10.75 6 15 1.75V5h2a2 2 0 0 1 2 2v8.17c1.17.41 2 1.52 2 2.83m-3-1a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"/></svg></span> <strong>Pull requests</strong>: proposed code changes (UD04).</p>
+</div>
+</div>
+</div>
+<div>
+<div class="admonition note">
+<p class="admonition-title">You need a GitHub account</p>
+<p>Sign up for free at <a href="https://github.com/">github.com</a>. Use a <strong>professional username</strong>: companies will look at your profile.</p>
+</div>
+</div>
+</div>
+<h3 id="21-create-a-project">2.1. Create a project<a class="headerlink" href="#21-create-a-project" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<ol>
+<li>Profile picture &gt; <strong>Your profile</strong>.</li>
+<li><strong>Projects</strong> tab &gt; <strong>New project</strong>.</li>
+<li><em>Start from scratch</em> &gt; <strong>Board</strong>.</li>
+<li>Name &gt; <strong>Create project</strong>.</li>
+</ol>
+<p>Three columns from the <strong>Status</strong> field: <em>Todo</em>, <em>In Progress</em>, <em>Done</em>.</p>
+</div>
+<div>
+<p><strong>2.2. Add items</strong>: type a title at the bottom of a column and press <span class="keys"><kbd class="key-enter">Enter</kbd></span>.</p>
+<div class="admonition tip">
+<p class="admonition-title">Write items as user stories</p>
+<div class="language-markdown highlight"><span class="filename">Item description</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>As a library user, I want to search books
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>by author so that I can check if the library has them.
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="k">- [ ]</span> The search works with partial words
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="k">- [ ]</span> Each result shows if the book is available
+</span></code></pre></div>
+</div>
+</div>
+</div>
+<h3 id="23-custom-fields">2.3. Custom fields<a class="headerlink" href="#23-custom-fields" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.36 6 .4 2H18v6h-3.36l-.4-2H7V6zM14 4H5v17h2v-7h5.6l.4 2h7V6h-5.6"/></svg></span> <strong>Priority</strong></p>
+<p><em>Single select</em>: High, Medium, Low.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 17V9H2V7h4v10zm18-2a2 2 0 0 1-2 2h-4v-2h4v-2h-2v-2h2V9h-4V7h4a2 2 0 0 1 2 2v1.5a1.5 1.5 0 0 1-1.5 1.5 1.5 1.5 0 0 1 1.5 1.5zm-8 0v2H8v-4a2 2 0 0 1 2-2h2V9H8V7h4a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2v2z"/></svg></span> <strong>Estimate</strong></p>
+<p><em>Number</em>: story points.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 10H7v2h2zm4 0h-2v2h2zm4 0h-2v2h2zm2-7h-1V1h-2v2H8V1H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 16H5V8h14z"/></svg></span> <strong>Sprint</strong></p>
+<p><em>Iteration</em>: periods of 1 or 2 weeks.</p>
+</div>
+</div>
+<p class="big"><code>iteration:@current</code> <small>filter: only the current Sprint</small></p>
+<p>New columns (<em>Review</em>…): new options of the <em>Status</em> field, in the project <strong>Settings</strong>.</p>
+<h3 id="24-views-and-wip-limits">2.4. Views and <abbr title="Work In Progress">WIP</abbr> limits<a class="headerlink" href="#24-views-and-wip-limits" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2m0 4v4h6V8zm8 0v4h6V8zm-8 6v4h6v-4zm8 0v4h6v-4z"/></svg></span> <strong>Table</strong></p>
+<p>All the fields. Edit many items fast.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v13h17V5zm10 2v9h-3V7zM6 7h3v9H6zm13 9h-3V7h3z"/></svg></span> <strong>Board</strong></p>
+<p>Kanban columns from <em>Status</em> or any field.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M2 2h2v18h18v2H2zm5 8h10v3H7zm4 5h10v3H11zM6 4h16v4h-2V6H8v2H6z"/></svg></span> <strong>Roadmap</strong></p>
+<p>A timeline with dates or iterations.</p>
+</div>
+</div>
+<p>Column menu <strong>⋯</strong> &gt; <strong>Set column limit</strong>. <strong>View options</strong>: <em>Group by</em>, <em>Field sum</em>… and <strong>Save changes</strong>.</p>
+<div class="admonition warning">
+<p class="admonition-title">GitHub does not block the column: the limit is only a warning. Respecting it is the team's job.</p>
+</div>
+<h3 id="25-automation-and-charts">2.5. Automation and charts<a class="headerlink" href="#25-automation-and-charts" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.5 15.5c0 1.11-.89 2-2 2s-2-.89-2-2 .9-2 2-2 2 .9 2 2m-9-2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.89 2-2-.89-2-2-2M23 15v3c0 .55-.45 1-1 1h-1v1c0 1.11-.89 2-2 2H5a2 2 0 0 1-2-2v-1H2c-.55 0-1-.45-1-1v-3c0-.55.45-1 1-1h1c0-3.87 3.13-7 7-7h1V5.73c-.6-.34-1-.99-1-1.73 0-1.1.9-2 2-2s2 .9 2 2c0 .74-.4 1.39-1 1.73V7h1c3.87 0 7 3.13 7 7h1c.55 0 1 .45 1 1m-2 1h-2v-2c0-2.76-2.24-5-5-5h-4c-2.76 0-5 2.24-5 5v2H3v1h2v3h14v-3h2z"/></svg></span> <strong>Workflows</strong></p>
+<p>Project menu &gt; <strong>Workflows</strong>. Move an item to <em>Done</em> when its issue is closed or its pull request is merged.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 21H2V3h2v16h2v-9h4v9h2V6h4v13h2v-5h4z"/></svg></span> <strong>Insights</strong></p>
+<p>Charts about the project: items per status over time, your own charts with filters.</p>
+</div>
+</div>
+<h3 class="small" id="3-jira">3. Jira<a class="headerlink" href="#3-jira" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><span class="twemoji card-icon logo-jira"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.571 11.513H0a5.22 5.22 0 0 0 5.232 5.215h2.13v2.057A5.215 5.215 0 0 0 12.575 24V12.518a1.005 1.005 0 0 0-1.005-1.005zm5.723-5.756H5.736a5.215 5.215 0 0 0 5.215 5.214h2.129v2.058a5.22 5.22 0 0 0 5.215 5.214V6.758a1 1 0 0 0-1.001-1.001M23.013 0H11.455a5.215 5.215 0 0 0 5.215 5.215h2.129v2.057A5.215 5.215 0 0 0 24 12.483V1.005A1 1 0 0 0 23.013 0"/></svg></span> The most used tool in companies.</p>
+<ul>
+<li>Project template: <strong>Scrum</strong> or <strong>Kanban</strong>.</li>
+<li><strong>Backlog</strong> &gt; create a sprint &gt; <strong>Start sprint</strong>.</li>
+<li><strong>Board</strong> with <abbr title="Work In Progress">WIP</abbr> limits; <strong>Reports</strong>: burndown, velocity.</li>
+<li>Keys like <code>SHOP-42</code>, also in commit messages.</li>
+</ul>
+</div>
+<div>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>GitHub Projects</th>
+<th>Jira</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Work item</td>
+<td>Issue / draft</td>
+<td>Work item</td>
+</tr>
+<tr>
+<td>Sprint</td>
+<td>Iteration field</td>
+<td>Sprint</td>
+</tr>
+<tr>
+<td>Column</td>
+<td>Status option</td>
+<td>Column</td>
+</tr>
+<tr>
+<td><abbr title="Work In Progress">WIP</abbr> limit</td>
+<td>Column limit</td>
+<td>Column constraint</td>
+</tr>
+<tr>
+<td>Reports</td>
+<td>Insights</td>
+<td>Reports</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">The tool is not the method: a board is only useful if the team keeps it updated, respects the limits and uses it in its meetings.</p>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 1: a Kanban board for your studies</p>
+<p>Create the GitHub project <strong>First term</strong> (board): columns <em>Todo</em>, <em>In Progress</em>, <em>Review</em>, <em>Done</em>; <abbr title="Work In Progress">WIP</abbr> limit 2 in <em>In Progress</em>; fields <em>Module</em> and <em>Due date</em>; at least eight items; a <strong>Roadmap</strong> view. Keep it updated for two weeks.</p>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Exercise 2: the start of a Scrum project</p>
+<p>A small gym wants a web app for its members. In a new GitHub project:</p>
+<ol>
+<li>A Product Backlog with six user stories (two acceptance criteria each), in order.</li>
+<li>An <em>Estimate</em> field in story points and an iteration field <em>Sprint</em> (two weeks).</li>
+<li>Velocity: 13 points. Plan Sprint 1 and write its Sprint Goal.</li>
+<li>A board view with <code>iteration:@current</code> and <strong>Field sum</strong> of <em>Estimate</em>.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solution: Exercise 2</summary>
+<p>For example: log in (3), see the timetable (2), book a class (5), cancel a booking (2), list of members per class (3), statistics (8). <strong>Sprint 1</strong>: 3 + 2 + 5 + 2 = 12 points. <strong>Sprint Goal</strong>: <em>"Members can log in, check the timetable and book or cancel a place in a class."</em></p>
+</details>
+<h2 id="summary">Summary<a class="headerlink" href="#summary" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.4 6H20v10h-7l-.4-2H7v7H5V4h9zm-.4 8h2v-2h2v-2h-2V8h-2v2l-1-2V6h-2v2H9V6H7v2h2v2H7v2h2v-2h2v2h2v-2l1 2zm-3-4V8h2v2zm3 0h2v2h-2z"/></svg></span></p>
+</div>
+<p>From the classic life cycle models to agile teams with Scrum, Kanban and a digital board.</p>
+<h3 id="what-you-have-learnt">What you have learnt<a class="headerlink" href="#what-you-have-learnt" title="Permanent link">&para;</a></h3>
+<div class="cards grid-3">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 6h7v3h-4v4h-4v4h-4v4H3v-3h4v-4h4v-4h4zM4.83 8.34l5.51-5.51 1.83 1.83-5.51 5.51L8.5 12H3V6.5z"/></svg></span> <strong>Life cycle</strong></p>
+<p>Six stages. Waterfall, V, iterative, spiral.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16 0H8C6.9 0 6 .9 6 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V6zm4 18H8V2h7v5h5zM4 4v18h16v2H4c-1.1 0-2-.9-2-2V4zm6 6v2h8v-2zm0 4v2h5v-2z"/></svg></span> <strong>Traditional</strong></p>
+<p>Detailed plan and documents. <abbr title="Rational Unified Process">RUP</abbr> and <abbr title="Microsoft Solutions Framework">MSF</abbr>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.5 5.5a2 2 0 0 0 2-2 2 2 0 0 0-2-2 2 2 0 0 0-2 2 2 2 0 0 0 2 2m-3.6 13.9 1-4.4 2.1 2v6h2v-7.5l-2.1-2 .6-3A7.3 7.3 0 0 0 22 13v-2c-1.76.03-3.4-.89-4.3-2.4l-1-1.6c-.36-.6-1-1-1.7-1-.3 0-.5.1-.8.1L9 8.3V13h2V9.6l1.8-.7-1.6 8.1-4.9-1-.4 2zM4 9a1 1 0 0 1-1-1 1 1 0 0 1 1-1h3v2zm1-4a1 1 0 0 1-1-1 1 1 0 0 1 1-1h5v2zm-2 8a1 1 0 0 1-1-1 1 1 0 0 1 1-1h4v2z"/></svg></span> <strong>Agile</strong></p>
+<p>Manifesto, user stories, story points, <abbr title="Test-Driven Development">TDD</abbr>, <abbr title="Continuous Integration">CI</abbr>, <abbr title="Extreme Programming">XP</abbr>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.22 16.22c2.03-2.03 3.11-4.72 3.23-8.02-1.09 2.41-2.64 4.61-4.64 6.61s-4.2 3.55-6.61 4.64c3.3-.09 5.96-1.17 8.02-3.23M7.78 7.78C5.75 9.81 4.67 12.5 4.55 15.8c.45-1 1.15-2.15 2.06-3.45.89-1.3 1.77-2.35 2.58-3.16 2-2 4.2-3.55 6.61-4.64-3.3.09-5.96 1.17-8.02 3.23M20.5 3.5c.5.55.84 1.61.97 3.2.12 1.6-.12 3.46-.73 5.6-.61 2.15-1.63 3.93-3.07 5.37C16.36 19 14.8 19.95 13 20.55c-1.79.61-3.56.92-5.31.92-2.13 0-3.52-.33-4.19-.97-.5-.55-.84-1.61-.97-3.2-.12-1.6.12-3.46.73-5.6.61-2.15 1.63-3.93 3.07-5.37C7.64 5 9.2 4.05 11 3.45c1.79-.61 3.56-.92 5.31-.92 2.13 0 3.52.33 4.19.97"/></svg></span> <strong>Scrum</strong></p>
+<p>Product Owner, Scrum Master, Developers. Sprint and its events.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v13h17V5zm10 2v9h-3V7zM6 7h3v9H6zm13 9h-3V7h3z"/></svg></span> <strong>Kanban</strong></p>
+<p>Board, <abbr title="Work In Progress">WIP</abbr> limits, continuous flow.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon logo-github"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span> <strong>Tools</strong></p>
+<p>GitHub Projects and Jira.</p>
+</div>
+</div>
+<p>Now: read the <a href="index.html">notes</a> and do all the exercises.</p>
+  </div>
+
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+    
+  <script id="slides-palette" type="application/json">[{"accent": "light blue", "primary": "deep purple", "scheme": "default", "toggle": {"icon": "material/weather-night", "name": "Switch to dark mode"}}, {"accent": "light blue", "primary": "deep purple", "scheme": "slate", "toggle": {"icon": "material/weather-sunny", "name": "Switch to light mode"}}]</script>
+  <script src="../reveal/dist/reveal.js"></script>
+  <script src="../reveal/plugin/notes/notes.js"></script>
+  <script src="../reveal/plugin/zoom/zoom.js"></script>
+  <script src="../js/mermaid-material.js"></script>
+  <script src="../js/slides.js"></script>
+
+  </body>
+</html>

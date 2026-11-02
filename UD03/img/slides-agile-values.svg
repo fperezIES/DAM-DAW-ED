@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 345" width="900" height="345" role="img" aria-label="The four values of the Agile Manifesto: individuals and interactions over processes and tools, working software over documentation, customer collaboration over contract negotiation and responding to change over following a plan" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>The four values of the Agile Manifesto: individuals and interactions over processes and tools, working software over documentation, customer collaboration over contract negotiation and responding to change over following a plan</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="345" rx="12" fill="#FFFFFF"/>
+<text x="250" y="30" text-anchor="middle" font-size="15" fill="#2E7D32" font-weight="bold">We value more…</text>
+<text x="700" y="30" text-anchor="middle" font-size="15" fill="#616161" font-weight="bold">…than</text>
+<rect x="30" y="48" width="440" height="54" rx="27" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/>
+<circle cx="62" cy="75" r="20" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<g transform="translate(62 75) scale(0.62)">
+<circle cx="0" cy="-8" r="8" fill="#2E7D32"/>
+<path d="M -15 16 A 15 14 0 0 1 15 16 z" fill="#2E7D32"/>
+</g>
+<text x="95" y="81" text-anchor="start" font-size="18" fill="#2E7D32" font-weight="bold">Individuals and interactions</text>
+<text x="510" y="80" text-anchor="middle" font-size="14" fill="#616161" font-style="italic">over</text>
+<rect x="560" y="57" width="300" height="36" rx="18" fill="#F5F5F5" stroke="#616161" stroke-width="1.2"/>
+<text x="710" y="80" text-anchor="middle" font-size="14" fill="#616161">Processes and tools</text>
+<rect x="30" y="114" width="440" height="54" rx="27" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/>
+<circle cx="62" cy="141" r="20" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<g transform="translate(62 141) scale(0.62)">
+<circle cx="0" cy="0" r="16" fill="#2E7D32"/>
+<path d="M -8 0 L -2 6 L 9 -6" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<text x="95" y="147" text-anchor="start" font-size="18" fill="#2E7D32" font-weight="bold">Working software</text>
+<text x="510" y="146" text-anchor="middle" font-size="14" fill="#616161" font-style="italic">over</text>
+<rect x="560" y="123" width="300" height="36" rx="18" fill="#F5F5F5" stroke="#616161" stroke-width="1.2"/>
+<text x="710" y="146" text-anchor="middle" font-size="14" fill="#616161">Comprehensive documentation</text>
+<rect x="30" y="180" width="440" height="54" rx="27" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/>
+<circle cx="62" cy="207" r="20" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<g transform="translate(62 207) scale(0.62)">
+<path d="M -19 -15 L 5 -15 Q 9 -15 9 -11 L 9 -1 Q 9 3 5 3 L -9 3 L -15 9 L -15 3 Q -19 3 -19 -1 z" fill="#2E7D32"/>
+<path d="M -3 7 L 15 7 Q 19 7 19 11 L 19 17 L 19 21 L 13 17 L -3 17 Q -7 17 -7 13 L -7 11 Q -7 7 -3 7 z" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+<text x="95" y="213" text-anchor="start" font-size="18" fill="#2E7D32" font-weight="bold">Customer collaboration</text>
+<text x="510" y="212" text-anchor="middle" font-size="14" fill="#616161" font-style="italic">over</text>
+<rect x="560" y="189" width="300" height="36" rx="18" fill="#F5F5F5" stroke="#616161" stroke-width="1.2"/>
+<text x="710" y="212" text-anchor="middle" font-size="14" fill="#616161">Contract negotiation</text>
+<rect x="30" y="246" width="440" height="54" rx="27" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2.5"/>
+<circle cx="62" cy="273" r="20" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<g transform="translate(62 273) scale(0.62)">
+<path d="M -14 -2 A 14 14 0 0 1 11 -9" stroke="#2E7D32" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M 6 -15 L 16 -12 L 10 -3 z" fill="#2E7D32"/>
+<path d="M 14 2 A 14 14 0 0 1 -11 9" stroke="#2E7D32" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M -6 15 L -16 12 L -10 3 z" fill="#2E7D32"/>
+</g>
+<text x="95" y="279" text-anchor="start" font-size="18" fill="#2E7D32" font-weight="bold">Responding to change</text>
+<text x="510" y="278" text-anchor="middle" font-size="14" fill="#616161" font-style="italic">over</text>
+<rect x="560" y="255" width="300" height="36" rx="18" fill="#F5F5F5" stroke="#616161" stroke-width="1.2"/>
+<text x="710" y="278" text-anchor="middle" font-size="14" fill="#616161">Following a plan</text>
+<text x="450" y="330" text-anchor="middle" font-size="13.5" fill="#616161" font-style="italic">The items on the right still have value: agile teams also plan and document, but keep it short.</text>
+</svg>

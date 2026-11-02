@@ -170,11 +170,16 @@ h6 {
 .md-typeset .twemoji.logo-neovim { color: #57A143; }
 .md-typeset .twemoji.logo-zed { color: #084CCF; }
 .md-typeset .twemoji.logo-replit { color: #F26207; }
+.md-typeset .twemoji.logo-git { color: #F05032; }
+.md-typeset .twemoji.logo-github { color: #181717; }
+.md-typeset .twemoji.logo-jira { color: #0052CC; }
 
 /* Los colores oscuros se aclaran en el modo oscuro para que se vean sobre el fondo */
 [data-md-color-scheme="slate"] .md-typeset .twemoji.logo-eclipse { color: #9C8FE0; }
 [data-md-color-scheme="slate"] .md-typeset .twemoji.logo-visualstudio { color: #B48AE0; }
 [data-md-color-scheme="slate"] .md-typeset .twemoji.logo-zed { color: #5C8DF0; }
+[data-md-color-scheme="slate"] .md-typeset .twemoji.logo-github { color: #E6EDF3; }
+[data-md-color-scheme="slate"] .md-typeset .twemoji.logo-jira { color: #4C9AFF; }
 
 .md-typeset .twemoji.ide-logo {
   float: right;
