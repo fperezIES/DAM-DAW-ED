@@ -1873,6 +1873,47 @@
 <p class="admonition-title">Tools</p>
 <p>Most <abbr title="Unified Modeling Language">UML</abbr> tools can <strong>generate code</strong> from a class diagram (<em>forward engineering</em>) and <strong>draw the diagram from existing code</strong> (<em>reverse engineering</em>). IntelliJ IDEA, for example, can show the diagram of a Java project. You will use these features in UD06.</p>
 </div>
+<div class="admonition note">
+<p class="admonition-title">Class diagrams and entity-relationship diagrams</p>
+<p>A class diagram looks like the <strong>entity-relationship (<abbr title="Entity-Relationship">ER</abbr>) diagrams</strong> of the <em>Databases</em> module: boxes with attributes, joined by lines with multiplicities (<em>cardinalities</em> in <abbr title="Entity-Relationship">ER</abbr>). Both describe the data of a system, but with a different goal:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Class diagram</th>
+<th><abbr title="Entity-Relationship">ER</abbr> diagram</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Models</td>
+<td>The <strong>objects</strong> of a program</td>
+<td>The <strong>tables</strong> of a database</td>
+</tr>
+<tr>
+<td>Contains</td>
+<td>Attributes <strong>and methods</strong></td>
+<td>Only attributes (no behaviour)</td>
+</tr>
+<tr>
+<td>Identity</td>
+<td>Each object is unique by itself</td>
+<td>Each row needs a <strong>primary key</strong></td>
+</tr>
+<tr>
+<td>Relationships</td>
+<td>Association, aggregation, composition, generalisation</td>
+<td>Relationships with cardinality, stored as <strong>foreign keys</strong></td>
+</tr>
+<tr>
+<td>Many-to-many</td>
+<td>Each class keeps a collection of the other</td>
+<td>Needs an intermediate table</td>
+</tr>
+</tbody>
+</table>
+<p>In real projects you do not usually design both by hand. An <strong><abbr title="Object-Relational Mapping">ORM</abbr></strong> (<em>Object-Relational Mapping</em>) framework translates your classes into tables and your objects into rows, so the class diagram becomes the model of the database. Some examples: <a href="https://hibernate.org/orm/">Hibernate</a> (Java, implements the <abbr title="Jakarta Persistence API (formerly Java Persistence API)">JPA</abbr> standard), <a href="https://learn.microsoft.com/en-us/ef/core/">Entity Framework Core</a> (C#), <a href="https://www.doctrine-project.org/projects/orm.html">Doctrine</a> (<abbr title="PHP: Hypertext Preprocessor">PHP</abbr>) and the <a href="https://docs.djangoproject.com/en/stable/topics/db/models/">Django <abbr title="Object-Relational Mapping">ORM</abbr></a> (Python). They are outside the scope of this module, but you will probably use one in your future projects.</p>
+</div>
 <h2 id="7-references">7. References<a class="headerlink" href="#7-references" title="Permanent link">¶</a></h2>
 <ul>
 <li><a href="https://www.uml-diagrams.org/class-diagrams-overview.html"><abbr title="Unified Modeling Language">UML</abbr> class diagrams</a> (uml-diagrams.org).</li>
