@@ -1177,9 +1177,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#5-references" class="md-nav__link">
+  <a href="#5-the-example-in-plantuml" class="md-nav__link">
     <span class="md-ellipsis">
-      5. References
+      5. The example in PlantUML
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. References
     </span>
   </a>
   
@@ -1468,7 +1477,32 @@
     Closed --&gt; Open : reopen
     Merged --&gt; [*]</code></pre>
 </details>
-<h2 id="5-references">5. References<a class="headerlink" href="#5-references" title="Permanent link">¶</a></h2>
+<h2 id="5-the-example-in-plantuml">5. The example in PlantUML<a class="headerlink" href="#5-the-example-in-plantuml" title="Permanent link">¶</a></h2>
+<p>This is the PlantUML code of <a href="#2-example-the-life-of-an-order">2. Example: the life of an order</a>, with events, guards and actions. Copy the code with the button at the top right of the block and paste it in the <a href="https://www.plantuml.com/plantuml/uml/">PlantUML online server</a> to see the diagram. You can also insert it in draw.io, as explained in <a href="2.uml.introduction.html#32-plantuml">3.2. PlantUML</a>.</p>
+<div class="language-text highlight"><span class="filename">order-states.puml</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>[*] --&gt; Pending : place order
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>Pending --&gt; Paid : pay [payment accepted] / send receipt
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>Pending --&gt; Cancelled : cancel
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>Pending --&gt; Cancelled : after 3 days
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>Paid --&gt; Shipped : ship / send tracking number
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>Paid --&gt; Cancelled : cancel / refund
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>Shipped --&gt; Delivered : deliver
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>Delivered --&gt; Returned : return [less than 30 days] / refund
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>Delivered --&gt; [*]
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>Returned --&gt; [*]
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>Cancelled --&gt; [*]
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>@enduml
+</span></code></pre></div>
+<p>Keys of the syntax:</p>
+<ul>
+<li>Elements: states are created the first time they appear; <code>[*]</code> is the initial state at the start of an arrow and the final state at the end.</li>
+<li>Transitions: <code>State1 --&gt; State2 : event [guard] / action</code>, written exactly as in <abbr title="Unified Modeling Language">UML</abbr>.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Practise with the code</p>
+<p>Change something in the code (add a composite state like the one of section 3 with <code>state Name { ... }</code>) and check how the diagram changes. It is the fastest way to learn the syntax.</p>
+</div>
+<h2 id="6-references">6. References<a class="headerlink" href="#6-references" title="Permanent link">¶</a></h2>
 <ul>
 <li><a href="https://www.uml-diagrams.org/state-machine-diagrams.html"><abbr title="Unified Modeling Language">UML</abbr> state machine diagrams</a> (uml-diagrams.org).</li>
 <li><a href="https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-state-machine-diagram/">State machine diagram tutorial</a> (Visual Paradigm).</li>

@@ -1293,9 +1293,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#7-references" class="md-nav__link">
+  <a href="#7-the-example-in-plantuml" class="md-nav__link">
     <span class="md-ellipsis">
-      7. References
+      7. The example in PlantUML
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. References
     </span>
   </a>
   
@@ -1914,7 +1923,58 @@
 </table>
 <p>In real projects you do not usually design both by hand. An <strong><abbr title="Object-Relational Mapping">ORM</abbr></strong> (<em>Object-Relational Mapping</em>) framework translates your classes into tables and your objects into rows, so the class diagram becomes the model of the database. Some examples: <a href="https://hibernate.org/orm/">Hibernate</a> (Java, implements the <abbr title="Jakarta Persistence API (formerly Java Persistence API)">JPA</abbr> standard), <a href="https://learn.microsoft.com/en-us/ef/core/">Entity Framework Core</a> (C#), <a href="https://www.doctrine-project.org/projects/orm.html">Doctrine</a> (<abbr title="PHP: Hypertext Preprocessor">PHP</abbr>) and the <a href="https://docs.djangoproject.com/en/stable/topics/db/models/">Django <abbr title="Object-Relational Mapping">ORM</abbr></a> (Python). They are outside the scope of this module, but you will probably use one in your future projects.</p>
 </div>
-<h2 id="7-references">7. References<a class="headerlink" href="#7-references" title="Permanent link">¶</a></h2>
+<h2 id="7-the-example-in-plantuml">7. The example in PlantUML<a class="headerlink" href="#7-the-example-in-plantuml" title="Permanent link">¶</a></h2>
+<p>This is the PlantUML code of the online shop of <a href="#4-reading-a-class-diagram">4. Reading a class diagram</a>, with all the types of relationship. Copy the code with the button at the top right of the block and paste it in the <a href="https://www.plantuml.com/plantuml/uml/">PlantUML online server</a> to see the diagram. You can also insert it in draw.io, as explained in <a href="2.uml.introduction.html#32-plantuml">3.2. PlantUML</a>.</p>
+<div class="language-text highlight"><span class="filename">shop.puml</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>@startuml
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>skinparam classAttributeIconSize 0
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>hide circle
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>class User {
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>  -email: String
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>  -password: String
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>  +logIn(email: String, password: String): boolean
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>  +logOut(): void
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>}
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>class Customer {
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>  -address: String
+</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>}
+</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>class Administrator {
+</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>  +addProduct(p: Product): void
+</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a>}
+</span><span id="__span-2-16"><a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a>class ShoppingCart {
+</span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a>  +addProduct(p: Product): void
+</span><span id="__span-2-18"><a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a>  +removeProduct(p: Product): void
+</span><span id="__span-2-19"><a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a>  +getTotal(): double
+</span><span id="__span-2-20"><a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a>}
+</span><span id="__span-2-21"><a id="__codelineno-2-21" name="__codelineno-2-21" href="#__codelineno-2-21"></a>class Order {
+</span><span id="__span-2-22"><a id="__codelineno-2-22" name="__codelineno-2-22" href="#__codelineno-2-22"></a>  -date: LocalDate
+</span><span id="__span-2-23"><a id="__codelineno-2-23" name="__codelineno-2-23" href="#__codelineno-2-23"></a>  -status: String
+</span><span id="__span-2-24"><a id="__codelineno-2-24" name="__codelineno-2-24" href="#__codelineno-2-24"></a>  +getTotal(): double
+</span><span id="__span-2-25"><a id="__codelineno-2-25" name="__codelineno-2-25" href="#__codelineno-2-25"></a>}
+</span><span id="__span-2-26"><a id="__codelineno-2-26" name="__codelineno-2-26" href="#__codelineno-2-26"></a>class Product {
+</span><span id="__span-2-27"><a id="__codelineno-2-27" name="__codelineno-2-27" href="#__codelineno-2-27"></a>  -name: String
+</span><span id="__span-2-28"><a id="__codelineno-2-28" name="__codelineno-2-28" href="#__codelineno-2-28"></a>  -price: double
+</span><span id="__span-2-29"><a id="__codelineno-2-29" name="__codelineno-2-29" href="#__codelineno-2-29"></a>  -stock: int
+</span><span id="__span-2-30"><a id="__codelineno-2-30" name="__codelineno-2-30" href="#__codelineno-2-30"></a>}
+</span><span id="__span-2-31"><a id="__codelineno-2-31" name="__codelineno-2-31" href="#__codelineno-2-31"></a>User &lt;|-- Customer
+</span><span id="__span-2-32"><a id="__codelineno-2-32" name="__codelineno-2-32" href="#__codelineno-2-32"></a>User &lt;|-- Administrator
+</span><span id="__span-2-33"><a id="__codelineno-2-33" name="__codelineno-2-33" href="#__codelineno-2-33"></a>Customer "1" *-- "1" ShoppingCart : owns
+</span><span id="__span-2-34"><a id="__codelineno-2-34" name="__codelineno-2-34" href="#__codelineno-2-34"></a>Customer "1" *-- "0..*" Order : places
+</span><span id="__span-2-35"><a id="__codelineno-2-35" name="__codelineno-2-35" href="#__codelineno-2-35"></a>ShoppingCart "*" o-- "*" Product : contains
+</span><span id="__span-2-36"><a id="__codelineno-2-36" name="__codelineno-2-36" href="#__codelineno-2-36"></a>Order "*" o-- "1..*" Product : contains
+</span><span id="__span-2-37"><a id="__codelineno-2-37" name="__codelineno-2-37" href="#__codelineno-2-37"></a>Administrator ..&gt; Product : manages
+</span><span id="__span-2-38"><a id="__codelineno-2-38" name="__codelineno-2-38" href="#__codelineno-2-38"></a>@enduml
+</span></code></pre></div>
+<p>Keys of the syntax:</p>
+<ul>
+<li>First lines: <code>skinparam classAttributeIconSize 0</code> shows the visibility as text (<code>-</code>, <code>+</code>), as in <abbr title="Unified Modeling Language">UML</abbr>, instead of coloured icons, and <code>hide circle</code> removes the circle with a <em>C</em> that PlantUML draws next to the class name.</li>
+<li>Elements: <code>class Name { }</code> with its attributes and methods.</li>
+<li>Relationships: <code>--</code> association, <code>&lt;|--</code> generalisation, <code>*--</code> composition, <code>o--</code> aggregation, <code>..&gt;</code> dependency and <code>..|&gt;</code> realisation. The multiplicities go between quotes next to each class.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Practise with the code</p>
+<p>Change something in the code (add an <code>interface Payable</code> and make <code>Order</code> implement it with <code>..|&gt;</code>) and check how the diagram changes. It is the fastest way to learn the syntax.</p>
+</div>
+<h2 id="8-references">8. References<a class="headerlink" href="#8-references" title="Permanent link">¶</a></h2>
 <ul>
 <li><a href="https://www.uml-diagrams.org/class-diagrams-overview.html"><abbr title="Unified Modeling Language">UML</abbr> class diagrams</a> (uml-diagrams.org).</li>
 <li><a href="https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/">Class diagram tutorial</a> (Visual Paradigm).</li>

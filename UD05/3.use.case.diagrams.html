@@ -1206,9 +1206,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#5-references" class="md-nav__link">
+  <a href="#5-the-example-in-plantuml" class="md-nav__link">
     <span class="md-ellipsis">
-      5. References
+      5. The example in PlantUML
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. References
     </span>
   </a>
   
@@ -1618,7 +1627,40 @@
 </tbody>
 </table>
 </details>
-<h2 id="5-references">5. References<a class="headerlink" href="#5-references" title="Permanent link">¶</a></h2>
+<h2 id="5-the-example-in-plantuml">5. The example in PlantUML<a class="headerlink" href="#5-the-example-in-plantuml" title="Permanent link">¶</a></h2>
+<p>This is the PlantUML code of the diagram of the cultural organisation (solution of Exercise 5), with two actors, an <em>include</em> and an <em>extend</em>. Copy the code with the button at the top right of the block and paste it in the <a href="https://www.plantuml.com/plantuml/uml/">PlantUML online server</a> to see the diagram. You can also insert it in draw.io, as explained in <a href="2.uml.introduction.html#32-plantuml">3.2. PlantUML</a>.</p>
+<div class="language-text highlight"><span class="filename">loans.puml</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>left to right direction
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>actor User
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>actor Employee
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>rectangle "Loans application" {
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>  (Search item)
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>  (Request loan)
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>  (Log in)
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>  (Add item)
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>  (Check loan limit)
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>  (Recover password)
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>}
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>User -- (Search item)
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>User -- (Request loan)
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>User -- (Log in)
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>Employee -- (Log in)
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>Employee -- (Add item)
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>(Request loan) ..&gt; (Check loan limit) : &lt;&lt;include&gt;&gt;
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>(Recover password) ..&gt; (Log in) : &lt;&lt;extend&gt;&gt;
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>@enduml
+</span></code></pre></div>
+<p>Keys of the syntax:</p>
+<ul>
+<li>First line: <code>left to right direction</code> places the actors on the left.</li>
+<li>Elements: <code>actor Name</code> and <code>(Use case)</code>; <code>rectangle "..." { }</code> is the system boundary.</li>
+<li>Relationships: <code>--</code> association, <code>..&gt;</code> with the label <code>&lt;&lt;include&gt;&gt;</code> or <code>&lt;&lt;extend&gt;&gt;</code>.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Practise with the code</p>
+<p>Change something in the code (add a new actor <em>Administrator</em> who can <em>Add item</em>) and check how the diagram changes. It is the fastest way to learn the syntax.</p>
+</div>
+<h2 id="6-references">6. References<a class="headerlink" href="#6-references" title="Permanent link">¶</a></h2>
 <ul>
 <li><a href="https://www.uml-diagrams.org/use-case-diagrams.html"><abbr title="Unified Modeling Language">UML</abbr> use case diagrams</a> (uml-diagrams.org).</li>
 <li><a href="https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/">Use case diagram tutorial</a> (Visual Paradigm).</li>
