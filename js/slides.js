@@ -108,7 +108,11 @@
         if (typeof mermaid === "undefined") return;
         mermaid.initialize({
           startOnLoad: false,
-          themeCSS: window.MATERIAL_MERMAID_CSS || "",
+          // Generalización y realización con triángulo hueco (UML), como en los apuntes:
+          // el CSS de Material lo rellena con la versión de Mermaid que cargan las diapositivas
+          themeCSS:
+            (window.MATERIAL_MERMAID_CSS || "") +
+            "defs marker.marker.extension.class path{fill:var(--md-mermaid-label-bg-color)!important}",
           sequence: { actorFontSize: "16px", messageFontSize: "16px", noteFontSize: "16px" },
         });
         let n = 0;
