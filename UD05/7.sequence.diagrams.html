@@ -1273,7 +1273,8 @@
 <h1 id="7-sequence-diagrams">7. Sequence diagrams<a class="headerlink" href="#7-sequence-diagrams" title="Permanent link">¶</a></h1>
 <p>A class diagram shows which classes exist, but not how they <strong>work together</strong> to carry out a task. A <strong>sequence diagram</strong> shows exactly that: which objects take part in a scenario and which <strong>messages</strong> they send each other, <strong>in order</strong>, from top to bottom. It is the most used <strong>interaction diagram</strong>, and developers draw it all the time to explain how a feature works or how two systems communicate.</p>
 <h2 id="1-elements">1. Elements<a class="headerlink" href="#1-elements" title="Permanent link">¶</a></h2>
-<pre class="mermaid"><code>sequenceDiagram
+<pre class="mermaid"><code>%%{init: {'sequence': {'mirrorActors': false}}}%%
+sequenceDiagram
     actor C as Customer
     participant ATM as :ATM
     participant B as :Bank
@@ -1340,7 +1341,8 @@
 </div>
 <h2 id="2-a-complete-example-logging-in">2. A complete example: logging in<a class="headerlink" href="#2-a-complete-example-logging-in" title="Permanent link">¶</a></h2>
 <p>When a user logs in to a web application, the browser sends the data to a controller, which asks a service to check the password against the database:</p>
-<pre class="mermaid"><code>sequenceDiagram
+<pre class="mermaid"><code>%%{init: {'sequence': {'mirrorActors': false}}}%%
+sequenceDiagram
     actor U as User
     participant W as :LoginPage
     participant S as :AuthService
@@ -1400,7 +1402,8 @@
 </tr>
 </tbody>
 </table>
-<pre class="mermaid"><code>sequenceDiagram
+<pre class="mermaid"><code>%%{init: {'sequence': {'mirrorActors': false}}}%%
+sequenceDiagram
     actor C as Customer
     participant O as :Order
     participant P as :PaymentGateway
@@ -1468,7 +1471,8 @@
 </div>
 <details class="success">
 <summary>Solution: Exercise 2</summary>
-<pre class="mermaid"><code>sequenceDiagram
+<pre class="mermaid"><code>%%{init: {'sequence': {'mirrorActors': false}}}%%
+sequenceDiagram
     actor C as Customer
     participant A as :ATM
     participant B as :Bank
@@ -1495,7 +1499,8 @@
 </div>
 <details class="success">
 <summary>Solution: Exercise 3</summary>
-<pre class="mermaid"><code>sequenceDiagram
+<pre class="mermaid"><code>%%{init: {'sequence': {'mirrorActors': false}}}%%
+sequenceDiagram
     actor M as Member
     participant S as :LoanScreen
     participant L as :LoanService
@@ -1537,7 +1542,8 @@
 </div>
 <details class="success">
 <summary>Solution: Exercise 4</summary>
-<pre class="mermaid"><code>sequenceDiagram
+<pre class="mermaid"><code>%%{init: {'sequence': {'mirrorActors': false}}}%%
+sequenceDiagram
     participant M as :Main
     participant S as shop:Shop
     participant C as cart:Cart
