@@ -292,7 +292,7 @@
   
   
   <span class="md-ellipsis">
-    UD01
+    UD01. Programs and compilers
     
   </span>
   
@@ -309,7 +309,7 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2">
             <span class="md-nav__icon md-icon"></span>
-            UD01
+            UD01. Programs and compilers
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
@@ -406,7 +406,7 @@
   
   
   <span class="md-ellipsis">
-    UD02
+    UD02. IDEs
     
   </span>
   
@@ -423,7 +423,7 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
-            UD02
+            UD02. IDEs
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
@@ -568,7 +568,7 @@
   
   
   <span class="md-ellipsis">
-    UD03
+    UD03. Life cycle and methodologies
     
   </span>
   
@@ -585,7 +585,7 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
-            UD03
+            UD03. Life cycle and methodologies
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
@@ -755,7 +755,7 @@
   
   
   <span class="md-ellipsis">
-    UD04
+    UD04. Git and GitHub
     
   </span>
   
@@ -772,7 +772,7 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
-            UD04
+            UD04. Git and GitHub
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
@@ -969,7 +969,7 @@
   
   
   <span class="md-ellipsis">
-    UD05
+    UD05. Requirements and UML
     
   </span>
   
@@ -986,7 +986,7 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
-            UD05
+            UD05. Requirements and UML
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
@@ -1373,6 +1373,8 @@
 </div>
 <h2 id="1-classes-and-objects">1. Classes and objects<a class="headerlink" href="#1-classes-and-objects" title="Permanent link">¶</a></h2>
 <p>Imagine an application for an online shop. The shop has <strong>customers</strong>, sells <strong>products</strong>, and each customer has a <strong>shopping cart</strong> and makes <strong>orders</strong>.</p>
+<p>Without objects, the program is a set of loose <strong>variables</strong> (<code>customerEmail</code>, <code>productPrice</code>...) and <strong>functions</strong> (<code>logIn(...)</code>, <code>changePrice(...)</code>) that use them. When the program grows, it is hard to know which function works with which data. <strong>Object-oriented programming</strong> (<abbr title="Object-Oriented Programming">OOP</abbr>) groups the variables and functions that belong together in a <strong>class</strong>: the variables become its <strong>attributes</strong> (data) and the functions become its <strong>methods</strong> (behaviour).</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/slides-oop-grouping.svg" data-desc-position="bottom"><img alt="Loose variables and functions of a shop are grouped into the classes Customer and Product: the variables become attributes and the functions become methods" src="img/slides-oop-grouping.svg"></a></p>
 <table>
 <thead>
 <tr>
@@ -1481,6 +1483,7 @@
 <h2 id="3-relationships">3. Relationships<a class="headerlink" href="#3-relationships" title="Permanent link">¶</a></h2>
 <h3 id="31-association">3.1. Association<a class="headerlink" href="#31-association" title="Permanent link">¶</a></h3>
 <p>An <strong>association</strong> means that objects of one class are <strong>connected</strong> with objects of another class and collaborate with them. It is drawn as a solid line, optionally with a <strong>name</strong> that explains the relationship.</p>
+<p>If the line has <strong>no name</strong>, read it with the general meaning <em>has</em> or <em>contains</em>: <em>a Customer has Orders</em>. In the code, it usually becomes an attribute: <code>Customer</code> has a list of <code>Order</code> objects.</p>
 <pre class="mermaid"><code>classDiagram
     direction LR
     Customer "1" -- "0..*" Order : places</code></pre>
@@ -1521,7 +1524,7 @@
 </div>
 <p>An association can have an <strong>arrow</strong> that shows its <strong>navigability</strong>: from which class you can reach the other. <code>Order --&gt; Product</code> means an order knows its products, but a product does not know the orders it is in. Without arrows, the navigability is not specified (or goes in both directions).</p>
 <h3 id="32-aggregation-and-composition">3.2. Aggregation and composition<a class="headerlink" href="#32-aggregation-and-composition" title="Permanent link">¶</a></h3>
-<p>These are special associations where one class is the <strong>whole</strong> and the other one is a <strong>part</strong>. The diamond is drawn next to the <strong>whole</strong>.</p>
+<p>Aggregation and composition are <strong>types of association</strong>: they are still a link between two classes, but they add a precise meaning to the general <em>has</em>: one class is the <strong>whole</strong> and the other one is a <strong>part</strong>. The diamond is drawn next to the <strong>whole</strong>.</p>
 <ul>
 <li><strong>Aggregation</strong> (hollow diamond ◇): the part can exist without the whole and can be shared. <em>A team has players</em>, but a player still exists if the team disappears and can change team.</li>
 <li><strong>Composition</strong> (filled diamond ◆): the part belongs to only one whole and <strong>cannot exist without it</strong>. If the whole is deleted, its parts are deleted too. <em>An invoice has invoice lines</em>: a line without its invoice makes no sense.</li>
@@ -1588,19 +1591,19 @@
 <tr>
 <td>Association</td>
 <td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/symbols/cls-association.svg" data-desc-position="bottom"><img alt="Association" src="img/symbols/cls-association.svg"></a> <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/symbols/cls-navigable.svg" data-desc-position="bottom"><img alt="Navigable association" src="img/symbols/cls-navigable.svg"></a><br>Solid line (optional open arrow for navigability)</td>
-<td>Objects are connected</td>
+<td>Objects are connected; without a name, <em>has</em></td>
 <td>Customer — Order</td>
 </tr>
 <tr>
 <td>Aggregation</td>
 <td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/symbols/cls-aggregation.svg" data-desc-position="bottom"><img alt="Aggregation" src="img/symbols/cls-aggregation.svg"></a><br>Hollow diamond at the whole (A)</td>
-<td><em>Has</em>, parts can exist alone</td>
+<td>Association: <em>has</em> as a part, parts can exist alone</td>
 <td>Team ◇— Player</td>
 </tr>
 <tr>
 <td>Composition</td>
 <td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/symbols/cls-composition.svg" data-desc-position="bottom"><img alt="Composition" src="img/symbols/cls-composition.svg"></a><br>Filled diamond at the whole (A)</td>
-<td><em>Is made of</em>, parts die with the whole</td>
+<td>Association: <em>is made of</em>, parts die with the whole</td>
 <td>Invoice ◆— InvoiceLine</td>
 </tr>
 <tr>

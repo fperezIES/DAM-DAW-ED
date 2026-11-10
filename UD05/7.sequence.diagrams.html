@@ -290,7 +290,7 @@
   
   
   <span class="md-ellipsis">
-    UD01
+    UD01. Programs and compilers
     
   </span>
   
@@ -307,7 +307,7 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2">
             <span class="md-nav__icon md-icon"></span>
-            UD01
+            UD01. Programs and compilers
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
@@ -404,7 +404,7 @@
   
   
   <span class="md-ellipsis">
-    UD02
+    UD02. IDEs
     
   </span>
   
@@ -421,7 +421,7 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
-            UD02
+            UD02. IDEs
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
@@ -566,7 +566,7 @@
   
   
   <span class="md-ellipsis">
-    UD03
+    UD03. Life cycle and methodologies
     
   </span>
   
@@ -583,7 +583,7 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
-            UD03
+            UD03. Life cycle and methodologies
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
@@ -753,7 +753,7 @@
   
   
   <span class="md-ellipsis">
-    UD04
+    UD04. Git and GitHub
     
   </span>
   
@@ -770,7 +770,7 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
-            UD04
+            UD04. Git and GitHub
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
@@ -967,7 +967,7 @@
   
   
   <span class="md-ellipsis">
-    UD05
+    UD05. Requirements and UML
     
   </span>
   
@@ -984,7 +984,7 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
-            UD05
+            UD05. Requirements and UML
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
@@ -1577,6 +1577,14 @@ sequenceDiagram
 </details>
 <h2 id="5-communication-diagrams">5. Communication diagrams<a class="headerlink" href="#5-communication-diagrams" title="Permanent link">¶</a></h2>
 <p>A <strong>communication diagram</strong> shows the same information as a sequence diagram, but the objects are placed freely and connected by links, and the order of the messages is given by <strong>numbers</strong> (<code>1: insertCard()</code>, <code>2: validate()</code>…). It is useful to see <strong>which objects are connected</strong>, but harder to follow in time. In practice, sequence diagrams are much more used.</p>
+<p>This is the login example of section 2 drawn as a communication diagram:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="img/comm-login.svg" data-desc-position="bottom"><img alt="Communication diagram of logging in: the User, :LoginPage, :AuthService and :UserRepository are joined by links, with the numbered messages 1: enter, 2: logIn, 3: findByEmail and 4: checkPassword" src="img/comm-login.svg"></a></p>
+<ul>
+<li>Each <strong>line</strong> is a <strong>link</strong>: the two objects know each other and can send messages.</li>
+<li>Each <strong>message</strong> is written next to its link, with a small <strong>arrow</strong> that shows its direction and a <strong>number</strong> that gives the order. A message to the object itself (<code>4: checkPassword(...)</code>) goes on a link that starts and ends at the same object.</li>
+<li>The replies (<code>user</code>, <code>true</code>) are usually not drawn.</li>
+<li>Compare it with the sequence diagram: the messages are the same, but here you see at a glance that <code>:LoginPage</code> never talks to <code>:UserRepository</code>. To know the order, you have to read the numbers.</li>
+</ul>
 <h2 id="6-the-example-in-plantuml">6. The example in PlantUML<a class="headerlink" href="#6-the-example-in-plantuml" title="Permanent link">¶</a></h2>
 <p>This is the PlantUML code of the order of <a href="#3-combined-fragments">3. Combined fragments</a>, with activations, a loop, an alternative and an asynchronous message. Copy the code with the button at the top right of the block and paste it in the <a href="https://www.plantuml.com/plantuml/uml/">PlantUML online server</a> to see the diagram. You can also insert it in draw.io, as explained in <a href="2.uml.introduction.html#32-plantuml">3.2. PlantUML</a>.</p>
 <div class="language-text highlight"><span class="filename">confirm-order.puml</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>@startuml

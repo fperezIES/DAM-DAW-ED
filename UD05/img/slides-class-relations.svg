@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-label="Choosing a class relationship with a sentence: A uses B, dependency; A knows B, association; A has B, aggregation; A is made of B, composition; A is a B, generalisation; A implements B, realisation" font-family="Roboto, Helvetica, Arial, sans-serif">
-<title>Choosing a class relationship with a sentence: A uses B, dependency; A knows B, association; A has B, aggregation; A is made of B, composition; A is a B, generalisation; A implements B, realisation</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-label="Choosing a class relationship with a sentence: A uses B, dependency; A has or knows B, association; A has B as a part, aggregation; A is made of B, composition; A is a B, generalisation; A implements B, realisation" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Choosing a class relationship with a sentence: A uses B, dependency; A has or knows B, association; A has B as a part, aggregation; A is made of B, composition; A is a B, generalisation; A implements B, realisation</title>
 <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
 <rect x="0" y="0" width="960" height="430" rx="12" fill="#FFFFFF"/>
 <text x="70" y="32" text-anchor="start" font-size="15" fill="#616161" font-weight="bold">If you can say…</text>
@@ -16,15 +16,15 @@
 <text x="560" y="82" text-anchor="start" font-size="17" fill="#616161" font-weight="bold">Dependency</text>
 <text x="745" y="82" text-anchor="start" font-size="13.5" fill="#212121" font-style="italic">Order uses a gateway</text>
 <rect x="60" y="111" width="880" height="52" rx="10" fill="#E1F5FE" stroke="#0277BD" stroke-width="1.5"/>
-<text x="80" y="135" text-anchor="start" font-size="17" fill="#0277BD" font-weight="bold">A knows B</text>
-<text x="80" y="154" text-anchor="start" font-size="12.5" fill="#616161" font-style="italic">and works with it</text>
+<text x="80" y="135" text-anchor="start" font-size="17" fill="#0277BD" font-weight="bold">A has / knows B</text>
+<text x="80" y="154" text-anchor="start" font-size="12.5" fill="#616161" font-style="italic">general link</text>
 <line x1="350" y1="137" x2="480" y2="137" stroke="#212121" stroke-width="2"/>
 <text x="336" y="142" text-anchor="middle" font-size="14" fill="#616161" font-weight="bold">A</text>
 <text x="494" y="142" text-anchor="middle" font-size="14" fill="#616161" font-weight="bold">B</text>
 <text x="560" y="143" text-anchor="start" font-size="17" fill="#0277BD" font-weight="bold">Association</text>
 <text x="745" y="143" text-anchor="start" font-size="13.5" fill="#212121" font-style="italic">Customer places orders</text>
 <rect x="60" y="172" width="880" height="52" rx="10" fill="#E0F7FA" stroke="#00838F" stroke-width="1.5"/>
-<text x="80" y="196" text-anchor="start" font-size="17" fill="#00838F" font-weight="bold">A has B</text>
+<text x="80" y="196" text-anchor="start" font-size="17" fill="#00838F" font-weight="bold">A has B as a part</text>
 <text x="80" y="215" text-anchor="start" font-size="12.5" fill="#616161" font-style="italic">B can live alone</text>
 <polygon points="350,198 363,190 376,198 363,206" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
 <line x1="376" y1="198" x2="480" y2="198" stroke="#212121" stroke-width="2"/>

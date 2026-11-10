@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" width="860" height="350" role="img" aria-label="Communication diagram of logging in: the User, :LoginPage, :AuthService and :UserRepository are joined by links. The numbered messages are 1 enter, 2 logIn, 3 findByEmail and 4 checkPassword, a message of AuthService to itself" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Communication diagram of logging in: the User, :LoginPage, :AuthService and :UserRepository are joined by links. The numbered messages are 1 enter, 2 logIn, 3 findByEmail and 4 checkPassword, a message of AuthService to itself</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="860" height="350" rx="12" fill="#FFFFFF"/>
+<defs><marker id="msgArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#212121"/></marker></defs>
+<line x1="95" y1="140" x2="270" y2="140" stroke="#212121" stroke-width="2"/>
+<line x1="400" y1="140" x2="560" y2="140" stroke="#212121" stroke-width="2"/>
+<line x1="650" y1="162" x2="650" y2="288" stroke="#212121" stroke-width="2"/>
+<path d="M 700 118 C 700 55, 800 55, 800 118 C 800 142, 770 142, 731 140" fill="none" stroke="#212121" stroke-width="2"/>
+<circle cx="70" cy="118" r="6" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<path d="M 70 124 L 70 144 M 59 131 L 81 131 M 70 144 L 61 158 M 70 144 L 79 158" stroke="#212121" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="70" y="186" text-anchor="middle" font-size="15" fill="#212121" font-weight="bold">User</text>
+<rect x="265.0" y="118" width="140" height="44" rx="3" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="335" y="146" text-anchor="middle" font-size="16" fill="#212121" font-weight="bold">:LoginPage</text>
+<rect x="569.0" y="118" width="162" height="44" rx="3" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="650" y="146" text-anchor="middle" font-size="16" fill="#212121" font-weight="bold">:AuthService</text>
+<rect x="552.5" y="288" width="195" height="44" rx="3" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="650" y="316" text-anchor="middle" font-size="16" fill="#212121" font-weight="bold">:UserRepository</text>
+<line x1="140" y1="122" x2="220" y2="122" stroke="#212121" stroke-width="2" marker-end="url(#msgArrow)"/>
+<text x="180" y="100" text-anchor="middle" font-size="14.5" fill="#0277BD" font-family="Roboto Mono, Consolas, monospace">1: enter(email, password)</text>
+<line x1="440" y1="122" x2="520" y2="122" stroke="#212121" stroke-width="2" marker-end="url(#msgArrow)"/>
+<text x="480" y="100" text-anchor="middle" font-size="14.5" fill="#0277BD" font-family="Roboto Mono, Consolas, monospace">2: logIn(email, password)</text>
+<line x1="628" y1="195" x2="628" y2="255" stroke="#212121" stroke-width="2" marker-end="url(#msgArrow)"/>
+<text x="615" y="230" text-anchor="end" font-size="14.5" fill="#0277BD" font-family="Roboto Mono, Consolas, monospace">3: findByEmail(email)</text>
+<line x1="722" y1="54" x2="782" y2="54" stroke="#212121" stroke-width="2" marker-end="url(#msgArrow)"/>
+<text x="850" y="34" text-anchor="end" font-size="14.5" fill="#0277BD" font-family="Roboto Mono, Consolas, monospace">4: checkPassword(user, password)</text>
+</svg>
