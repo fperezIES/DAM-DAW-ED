@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Three ways to ask for the size: an array uses the attribute length, a String the method length() and a list the method size()" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Three ways to ask for the size: an array uses the attribute length, a String the method length() and a list the method size()</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="300" rx="12" fill="#FFFFFF"/>
+<rect x="20" y="20" width="270" height="230" rx="14" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<g transform="translate(155.0 62) scale(1.3)">
+<rect x="-20" y="-6" width="9" height="12" rx="1.5" fill="#0277BD"/>
+<rect x="-10" y="-6" width="9" height="12" rx="1.5" fill="#0277BD"/>
+<rect x="0" y="-6" width="9" height="12" rx="1.5" fill="#0277BD"/>
+<rect x="10" y="-6" width="9" height="12" rx="1.5" fill="#0277BD"/>
+</g>
+<text x="155.0" y="118" text-anchor="middle" font-size="22" fill="#0277BD" font-weight="bold">Array</text>
+<text x="155.0" y="144" text-anchor="middle" font-size="14" fill="#616161" font-family="Roboto Mono, Consolas, monospace">int[] hours</text>
+<rect x="40" y="158" width="230" height="44" rx="8" fill="#FFFFFF" stroke="#0277BD" stroke-width="1.5"/>
+<text x="155.0" y="188" text-anchor="middle" font-size="21" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">hours.length</text>
+<text x="155.0" y="230" text-anchor="middle" font-size="16" fill="#0277BD" font-style="italic">attribute: no ( )</text>
+<rect x="315" y="20" width="270" height="230" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="450.0" y="74" text-anchor="middle" font-size="30" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">"abc"</text>
+<text x="450.0" y="118" text-anchor="middle" font-size="22" fill="#2E7D32" font-weight="bold">String</text>
+<text x="450.0" y="144" text-anchor="middle" font-size="14" fill="#616161" font-family="Roboto Mono, Consolas, monospace">String name</text>
+<rect x="335" y="158" width="230" height="44" rx="8" fill="#FFFFFF" stroke="#2E7D32" stroke-width="1.5"/>
+<text x="450.0" y="188" text-anchor="middle" font-size="21" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">name.length()</text>
+<text x="450.0" y="230" text-anchor="middle" font-size="16" fill="#2E7D32" font-style="italic">method</text>
+<rect x="610" y="20" width="270" height="230" rx="14" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<g transform="translate(745.0 62) scale(1.3)">
+<circle cx="-12" cy="-11" r="3.2" fill="#6A1B9A"/>
+<rect x="-5" y="-13.5" width="20" height="5" rx="2.5" fill="#6A1B9A"/>
+<circle cx="-12" cy="0" r="3.2" fill="#6A1B9A"/>
+<rect x="-5" y="-2.5" width="20" height="5" rx="2.5" fill="#6A1B9A"/>
+<circle cx="-12" cy="11" r="3.2" fill="#6A1B9A"/>
+<rect x="-5" y="8.5" width="20" height="5" rx="2.5" fill="#6A1B9A"/>
+</g>
+<text x="745.0" y="118" text-anchor="middle" font-size="22" fill="#6A1B9A" font-weight="bold">List</text>
+<text x="745.0" y="144" text-anchor="middle" font-size="14" fill="#616161" font-family="Roboto Mono, Consolas, monospace">List&lt;Booking&gt; bookings</text>
+<rect x="630" y="158" width="230" height="44" rx="8" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="1.5"/>
+<text x="745.0" y="188" text-anchor="middle" font-size="21" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">bookings.size()</text>
+<text x="745.0" y="230" text-anchor="middle" font-size="16" fill="#6A1B9A" font-style="italic">method</text>
+<text x="450" y="284" text-anchor="middle" font-size="15" fill="#616161" font-style="italic">Wrong one? The IDE marks it in red: Alt+Enter shows the fix.</text>
+</svg>

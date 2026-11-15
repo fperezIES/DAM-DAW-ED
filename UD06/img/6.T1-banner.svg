@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" role="img" aria-label="A class diagram of bikes turned into Java code that passes its tests, and the working bike-sharing app; reverse engineering goes back from the code to the diagram" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>A class diagram of bikes turned into Java code that passes its tests, and the working bike-sharing app; reverse engineering goes back from the code to the diagram</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="640" height="260" rx="12" fill="#FFFFFF"/>
+<rect x="30" y="44" width="150" height="44" rx="3" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<text x="105.0" y="60" text-anchor="middle" font-size="11" fill="#616161">«abstract»</text>
+<text x="105.0" y="78" text-anchor="middle" font-size="13" fill="#212121" font-weight="bold" font-style="italic">Bike</text>
+<polygon points="105,88 97,102 113,102" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<path d="M 105 102 L 105 122 M 62 122 L 177 122 M 62 122 L 62 140 M 177 122 L 177 140" fill="none" stroke="#0277BD" stroke-width="2"/>
+<rect x="10" y="140" width="104" height="30" rx="3" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<text x="62.0" y="160" text-anchor="middle" font-size="13" fill="#212121" font-weight="bold">Mechanical</text>
+<rect x="125" y="140" width="104" height="30" rx="3" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<text x="177.0" y="160" text-anchor="middle" font-size="13" fill="#212121" font-weight="bold">Electric</text>
+<text x="120" y="246" text-anchor="middle" font-size="15" fill="#0277BD" font-weight="bold">Design</text>
+<path d="M 236 110 L 262 110" fill="none" stroke="#0277BD" stroke-width="3" marker-end="url(#arrB)"/>
+<rect x="268" y="44" width="212" height="126" rx="8" fill="#FFFFFF" stroke="#EF6C00" stroke-width="2"/>
+<path d="M 268 68 L 268 52 Q 268 44 276 44 L 472 44 Q 480 44 480 52 L 480 68 z" fill="#FFF3E0"/>
+<text x="278" y="61" text-anchor="start" font-size="12" fill="#EF6C00" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">Bike.java</text>
+<text x="278" y="86.0" font-family="Roboto Mono, Consolas, monospace" font-size="11" xml:space="preserve"><tspan fill="#0D47A1">public abstract class </tspan><tspan fill="#6A1B9A">Bike</tspan><tspan fill="#212121"> {</tspan></text>
+<text x="278" y="101.5" font-family="Roboto Mono, Consolas, monospace" font-size="11" xml:space="preserve"><tspan fill="#0D47A1">  private </tspan><tspan fill="#6A1B9A">BikeStatus</tspan><tspan fill="#212121"> status;</tspan></text>
+<text x="278" y="117.0" font-family="Roboto Mono, Consolas, monospace" font-size="11" xml:space="preserve"><tspan fill="#0D47A1">  public void </tspan><tspan fill="#212121">rent</tspan><tspan fill="#212121">() {</tspan></text>
+<text x="278" y="132.5" font-family="Roboto Mono, Consolas, monospace" font-size="11" xml:space="preserve"><tspan fill="#212121">    </tspan><tspan fill="#757575">// …</tspan></text>
+<text x="278" y="148.0" font-family="Roboto Mono, Consolas, monospace" font-size="11" xml:space="preserve"><tspan fill="#212121">  }</tspan></text>
+<text x="278" y="163.5" font-family="Roboto Mono, Consolas, monospace" font-size="11" xml:space="preserve"><tspan fill="#212121">}</tspan></text>
+<rect x="287" y="184" width="26" height="32" rx="4" fill="#FFFFFF" stroke="#2E7D32" stroke-width="3"/>
+<line x1="293" y1="192" x2="307" y2="192" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="293" y1="199" x2="307" y2="199" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="293" y1="206" x2="307" y2="206" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="312" cy="212" r="9" fill="#2E7D32" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M 308 212 L 311 215 L 316 209" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="328" y="198" text-anchor="start" font-size="12" fill="#212121" font-family="Roboto Mono, Consolas, monospace">./mvnw test</text>
+<text x="328" y="214" text-anchor="start" font-size="12" fill="#2E7D32" font-weight="bold">all tests pass</text>
+<text x="374" y="246" text-anchor="middle" font-size="15" fill="#EF6C00" font-weight="bold">Code + tests</text>
+<path d="M 486 110 L 512 110" fill="none" stroke="#757575" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="596" y="78" width="12" height="112" rx="3" fill="#2E7D32"/>
+<rect x="524" y="44" width="96" height="34" rx="6" fill="#2E7D32"/>
+<text x="572" y="67" text-anchor="middle" font-size="15" fill="#FFFFFF" font-weight="bold">BiciMar</text>
+<line x1="512" y1="190" x2="626" y2="190" stroke="#757575" stroke-width="2.5"/>
+<g transform="translate(552 150) scale(1.9)">
+<circle cx="-12" cy="6" r="8.5" fill="none" stroke="#212121" stroke-width="2.5"/>
+<circle cx="12" cy="6" r="8.5" fill="none" stroke="#212121" stroke-width="2.5"/>
+<path d="M -12 6 L -3 -8 L 1 6 z M -3 -8 L 8 -8 L 12 6 M 1 6 L 8 -8 M 8 -8 L 7 -13 L 12 -14" stroke="#212121" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="-7" y1="-11" x2="0" y2="-11" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+<line x1="-3" y1="-11" x2="-3" y2="-8" stroke="#212121" stroke-width="2.5"/>
+</g>
+<text x="570" y="246" text-anchor="middle" font-size="15" fill="#2E7D32" font-weight="bold">Working app</text>
+<path d="M 330 40 C 310 24, 200 22, 165 40" fill="none" stroke="#EF6C00" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrO)"/>
+<text x="245" y="16" text-anchor="middle" font-size="12.5" fill="#EF6C00" font-style="italic">reverse engineering</text>
+</svg>

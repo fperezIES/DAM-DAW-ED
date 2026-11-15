@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" role="img" aria-label="A class is the blueprint; each object created with new has its own values" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>A class is the blueprint; each object created with new has its own values</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="880" height="400" rx="12" fill="#FFFFFF"/>
+<text x="140" y="40" text-anchor="middle" font-size="15" fill="#0277BD" font-weight="bold">Class (written once)</text>
+<rect x="40" y="60" width="200" height="250" rx="2" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="140" y="88" text-anchor="middle" font-size="17" fill="#212121" font-weight="bold">Court</text>
+<line x1="40" y1="102" x2="240" y2="102" stroke="#0277BD" stroke-width="1.5"/>
+<text x="55" y="128" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">- name: String</text>
+<text x="55" y="150" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">- sport: Sport</text>
+<text x="55" y="172" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">- outdoor: boolean</text>
+<text x="55" y="194" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">- open: boolean</text>
+<line x1="40" y1="210" x2="240" y2="210" stroke="#0277BD" stroke-width="1.5"/>
+<text x="55" y="236" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">+ getName(): String</text>
+<text x="55" y="258" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">+ close(): void</text>
+<text x="55" y="280" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">+ isOpen(): boolean</text>
+<text x="640" y="40" text-anchor="middle" font-size="15" fill="#2E7D32" font-weight="bold">Objects (created with new)</text>
+<rect x="470" y="60" width="340" height="95" rx="4" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="640" y="82" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" text-decoration="underline">padel1 : Court</text>
+<text x="490" y="110" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">name = "Padel 1"</text>
+<text x="655" y="110" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">sport = PADEL</text>
+<text x="490" y="134" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">outdoor = true</text>
+<text x="655" y="134" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">open = true</text>
+<path d="M240,185 C330,185 380,107 467,107" fill="none" stroke="#2E7D32" stroke-width="2.5" marker-end="url(#arrG)"/>
+<rect x="470" y="165" width="340" height="95" rx="4" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="640" y="187" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" text-decoration="underline">tennis : Court</text>
+<text x="490" y="215" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">name = "Tennis"</text>
+<text x="655" y="215" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">sport = TENNIS</text>
+<text x="490" y="239" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">outdoor = true</text>
+<text x="655" y="239" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">open = false</text>
+<path d="M240,185 C330,185 380,212 467,212" fill="none" stroke="#2E7D32" stroke-width="2.5" marker-end="url(#arrG)"/>
+<rect x="470" y="270" width="340" height="95" rx="4" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="640" y="292" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" text-decoration="underline">pavilion : Court</text>
+<text x="490" y="320" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">name = "Pavilion"</text>
+<text x="655" y="320" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">sport = BASKETBALL</text>
+<text x="490" y="344" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">outdoor = false</text>
+<text x="655" y="344" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">open = true</text>
+<path d="M240,185 C330,185 380,317 467,317" fill="none" stroke="#2E7D32" stroke-width="2.5" marker-end="url(#arrG)"/>
+<text x="355" y="120" text-anchor="middle" font-size="14" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">new</text>
+<text x="440" y="390" text-anchor="middle" font-size="13" fill="#616161" font-style="italic">Same attributes and methods, different values (state) in each object.</text>
+</svg>

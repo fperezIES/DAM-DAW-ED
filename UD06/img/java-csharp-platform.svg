@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" aria-label="C# and Java follow the same steps: source code, compiler, intermediate code and virtual machine" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>C# and Java follow the same steps: source code, compiler, intermediate code and virtual machine</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="330" rx="12" fill="#FFFFFF"/>
+<text x="195" y="40" text-anchor="middle" font-size="15" fill="#0277BD" font-weight="bold">Source code</text>
+<text x="445" y="40" text-anchor="middle" font-size="15" fill="#616161" font-weight="bold">Compiler</text>
+<text x="605" y="40" text-anchor="middle" font-size="15" fill="#2E7D32" font-weight="bold">Intermediate code</text>
+<text x="805" y="40" text-anchor="middle" font-size="15" fill="#EF6C00" font-weight="bold">Virtual machine</text>
+<rect x="20" y="85" width="70" height="50" rx="25" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="55" y="116" text-anchor="middle" font-size="17" fill="#6A1B9A" font-weight="bold">C#</text>
+<rect x="115" y="70" width="160" height="80" rx="8" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="195" y="117" text-anchor="middle" font-size="15" fill="#212121" font-family="Roboto Mono, Consolas, monospace">Program.cs</text>
+<rect x="375" y="80" width="140" height="60" rx="8" fill="#F5F5F5" stroke="#616161" stroke-width="2"/>
+<text x="445" y="116" text-anchor="middle" font-size="15" fill="#212121" font-family="Roboto Mono, Consolas, monospace">csc (Roslyn)</text>
+<rect x="545" y="70" width="120" height="80" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="605" y="106" text-anchor="middle" font-size="15" fill="#2E7D32" font-weight="bold">IL code</text>
+<text x="605" y="128" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">Program.dll</text>
+<rect x="745" y="70" width="120" height="80" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="805" y="106" text-anchor="middle" font-size="17" fill="#EF6C00" font-weight="bold">CLR</text>
+<text x="805" y="128" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">(.NET runtime)</text>
+<path d="M275,110 L372,110" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M515,110 L542,110" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M665,110 L742,110" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="20" y="205" width="70" height="50" rx="25" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="55" y="236" text-anchor="middle" font-size="17" fill="#EF6C00" font-weight="bold">Java</text>
+<rect x="115" y="190" width="160" height="80" rx="8" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="195" y="237" text-anchor="middle" font-size="15" fill="#212121" font-family="Roboto Mono, Consolas, monospace">Program.java</text>
+<rect x="375" y="200" width="140" height="60" rx="8" fill="#F5F5F5" stroke="#616161" stroke-width="2"/>
+<text x="445" y="236" text-anchor="middle" font-size="15" fill="#212121" font-family="Roboto Mono, Consolas, monospace">javac</text>
+<rect x="545" y="190" width="120" height="80" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="605" y="226" text-anchor="middle" font-size="15" fill="#2E7D32" font-weight="bold">Bytecode</text>
+<text x="605" y="248" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">Program.class</text>
+<rect x="745" y="190" width="120" height="80" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="805" y="226" text-anchor="middle" font-size="17" fill="#EF6C00" font-weight="bold">JVM</text>
+<text x="805" y="248" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">(Java runtime)</text>
+<path d="M275,230 L372,230" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M515,230 L542,230" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M665,230 L742,230" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="450" y="305" text-anchor="middle" font-size="13" fill="#616161" font-style="italic">The virtual machine translates the intermediate code into machine code of your processor while the program runs (JIT compilation).</text>
+</svg>

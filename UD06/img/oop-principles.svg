@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" role="img" aria-label="The four principles of object-oriented programming: abstraction, encapsulation, inheritance and polymorphism" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>The four principles of object-oriented programming: abstraction, encapsulation, inheritance and polymorphism</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="880" height="400" rx="12" fill="#FFFFFF"/>
+<rect x="20" y="20" width="410" height="170" rx="12" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="40" y="54" text-anchor="start" font-size="19" fill="#0277BD" font-weight="bold">Abstraction</text>
+<text x="410" y="54" text-anchor="end" font-size="13" fill="#616161" font-style="italic">Keep only what matters</text>
+<text x="40" y="90" text-anchor="start" font-size="13.5" fill="#212121">A Court has a name, a sport and</text>
+<text x="40" y="112" text-anchor="start" font-size="13.5" fill="#212121">can be open or closed.</text>
+<text x="40" y="134" text-anchor="start" font-size="13.5" fill="#212121">Not its colour or its age.</text>
+<line x1="35" y1="152" x2="415" y2="152" stroke="#0277BD" stroke-width="1"/>
+<text x="40" y="176" text-anchor="start" font-size="13.5" fill="#0277BD" font-weight="bold">✔ Simpler models</text>
+<rect x="450" y="20" width="410" height="170" rx="12" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="470" y="54" text-anchor="start" font-size="19" fill="#2E7D32" font-weight="bold">Encapsulation</text>
+<text x="840" y="54" text-anchor="end" font-size="13" fill="#616161" font-style="italic">Hide the data, show methods</text>
+<text x="470" y="90" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">private boolean open;</text>
+<text x="470" y="112" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">public void close()</text>
+<text x="470" y="134" text-anchor="start" font-size="13.5" fill="#212121">close() checks the rules first.</text>
+<line x1="465" y1="152" x2="845" y2="152" stroke="#2E7D32" stroke-width="1"/>
+<text x="470" y="176" text-anchor="start" font-size="13.5" fill="#2E7D32" font-weight="bold">✔ Nobody breaks the rules</text>
+<rect x="20" y="210" width="410" height="170" rx="12" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="40" y="244" text-anchor="start" font-size="19" fill="#EF6C00" font-weight="bold">Inheritance</text>
+<text x="410" y="244" text-anchor="end" font-size="13" fill="#616161" font-style="italic">Share what is common</text>
+<text x="40" y="280" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">class Citizen extends User</text>
+<text x="40" y="302" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">class Staff extends User</text>
+<text x="40" y="324" text-anchor="start" font-size="13.5" fill="#212121">name and email written once.</text>
+<line x1="35" y1="342" x2="415" y2="342" stroke="#EF6C00" stroke-width="1"/>
+<text x="40" y="366" text-anchor="start" font-size="13.5" fill="#EF6C00" font-weight="bold">✔ Less duplicated code</text>
+<rect x="450" y="210" width="410" height="170" rx="12" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="470" y="244" text-anchor="start" font-size="19" fill="#6A1B9A" font-weight="bold">Polymorphism</text>
+<text x="840" y="244" text-anchor="end" font-size="13" fill="#616161" font-style="italic">Same call, different behaviour</text>
+<text x="470" y="280" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">user.getDiscount()</text>
+<text x="470" y="302" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">Citizen → 0.20</text>
+<text x="470" y="324" text-anchor="start" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">Staff → 0.50</text>
+<line x1="465" y1="342" x2="845" y2="342" stroke="#6A1B9A" stroke-width="1"/>
+<text x="470" y="366" text-anchor="start" font-size="13.5" fill="#6A1B9A" font-weight="bold">✔ New types without changing the code</text>
+</svg>

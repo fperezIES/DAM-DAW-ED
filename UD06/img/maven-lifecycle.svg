@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="Maven build lifecycle: validate, compile, test, package, verify and install; each phase runs the previous ones" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Maven build lifecycle: validate, compile, test, package, verify and install; each phase runs the previous ones</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="960" height="300" rx="12" fill="#FFFFFF"/>
+<rect x="15" y="30" width="140" height="120" rx="14" fill="#F5F5F5" stroke="#616161" stroke-width="1.5"/>
+<rect x="72.0" y="52" width="26" height="32" rx="4" fill="#FFFFFF" stroke="#616161" stroke-width="3"/>
+<line x1="78.0" y1="60" x2="92.0" y2="60" stroke="#616161" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="78.0" y1="67" x2="92.0" y2="67" stroke="#616161" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="78.0" y1="74" x2="92.0" y2="74" stroke="#616161" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="97.0" cy="80" r="9" fill="#616161" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M 93.0 80 L 96.0 83 L 101.0 77" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="85.0" y="114" text-anchor="middle" font-size="16" fill="#616161" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">validate</text>
+<text x="85.0" y="134" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">pom.xml is correct</text>
+<rect x="173" y="30" width="140" height="120" rx="14" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="3"/>
+<rect x="239.5" y="51" width="7" height="9" rx="1.5" fill="#6A1B9A" transform="rotate(0 243.0 68)"/>
+<rect x="239.5" y="51" width="7" height="9" rx="1.5" fill="#6A1B9A" transform="rotate(45 243.0 68)"/>
+<rect x="239.5" y="51" width="7" height="9" rx="1.5" fill="#6A1B9A" transform="rotate(90 243.0 68)"/>
+<rect x="239.5" y="51" width="7" height="9" rx="1.5" fill="#6A1B9A" transform="rotate(135 243.0 68)"/>
+<rect x="239.5" y="51" width="7" height="9" rx="1.5" fill="#6A1B9A" transform="rotate(180 243.0 68)"/>
+<rect x="239.5" y="51" width="7" height="9" rx="1.5" fill="#6A1B9A" transform="rotate(225 243.0 68)"/>
+<rect x="239.5" y="51" width="7" height="9" rx="1.5" fill="#6A1B9A" transform="rotate(270 243.0 68)"/>
+<rect x="239.5" y="51" width="7" height="9" rx="1.5" fill="#6A1B9A" transform="rotate(315 243.0 68)"/>
+<circle cx="243.0" cy="68" r="11" fill="#6A1B9A"/>
+<circle cx="243.0" cy="68" r="4.5" fill="#FFFFFF"/>
+<text x="243.0" y="114" text-anchor="middle" font-size="16" fill="#6A1B9A" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">compile</text>
+<text x="243.0" y="134" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">src/main/java</text>
+<path d="M 157 90.0 L 169 90.0" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="331" y="30" width="140" height="120" rx="14" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="3"/>
+<rect x="388.0" y="52" width="26" height="32" rx="4" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="3"/>
+<line x1="394.0" y1="60" x2="408.0" y2="60" stroke="#6A1B9A" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="394.0" y1="67" x2="408.0" y2="67" stroke="#6A1B9A" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="394.0" y1="74" x2="408.0" y2="74" stroke="#6A1B9A" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="413.0" cy="80" r="9" fill="#6A1B9A" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M 409.0 80 L 412.0 83 L 417.0 77" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="401.0" y="114" text-anchor="middle" font-size="16" fill="#6A1B9A" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">test</text>
+<text x="401.0" y="134" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">runs the tests</text>
+<path d="M 315 90.0 L 327 90.0" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="489" y="30" width="140" height="120" rx="14" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="3"/>
+<path d="M 559.0 52 L 575.0 60 L 575.0 78 L 559.0 86 L 543.0 78 L 543.0 60 z" fill="#6A1B9A"/>
+<path d="M 543.0 60 L 559.0 68 L 575.0 60 M 559.0 68 L 559.0 86" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+<path d="M 551.0 56 L 567.0 64" stroke="#FFFFFF" stroke-width="2"/>
+<text x="559.0" y="114" text-anchor="middle" font-size="16" fill="#6A1B9A" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">package</text>
+<text x="559.0" y="134" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">creates the JAR</text>
+<path d="M 473 90.0 L 485 90.0" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="647" y="30" width="140" height="120" rx="14" fill="#F5F5F5" stroke="#616161" stroke-width="1.5"/>
+<path d="M 717.0 50 L 732.0 56 L 732.0 68 C 732.0 78, 724.0 84, 717.0 87 C 710.0 84, 702.0 78, 702.0 68 L 702.0 56 z" fill="#616161"/>
+<path d="M 710.0 68 L 715.0 73 L 725.0 62" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="717.0" y="114" text-anchor="middle" font-size="16" fill="#616161" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">verify</text>
+<text x="717.0" y="134" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">extra checks</text>
+<path d="M 631 90.0 L 643 90.0" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="805" y="30" width="140" height="120" rx="14" fill="#F5F5F5" stroke="#616161" stroke-width="1.5"/>
+<path d="M 857.0 58 L 868.0 58 L 872.0 62 L 893.0 62 L 893.0 82 L 857.0 82 z" fill="#616161"/>
+<path d="M 875.0 66 L 875.0 77 M 870.0 72 L 875.0 77 L 880.0 72" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="875.0" y="114" text-anchor="middle" font-size="16" fill="#616161" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">install</text>
+<text x="875.0" y="134" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">copies to ~/.m2</text>
+<path d="M 789 90.0 L 801 90.0" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M 25 176 L 25 190 L 619 190 L 619 176" stroke="#6A1B9A" stroke-width="2.5" fill="none"/>
+<rect x="182.0" y="204" width="280" height="34" rx="8" fill="#263238"/>
+<text x="322.0" y="226" text-anchor="middle" font-size="15" fill="#FFFFFF" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">./mvnw package</text>
+<text x="322.0" y="264" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">runs validate, compile, test and package, in this order</text>
+<text x="789" y="226" text-anchor="end" font-size="12.5" fill="#212121">If a phase fails, the next ones do not run.</text>
+</svg>

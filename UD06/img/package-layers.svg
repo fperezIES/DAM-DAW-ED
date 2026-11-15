@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Packages organised in layers: app uses service and model; service uses model" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Packages organised in layers: app uses service and model; service uses model</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="280" rx="12" fill="#FFFFFF"/>
+<rect x="20" y="30" width="250" height="150" rx="14" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<rect x="127.0" y="53" width="36" height="24" rx="3" fill="#0277BD"/>
+<rect x="131.0" y="57" width="28" height="16" rx="1.5" fill="#FFFFFF"/>
+<rect x="142.0" y="77" width="6" height="5" fill="#0277BD"/>
+<rect x="135.0" y="82" width="20" height="3.5" rx="1.5" fill="#0277BD"/>
+<text x="145.0" y="118" text-anchor="middle" font-size="19" fill="#0277BD" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">app</text>
+<text x="145.0" y="140" text-anchor="middle" font-size="13" fill="#212121">Main class and user interface</text>
+<text x="145.0" y="160" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">Main, console, JavaFX…</text>
+<rect x="325" y="30" width="250" height="150" rx="14" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<rect x="446.5" y="51" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(0 450.0 68)"/>
+<rect x="446.5" y="51" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(45 450.0 68)"/>
+<rect x="446.5" y="51" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(90 450.0 68)"/>
+<rect x="446.5" y="51" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(135 450.0 68)"/>
+<rect x="446.5" y="51" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(180 450.0 68)"/>
+<rect x="446.5" y="51" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(225 450.0 68)"/>
+<rect x="446.5" y="51" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(270 450.0 68)"/>
+<rect x="446.5" y="51" width="7" height="9" rx="1.5" fill="#2E7D32" transform="rotate(315 450.0 68)"/>
+<circle cx="450.0" cy="68" r="11" fill="#2E7D32"/>
+<circle cx="450.0" cy="68" r="4.5" fill="#FFFFFF"/>
+<text x="450.0" y="118" text-anchor="middle" font-size="19" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">service</text>
+<text x="450.0" y="140" text-anchor="middle" font-size="13" fill="#212121">Business rules</text>
+<text x="450.0" y="160" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">BookingService, pricing…</text>
+<rect x="630" y="30" width="250" height="150" rx="14" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<rect x="738.0" y="53.0" width="34" height="30" rx="2" fill="#FFFFFF" stroke="#EF6C00" stroke-width="2.5"/>
+<rect x="738.0" y="53.0" width="34" height="9.9" rx="2" fill="#EF6C00"/>
+<line x1="738.0" y1="72.8" x2="772.0" y2="72.8" stroke="#EF6C00" stroke-width="1.8"/>
+<text x="755.0" y="118" text-anchor="middle" font-size="19" fill="#EF6C00" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">model</text>
+<text x="755.0" y="140" text-anchor="middle" font-size="13" fill="#212121">Domain classes</text>
+<text x="755.0" y="160" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">Court, Booking, User…</text>
+<path d="M 273 105.0 L 320 105.0" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="297.5" y="95.0" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">uses</text>
+<path d="M 578 105.0 L 625 105.0" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="602.5" y="95.0" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">uses</text>
+<path d="M 145.0 182 C 145.0 235, 755.0 235, 755.0 186" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="450" y="244" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">uses</text>
+</svg>

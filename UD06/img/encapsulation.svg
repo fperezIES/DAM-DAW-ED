@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" width="880" height="380" role="img" aria-label="Encapsulation: other classes cannot touch the private attributes; they must call the public methods, which check the rules" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Encapsulation: other classes cannot touch the private attributes; they must call the public methods, which check the rules</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="880" height="380" rx="12" fill="#FFFFFF"/>
+<rect x="330" y="40" width="320" height="300" rx="30" fill="#E1F5FE" stroke="#0277BD" stroke-width="3"/>
+<text x="490" y="70" text-anchor="middle" font-size="15" fill="#0277BD" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">padel1 : Court</text>
+<rect x="400" y="140" width="180" height="120" rx="12" fill="#F5F5F5" stroke="#616161" stroke-width="2"/>
+<text x="490" y="165" text-anchor="middle" font-size="13" fill="#616161" font-weight="bold">private</text>
+<text x="490" y="192" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">name = "Padel 1"</text>
+<text x="490" y="214" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">sport = PADEL</text>
+<text x="490" y="236" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">open = true</text>
+<rect x="350" y="82" width="110" height="30" rx="15" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="405" y="102" text-anchor="middle" font-size="13" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">getName()</text>
+<rect x="520" y="82" width="110" height="30" rx="15" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="575" y="102" text-anchor="middle" font-size="13" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">isOpen()</text>
+<rect x="350" y="272" width="110" height="30" rx="15" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="405" y="292" text-anchor="middle" font-size="13" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">close()</text>
+<rect x="520" y="272" width="110" height="30" rx="15" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="575" y="292" text-anchor="middle" font-size="13" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">reopen()</text>
+<text x="490" y="330" text-anchor="middle" font-size="12" fill="#2E7D32" font-style="italic">public methods</text>
+<rect x="20" y="250" width="230" height="60" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="135" y="276" text-anchor="middle" font-size="14" fill="#212121" font-family="Roboto Mono, Consolas, monospace">padel1.close();</text>
+<text x="135" y="298" text-anchor="middle" font-size="13" fill="#2E7D32" font-weight="bold">✔ allowed</text>
+<path d="M250,280 L347,285" fill="none" stroke="#2E7D32" stroke-width="2.5" marker-end="url(#arrG)"/>
+<rect x="20" y="70" width="230" height="60" rx="8" fill="#FFEBEE" stroke="#C62828" stroke-width="2"/>
+<text x="135" y="96" text-anchor="middle" font-size="14" fill="#212121" font-family="Roboto Mono, Consolas, monospace">padel1.open = false;</text>
+<text x="135" y="118" text-anchor="middle" font-size="13" fill="#C62828" font-weight="bold">✘ compile error</text>
+<path d="M250,100 C300,100 330,160 395,190" fill="none" stroke="#C62828" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrR)"/>
+<text x="300" y="170" text-anchor="middle" font-size="12" fill="#C62828" font-style="italic">blocked</text>
+<rect x="690" y="120" width="170" height="140" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="775" y="150" text-anchor="middle" font-size="13" fill="#EF6C00" font-weight="bold">Methods can check</text>
+<text x="775" y="170" text-anchor="middle" font-size="13" fill="#EF6C00" font-weight="bold">the rules first:</text>
+<text x="775" y="200" text-anchor="middle" font-size="13" fill="#212121">Are there</text>
+<text x="775" y="220" text-anchor="middle" font-size="13" fill="#212121">bookings today?</text>
+<text x="775" y="245" text-anchor="middle" font-size="13" fill="#212121">Is the value valid?</text>
+<path d="M650,190 L687,190" fill="none" stroke="#EF6C00" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrO)"/>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="Standard folder structure of a Maven project: pom.xml, the Maven Wrapper, src/main/java, src/main/resources, src/test/java and the generated target folder" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Standard folder structure of a Maven project: pom.xml, the Maven Wrapper, src/main/java, src/main/resources, src/test/java and the generated target folder</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="400" rx="12" fill="#FFFFFF"/>
+<rect x="30" y="22" width="300" height="44" rx="8" fill="#F5F5F5" stroke="#616161" stroke-width="2"/>
+<path d="M 39 32 L 50 32 L 54 37 L 73 37 L 73 57 L 39 57 z" fill="#616161" stroke-linejoin="round"/>
+<line x1="39" y1="42" x2="73" y2="42" stroke="#FFFFFF" stroke-width="1.5" opacity="0.6"/>
+<text x="82" y="51" text-anchor="start" font-size="18" fill="#616161" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">sports-centre/</text>
+<line x1="48" y1="66" x2="48" y2="96" stroke="#757575" stroke-width="1.5"/>
+<line x1="48" y1="96" x2="70" y2="96" stroke="#757575" stroke-width="1.5"/>
+<rect x="70" y="74" width="300" height="44" rx="8" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<g transform="translate(96 96) scale(0.7)">
+<path d="M -13 -17 L 5 -17 L 13 -9 L 13 17 L -13 17 z" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="3" stroke-linejoin="round"/>
+<path d="M 5 -17 L 5 -9 L 13 -9" fill="none" stroke="#6A1B9A" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="-7" y1="-3.0" x2="7" y2="-3.0" stroke="#6A1B9A" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="-7" y1="3.5" x2="7" y2="3.5" stroke="#6A1B9A" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="-7" y1="10.0" x2="7" y2="10.0" stroke="#6A1B9A" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<text x="122" y="103" text-anchor="start" font-size="18" fill="#6A1B9A" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">pom.xml</text>
+<text x="400" y="103" text-anchor="start" font-size="17" fill="#212121">description of the project</text>
+<line x1="48" y1="66" x2="48" y2="148" stroke="#757575" stroke-width="1.5"/>
+<line x1="48" y1="148" x2="70" y2="148" stroke="#757575" stroke-width="1.5"/>
+<rect x="70" y="126" width="300" height="44" rx="8" fill="#F5F5F5" stroke="#616161" stroke-width="2"/>
+<g transform="translate(96 148) scale(0.7)">
+<path d="M -13 -17 L 5 -17 L 13 -9 L 13 17 L -13 17 z" fill="#FFFFFF" stroke="#616161" stroke-width="3" stroke-linejoin="round"/>
+<path d="M 5 -17 L 5 -9 L 13 -9" fill="none" stroke="#616161" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="-7" y1="-3.0" x2="7" y2="-3.0" stroke="#616161" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="-7" y1="3.5" x2="7" y2="3.5" stroke="#616161" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="-7" y1="10.0" x2="7" y2="10.0" stroke="#616161" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<text x="122" y="155" text-anchor="start" font-size="18" fill="#616161" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">mvnw, mvnw.cmd</text>
+<text x="400" y="155" text-anchor="start" font-size="17" fill="#212121">Maven Wrapper: no need to install Maven</text>
+<line x1="48" y1="66" x2="48" y2="200" stroke="#757575" stroke-width="1.5"/>
+<line x1="48" y1="200" x2="70" y2="200" stroke="#757575" stroke-width="1.5"/>
+<rect x="70" y="178" width="300" height="44" rx="8" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<path d="M 79 188 L 90 188 L 94 193 L 113 193 L 113 213 L 79 213 z" fill="#0277BD" stroke-linejoin="round"/>
+<line x1="79" y1="198" x2="113" y2="198" stroke="#FFFFFF" stroke-width="1.5" opacity="0.6"/>
+<text x="122" y="207" text-anchor="start" font-size="18" fill="#0277BD" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">src/main/java/</text>
+<text x="400" y="207" text-anchor="start" font-size="17" fill="#212121">source code of the application</text>
+<line x1="48" y1="66" x2="48" y2="252" stroke="#757575" stroke-width="1.5"/>
+<line x1="48" y1="252" x2="70" y2="252" stroke="#757575" stroke-width="1.5"/>
+<rect x="70" y="230" width="300" height="44" rx="8" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<path d="M 79 240 L 90 240 L 94 245 L 113 245 L 113 265 L 79 265 z" fill="#0277BD" stroke-linejoin="round"/>
+<line x1="79" y1="250" x2="113" y2="250" stroke="#FFFFFF" stroke-width="1.5" opacity="0.6"/>
+<text x="122" y="259" text-anchor="start" font-size="18" fill="#0277BD" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">src/main/resources/</text>
+<text x="400" y="259" text-anchor="start" font-size="17" fill="#212121">configuration, images… (optional)</text>
+<line x1="48" y1="66" x2="48" y2="304" stroke="#757575" stroke-width="1.5"/>
+<line x1="48" y1="304" x2="70" y2="304" stroke="#757575" stroke-width="1.5"/>
+<rect x="70" y="282" width="300" height="44" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<path d="M 79 292 L 90 292 L 94 297 L 113 297 L 113 317 L 79 317 z" fill="#2E7D32" stroke-linejoin="round"/>
+<line x1="79" y1="302" x2="113" y2="302" stroke="#FFFFFF" stroke-width="1.5" opacity="0.6"/>
+<text x="122" y="311" text-anchor="start" font-size="18" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">src/test/java/</text>
+<text x="400" y="311" text-anchor="start" font-size="17" fill="#212121">tests (UD07)</text>
+<line x1="48" y1="66" x2="48" y2="356" stroke="#757575" stroke-width="1.5"/>
+<line x1="48" y1="356" x2="70" y2="356" stroke="#757575" stroke-width="1.5"/>
+<rect x="70" y="334" width="300" height="44" rx="8" fill="#FFEBEE" stroke="#C62828" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M 79 344 L 90 344 L 94 349 L 113 349 L 113 369 L 79 369 z" fill="#C62828" stroke-linejoin="round"/>
+<line x1="79" y1="354" x2="113" y2="354" stroke="#FFFFFF" stroke-width="1.5" opacity="0.6"/>
+<text x="122" y="363" text-anchor="start" font-size="18" fill="#C62828" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">target/</text>
+<text x="400" y="363" text-anchor="start" font-size="17" fill="#C62828" font-weight="bold">generated: never edit it, never commit it</text>
+</svg>

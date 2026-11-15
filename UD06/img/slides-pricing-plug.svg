@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-label="BookingService only knows the interface PricingPolicy; StandardPricing and SummerPricing implement it, and Main chooses which one to use" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>BookingService only knows the interface PricingPolicy; StandardPricing and SummerPricing implement it, and Main chooses which one to use</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="380" rx="12" fill="#FFFFFF"/>
+<rect x="20" y="40" width="240" height="60" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="140.0" y="77" text-anchor="middle" font-size="19" fill="#2E7D32" font-weight="bold">BookingService</text>
+<text x="140.0" y="122" text-anchor="middle" font-size="14" fill="#616161" font-style="italic">does not change</text>
+<rect x="340" y="33" width="240" height="74" rx="6" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="460.0" y="59" text-anchor="middle" font-size="14" fill="#6A1B9A" font-style="italic">«interface»</text>
+<text x="460.0" y="85" text-anchor="middle" font-size="19" fill="#6A1B9A" font-weight="bold">PricingPolicy</text>
+<rect x="170" y="240" width="240" height="60" rx="6" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="290.0" y="277" text-anchor="middle" font-size="19" fill="#0277BD" font-weight="bold">StandardPricing</text>
+<text x="290.0" y="322" text-anchor="middle" font-size="14" fill="#616161" font-style="italic">today</text>
+<rect x="500" y="240" width="240" height="60" rx="6" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="620.0" y="277" text-anchor="middle" font-size="19" fill="#EF6C00" font-weight="bold">SummerPricing</text>
+<text x="620.0" y="322" text-anchor="middle" font-size="14" fill="#616161" font-style="italic">new: only add a class</text>
+<path d="M 262 70 L 336 70" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="299" y="60" text-anchor="middle" font-size="13" fill="#616161" font-style="italic">uses</text>
+<path d="M 290 238 L 460 125" fill="none" stroke="#757575" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M 620 238 L 460 125" fill="none" stroke="#757575" stroke-width="2" stroke-dasharray="7 5"/>
+<polygon points="460,108 450,127 471,127" fill="#FFFFFF" stroke="#757575" stroke-width="2"/>
+<text x="365" y="172" text-anchor="end" font-size="13" fill="#616161" font-style="italic">implements</text>
+<rect x="620" y="40" width="260" height="60" rx="8" fill="#F5F5F5" stroke="#616161" stroke-width="2"/>
+<text x="750" y="64" text-anchor="middle" font-size="14" fill="#616161">Main chooses one:</text>
+<text x="750" y="86" text-anchor="middle" font-size="13" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">new BookingService(new …())</text>
+<text x="450" y="362" text-anchor="middle" font-size="17" fill="#6A1B9A" font-weight="bold">Depend on interfaces, not on concrete classes</text>
+</svg>

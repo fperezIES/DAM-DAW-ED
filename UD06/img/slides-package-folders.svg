@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" role="img" aria-label="The package com.example.sportscentre.model is the folder com/example/sportscentre/model inside src/main/java" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>The package com.example.sportscentre.model is the folder com/example/sportscentre/model inside src/main/java</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="270" rx="12" fill="#FFFFFF"/>
+<text x="450" y="40" text-anchor="middle" font-size="20" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">package com.example.sportscentre.model;</text>
+<rect x="40" y="120" width="99" height="60" rx="10" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<path d="M 51 138 L 62 138 L 66 143 L 85 143 L 85 163 L 51 163 z" fill="#0277BD" stroke-linejoin="round"/>
+<line x1="51" y1="148" x2="85" y2="148" stroke="#FFFFFF" stroke-width="1.5" opacity="0.6"/>
+<text x="92" y="157" text-anchor="start" font-size="18" fill="#0277BD" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">com/</text>
+<rect x="177" y="120" width="143" height="60" rx="10" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<path d="M 188 138 L 199 138 L 203 143 L 222 143 L 222 163 L 188 163 z" fill="#0277BD" stroke-linejoin="round"/>
+<line x1="188" y1="148" x2="222" y2="148" stroke="#FFFFFF" stroke-width="1.5" opacity="0.6"/>
+<text x="229" y="157" text-anchor="start" font-size="18" fill="#0277BD" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">example/</text>
+<rect x="358" y="120" width="198" height="60" rx="10" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<path d="M 369 138 L 380 138 L 384 143 L 403 143 L 403 163 L 369 163 z" fill="#2E7D32" stroke-linejoin="round"/>
+<line x1="369" y1="148" x2="403" y2="148" stroke="#FFFFFF" stroke-width="1.5" opacity="0.6"/>
+<text x="410" y="157" text-anchor="start" font-size="18" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">sportscentre/</text>
+<rect x="594" y="120" width="121" height="60" rx="10" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<path d="M 605 138 L 616 138 L 620 143 L 639 143 L 639 163 L 605 163 z" fill="#EF6C00" stroke-linejoin="round"/>
+<line x1="605" y1="148" x2="639" y2="148" stroke="#FFFFFF" stroke-width="1.5" opacity="0.6"/>
+<text x="646" y="157" text-anchor="start" font-size="18" fill="#EF6C00" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">model/</text>
+<path d="M 142 150 L 172 150" fill="none" stroke="#757575" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M 323 150 L 353 150" fill="none" stroke="#757575" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M 559 150 L 589 150" fill="none" stroke="#757575" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M 718 150 L 748 150" fill="none" stroke="#757575" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M 760 133 L 778 133 L 786 141 L 786 167 L 760 167 z" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="3" stroke-linejoin="round"/>
+<path d="M 778 133 L 778 141 L 786 141" fill="none" stroke="#6A1B9A" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="766" y1="147.0" x2="780" y2="147.0" stroke="#6A1B9A" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="766" y1="153.5" x2="780" y2="153.5" stroke="#6A1B9A" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="766" y1="160.0" x2="780" y2="160.0" stroke="#6A1B9A" stroke-width="2.2" stroke-linecap="round"/>
+<text x="773" y="200" text-anchor="middle" font-size="14" fill="#6A1B9A" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">Court.java</text>
+<path d="M 44 106 L 44 98 L 316 98 L 316 106" fill="none" stroke="#0277BD" stroke-width="2"/>
+<text x="180.0" y="88" text-anchor="middle" font-size="15" fill="#0277BD" font-weight="bold" font-style="italic">reverse domain</text>
+<path d="M 362 106 L 362 98 L 552 98 L 552 106" fill="none" stroke="#2E7D32" stroke-width="2"/>
+<text x="457.0" y="88" text-anchor="middle" font-size="15" fill="#2E7D32" font-weight="bold" font-style="italic">project</text>
+<path d="M 598 106 L 598 98 L 711 98 L 711 106" fill="none" stroke="#EF6C00" stroke-width="2"/>
+<text x="654.5" y="88" text-anchor="middle" font-size="15" fill="#EF6C00" font-weight="bold" font-style="italic">part</text>
+<text x="450" y="245" text-anchor="middle" font-size="16" fill="#616161" font-style="italic">lowercase · one folder per part · the names must match exactly</text>
+</svg>

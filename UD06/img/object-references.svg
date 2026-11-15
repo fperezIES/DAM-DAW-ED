@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" width="880" height="330" role="img" aria-label="Associations in memory: two Booking objects point to the same Court object" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Associations in memory: two Booking objects point to the same Court object</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="880" height="330" rx="12" fill="#FFFFFF"/>
+<rect x="30" y="40" width="210" height="100" rx="4" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="135.0" y="62" text-anchor="middle" font-size="13.5" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" text-decoration="underline">booking1 : Booking</text>
+<text x="42" y="86" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">user  = •</text>
+<text x="42" y="108" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">court = •</text>
+<text x="42" y="130" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">price = 14.40</text>
+<rect x="30" y="200" width="210" height="100" rx="4" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="135.0" y="222" text-anchor="middle" font-size="13.5" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" text-decoration="underline">booking2 : Booking</text>
+<text x="42" y="246" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">user  = •</text>
+<text x="42" y="268" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">court = •</text>
+<text x="42" y="290" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">price = 15.00</text>
+<rect x="600" y="20" width="240" height="78" rx="4" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="720.0" y="42" text-anchor="middle" font-size="13.5" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" text-decoration="underline">ana : Citizen</text>
+<text x="612" y="66" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">name = "Ana García"</text>
+<text x="612" y="88" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">resident = true</text>
+<rect x="600" y="125" width="240" height="78" rx="4" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="720.0" y="147" text-anchor="middle" font-size="13.5" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" text-decoration="underline">padel1 : Court</text>
+<text x="612" y="171" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">name = "Padel 1"</text>
+<text x="612" y="193" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">sport = PADEL</text>
+<rect x="600" y="230" width="240" height="78" rx="4" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="720.0" y="252" text-anchor="middle" font-size="13.5" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" text-decoration="underline">leo : Citizen</text>
+<text x="612" y="276" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">name = "Leo Martín"</text>
+<text x="612" y="298" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">resident = false</text>
+<path d="M150,80 C300,80 450,55 597,55" fill="none" stroke="#6A1B9A" stroke-width="2.5" marker-end="url(#arrP)"/>
+<path d="M150,102 C330,102 450,160 597,160" fill="none" stroke="#2E7D32" stroke-width="2.5" marker-end="url(#arrG)"/>
+<path d="M150,262 C330,262 450,175 597,175" fill="none" stroke="#2E7D32" stroke-width="2.5" marker-end="url(#arrG)"/>
+<path d="M150,240 C300,240 450,265 597,265" fill="none" stroke="#6A1B9A" stroke-width="2.5" marker-end="url(#arrP)"/>
+<text x="420" y="318" text-anchor="middle" font-size="13" fill="#616161" font-style="italic">padel1 exists only once: both bookings share it.</text>
+</svg>

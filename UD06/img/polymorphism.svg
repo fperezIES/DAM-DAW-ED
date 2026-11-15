@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-label="Polymorphism: the compiler checks the declared type of the variable; at runtime the JVM runs the method of the real object" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Polymorphism: the compiler checks the declared type of the variable; at runtime the JVM runs the method of the real object</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="880" height="360" rx="12" fill="#FFFFFF"/>
+<text x="30" y="40" text-anchor="start" font-size="15" fill="#212121" font-family="Roboto Mono, Consolas, monospace">User user = new Citizen("Ana", "ana@example.com", true);</text>
+<text x="30" y="68" text-anchor="start" font-size="15" fill="#212121" font-family="Roboto Mono, Consolas, monospace">double d = user.getDiscount();</text>
+<rect x="40" y="120" width="150" height="70" rx="6" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="115" y="150" text-anchor="middle" font-size="17" fill="#6A1B9A" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">user</text>
+<text x="115" y="175" text-anchor="middle" font-size="12" fill="#212121">declared type: User</text>
+<rect x="300" y="100" width="230" height="200" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="415" y="125" text-anchor="middle" font-size="14" fill="#2E7D32" font-weight="bold">real object: Citizen</text>
+<rect x="315" y="140" width="200" height="70" rx="4" fill="#F5F5F5" stroke="#616161" stroke-width="2"/>
+<text x="415" y="162" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">inherited from User</text>
+<text x="415" y="184" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">name, email</text>
+<rect x="315" y="220" width="200" height="65" rx="4" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="415" y="242" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">own of Citizen</text>
+<text x="415" y="264" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">resident = true</text>
+<path d="M190,155 L297,155" fill="none" stroke="#6A1B9A" stroke-width="2.5" marker-end="url(#arrP)"/>
+<rect x="600" y="90" width="260" height="90" rx="8" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="730" y="115" text-anchor="middle" font-size="15" fill="#0277BD" font-weight="bold">1. Compiling</text>
+<text x="730" y="140" text-anchor="middle" font-size="13" fill="#212121">Does User have</text>
+<text x="730" y="160" text-anchor="middle" font-size="13" fill="#212121">getDiscount()? ✔</text>
+<rect x="600" y="210" width="260" height="110" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="730" y="235" text-anchor="middle" font-size="15" fill="#EF6C00" font-weight="bold">2. Running</text>
+<text x="730" y="260" text-anchor="middle" font-size="13" fill="#212121">Which getDiscount()?</text>
+<text x="730" y="280" text-anchor="middle" font-size="13" fill="#212121">The one of the real object:</text>
+<text x="730" y="302" text-anchor="middle" font-size="13" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">Citizen → 0.20</text>
+<path d="M115,120 C115,85 560,85 597,125" fill="none" stroke="#0277BD" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrB)"/>
+<path d="M530,255 L597,262" fill="none" stroke="#EF6C00" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrO)"/>
+</svg>

@@ -117,6 +117,16 @@ body.reveal-viewport {
   --title-bg: linear-gradient(135deg, #14653A 0%, #25A162 60%, #DC524A 100%);
 }
 
+/* JavaFX (UD09): el azul y el naranja del logotipo de OpenJFX */
+.reveal .slides section.title-slide.javafx {
+  --title-bg: linear-gradient(135deg, #0F3D6E 0%, #2A6DB5 60%, #F07A22 100%);
+}
+
+/* Mockito (UD10): el verde de su logotipo */
+.reveal .slides section.title-slide.mockito {
+  --title-bg: linear-gradient(135deg, #2F5D1E 0%, #5C9A2E 60%, #9BC53D 100%);
+}
+
 /* Diagramas UML (UD05): cada tipo tiene su color, el mismo que en los SVG de la unidad */
 .reveal .slides section.title-slide.uml-usecase {
   --title-bg: linear-gradient(135deg, #01579B 0%, #0288D1 100%);
@@ -394,6 +404,15 @@ body.reveal-viewport {
   height: 1.5em;
   vertical-align: middle;
   color: var(--md-primary-fg-color);
+}
+
+/* Logotipo de OpenAI: solo en sus versiones oficiales, negra o blanca (sus normas prohíben colorearlo) */
+.md-typeset .twemoji.card-icon.logo-openai {
+  color: #000000;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .twemoji.card-icon.logo-openai {
+  color: #FFFFFF;
 }
 
 .md-typeset .twemoji.card-icon svg {

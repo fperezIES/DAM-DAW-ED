@@ -185,7 +185,7 @@ h6 {
 [data-md-color-scheme="slate"] .md-typeset .twemoji.logo-github { color: #E6EDF3; }
 [data-md-color-scheme="slate"] .md-typeset .twemoji.logo-jira { color: #4C9AFF; }
 [data-md-color-scheme="slate"] .md-typeset .twemoji.logo-copilot { color: #E6EDF3; }
-[data-md-color-scheme="slate"] .md-typeset .twemoji.logo-openai { color: #E6EDF3; }
+[data-md-color-scheme="slate"] .md-typeset .twemoji.logo-openai { color: #FFFFFF; } /* las dos versiones oficiales: negra y blanca */
 
 .md-typeset .twemoji.ide-logo {
   float: right;

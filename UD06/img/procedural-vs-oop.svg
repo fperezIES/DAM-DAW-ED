@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" role="img" aria-label="Without objects, every function uses every array; with objects, each object keeps its data and methods together and objects call each other" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Without objects, every function uses every array; with objects, each object keeps its data and methods together and objects call each other</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="370" rx="12" fill="#FFFFFF"/>
+<text x="215" y="40" text-anchor="middle" font-size="17" fill="#C62828" font-weight="bold">Without objects</text>
+<rect x="20" y="60" width="390" height="290" rx="10" fill="#F5F5F5" stroke="#616161" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="40" y="85" width="150" height="40" rx="4" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="115" y="111" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">courtNames[]</text>
+<rect x="40" y="150" width="150" height="40" rx="4" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="115" y="176" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">courtSports[]</text>
+<rect x="40" y="215" width="150" height="40" rx="4" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="115" y="241" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">courtOpen[]</text>
+<rect x="40" y="280" width="150" height="40" rx="4" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="115" y="306" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">courtOutdoor[]</text>
+<rect x="250" y="85" width="140" height="40" rx="20" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="320" y="111" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">price(...)</text>
+<rect x="250" y="150" width="140" height="40" rx="20" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="320" y="176" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">close(...)</text>
+<rect x="250" y="215" width="140" height="40" rx="20" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="320" y="241" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">book(...)</text>
+<rect x="250" y="280" width="140" height="40" rx="20" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="320" y="306" text-anchor="middle" font-size="13" fill="#212121" font-family="Roboto Mono, Consolas, monospace">show(...)</text>
+<line x1="250" y1="105" x2="190" y2="105" stroke="#C62828" stroke-width="1.2"/>
+<line x1="250" y1="105" x2="190" y2="170" stroke="#C62828" stroke-width="1.2"/>
+<line x1="250" y1="105" x2="190" y2="300" stroke="#C62828" stroke-width="1.2"/>
+<line x1="250" y1="170" x2="190" y2="105" stroke="#C62828" stroke-width="1.2"/>
+<line x1="250" y1="170" x2="190" y2="235" stroke="#C62828" stroke-width="1.2"/>
+<line x1="250" y1="170" x2="190" y2="300" stroke="#C62828" stroke-width="1.2"/>
+<line x1="250" y1="235" x2="190" y2="170" stroke="#C62828" stroke-width="1.2"/>
+<line x1="250" y1="235" x2="190" y2="235" stroke="#C62828" stroke-width="1.2"/>
+<line x1="250" y1="300" x2="190" y2="105" stroke="#C62828" stroke-width="1.2"/>
+<line x1="250" y1="300" x2="190" y2="170" stroke="#C62828" stroke-width="1.2"/>
+<line x1="250" y1="300" x2="190" y2="300" stroke="#C62828" stroke-width="1.2"/>
+<text x="215" y="343" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">Data in one place, logic in another</text>
+<text x="680" y="40" text-anchor="middle" font-size="17" fill="#2E7D32" font-weight="bold">With objects</text>
+<rect x="470" y="60" width="410" height="290" rx="10" fill="#F5F5F5" stroke="#616161" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="490" y="85" width="170" height="105" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="575" y="107" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">BookingService</text>
+<line x1="490" y1="117" x2="660" y2="117" stroke="#2E7D32" stroke-width="1.5"/>
+<text x="502" y="137" text-anchor="start" font-size="12" fill="#616161" font-family="Roboto Mono, Consolas, monospace">bookings</text>
+<line x1="490" y1="147" x2="660" y2="147" stroke="#2E7D32" stroke-width="1.5"/>
+<text x="502" y="169" text-anchor="start" font-size="12" fill="#212121" font-family="Roboto Mono, Consolas, monospace">book()</text>
+<rect x="690" y="85" width="170" height="105" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="775" y="107" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">Court</text>
+<line x1="690" y1="117" x2="860" y2="117" stroke="#2E7D32" stroke-width="1.5"/>
+<text x="702" y="137" text-anchor="start" font-size="12" fill="#616161" font-family="Roboto Mono, Consolas, monospace">name, sport, open</text>
+<line x1="690" y1="147" x2="860" y2="147" stroke="#2E7D32" stroke-width="1.5"/>
+<text x="702" y="169" text-anchor="start" font-size="12" fill="#212121" font-family="Roboto Mono, Consolas, monospace">isOpen(), close()</text>
+<rect x="590" y="225" width="170" height="105" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="675" y="247" text-anchor="middle" font-size="14" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">User</text>
+<line x1="590" y1="257" x2="760" y2="257" stroke="#2E7D32" stroke-width="1.5"/>
+<text x="602" y="277" text-anchor="start" font-size="12" fill="#616161" font-family="Roboto Mono, Consolas, monospace">name, email</text>
+<line x1="590" y1="287" x2="760" y2="287" stroke="#2E7D32" stroke-width="1.5"/>
+<text x="602" y="309" text-anchor="start" font-size="12" fill="#212121" font-family="Roboto Mono, Consolas, monospace">getDiscount()</text>
+<path d="M660,135 L687,135" fill="none" stroke="#2E7D32" stroke-width="2.5" marker-end="url(#arrG)"/>
+<path d="M575,190 C575,230 590,260 587,265" fill="none" stroke="#2E7D32" stroke-width="2.5" marker-end="url(#arrG)"/>
+<text x="680" y="343" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">Each object: its data + its methods</text>
+</svg>
