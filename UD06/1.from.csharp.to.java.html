@@ -2319,6 +2319,7 @@
 </tr>
 </tbody>
 </table>
+<p><code>%.2f</code> writes the number with 2 decimals, <strong>rounded</strong>: <code>2.678</code> is written as <code>2.68</code>, and <code>12.0</code> as <code>12.00</code>.</p>
 <p>A number between <code>%</code> and the letter is the <strong>width</strong>: the minimum number of characters. Java fills the empty part with spaces, or with zeros if the width starts with <code>0</code>. It is useful to align columns (<code>␣</code> is a space):</p>
 <table>
 <thead>
@@ -2347,7 +2348,7 @@
 <tr>
 <td><code>$"{x,8:F2}"</code></td>
 <td><code>"%8.2f".formatted(x)</code></td>
-<td><code>"␣␣␣14.40"</code>: width 8, 2 decimals</td>
+<td><code>"␣␣␣14.40"</code>: 8 characters in total (the point and the decimals count), 2 decimals</td>
 </tr>
 </tbody>
 </table>
@@ -2464,6 +2465,7 @@
 </span><span id="__span-29-10"><a id="__codelineno-29-10" name="__codelineno-29-10" href="#__codelineno-29-10"></a><span class="n">Arrays</span><span class="p">.</span><span class="na">sort</span><span class="p">(</span><span class="n">marks</span><span class="p">);</span><span class="w">                         </span><span class="c1">// sorts the array</span>
 </span></code></pre></div>
 <p><code>Arrays</code> is a class of the package <code>java.util</code> with useful static methods (<code>toString</code>, <code>sort</code>, <code>fill</code>, <code>copyOf</code>…). You must import it at the beginning of the file: <code>import java.util.Arrays;</code>.</p>
+<p>Do not print an array directly: <code>System.out.println(hours)</code> writes something like <code>[I@6d06d69c</code> (the type and an identifier of the object), not the values. Use <code>Arrays.toString(hours)</code>.</p>
 <div class="admonition warning">
 <p class="admonition-title"><code>length</code>, <code>length()</code> or <code>size()</code>?</p>
 <p>Three ways to ask for the size, a classic trap:</p>
