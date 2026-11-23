@@ -1893,7 +1893,7 @@
         Deactivated --&gt; Active : reactivate
     }
     Registered --&gt; [*] : delete</code></pre>
-<p>The composite state <em>Registered</em> groups the four states of an existing account, so a single <em>delete</em> transition works from any of them. To count the failed attempts, you could add a <strong>self-transition</strong> on <em>Active</em>: <code>failed login [attempts &lt; 3] / attempts++</code>.</p>
+<p>The composite state <em>Registered</em> groups the four states of an existing account, so a single <em>delete</em> transition works from any of them. To count the failed attempts, you could add a <strong>self-transition</strong> on <em>Active</em> (an arrow that leaves the state and comes back to it): <code>failed login [attempts &lt; 3] / attempts++</code>.</p>
 </details>
 <div class="admonition question">
 <p class="admonition-title">Exercise 4</p>
