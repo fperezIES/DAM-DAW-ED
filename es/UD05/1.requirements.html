@@ -1,0 +1,2535 @@
+<!DOCTYPE html><html lang="es" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/es/UD05/1.requirements.html">
+      
+      
+        <link rel="prev" href="index.html">
+      
+      
+        <link rel="next" href="2.uml.introduction.html">
+      
+      
+        
+          <link rel="alternate" href="../../UD05/1.requirements.html" hreflang="en">
+        
+          <link rel="alternate" href="1.requirements.html" hreflang="es">
+        
+      
+      
+      <link rel="icon" href="../../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>1. Requisitos - Entornos de Desarrollo</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#1-requisitos" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../index.html" title="Entornos de Desarrollo" class="md-header__button md-logo" aria-label="Entornos de Desarrollo" data-md-component="logo">
+      
+  <img src="../../img/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Entornos de Desarrollo
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              1. Requisitos
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Seleccionar idioma">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"></path></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../UD05/1.requirements.html" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="1.requirements.html" hreflang="es" class="md-select__link">
+              Español
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Entornos de Desarrollo" class="md-nav__button md-logo" aria-label="Entornos de Desarrollo" data-md-component="logo">
+      
+  <img src="../../img/logo.svg" alt="logo">
+
+    </a>
+    Entornos de Desarrollo
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entornos de Desarrollo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD01/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD01. Programas y compiladores
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD01. Programas y compiladores
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD01/1.software.and.languages.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Software, lenguajes y compiladores
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD01/2.first.steps.java.c.python.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Primeros pasos con Java, C y Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD02/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD02. IDE
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD02. IDE
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/1.ide.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Entornos de desarrollo integrados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/2.vscode.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Visual Studio Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/3.intellij.idea.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. IntelliJ IDEA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/4.other.ides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Otros IDE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD02
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD03/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD03. Ciclo de vida y metodologías
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD03. Ciclo de vida y metodologías
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/1.software.life.cycle.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Ciclo de vida del software
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/2.traditional.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Metodologías tradicionales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/3.agile.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Metodologías ágiles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/4.scrum.and.kanban.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Scrum y Kanban
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/5.agile.tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Herramientas ágiles de gestión de proyectos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD03
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD04/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD04. Git y GitHub
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD04. Git y GitHub
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/1.version.control.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Control de versiones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/2.git.basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Fundamentos de Git
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/3.github.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Repositorios remotos y GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/4.git.branches.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Ramas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/5.github.collaboration.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Colaborar en GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/6.git.in.the.ide.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Git en el IDE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD04
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked="">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD05. Requisitos y UML
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD05. Requisitos y UML
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Requisitos
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="1.requirements.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Requisitos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-starting-a-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Empezar un proyecto
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Empezar un proyecto">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-where-does-a-project-come-from" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1. ¿De dónde sale un proyecto?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-stakeholders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2. Interesados
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-the-project-manager" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3. El jefe de proyecto
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-gathering-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Obtener los requisitos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Obtener los requisitos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-techniques" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. Técnicas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-interviews" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2. Entrevistas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-types-of-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Tipos de requisitos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-writing-good-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Redactar buenos requisitos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-the-requirements-specification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. La especificación de requisitos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Referencias
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="2.uml.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Introducción a UML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="3.use.case.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Diagramas de casos de uso
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="4.activity.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Diagramas de actividad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="5.state.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Diagramas de máquina de estados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="6.class.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Diagramas de clases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="7.sequence.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Diagramas de secuencia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD05
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD06/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD06. Java, del diseño al código
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD06. Java, del diseño al código
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/1.from.csharp.to.java.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. De C# a Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/2.object.oriented.programming.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Programación orientada a objetos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/3.java.projects.with.maven.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Proyectos Java con Maven
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/4.classes.from.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. De los diagramas de clases a las clases Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/5.enums.records.and.associations.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Enumeraciones, records y asociaciones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/6.inheritance.and.interfaces.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Herencia, interfaces y polimorfismo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD06
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="1-requisitos">1. Requisitos<a class="headerlink" href="#1-requisitos" title="Permanent link">¶</a></h1>
+<p>La mayoría de los proyectos de software que fracasan no lo hacen por un mal código, sino porque el equipo construyó algo que el cliente no necesitaba. Antes de diseñar o programar, tienes que entender <strong>qué</strong> tiene que hacer el sistema. En esta página aprenderás a obtener esa información del cliente y a ponerla por escrito como <strong>requisitos</strong>.</p>
+<h2 id="1-starting-a-project">1. Empezar un proyecto<a class="headerlink" href="#1-starting-a-project" title="Permanent link">¶</a></h2>
+<h3 id="11-where-does-a-project-come-from">1.1. ¿De dónde sale un proyecto?<a class="headerlink" href="#11-where-does-a-project-come-from" title="Permanent link">¶</a></h3>
+<ul>
+<li><strong>Cliente externo</strong>: otra empresa u organización encarga el software. La empresa de desarrollo actúa como <strong>proveedor</strong>, y el proyecto tiene que ser rentable para las dos.</li>
+<li><strong>Proyecto interno</strong>: la empresa desarrolla software para sí misma o para venderlo después (un producto). La empresa es su propio cliente, así que tiene que decidir con cuidado si el proyecto merece la inversión.</li>
+</ul>
+<p>En los dos casos, el primer paso es entender el producto y comprobar que es <strong>viable</strong>: técnicamente posible, con un coste y un plazo aceptables.</p>
+<h3 id="12-stakeholders">1.2. Interesados<a class="headerlink" href="#12-stakeholders" title="Permanent link">¶</a></h3>
+<p>Un <strong>interesado</strong> (<em>stakeholder</em>) es cualquier persona o grupo afectado por el sistema o interesado en él:</p>
+<ul>
+<li>El <strong>cliente</strong>, que paga el proyecto.</li>
+<li>Los <strong>usuarios</strong>, que usarán la aplicación todos los días. A menudo son personas distintas del cliente.</li>
+<li>El <strong>equipo de desarrollo</strong>: analistas, desarrolladores, <em>testers</em>, el jefe de proyecto…</li>
+<li>Otros: administradores de sistemas, el departamento jurídico, organismos reguladores…</li>
+</ul>
+<p>Cada interesado tiene necesidades distintas, y algunas pueden estar en conflicto. Parte del trabajo consiste en encontrar un equilibrio.</p>
+<h3 id="13-the-project-manager">1.3. El jefe de proyecto<a class="headerlink" href="#13-the-project-manager" title="Permanent link">¶</a></h3>
+<p>El <strong>jefe de proyecto</strong> (<em>project manager</em>) es un profesional con experiencia que dirige el proyecto. Un buen jefe de proyecto conoce el sector del cliente y tiene grandes habilidades de comunicación y de gestión de equipos. Entre sus tareas están:</p>
+<ul>
+<li>Identificar los <strong>riesgos</strong> del proyecto.</li>
+<li>Planificar el <strong>presupuesto</strong>, el <strong>calendario</strong> y las <strong>tareas</strong> de cada persona.</li>
+<li>Asegurarse de que el equipo se comunica bien.</li>
+<li>Decidir cómo y cuándo se comunica el equipo con el cliente.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">En los equipos ágiles</p>
+<p>En Scrum no hay jefe de proyecto: el <strong>Product Owner</strong> representa al cliente y decide las prioridades, y el <strong>Scrum Master</strong> ayuda al equipo a trabajar bien (UD03).</p>
+</div>
+<h2 id="2-gathering-requirements">2. Obtener los requisitos<a class="headerlink" href="#2-gathering-requirements" title="Permanent link">¶</a></h2>
+<p>El <strong>análisis de requisitos</strong> (o <em>ingeniería de requisitos</em>) es la primera etapa del desarrollo. La comunicación con el cliente es la clave, y tiene dos problemas típicos:</p>
+<ul>
+<li>Los desarrolladores no entienden el negocio del cliente.</li>
+<li>El cliente no sabe qué información necesitan los desarrolladores, ni qué es técnicamente posible.</li>
+</ul>
+<figure>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../UD05/img/tree-swing.svg" data-desc-position="bottom"><img alt="Cuatro dibujos de un columpio colgado de un árbol: el cliente explicó tres asientos, el analista entendió un asiento atravesado por el tronco, el desarrollador construyó un asiento en el suelo y el cliente necesitaba un simple neumático" src="../../UD05/img/tree-swing.svg"></a></p>
+<figcaption>
+<p>Cada persona entiende la misma petición de una forma distinta. Es una versión de una viñeta clásica de la ingeniería del software, conocida como <em>el columpio</em> (<em>tree swing</em>).</p>
+</figcaption>
+</figure>
+<p>Para reducir estos problemas, el analista tiene que encontrar fuentes de información fiables dentro de la organización del cliente, hacer las preguntas adecuadas, poner por escrito los requisitos y <strong>comprobarlos con el cliente</strong>.</p>
+<h3 id="21-techniques">2.1. Técnicas<a class="headerlink" href="#21-techniques" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Técnica</th>
+<th>Cómo funciona</th>
+<th>Cuándo es útil</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Entrevistas</strong></td>
+<td>Conversaciones estructuradas con el cliente y los usuarios.</td>
+<td>Casi siempre. La técnica más habitual.</td>
+</tr>
+<tr>
+<td><strong><abbr title="Joint Application Development">JAD</abbr></strong> (<em>Joint Application Development</em>)</td>
+<td>Talleres de varios días en los que el cliente y los desarrolladores definen juntos el producto.</td>
+<td>Proyectos grandes en los que participan varios departamentos.</td>
+</tr>
+<tr>
+<td><strong>Observación</strong></td>
+<td>El analista observa cómo trabaja la gente.</td>
+<td>Para entender los procesos reales, que a menudo son distintos de lo que la gente explica.</td>
+</tr>
+<tr>
+<td><strong>Estudio de documentos</strong></td>
+<td>Leer los formularios, informes, manuales y normativas de la organización.</td>
+<td>Para entender los datos, las reglas y los requisitos legales.</td>
+</tr>
+<tr>
+<td><strong>Cuestionarios</strong></td>
+<td>Preguntas escritas que se envían a muchas personas.</td>
+<td>Muchos usuarios o usuarios en lugares distintos.</td>
+</tr>
+<tr>
+<td><strong>Tormenta de ideas</strong> (<em>brainstorming</em>)</td>
+<td>Un grupo propone ideas libremente, sin juzgarlas.</td>
+<td>Productos nuevos, cuando los requisitos no están claros.</td>
+</tr>
+<tr>
+<td><strong>Prototipos</strong></td>
+<td>Bocetos o maquetas sencillas de las pantallas que se enseñan a los usuarios.</td>
+<td>Para validar ideas antes de desarrollarlas. Herramientas: Figma, Penpot, papel.</td>
+</tr>
+</tbody>
+</table>
+<p>Estas técnicas se complementan: un proyecto suele combinar varias.</p>
+<h3 id="22-interviews">2.2. Entrevistas<a class="headerlink" href="#22-interviews" title="Permanent link">¶</a></h3>
+<p>Una entrevista no es solo una conversación: su estructura determina la calidad de la información que se obtiene. Tiene tres etapas:</p>
+<figure>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../UD05/img/interview-stages.svg" data-desc-position="bottom"><img alt="Las tres etapas de una entrevista: preparación, la entrevista, que va de las preguntas abiertas a las cerradas como un embudo, y análisis" src="../../UD05/img/interview-stages.svg"></a></p>
+<figcaption>
+<p>La entrevista va de lo general a lo concreto, como un embudo: primero preguntas abiertas y después preguntas cerradas.</p>
+</figcaption>
+</figure>
+<ol>
+<li><strong>Preparación</strong>: estudia la organización del cliente, decide a quién entrevistar (normalmente de los directivos a los empleados), prepara las preguntas y acuerda el día y la hora.</li>
+<li><strong>Entrevista</strong>:<ul>
+<li><strong>Introducción</strong>: preséntate, explica el objetivo de la entrevista y cómo se va a desarrollar.</li>
+<li><strong>Desarrollo</strong>: empieza con <strong>preguntas abiertas</strong> y generales (<em>«¿Cómo gestionáis ahora los pedidos?»</em>) y sigue con <strong>preguntas cerradas</strong>, más concretas (<em>«¿Cuántos pedidos recibís al día?»</em>). Adapta tu lenguaje a la persona y evita los términos técnicos con usuarios no técnicos. Repite las respuestas con tus propias palabras para comprobar que las has entendido.</li>
+<li><strong>Cierre</strong>: resume los puntos principales, da las gracias a la persona y deja la puerta abierta a otra reunión.</li>
+</ul>
+</li>
+<li><strong>Análisis</strong>: escribe un informe con la información obtenida y envíaselo a la persona entrevistada para que lo confirme.</li>
+</ol>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 1</p>
+<p>Indica si estas afirmaciones son verdaderas o falsas y explica por qué:</p>
+<ol>
+<li>Las entrevistas son siempre la mejor técnica para obtener requisitos.</li>
+<li><abbr title="Joint Application Development">JAD</abbr> es una técnica rápida para proyectos con varios departamentos.</li>
+<li>Los cuestionarios son útiles cuando los usuarios están en ciudades distintas.</li>
+<li>Solo con la observación y los documentos puedes escribir una especificación de requisitos completa.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 1</summary>
+<ol>
+<li><strong>Falsa</strong> (o en parte verdadera). Las entrevistas son la técnica más usada y funcionan en casi todos los proyectos, pero la mejor técnica depende del proyecto, y normalmente se combinan con otras.</li>
+<li><strong>Falsa</strong> (o en parte verdadera). <abbr title="Joint Application Development">JAD</abbr> es adecuada cuando participan varios departamentos, pero no es rápida: los talleres pueden durar varios días.</li>
+<li><strong>Verdadera</strong>. Los cuestionarios llegan con poco esfuerzo a muchas personas en lugares distintos.</li>
+<li><strong>Falsa</strong>. Sin hablar con las personas de la organización, se te escaparán necesidades, prioridades y excepciones que no están escritas en ninguna parte.</li>
+</ol>
+</details>
+<h2 id="3-types-of-requirements">3. Tipos de requisitos<a class="headerlink" href="#3-types-of-requirements" title="Permanent link">¶</a></h2>
+<p>Un <strong>requisito</strong> es una condición o capacidad que debe tener el sistema para resolver un problema o alcanzar un objetivo.</p>
+<figure>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../UD05/img/requirement-types.svg" data-desc-position="bottom"><img alt="Tres tipos de requisitos: funcionales, qué debe hacer el sistema; no funcionales, con qué calidad; y de sistema, sobre qué se ejecuta. Debajo, las siete categorías de requisitos no funcionales" src="../../UD05/img/requirement-types.svg"></a></p>
+<figcaption>
+<p>Los tres tipos de requisitos y las categorías de los no funcionales.</p>
+</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Qué describe</th>
+<th>Ejemplos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Funcionales</strong></td>
+<td><strong>Qué</strong> debe hacer el sistema: funciones, entradas, salidas, datos que guarda, comportamiento en cada situación.</td>
+<td><em>Los usuarios deben iniciar sesión con su correo y su contraseña.</em> <em>El sistema enviará un correo cuando se envíe un pedido.</em></td>
+</tr>
+<tr>
+<td><strong>No funcionales</strong></td>
+<td><strong>Con qué calidad</strong> debe hacerlo: calidad y restricciones.</td>
+<td><em>La búsqueda debe responder en menos de 2 segundos.</em> <em>Las contraseñas deben guardarse cifradas.</em></td>
+</tr>
+<tr>
+<td><strong>De sistema</strong> (o <em>técnicos</em>)</td>
+<td>El hardware, el software y la infraestructura necesarios para instalar y ejecutar la aplicación.</td>
+<td><em>Un servidor de bases de datos MySQL 8.</em> <em>Dos servidores web con un balanceador de carga.</em></td>
+</tr>
+</tbody>
+</table>
+<p>Los requisitos no funcionales se agrupan en categorías:</p>
+<table>
+<thead>
+<tr>
+<th>Categoría</th>
+<th>Pregunta que responde</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Rendimiento</strong></td>
+<td>¿Con qué rapidez? ¿Cuántos usuarios?</td>
+<td><em>El sistema debe admitir 500 usuarios simultáneos.</em></td>
+</tr>
+<tr>
+<td><strong>Seguridad</strong></td>
+<td>¿Quién puede hacer qué? ¿Cómo se protegen los datos?</td>
+<td><em>Solo los administradores pueden borrar usuarios.</em></td>
+</tr>
+<tr>
+<td><strong>Usabilidad</strong></td>
+<td>¿Es fácil de aprender y de usar?</td>
+<td><em>Un usuario nuevo debe poder hacer un pedido sin ayuda.</em></td>
+</tr>
+<tr>
+<td><strong>Disponibilidad y fiabilidad</strong></td>
+<td>¿Con qué frecuencia puede fallar?</td>
+<td><em>El servicio debe estar disponible el 99,9 % del tiempo.</em></td>
+</tr>
+<tr>
+<td><strong>Portabilidad</strong></td>
+<td>¿Dónde puede ejecutarse?</td>
+<td><em>La web debe funcionar en las últimas versiones de Chrome, Firefox y Safari.</em></td>
+</tr>
+<tr>
+<td><strong>Mantenibilidad</strong></td>
+<td>¿Es fácil de cambiar?</td>
+<td><em>El código debe seguir la guía de estilo de la empresa.</em></td>
+</tr>
+<tr>
+<td><strong>Legales</strong></td>
+<td>¿Qué leyes se aplican?</td>
+<td><em>Los datos personales deben tratarse conforme al RGPD.</em></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Usabilidad y accesibilidad</p>
+<p>Para diseñar una aplicación usable tienes que saber quiénes son los usuarios: su experiencia con los ordenadores, su entorno de trabajo y sus necesidades (por ejemplo, personas con discapacidad visual o motora). En Europa, la ley obliga a muchos servicios públicos y privados a ser <strong>accesibles</strong>.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 2</p>
+<p>Clasifica cada requisito como funcional, no funcional o de sistema:</p>
+<ol>
+<li>La aplicación debe guardar los datos antes de cerrarse.</li>
+<li>El servidor de bases de datos debe estar en un ordenador aparte.</li>
+<li>Si se pierde la conexión con el servidor, la aplicación debe mostrar un mensaje de error y cerrarse.</li>
+<li>El tiempo de respuesta no debe superar los 10 milisegundos.</li>
+<li>La conexión debe tener ancho de banda suficiente para emitir vídeo en tiempo real.</li>
+<li>El sistema debe validar el nombre, el <abbr title="Documento Nacional de Identidad (Spanish national identity card)">DNI</abbr> y el teléfono que introduce el usuario.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 2</summary>
+<ol>
+<li>Funcional.</li>
+<li>De sistema.</li>
+<li>Funcional.</li>
+<li>No funcional (rendimiento).</li>
+<li>De sistema (una conexión de red) y no funcional (el ancho de banda necesario para el vídeo en tiempo real).</li>
+<li>Funcional.</li>
+</ol>
+</details>
+<h2 id="4-writing-good-requirements">4. Redactar buenos requisitos<a class="headerlink" href="#4-writing-good-requirements" title="Permanent link">¶</a></h2>
+<p>Un requisito que se puede entender de dos formas se implementará de la forma equivocada. Los buenos requisitos son:</p>
+<table>
+<thead>
+<tr>
+<th>Cualidad</th>
+<th>Significado</th>
+<th>❌ Mal</th>
+<th>✅ Bien</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Claro</strong></td>
+<td>Una sola interpretación.</td>
+<td><em>El sistema debe ser rápido.</em></td>
+<td><em>Los resultados de la búsqueda deben aparecer en menos de 2 segundos.</em></td>
+</tr>
+<tr>
+<td><strong>Verificable</strong></td>
+<td>Se puede probar.</td>
+<td><em>La interfaz debe ser fácil de usar.</em></td>
+<td><em>El 90 % de los usuarios nuevos debe completar una compra en menos de 3 minutos sin ayuda.</em></td>
+</tr>
+<tr>
+<td><strong>Atómico</strong></td>
+<td>Un requisito por frase.</td>
+<td><em>Los usuarios pueden registrarse, iniciar sesión y cambiar su foto.</em></td>
+<td>Tres requisitos separados.</td>
+</tr>
+<tr>
+<td><strong>Necesario</strong></td>
+<td>Resuelve una necesidad real de un interesado.</td>
+<td><em>La aplicación tendrá modo oscuro</em> (nadie lo ha pedido).</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Viable</strong></td>
+<td>Es posible con el presupuesto y la tecnología.</td>
+<td><em>El sistema no fallará nunca.</em></td>
+<td><em>Disponibilidad del 99,5 % al mes.</em></td>
+</tr>
+</tbody>
+</table>
+<p>Cada requisito recibe un <strong>identificador</strong> para poder referirse a él desde el diseño, el código y las pruebas: <code>FR-01</code>, <code>FR-02</code>… para los requisitos funcionales (<em>functional requirements</em>), <code>NFR-01</code>… para los no funcionales y <code>SR-01</code>… para los de sistema. Seguir un requisito desde su origen hasta el código y las pruebas que lo comprueban se llama <strong>trazabilidad</strong>.</p>
+<p>Rara vez hay tiempo para construirlo todo a la vez, así que cada requisito recibe también una <strong>prioridad</strong>. Un método habitual es <strong>MoSCoW</strong>, por las iniciales de sus cuatro niveles:</p>
+<table>
+<thead>
+<tr>
+<th>Prioridad</th>
+<th>Significado</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Must</strong> (debe)</td>
+<td>Imprescindible: sin él, el sistema no sirve.</td>
+<td><em>Los clientes pueden pagar con tarjeta.</em></td>
+</tr>
+<tr>
+<td><strong>Should</strong> (debería)</td>
+<td>Importante, pero el sistema funciona sin él.</td>
+<td><em>Los clientes reciben un correo cuando se envía el pedido.</em></td>
+</tr>
+<tr>
+<td><strong>Could</strong> (podría)</td>
+<td>Deseable, solo si hay tiempo.</td>
+<td><em>Los clientes pueden guardar productos en una lista de deseos.</em></td>
+</tr>
+<tr>
+<td><strong>Won't</strong> (no ahora)</td>
+<td>Se acuerda dejarlo fuera esta vez.</td>
+<td><em>Pago con criptomonedas.</em></td>
+</tr>
+</tbody>
+</table>
+<p>Por último, un requisito verificable puede incluir su <strong>criterio de aceptación</strong>: la comprobación que demuestra que se cumple. Por ejemplo, <em><abbr title="Functional Requirement">FR</abbr>-07. Los clientes pueden cancelar un pedido hasta que se envía</em> tiene el criterio <em>intentar cancelar un pedido enviado muestra un error y el pedido no cambia</em>.</p>
+<figure>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../UD05/img/traceability.svg" data-desc-position="bottom"><img alt="Trazabilidad: el requisito FR-03 está enlazado con su diseño, su código y su prueba, en los dos sentidos" src="../../UD05/img/traceability.svg"></a></p>
+<figcaption>
+<p>La trazabilidad funciona en los dos sentidos: del requisito a las pruebas, y de una prueba que falla de vuelta al requisito.</p>
+</figcaption>
+</figure>
+<div class="admonition note">
+<p class="admonition-title">Requisitos e historias de usuario</p>
+<p>En los proyectos ágiles, los requisitos funcionales se suelen escribir como <strong>historias de usuario</strong> con criterios de aceptación (UD03): <em>Como cliente, quiero guardar productos en una lista de deseos para poder comprarlos más tarde.</em> Los requisitos no funcionales se suelen escribir como reglas generales que debe cumplir cada historia (forman parte de la <em>Definición de Terminado</em>).</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 3</p>
+<p>Reescribe estos requisitos para que sean claros y verificables. Inventa valores razonables cuando haga falta.</p>
+<ol>
+<li>La aplicación debe cargar rápido.</li>
+<li>El sistema debe admitir muchos usuarios.</li>
+<li>La web debe funcionar en los móviles.</li>
+<li>El sistema debe ser seguro.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 3</summary>
+<p>Posibles respuestas:</p>
+<ol>
+<li>La página de inicio debe cargarse por completo en menos de 3 segundos con una conexión 4G.</li>
+<li>El sistema debe admitir 1.000 usuarios simultáneos con un tiempo de respuesta inferior a 2 segundos.</li>
+<li>La web debe verse correctamente, sin desplazamiento horizontal, en pantallas a partir de 360 píxeles de ancho, en las dos últimas versiones de Chrome y Safari para móvil.</li>
+<li>Varios requisitos verificables: las contraseñas deben guardarse con una función <em>hash</em> segura; la sesión debe caducar tras 30 minutos de inactividad; tras 5 intentos fallidos de inicio de sesión, la cuenta debe bloquearse durante 15 minutos; toda la comunicación debe usar <abbr title="HyperText Transfer Protocol Secure">HTTPS</abbr>.</li>
+</ol>
+</details>
+<h2 id="5-the-requirements-specification">5. La especificación de requisitos<a class="headerlink" href="#5-the-requirements-specification" title="Permanent link">¶</a></h2>
+<p>Los requisitos se recogen en un documento llamado <strong>Especificación de Requisitos del Software</strong> (<strong>ERS</strong>, en inglés <em>Software Requirements Specification</em>, <strong><abbr title="Software Requirements Specification">SRS</abbr></strong>). Describe, con la mayor precisión posible, lo que hará el sistema, y es la referencia para el diseño, el desarrollo y las pruebas. A menudo también forma parte del contrato con el cliente.</p>
+<p>Una <abbr title="Software Requirements Specification">SRS</abbr> típica, basada en la norma <strong><abbr title="International Organization for Standardization">ISO</abbr>/<abbr title="International Electrotechnical Commission">IEC</abbr>/<abbr title="Institute of Electrical and Electronics Engineers">IEEE</abbr> 29148</strong> (que sustituyó a la clásica <abbr title="Institute of Electrical and Electronics Engineers">IEEE</abbr> 830), contiene:</p>
+<ol>
+<li><strong>Introducción</strong>: propósito del documento, alcance del sistema, definiciones y referencias.</li>
+<li><strong>Descripción general</strong>: contexto del producto, tipos de usuarios, restricciones generales, suposiciones.</li>
+<li><strong>Requisitos específicos</strong>: requisitos funcionales, requisitos no funcionales, interfaces con otros sistemas.</li>
+<li><strong>Apéndices</strong>: diagramas (como el diagrama de casos de uso que aprenderás pronto), glosario…</li>
+</ol>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 4</p>
+<p>Lee la siguiente descripción e identifica los requisitos funcionales, no funcionales y de sistema. Da un identificador a cada uno.</p>
+<p><em>Un blog tiene tres tipos de usuarios: administradores, editores y visitantes. Todos los usuarios deben iniciar sesión para usar la aplicación. Los administradores pueden dar de alta a otros usuarios, los editores pueden publicar entradas y los visitantes pueden comentarlas. La web recibirá muchas visitas cada día, así que debe tener una alta disponibilidad. Se usarán varios servidores para repartir la carga. Como los editores tienen poca experiencia, la interfaz debe ser sencilla. Todas las entradas y comentarios se guardarán en una base de datos MySQL con copias de seguridad diarias, y las contraseñas se guardarán cifradas.</em></p>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 4</summary>
+<table>
+<thead>
+<tr>
+<th>Funcionales</th>
+<th>No funcionales</th>
+<th>De sistema</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-01. Hay tres roles: administrador, editor y visitante.</td>
+<td><abbr title="Non-Functional Requirement">NFR</abbr>-01. Alta disponibilidad.</td>
+<td>SR-01. Varios servidores web con balanceo de carga.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-02. Todos los usuarios deben iniciar sesión.</td>
+<td><abbr title="Non-Functional Requirement">NFR</abbr>-02. Interfaz sencilla para editores sin experiencia.</td>
+<td>SR-02. Base de datos MySQL.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-03. Los administradores pueden dar de alta usuarios.</td>
+<td><abbr title="Non-Functional Requirement">NFR</abbr>-03. Copia de seguridad diaria de la base de datos.</td>
+<td>SR-03. Conexión a Internet.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-04. Los editores pueden publicar entradas.</td>
+<td><abbr title="Non-Functional Requirement">NFR</abbr>-04. Contraseñas guardadas cifradas.</td>
+<td></td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-05. Los visitantes pueden comentar las entradas.</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-06. Las entradas y los comentarios se guardan en la base de datos.</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Fíjate en que <abbr title="Non-Functional Requirement">NFR</abbr>-01 y <abbr title="Non-Functional Requirement">NFR</abbr>-02 no son verificables tal como están escritos. En una <abbr title="Software Requirements Specification">SRS</abbr> real pedirías al cliente valores precisos (por ejemplo, <em>disponibilidad del 99,9 %</em>).</p>
+</details>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 5</p>
+<p>Identifica los requisitos de este sistema y clasifícalos. ¿Qué información falta? Escribe tres preguntas que le harías al cliente en una entrevista.</p>
+<p><em>Una asociación cultural presta dos tipos de artículos: discos de música y libros. Los empleados deben poder añadir artículos nuevos de los dos tipos. Los usuarios inician sesión con un nombre de usuario y una contraseña y pueden buscar artículos por tipo (disco o libro) y/o por título. Los usuarios pueden pedir los artículos que estén disponibles, con un máximo de 5 artículos prestados a la vez. La asociación está en un pueblo pequeño y no espera muchos usuarios a la vez, así que bastan un ordenador y una base de datos pequeña. Si un usuario olvida la contraseña, el sistema se la enviará al correo con el que se registró.</em></p>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 5</summary>
+<table>
+<thead>
+<tr>
+<th>Funcionales</th>
+<th>No funcionales</th>
+<th>De sistema</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-01. Los empleados pueden añadir discos y libros.</td>
+<td><abbr title="Non-Functional Requirement">NFR</abbr>-01. Pocos usuarios simultáneos.</td>
+<td>SR-01. Un ordenador.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-02. Los usuarios inician sesión con nombre de usuario y contraseña.</td>
+<td><abbr title="Non-Functional Requirement">NFR</abbr>-02. La aplicación debería ser fácil de usar (no se dice, pero los usuarios son el público en general).</td>
+<td>SR-02. Una base de datos pequeña.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-03. Los usuarios pueden buscar artículos por tipo y/o por título.</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-04. Los usuarios pueden pedir artículos disponibles.</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-05. Máximo de 5 artículos prestados por usuario.</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-06. Recuperación de la contraseña por correo.</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><abbr title="Functional Requirement">FR</abbr>-06 tiene un problema de seguridad: si el sistema puede enviar la contraseña, es que la guarda de forma recuperable. Es mejor enviar un enlace para <strong>restablecer</strong> la contraseña, y guardar las contraseñas con un <em>hash</em> seguro (un nuevo requisito no funcional).</p>
+<p>Posibles preguntas: <em>¿Cuánto dura un préstamo? ¿Qué pasa si un usuario devuelve un artículo tarde? ¿Qué datos guardáis de cada libro y de cada disco? ¿Pueden los usuarios reservar artículos que están prestados? ¿Quién da de alta a los usuarios nuevos?</em></p>
+</details>
+<h2 id="6-references">6. Referencias<a class="headerlink" href="#6-references" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://www.iso.org/standard/72089.html"><abbr title="International Organization for Standardization">ISO</abbr>/<abbr title="International Electrotechnical Commission">IEC</abbr>/<abbr title="Institute of Electrical and Electronics Engineers">IEEE</abbr> 29148: Requirements engineering</a> (<abbr title="International Organization for Standardization">ISO</abbr>).</li>
+<li><a href="https://www.altexsoft.com/blog/non-functional-requirements/">Functional vs non-functional requirements</a> (AltexSoft).</li>
+<li><a href="https://es.wikipedia.org/wiki/Ingenier%C3%ADa_de_requisitos">Ingeniería de requisitos</a> (Wikipedia en castellano).</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie">
+        
+          
+          <a href="index.html" class="md-footer__link md-footer__link--prev" aria-label="Anterior: UD05. Requisitos y diagramas UML">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                UD05. Requisitos y diagramas UML
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="2.uml.introduction.html" class="md-footer__link md-footer__link--next" aria-label="Siguiente: 2. Introducción a UML">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Siguiente
+              </span>
+              <div class="md-ellipsis">
+                2. Introducción a UML
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2026-2027 Francisco Pérez
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.top", "navigation.tracking", "toc.integrate", "toc.follow", "navigation.footer", "content.tooltips", "navigation.indexes", "content.code.annotate", "announce.dismiss", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+        <script src="../../js/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

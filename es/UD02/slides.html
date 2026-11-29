@@ -1,0 +1,1344 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/es/UD02/slides.html">
+      
+      
+        <link rel="prev" href="4.other.ides.html">
+      
+      
+        <link rel="next" href="../UD03/index.html">
+      
+      
+        
+          <link rel="alternate" href="../../UD02/slides.html" hreflang="en">
+        
+          <link rel="alternate" href="slides.html" hreflang="es">
+        
+      
+      
+      <link rel="icon" href="../../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>Presentación de la UD02 - Entornos de Desarrollo</title>
+      
+    
+    
+  
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+  <link rel="stylesheet" href="../../reveal/dist/reveal.css">
+  <link rel="stylesheet" href="../../css/slides.css">
+
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ud02-entornos-de-desarrollo-integrados" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+          <script>if (typeof document$ !== "undefined") location.reload()</script>
+  <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+  <div class="reveal">
+    <div class="slides"></div>
+  </div>
+  <div id="slides-source" hidden>
+    <h1 id="ud02-entornos-de-desarrollo-integrados">UD02. Entornos de desarrollo integrados<a class="headerlink" href="#ud02-entornos-de-desarrollo-integrados" title="Permanent link">&para;</a></h1>
+<p>Entornos de Desarrollo · <abbr title="Desarrollo de Aplicaciones Multiplataforma (Multiplatform Application Development)">DAM</abbr> / <abbr title="Desarrollo de Aplicaciones Web (Web Application Development)">DAW</abbr></p>
+<p><img alt="Una ventana de IDE rodeada de sus herramientas: depurador, Git, terminal, extensiones, ayuda al código y construcción" class="h-sm" src="../../UD02/img/cover.svg" /></p>
+<h3 id="que-aprenderas">Qué aprenderás<a class="headerlink" href="#que-aprenderas" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 8.5 11 10l-3 3 3 3-1.5 1.5L5 13zm5 9L13 16l3-3-3-3 1.5-1.5L19 13zM21 2H3a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2m0 18H3V6h18z"/></svg></span></p>
+<p><strong>1. <abbr title="Integrated Development Environment">IDE</abbr></strong></p>
+<p>Qué es un <abbr title="Integrated Development Environment">IDE</abbr>, sus componentes y cómo elegir uno.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon logo-vscode"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 16.47V7.39l-6 4.54M2.22 9.19a.86.86 0 0 1-.02-1.15l1.2-1.11c.2-.18.69-.26 1.05 0l3.42 2.61 7.93-7.25c.32-.32.87-.45 1.5-.12l4 1.91c.36.21.7.54.7 1.15v13.5c0 .4-.29.83-.6 1l-4.4 2.1c-.32.13-.92.01-1.13-.2l-8.02-7.3-3.4 2.6c-.38.26-.85.19-1.05 0l-1.2-1.1c-.32-.33-.28-.87.05-1.2l3-2.7"/></svg></span></p>
+<p><strong>2. VS Code</strong></p>
+<p>Instalación, extensiones, ejecutar Java, C y Python, atajos, ajustes.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon logo-intellij"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 0v24h24V0zm3.723 3.111h5v1.834h-1.39v6.277h1.39v1.834h-5v-1.834h1.444V4.945H3.723zm11.055 0H17v6.5c0 .612-.055 1.111-.222 1.556-.167.444-.39.777-.723 1.11-.277.279-.666.557-1.11.668a3.9 3.9 0 0 1-1.445.278c-.778 0-1.444-.167-1.944-.445a4.8 4.8 0 0 1-1.279-1.056l1.39-1.555a3.2 3.2 0 0 0 .833.722c.277.167.611.278.945.278.389 0 .721-.111 1-.389.221-.278.333-.667.333-1.278zM2.222 19.5h9V21h-9z"/></svg></span></p>
+<p><strong>3. IntelliJ IDEA</strong></p>
+<p>Proyectos Java, depurador, ayuda al código, <em>plugins</em>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 21h8v-8H3m2 2h4v4H5m-2-8h8V3H3m2 2h4v4H5m8-6v8h8V3m-2 6h-4V5h4m-1 11h3v2h-3v3h-2v-3h-3v-2h3v-3h2Z"/></svg></span></p>
+<p><strong>4. Otros <abbr title="Integrated Development Environment">IDE</abbr></strong></p>
+<p>Eclipse, Visual Studio, NetBeans, Geany. Compararlos.</p>
+</div>
+</div>
+<p>Cada columna de diapositivas es una página de los <a href="index.html">apuntes</a>: léela y haz sus ejercicios después de la sesión.</p>
+<div class="admonition tip">
+<p class="admonition-title"><span class="keys"><kbd class="key-arrow-left">Left</kbd></span> <span class="keys"><kbd class="key-arrow-right">Right</kbd></span> avanzar · <span class="keys"><kbd class="key-escape">Esc</kbd></span> vista general · <span class="keys"><kbd class="key-t">T</kbd></span> claro / oscuro · <span class="keys"><kbd class="key-f">F</kbd></span> pantalla completa · <span class="keys"><kbd class="key-question">?</kbd></span> ayuda</p>
+</div>
+<h2 id="1-entornos-de-desarrollo-integrados">1. Entornos de desarrollo integrados<a class="headerlink" href="#1-entornos-de-desarrollo-integrados" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 8.5 11 10l-3 3 3 3-1.5 1.5L5 13zm5 9L13 16l3-3-3-3 1.5-1.5L19 13zM21 2H3a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2m0 18H3V6h18z"/></svg></span></p>
+</div>
+<p>De un editor de texto y el terminal a una sola aplicación con todas las herramientas.</p>
+<p>Apuntes: <a href="1.ide.introduction.html">1. Entornos de desarrollo integrados</a></p>
+<h3 id="1-que-es-un-ide">1. ¿Qué es un <abbr title="Integrated Development Environment">IDE</abbr>?<a class="headerlink" href="#1-que-es-un-ide" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<ul>
+<li>Un <strong>entorno de desarrollo</strong> es el conjunto de herramientas que se usan para crear software: editor, compilador, depurador, control de versiones…</li>
+<li>Un <strong>entorno de desarrollo integrado</strong> (<strong><abbr title="Integrated Development Environment">IDE</abbr></strong>) reúne todas esas herramientas en <strong>una aplicación</strong> con una interfaz común.</li>
+<li>Escribes, compilas, ejecutas, depuras y guardas versiones <strong>sin salir de él</strong>.</li>
+</ul>
+</div>
+<div>
+<div class="cards stack">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 4a8 8 0 0 1 8 8 8 8 0 0 1-8 8 8 8 0 0 1-8-8 8 8 0 0 1 8-8m0 2a6 6 0 0 0-6 6 6 6 0 0 0 6 6 6 6 0 0 0 6-6 6 6 0 0 0-6-6m-1 2h1.5v3.78l2.33 2.33-1.06 1.06L14 12.4zM2 18a1 1 0 0 1-1-1 1 1 0 0 1 1-1h3.83c.31.71.71 1.38 1.17 2zm1-5a1 1 0 0 1-1-1 1 1 0 0 1 1-1h2.05L5 12l.05 1zm1-5a1 1 0 0 1-1-1 1 1 0 0 1 1-1h3c-.46.62-.86 1.29-1.17 2z"/></svg></span> <strong>Ahorra tiempo</strong></p>
+<p>Completa código y automatiza las tareas repetitivas.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 11c0 5.55-3.84 10.74-9 12-5.16-1.26-9-6.45-9-12V5l9-4 9 4zm-9 10c3.75-1 7-5.46 7-9.78V6.3l-7-3.12L5 6.3v4.92C5 15.54 8.25 20 12 21m-2-4-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9"/></svg></span> <strong>Evita errores</strong></p>
+<p>Detecta fallos mientras escribes.</p>
+</div>
+</div>
+</div>
+</div>
+<h3 id="11-editor-de-texto-editor-de-codigo-o-ide">1.1. ¿Editor de texto, editor de código o <abbr title="Integrated Development Environment">IDE</abbr>?<a class="headerlink" href="#11-editor-de-texto-editor-de-codigo-o-ide" title="Permanent link">&para;</a></h3>
+<p><img alt="De un editor de texto a un IDE: cada herramienta añade funciones y necesita más recursos. VS Code con extensiones está entre un editor de código y un IDE" src="../../UD02/img/slides-editor-ide.svg" /></p>
+<p>La frontera no es nítida: <strong>VS Code</strong> es un editor de código, pero con extensiones funciona como un <abbr title="Integrated Development Environment">IDE</abbr>.</p>
+<h3 id="2-componentes-de-un-ide">2. Componentes de un <abbr title="Integrated Development Environment">IDE</abbr><a class="headerlink" href="#2-componentes-de-un-ide" title="Permanent link">&para;</a></h3>
+<p><img alt="Una ventana de IDE rodeada de sus herramientas: depurador, Git, terminal, extensiones, ayuda al código y construcción" src="../../UD02/img/cover.svg" /></p>
+<h3 id="2-componentes-escribir-y-ejecutar-codigo">2. Componentes: escribir y ejecutar código<a class="headerlink" href="#2-componentes-escribir-y-ejecutar-codigo" title="Permanent link">&para;</a></h3>
+<div class="cards grid-3">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.06 9 .94.94L5.92 19H5v-.92zm3.6-6c-.25 0-.51.1-.7.29l-1.83 1.83 3.75 3.75 1.83-1.83c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.2-.2-.45-.29-.71-.29m-3.6 3.19L3 17.25V21h3.75L17.81 9.94z"/></svg></span> <strong>Editor de código fuente</strong></p>
+<p><strong>Resaltado de sintaxis</strong>, <strong>autocompletado</strong>, <strong>plegado de código</strong>, errores mientras escribes.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8m0-18A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m-2 14.5 6-4.5-6-4.5z"/></svg></span> <strong>Compilador / intérprete</strong></p>
+<p>Compila y ejecuta con un clic, con el <abbr title="Java Development Kit">JDK</abbr>, <abbr title="GNU Compiler Collection">GCC</abbr>, Python… que instalaste.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16.5c0 .38-.21.71-.53.88l-7.9 4.44c-.16.12-.36.18-.57.18s-.41-.06-.57-.18l-7.9-4.44A.99.99 0 0 1 3 16.5v-9c0-.38.21-.71.53-.88l7.9-4.44c.16-.12.36-.18.57-.18s.41.06.57.18l7.9 4.44c.32.17.53.5.53.88zM12 4.15l-1.89 1.07L16 8.61l1.96-1.11zM6.04 7.5 12 10.85l1.96-1.1-5.88-3.4zM5 15.91l6 3.38v-6.71L5 9.21zm14 0v-6.7l-6 3.37v6.71z"/></svg></span> <strong>Automatizar la construcción</strong></p>
+<p>Bibliotecas y construcción: <strong>Maven</strong>, <strong>Gradle</strong>, <strong>npm</strong>, <strong>CMake</strong>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 8h-2.81c-.45-.8-1.07-1.5-1.82-2L17 4.41 15.59 3l-2.17 2.17a6 6 0 0 0-2.83 0L8.41 3 7 4.41 8.62 6c-.75.5-1.36 1.21-1.81 2H4v2h2.09c-.06.33-.09.66-.09 1v1H4v2h2v1c0 .34.03.67.09 1H4v2h2.81A5.99 5.99 0 0 0 15 20.18c.91-.52 1.67-1.28 2.19-2.18H20v-2h-2.09c.06-.33.09-.66.09-1v-1h2v-2h-2v-1c0-.34-.03-.67-.09-1H20zm-4 7a4 4 0 0 1-4 4 4 4 0 0 1-4-4v-4a4 4 0 0 1 4-4 4 4 0 0 1 4 4zm-2-5v2h-4v-2zm-4 4h4v2h-4z"/></svg></span> <strong>Depurador</strong></p>
+<p>Ejecuta paso a paso. Se detiene en un <strong>punto de ruptura</strong> y muestra las variables.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7.5 5.6 5 7l1.4-2.5L5 2l2.5 1.4L10 2 8.6 4.5 10 7zm12 9.8L22 14l-1.4 2.5L22 19l-2.5-1.4L17 19l1.4-2.5L17 14zM22 2l-1.4 2.5L22 7l-2.5-1.4L17 7l1.4-2.5L17 2l2.5 1.4zm-8.66 10.78 2.44-2.44-2.12-2.12-2.44 2.44zm1.03-5.49 2.34 2.34c.39.37.39 1.02 0 1.41L5.04 22.71c-.39.39-1.04.39-1.41 0l-2.34-2.34c-.39-.37-.39-1.02 0-1.41L12.96 7.29c.39-.39 1.04-.39 1.41 0"/></svg></span> <strong>Refactorización</strong></p>
+<p>Cambia la estructura, no el comportamiento: renombrar, extraer un método…</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 14c-3.36 0-4.46 1.35-4.82 2.24C9.25 16.7 10 17.76 10 19a3 3 0 0 1-3 3 3 3 0 0 1-3-3c0-1.31.83-2.42 2-2.83V7.83A2.99 2.99 0 0 1 4 5a3 3 0 0 1 3-3 3 3 0 0 1 3 3c0 1.31-.83 2.42-2 2.83v5.29c.88-.65 2.16-1.12 4-1.12 2.67 0 3.56-1.34 3.85-2.23A3.01 3.01 0 0 1 14 7a3 3 0 0 1 3-3 3 3 0 0 1 3 3c0 1.34-.88 2.5-2.09 2.86C17.65 11.29 16.68 14 13 14m-6 4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1M7 4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m10 2a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"/></svg></span> <strong>Control de versiones</strong></p>
+<p>Git: cambios, <em>commits</em>, ramas, <em>push</em> (UD04).</p>
+</div>
+</div>
+<h3 id="2-componentes-mas-herramientas">2. Componentes: más herramientas<a class="headerlink" href="#2-componentes-mas-herramientas" title="Permanent link">&para;</a></h3>
+<div class="cards grid-3">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 2v2h1v14a4 4 0 0 0 4 4 4 4 0 0 0 4-4V4h1V2zm4 14c-.6 0-1-.4-1-1s.4-1 1-1 1 .4 1 1-.4 1-1 1m2-4c-.6 0-1-.4-1-1s.4-1 1-1 1 .4 1 1-.4 1-1 1m1-5h-4V4h4z"/></svg></span> <strong>Herramientas de pruebas</strong></p>
+<p>Ejecutan pruebas automáticas y muestran los resultados (UD07).</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 19V7H4v12zm0-16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm-7 14v-2h5v2zm-3.42-4L5.57 9H8.4l3.3 3.3c.39.39.39 1.03 0 1.42L8.42 17H5.59z"/></svg></span> <strong>Terminal integrado</strong></p>
+<p>Un terminal abierto en la carpeta del proyecto.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 5h3l-1.5 2zM5 2h14a2 2 0 0 1 2 2v16c0 1.11-.89 2-2 2H5a2 2 0 0 1-2-2V4c0-1.1.9-2 2-2m0 2v4h14V4zm0 16h14V10H5zm2-8h10v2H7zm0 4h10v2H7z"/></svg></span> <strong>Diseñador de interfaces</strong></p>
+<p>Diseña ventanas arrastrando botones y menús.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 13.5c0 1.76-1.3 3.22-3 3.46V20a2 2 0 0 1-2 2h-3.8v-.3a2.7 2.7 0 0 0-2.7-2.7c-1.5 0-2.7 1.21-2.7 2.7v.3H4a2 2 0 0 1-2-2v-3.8h.3C3.79 16.2 5 15 5 13.5s-1.21-2.7-2.7-2.7H2V7a2 2 0 0 1 2-2h3.04c.24-1.7 1.7-3 3.46-3s3.22 1.3 3.46 3H17a2 2 0 0 1 2 2v3.04c1.7.24 3 1.7 3 3.46M17 15h1.5a1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-1.5-1.5H17V7h-5V5.5A1.5 1.5 0 0 0 10.5 4 1.5 1.5 0 0 0 9 5.5V7H4v2.12c1.76.68 3 2.38 3 4.38s-1.25 3.7-3 4.38V20h2.12a4.7 4.7 0 0 1 4.38-3c2 0 3.7 1.25 4.38 3H17z"/></svg></span> <strong><em>Plugins</em></strong></p>
+<p>Funciones o lenguajes nuevos desde un <strong>marketplace</strong>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.5 15.5c0 1.11-.89 2-2 2s-2-.89-2-2 .9-2 2-2 2 .9 2 2m-9-2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.89 2-2-.89-2-2-2M23 15v3c0 .55-.45 1-1 1h-1v1c0 1.11-.89 2-2 2H5a2 2 0 0 1-2-2v-1H2c-.55 0-1-.45-1-1v-3c0-.55.45-1 1-1h1c0-3.87 3.13-7 7-7h1V5.73c-.6-.34-1-.99-1-1.73 0-1.1.9-2 2-2s2 .9 2 2c0 .74-.4 1.39-1 1.73V7h1c3.87 0 7 3.13 7 7h1c.55 0 1 .45 1 1m-2 1h-2v-2c0-2.76-2.24-5-5-5h-4c-2.76 0-5 2.24-5 5v2H3v1h2v3h14v-3h2z"/></svg></span> <strong>Asistente de IA</strong></p>
+<p>Sugiere código, explica errores: GitHub Copilot, JetBrains <abbr title="Artificial Intelligence">AI</abbr>…</p>
+</div>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">La IA se equivoca de formas que parecen correctas. Mientras aprendes, escribe tú el código y usa la IA solo para pedir explicaciones.</p>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 1: ¿qué componente usarías?</p>
+<ol>
+<li>Ver el valor de una variable en mitad de un bucle.</li>
+<li>Renombrar el método <code>calc</code> como <code>calculateTotal</code> en 30 sitios.</li>
+<li>Añadir una biblioteca para leer ficheros de Excel en un proyecto Java.</li>
+<li>Escribir <code>System.out.pr</code> y que se escriba el resto por ti.</li>
+<li>Guardar una versión del proyecto y subirla a GitHub.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 1</summary>
+<ol>
+<li><strong>Depurador</strong> con un punto de ruptura. 2. <strong>Refactorización</strong> (<em>Rename</em>). 3. <strong>Automatizar la construcción</strong> (Maven, Gradle). 4. <strong>Autocompletado</strong>. 5. <strong>Control de versiones</strong> (Git).</li>
+</ol>
+</details>
+<h3 id="3-tipos-de-ide">3. Tipos de <abbr title="Integrated Development Environment">IDE</abbr><a class="headerlink" href="#3-tipos-de-ide" title="Permanent link">&para;</a></h3>
+<p><img alt="Tipos de IDE según los lenguajes que admiten, según la licencia y según dónde se ejecutan" class="h-md" src="../../UD02/img/slides-ide-types.svg" /></p>
+<p>Los <abbr title="Integrated Development Environment">IDE</abbr> <strong>específicos</strong> ofrecen funciones más avanzadas para su lenguaje. Los <abbr title="Integrated Development Environment">IDE</abbr> <strong>en la nube</strong> no necesitan instalación, pero sí una buena conexión.</p>
+<h3 id="4-elegir-un-ide">4. Elegir un <abbr title="Integrated Development Environment">IDE</abbr><a class="headerlink" href="#4-elegir-un-ide" title="Permanent link">&para;</a></h3>
+<p>No hay un <abbr title="Integrated Development Environment">IDE</abbr> mejor que todos: depende del proyecto, de la empresa y de ti.</p>
+<p><img alt="Criterios para elegir un IDE: lenguajes, sistema operativo, recursos, precio y licencia, comunidad y plugins, y lo que usa el equipo" src="../../UD02/img/slides-choose-ide.svg" /></p>
+<h3 class="small" id="4-elegir-un-ide-comparacion">4. Elegir un <abbr title="Integrated Development Environment">IDE</abbr>: comparación<a class="headerlink" href="#4-elegir-un-ide-comparacion" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th><abbr title="Integrated Development Environment">IDE</abbr> / editor</th>
+<th>Lenguajes principales</th>
+<th>Licencia</th>
+<th>Plataformas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="twemoji logo-vscode"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 16.47V7.39l-6 4.54M2.22 9.19a.86.86 0 0 1-.02-1.15l1.2-1.11c.2-.18.69-.26 1.05 0l3.42 2.61 7.93-7.25c.32-.32.87-.45 1.5-.12l4 1.91c.36.21.7.54.7 1.15v13.5c0 .4-.29.83-.6 1l-4.4 2.1c-.32.13-.92.01-1.13-.2l-8.02-7.3-3.4 2.6c-.38.26-.85.19-1.05 0l-1.2-1.1c-.32-.33-.28-.87.05-1.2l3-2.7"/></svg></span> Visual Studio Code</td>
+<td>Cualquiera, con extensiones</td>
+<td>Gratuito (código <abbr title="Massachusetts Institute of Technology">MIT</abbr>)</td>
+<td><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 12V6.75l6-1.32v6.48zm17-9v8.75l-10 .15V5.21zM3 13l6 .09v6.81l-6-1.15zm17 .25V22l-10-1.91V13.1z"/></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.62 8.35c-.42.28-1.75 1.04-1.95 1.19-.39.31-.75.29-1.14-.01-.2-.16-1.53-.92-1.95-1.19-.48-.31-.45-.7.08-.92 1.64-.69 3.28-.64 4.91.03.49.21.51.6.05.9m7.22 7.28c-.93-2.09-2.2-3.99-3.84-5.66a4.3 4.3 0 0 1-1.06-1.88c-.1-.33-.17-.67-.24-1.01-.2-.88-.29-1.78-.7-2.61-.73-1.58-2-2.4-3.84-2.47-1.81.05-3.16.81-3.95 2.4-.21.43-.36.88-.46 1.34-.17.76-.32 1.55-.5 2.32-.15.65-.45 1.21-.96 1.71-1.61 1.57-2.9 3.37-3.88 5.35-.14.29-.28.58-.37.88-.19.66.29 1.12.99.96.44-.09.88-.18 1.3-.31.41-.15.57-.05.67.35.65 2.15 2.07 3.66 4.24 4.5 4.12 1.56 8.93-.66 9.97-4.58.07-.27.17-.37.47-.27.46.14.93.24 1.4.35.49.09.85-.16.92-.64.03-.26-.06-.49-.16-.73"/></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11"/></svg></span></td>
+</tr>
+<tr>
+<td><span class="twemoji logo-intellij"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 0v24h24V0zm3.723 3.111h5v1.834h-1.39v6.277h1.39v1.834h-5v-1.834h1.444V4.945H3.723zm11.055 0H17v6.5c0 .612-.055 1.111-.222 1.556-.167.444-.39.777-.723 1.11-.277.279-.666.557-1.11.668a3.9 3.9 0 0 1-1.445.278c-.778 0-1.444-.167-1.944-.445a4.8 4.8 0 0 1-1.279-1.056l1.39-1.555a3.2 3.2 0 0 0 .833.722c.277.167.611.278.945.278.389 0 .721-.111 1-.389.221-.278.333-.667.333-1.278zM2.222 19.5h9V21h-9z"/></svg></span> IntelliJ IDEA</td>
+<td>Java, Kotlin</td>
+<td>Funciones gratuitas. Gratis para estudiantes</td>
+<td><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 12V6.75l6-1.32v6.48zm17-9v8.75l-10 .15V5.21zM3 13l6 .09v6.81l-6-1.15zm17 .25V22l-10-1.91V13.1z"/></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.62 8.35c-.42.28-1.75 1.04-1.95 1.19-.39.31-.75.29-1.14-.01-.2-.16-1.53-.92-1.95-1.19-.48-.31-.45-.7.08-.92 1.64-.69 3.28-.64 4.91.03.49.21.51.6.05.9m7.22 7.28c-.93-2.09-2.2-3.99-3.84-5.66a4.3 4.3 0 0 1-1.06-1.88c-.1-.33-.17-.67-.24-1.01-.2-.88-.29-1.78-.7-2.61-.73-1.58-2-2.4-3.84-2.47-1.81.05-3.16.81-3.95 2.4-.21.43-.36.88-.46 1.34-.17.76-.32 1.55-.5 2.32-.15.65-.45 1.21-.96 1.71-1.61 1.57-2.9 3.37-3.88 5.35-.14.29-.28.58-.37.88-.19.66.29 1.12.99.96.44-.09.88-.18 1.3-.31.41-.15.57-.05.67.35.65 2.15 2.07 3.66 4.24 4.5 4.12 1.56 8.93-.66 9.97-4.58.07-.27.17-.37.47-.27.46.14.93.24 1.4.35.49.09.85-.16.92-.64.03-.26-.06-.49-.16-.73"/></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11"/></svg></span></td>
+</tr>
+<tr>
+<td><span class="twemoji logo-eclipse"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.109.024a16 16 0 0 0-.737.023C6.728.361 3.469 2.517 1.579 5.86a12.5 12.5 0 0 0-1.558 5.25c-.04.517-.02 1.745.035 2.208.306 2.682 1.353 5.06 3.07 6.965 1.962 2.173 4.586 3.467 7.437 3.663.42.032 1.043.04 1.02.012a2.4 2.4 0 0 0-.338-.074c-1.674-.33-3.388-1.13-4.777-2.232a12.3 12.3 0 0 1-2.45-2.636A12.4 12.4 0 0 1 1.884 12.5a12.4 12.4 0 0 1 .56-4.274c.785-2.522 2.37-4.726 4.475-6.228A11.1 11.1 0 0 1 11.156.122l.443-.098zm1.474.51C10.646.65 8.807 1.299 7.301 2.4 5.426 3.77 3.995 5.644 3.22 7.746c-.145.397-.282.82-.282.879 0 .012 3.828.024 10.31.024 8.463 0 10.315-.008 10.315-.036 0-.047-.153-.525-.283-.878a14 14 0 0 0-.82-1.722c-.4-.683-.91-1.373-1.474-1.992-1.65-1.82-3.593-2.934-5.82-3.334-.785-.141-1.8-.2-2.585-.153zM23.83 9.97c-.02 0-4.792 0-10.609.004l-10.573.008-.011.059c-.036.16-.134 1.081-.134 1.242 0 .028 1.785.032 10.746.032H24v-.075c0-.102-.07-.791-.106-1.054-.02-.16-.04-.216-.063-.216zm-10.573 2.635c-9.37-.004-10.73 0-10.742.035-.02.04.024.557.075.973.02.157.035.298.035.314 0 .027 2.137.035 10.624.035h10.624l.024-.188c.043-.326.102-.97.094-1.067l-.008-.094zm.003 2.718c-8.882 0-10.321.004-10.321.035 0 .02.054.208.12.42a11.1 11.1 0 0 0 2.072 3.741c.282.342.945 1.036 1.228 1.287 1.568 1.4 3.247 2.216 5.18 2.53.605.094.886.113 1.75.11.91 0 1.297-.032 2.023-.177 2.11-.416 3.914-1.451 5.53-3.17 1.267-1.348 2.106-2.76 2.628-4.41l.117-.366z"/></svg></span> Eclipse</td>
+<td>Java, C/C++, <abbr title="PHP: Hypertext Preprocessor">PHP</abbr>…</td>
+<td>Código abierto (<abbr title="Eclipse Public License">EPL</abbr>)</td>
+<td><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 12V6.75l6-1.32v6.48zm17-9v8.75l-10 .15V5.21zM3 13l6 .09v6.81l-6-1.15zm17 .25V22l-10-1.91V13.1z"/></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.62 8.35c-.42.28-1.75 1.04-1.95 1.19-.39.31-.75.29-1.14-.01-.2-.16-1.53-.92-1.95-1.19-.48-.31-.45-.7.08-.92 1.64-.69 3.28-.64 4.91.03.49.21.51.6.05.9m7.22 7.28c-.93-2.09-2.2-3.99-3.84-5.66a4.3 4.3 0 0 1-1.06-1.88c-.1-.33-.17-.67-.24-1.01-.2-.88-.29-1.78-.7-2.61-.73-1.58-2-2.4-3.84-2.47-1.81.05-3.16.81-3.95 2.4-.21.43-.36.88-.46 1.34-.17.76-.32 1.55-.5 2.32-.15.65-.45 1.21-.96 1.71-1.61 1.57-2.9 3.37-3.88 5.35-.14.29-.28.58-.37.88-.19.66.29 1.12.99.96.44-.09.88-.18 1.3-.31.41-.15.57-.05.67.35.65 2.15 2.07 3.66 4.24 4.5 4.12 1.56 8.93-.66 9.97-4.58.07-.27.17-.37.47-.27.46.14.93.24 1.4.35.49.09.85-.16.92-.64.03-.26-.06-.49-.16-.73"/></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11"/></svg></span></td>
+</tr>
+<tr>
+<td><span class="twemoji logo-netbeans"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22.858 6.121a.28.28 0 0 0-.121-.21C22.738 5.91 12.119.032 12.119.03a.25.25 0 0 0-.238 0c-.003 0-10.613 5.878-10.614 5.88a.28.28 0 0 0-.124.212V17.96c.014.056.017.125.07.16.019.08 10.618 5.8 10.67 5.851a.25.25 0 0 0 .234 0c.003-.001 10.614-5.795 10.615-5.798a.29.29 0 0 0 .125-.213zm-17.633 9.33-3.593 2.083V6.54l3.593 2.011zm13.55-6.9 3.593-2.01v10.993l-3.592-2.084zm-.74-.145L12 11.8 5.965 8.405 12 4.935zm-12.32 7.041v-6.62l6.04 3.397v6.545zm6.53 3.322v-6.544l6.04-3.398v6.62zM12 .525l10.11 5.598-3.578 2.003-6.41-3.686a.24.24 0 0 0-.244 0l-6.41 3.686L1.89 6.123zM5.473 15.873l6.282 3.455v4.014l-9.868-5.39zm6.772 7.469v-4.014l6.282-3.455 3.586 2.079z"/></svg></span> NetBeans</td>
+<td>Java, <abbr title="PHP: Hypertext Preprocessor">PHP</abbr>, <abbr title="HyperText Markup Language">HTML</abbr></td>
+<td>Código abierto (Apache)</td>
+<td><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 12V6.75l6-1.32v6.48zm17-9v8.75l-10 .15V5.21zM3 13l6 .09v6.81l-6-1.15zm17 .25V22l-10-1.91V13.1z"/></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.62 8.35c-.42.28-1.75 1.04-1.95 1.19-.39.31-.75.29-1.14-.01-.2-.16-1.53-.92-1.95-1.19-.48-.31-.45-.7.08-.92 1.64-.69 3.28-.64 4.91.03.49.21.51.6.05.9m7.22 7.28c-.93-2.09-2.2-3.99-3.84-5.66a4.3 4.3 0 0 1-1.06-1.88c-.1-.33-.17-.67-.24-1.01-.2-.88-.29-1.78-.7-2.61-.73-1.58-2-2.4-3.84-2.47-1.81.05-3.16.81-3.95 2.4-.21.43-.36.88-.46 1.34-.17.76-.32 1.55-.5 2.32-.15.65-.45 1.21-.96 1.71-1.61 1.57-2.9 3.37-3.88 5.35-.14.29-.28.58-.37.88-.19.66.29 1.12.99.96.44-.09.88-.18 1.3-.31.41-.15.57-.05.67.35.65 2.15 2.07 3.66 4.24 4.5 4.12 1.56 8.93-.66 9.97-4.58.07-.27.17-.37.47-.27.46.14.93.24 1.4.35.49.09.85-.16.92-.64.03-.26-.06-.49-.16-.73"/></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11"/></svg></span></td>
+</tr>
+<tr>
+<td><span class="twemoji logo-visualstudio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17 8.5-4.75 3.82L17 16zM4.7 18.4 2 16.7v-9l3-1 4.3 3.33L18 2l4 2.5V20l-5 2-7.66-7.34zM5 14l1.86-1.72L5 10.5z"/></svg></span> Visual Studio</td>
+<td>C#, .NET, C++</td>
+<td>Edición Community gratuita</td>
+<td><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 12V6.75l6-1.32v6.48zm17-9v8.75l-10 .15V5.21zM3 13l6 .09v6.81l-6-1.15zm17 .25V22l-10-1.91V13.1z"/></svg></span></td>
+</tr>
+<tr>
+<td><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 2s-7.64-.37-13.66 7.88C3.72 16.21 2 22 2 22l1.94-1c1.44-2.5 2.19-3.53 3.6-5 2.53.74 5.17.65 7.46-2-2-.56-3.6-.43-5.96-.19C11.69 12 13.5 11.6 16 12l1-2c-1.8-.34-3-.37-4.78.04C14.19 8.65 15.56 7.87 18 8l1.21-1.93c-1.56-.11-2.5.06-4.29.5 1.61-1.46 3.08-2.12 5.22-2.25 0 0 1.05-1.89 1.86-2.32"/></svg></span> Geany</td>
+<td>C, Java, Python, <abbr title="HyperText Markup Language">HTML</abbr>…</td>
+<td>Código abierto (<abbr title="GNU General Public License">GPL</abbr>)</td>
+<td><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 12V6.75l6-1.32v6.48zm17-9v8.75l-10 .15V5.21zM3 13l6 .09v6.81l-6-1.15zm17 .25V22l-10-1.91V13.1z"/></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.62 8.35c-.42.28-1.75 1.04-1.95 1.19-.39.31-.75.29-1.14-.01-.2-.16-1.53-.92-1.95-1.19-.48-.31-.45-.7.08-.92 1.64-.69 3.28-.64 4.91.03.49.21.51.6.05.9m7.22 7.28c-.93-2.09-2.2-3.99-3.84-5.66a4.3 4.3 0 0 1-1.06-1.88c-.1-.33-.17-.67-.24-1.01-.2-.88-.29-1.78-.7-2.61-.73-1.58-2-2.4-3.84-2.47-1.81.05-3.16.81-3.95 2.4-.21.43-.36.88-.46 1.34-.17.76-.32 1.55-.5 2.32-.15.65-.45 1.21-.96 1.71-1.61 1.57-2.9 3.37-3.88 5.35-.14.29-.28.58-.37.88-.19.66.29 1.12.99.96.44-.09.88-.18 1.3-.31.41-.15.57-.05.67.35.65 2.15 2.07 3.66 4.24 4.5 4.12 1.56 8.93-.66 9.97-4.58.07-.27.17-.37.47-.27.46.14.93.24 1.4.35.49.09.85-.16.92-.64.03-.26-.06-.49-.16-.73"/></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11"/></svg></span></td>
+</tr>
+</tbody>
+</table>
+<p>En este módulo: <strong>VS Code</strong> e <strong>IntelliJ IDEA</strong>.</p>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 2: recomienda un <abbr title="Integrated Development Environment">IDE</abbr> y explica por qué</p>
+<ol>
+<li>Laura va a desarrollar una aplicación Android.</li>
+<li>Marc tiene un portátil antiguo con 4 <abbr title="Gigabyte">GB</abbr> de <abbr title="Random Access Memory">RAM</abbr> y escribe pequeños <em>scripts</em> de Python y Bash.</li>
+<li>Una empresa desarrolla una aplicación de escritorio para Windows en C#.</li>
+<li>Tu equipo desarrolla una aplicación web con un <em>back end</em> en Java (Spring) y un <em>front end</em> en JavaScript.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 2</summary>
+<ol>
+<li><strong>Android Studio</strong>. 2. Un editor ligero: <strong>Geany</strong> o <strong>VS Code</strong>. 3. <strong>Visual Studio</strong>. 4. <strong>IntelliJ IDEA</strong> para el <em>back end</em>; IntelliJ o <strong>VS Code</strong> para el <em>front end</em>.</li>
+</ol>
+</details>
+<h2 class="vscode" id="2-visual-studio-code">2. Visual Studio Code<a class="headerlink" href="#2-visual-studio-code" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 16.47V7.39l-6 4.54M2.22 9.19a.86.86 0 0 1-.02-1.15l1.2-1.11c.2-.18.69-.26 1.05 0l3.42 2.61 7.93-7.25c.32-.32.87-.45 1.5-.12l4 1.91c.36.21.7.54.7 1.15v13.5c0 .4-.29.83-.6 1l-4.4 2.1c-.32.13-.92.01-1.13-.2l-8.02-7.3-3.4 2.6c-.38.26-.85.19-1.05 0l-1.2-1.1c-.32-.33-.28-.87.05-1.2l3-2.7"/></svg></span></p>
+</div>
+<p>Un editor de código gratuito y ligero de Microsoft (2015). Funciona con casi cualquier lenguaje gracias a sus <strong>extensiones</strong>. La herramienta de desarrollo más usada del mundo.</p>
+<p>Apuntes: <a href="2.vscode.html">2. Visual Studio Code</a></p>
+<h3 id="1-instalacion">1. Instalación<a class="headerlink" href="#1-instalacion" title="Permanent link">&para;</a></h3>
+<p>Descárgalo de <a href="https://code.visualstudio.com/Download">code.visualstudio.com</a>.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:3"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><input id="__tabbed_1_3" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 12V6.75l6-1.32v6.48zm17-9v8.75l-10 .15V5.21zM3 13l6 .09v6.81l-6-1.15zm17 .25V22l-10-1.91V13.1z"/></svg></span> Windows</label><label for="__tabbed_1_2"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.62 8.35c-.42.28-1.75 1.04-1.95 1.19-.39.31-.75.29-1.14-.01-.2-.16-1.53-.92-1.95-1.19-.48-.31-.45-.7.08-.92 1.64-.69 3.28-.64 4.91.03.49.21.51.6.05.9m7.22 7.28c-.93-2.09-2.2-3.99-3.84-5.66a4.3 4.3 0 0 1-1.06-1.88c-.1-.33-.17-.67-.24-1.01-.2-.88-.29-1.78-.7-2.61-.73-1.58-2-2.4-3.84-2.47-1.81.05-3.16.81-3.95 2.4-.21.43-.36.88-.46 1.34-.17.76-.32 1.55-.5 2.32-.15.65-.45 1.21-.96 1.71-1.61 1.57-2.9 3.37-3.88 5.35-.14.29-.28.58-.37.88-.19.66.29 1.12.99.96.44-.09.88-.18 1.3-.31.41-.15.57-.05.67.35.65 2.15 2.07 3.66 4.24 4.5 4.12 1.56 8.93-.66 9.97-4.58.07-.27.17-.37.47-.27.46.14.93.24 1.4.35.49.09.85-.16.92-.64.03-.26-.06-.49-.16-.73"/></svg></span> Linux</label><label for="__tabbed_1_3"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11"/></svg></span> macOS</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p><strong>User Installer</strong>. Deja <strong>Add to PATH</strong> y activa <strong>Add "Open with Code" action</strong> en el menú contextual del Explorador.</p>
+</div>
+<div class="tabbed-block">
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>./code_*.deb<span class="w">   </span><span class="c1"># o el paquete .rpm en Fedora</span>
+</span></code></pre></div>
+<p>Añade el repositorio de Microsoft: VS Code se actualiza con <code>sudo apt upgrade</code>.</p>
+</div>
+<div class="tabbed-block">
+<p>Arrastra <strong>Visual Studio Code.app</strong> a <em>Aplicaciones</em>. Después <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span> &gt; <strong>Shell Command: Install 'code' command in PATH</strong>.</p>
+</div>
+</div>
+</div>
+<p>Abre una carpeta desde el terminal: <code>code .</code> (el punto es <em>la carpeta actual</em>).</p>
+<div class="admonition note">
+<p class="admonition-title">VS Code no es Visual Studio</p>
+<p>Visual Studio es un <abbr title="Integrated Development Environment">IDE</abbr> grande para .NET y C++ en Windows (página 4).</p>
+</div>
+<h3 id="11-actualizaciones">1.1. Actualizaciones<a class="headerlink" href="#11-actualizaciones" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 10.12h-6.78l2.74-2.82c-2.73-2.7-7.15-2.8-9.88-.1a6.887 6.887 0 0 0 0 9.8c2.73 2.7 7.15 2.7 9.88 0 1.36-1.35 2.04-2.92 2.04-4.9h2c0 1.98-.88 4.55-2.64 6.29-3.51 3.48-9.21 3.48-12.72 0-3.5-3.47-3.53-9.11-.02-12.58a8.987 8.987 0 0 1 12.65 0L21 3zM12.5 8v4.25l3.5 2.08-.72 1.21L11 13V8z"/></svg></span> <strong>Cada mes</strong></p>
+<p>Una versión nueva. Las actualizaciones corrigen problemas de seguridad y errores.</p>
+</div>
+<div>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 12V6.75l6-1.32v6.48zm17-9v8.75l-10 .15V5.21zM3 13l6 .09v6.81l-6-1.15zm17 .25V22l-10-1.91V13.1z"/></svg></span> <span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11"/></svg></span> <strong>Windows, macOS</strong></p>
+<p>Automáticas. A mano: <em>Help &gt; Check for Updates</em>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.62 8.35c-.42.28-1.75 1.04-1.95 1.19-.39.31-.75.29-1.14-.01-.2-.16-1.53-.92-1.95-1.19-.48-.31-.45-.7.08-.92 1.64-.69 3.28-.64 4.91.03.49.21.51.6.05.9m7.22 7.28c-.93-2.09-2.2-3.99-3.84-5.66a4.3 4.3 0 0 1-1.06-1.88c-.1-.33-.17-.67-.24-1.01-.2-.88-.29-1.78-.7-2.61-.73-1.58-2-2.4-3.84-2.47-1.81.05-3.16.81-3.95 2.4-.21.43-.36.88-.46 1.34-.17.76-.32 1.55-.5 2.32-.15.65-.45 1.21-.96 1.71-1.61 1.57-2.9 3.37-3.88 5.35-.14.29-.28.58-.37.88-.19.66.29 1.12.99.96.44-.09.88-.18 1.3-.31.41-.15.57-.05.67.35.65 2.15 2.07 3.66 4.24 4.5 4.12 1.56 8.93-.66 9.97-4.58.07-.27.17-.37.47-.27.46.14.93.24 1.4.35.49.09.85-.16.92-.64.03-.26-.06-.49-.16-.73"/></svg></span> <strong>Linux</strong></p>
+<p>Desde el gestor de paquetes.</p>
+</div>
+</div>
+<table>
+<thead>
+<tr>
+<th>Ajuste</th>
+<th>Valores</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>update.mode</code></td>
+<td><code>default</code> (automático), <code>start</code>, <code>manual</code>, <code>none</code></td>
+</tr>
+<tr>
+<td><code>extensions.autoUpdate</code></td>
+<td>Las extensiones también se actualizan automáticamente</td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-el-entorno-de-trabajo">2. El entorno de trabajo<a class="headerlink" href="#2-el-entorno-de-trabajo" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<p><img alt="La ventana de VS Code" src="../../UD02/img/vscode-window.svg" /></p>
+</div>
+<div>
+<ul>
+<li><strong>A. Barra de actividad</strong>: cambia la vista.</li>
+<li><strong>B. Barra lateral</strong>: Explorer, Search…</li>
+<li><strong>C. Editor</strong>: ficheros en pestañas.</li>
+<li><strong>D. Panel</strong>: Terminal, Problems, Output (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-j">J</kbd></span>).</li>
+<li><strong>E. Barra de estado</strong>: rama de Git, errores, línea, codificación.</li>
+</ul>
+</div>
+</div>
+<h3 id="21-trabajar-con-carpetas">2.1. Trabajar con carpetas<a class="headerlink" href="#21-trabajar-con-carpetas" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.1 10 4 18V8h17a2 2 0 0 0-2-2h-7l-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h15c.9 0 1.7-.6 1.9-1.5l2.3-8.5zM19 18H6l1.6-6h13z"/></svg></span></p>
+<p>VS Code trabaja con <strong>carpetas</strong>: <em>File &gt; Open Folder…</em></p>
+<p>Una carpeta abierta en VS Code es un <strong>espacio de trabajo</strong> (<em>workspace</em>). Sus ajustes van a la subcarpeta <code>.vscode</code>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Abre la carpeta, no el fichero</p>
+<p>Con un fichero suelto, las extensiones de Java y C no pueden compilar ni ejecutar.</p>
+</div>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 11c0 5.55-3.84 10.74-9 12-5.16-1.26-9-6.45-9-12V5l9-4 9 4zm-9 10c3.75-1 7-5.46 7-9.78V6.3l-7-3.12L5 6.3v4.92C5 15.54 8.25 20 12 21M11 7h2v6h-2zm0 8h2v2h-2z"/></svg></span></p>
+<p><strong>¿Confías en los autores?</strong></p>
+<p>El código de fuentes desconocidas puede ejecutar tareas en tu ordenador. Confía solo en tus carpetas y en fuentes que conozcas.</p>
+</div>
+</div>
+<h3 id="22-la-paleta-de-comandos">2.2. La paleta de comandos<a class="headerlink" href="#22-la-paleta-de-comandos" title="Permanent link">&para;</a></h3>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 2h16v10H4zm1 1v2h2V8zm3 0v2h2V8zm3 0v2h2V8zm3 0v2h2V8zm3 0v2h2V8zM5 11v2h2v-2zm3 0v2h2v-2zm3 0v2h2v-2zm3 0v2h2v-2zm3 0v2h2v-2zm-9 3v2h8v-2z"/></svg></span></p>
+</div>
+<p>Todos los comandos de VS Code, incluidos los de las extensiones:</p>
+<p class="big"><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span> &nbsp; <small>(<span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span> en macOS)</small></p>
+<p>Escribe lo que quieres hacer (<em>format</em>, <em>theme</em>, <em>git clone</em>…) y elige el comando.</p>
+<p class="big"><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-p">P</kbd></span> &nbsp; <small>abre un fichero por su nombre</small></p>
+<h3 class="small" id="3-extensiones">3. Extensiones<a class="headerlink" href="#3-extensiones" title="Permanent link">&para;</a></h3>
+<p>Vista Extensions: <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-x">X</kbd></span>. Busca y haz clic en <strong>Install</strong>.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Extensión</th>
+<th>Editor</th>
+<th>Qué añade</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.5 6.08s-6.84 1.71-3.56 5.48c.97 1.11-.25 2.11-.25 2.11s2.45-1.25 1.31-2.85c-1.06-1.47-1.86-2.2 2.5-4.74m-4.47 1.2C16.08 4.08 14 2 14 2c.84 3.3-2.96 4.3-4.33 6.36-.94 1.4.46 2.91 2.33 4.64-.71-1.7-3.22-3.16.03-5.72M9.37 17.47c-3.08.86 1.88 2.63 5.79.96-.38-.15-.75-.33-1.1-.54-1.36.31-2.76.37-4.14.18-1.31-.16-.55-.6-.55-.6m5.32-1.68c-1.75.38-3.56.47-5.34.26-1.31-.13-.45-.77-.45-.77-3.4 1.13 1.88 2.4 6.6 1.02-.29-.11-.57-.3-.81-.51m3.42 3.3s.57.47-.61.83c-2.28.68-9.43.89-11.41.03-.71-.31.63-.74 1.05-.83.23-.06.46-.08.69-.08-.79-.54-5.13 1.1-2.19 1.56 7.97 1.3 14.54-.6 12.47-1.51m-2.74-4.86c.29-.19.6-.35.92-.49 0 0-1.51.26-3.02.4-1.6.16-3.21.18-4.81.06-2.35-.31 1.29-1.2 1.29-1.2-1.1 0-2.18.26-3.16.75-2.05 1 5.1 1.45 8.78.48m.9 2.42c-.02.04-.04.07-.08.1 5.01-1.31 3.17-4.64.77-3.81-.13.06-.24.14-.31.25.14-.05.28-.09.43-.12 1.2-.24 2.92 1.63-.81 3.58m.13 4.61c-3.01.52-6.09.56-9.12.14 0 0 .46.38 2.81.53 3.6.23 9.13-.13 9.26-1.83.03.01-.23.65-2.95 1.16"/></svg></span></td>
+<td><strong>Extension Pack for Java</strong></td>
+<td>Microsoft</td>
+<td>Soporte del lenguaje, depurador, pruebas, Maven. Necesita un <abbr title="Java Development Kit">JDK</abbr> (UD01).</td>
+</tr>
+<tr>
+<td><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m15.45 15.97.42 2.44c-.26.14-.68.27-1.24.39-.57.13-1.24.2-2.01.2-2.21-.04-3.87-.7-4.98-1.96-1.14-1.27-1.68-2.88-1.68-4.83C6 9.9 6.68 8.13 8 6.89 9.28 5.64 10.92 5 12.9 5c.75 0 1.4.07 1.94.19s.94.25 1.2.4l-.6 2.49-1.04-.34c-.4-.1-.87-.15-1.4-.15-1.15-.01-2.11.36-2.86 1.1-.76.73-1.14 1.85-1.18 3.34.01 1.36.37 2.42 1.08 3.2.71.77 1.7 1.17 2.99 1.18l1.33-.12c.43-.08.79-.19 1.09-.32"/></svg></span></td>
+<td><strong>C/C++</strong></td>
+<td>Microsoft</td>
+<td>Autocompletado, depuración y <strong>Run</strong> para C. Usa <abbr title="GNU Compiler Collection">GCC</abbr>.</td>
+</tr>
+<tr>
+<td><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.14 7.5A2.86 2.86 0 0 1 22 10.36v3.78A2.86 2.86 0 0 1 19.14 17H12c0 .39.32.96.71.96H17v1.68a2.86 2.86 0 0 1-2.86 2.86H9.86A2.86 2.86 0 0 1 7 19.64v-3.75a2.85 2.85 0 0 1 2.86-2.85h5.25a2.85 2.85 0 0 0 2.85-2.86V7.5zm-4.28 11.79c-.4 0-.72.3-.72.89s.32.71.72.71a.71.71 0 0 0 .71-.71c0-.59-.32-.89-.71-.89m-10-1.79A2.86 2.86 0 0 1 2 14.64v-3.78A2.86 2.86 0 0 1 4.86 8H12c0-.39-.32-.96-.71-.96H7V5.36A2.86 2.86 0 0 1 9.86 2.5h4.28A2.86 2.86 0 0 1 17 5.36v3.75a2.85 2.85 0 0 1-2.86 2.85H8.89a2.85 2.85 0 0 0-2.85 2.86v2.68zM9.14 5.71c.4 0 .72-.3.72-.89s-.32-.71-.72-.71c-.39 0-.71.12-.71.71s.32.89.71.89"/></svg></span></td>
+<td><strong>Python</strong></td>
+<td>Microsoft</td>
+<td>Autocompletado, depuración y <strong>Run</strong> para Python.</td>
+</tr>
+<tr>
+<td><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8m0-18A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m-2 14.5 6-4.5-6-4.5z"/></svg></span></td>
+<td><strong>Code Runner</strong> <em>(opcional)</em></td>
+<td>Jun Han</td>
+<td>Ejecuta un fichero suelto. Activa <strong>Run In Terminal</strong> para leer del teclado.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Instala solo extensiones de editores de confianza</p>
+<p>Una extensión puede leer tus ficheros y ejecutar programas. Comprueba el editor (marca azul), las descargas y las valoraciones.</p>
+</div>
+<h3 class="small" id="32-gestionar-las-extensiones">3.2. Gestionar las extensiones<a class="headerlink" href="#32-gestionar-las-extensiones" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><img alt="Vista Extensions con Extension Pack for Java seleccionado" src="../../UD02/img/vscode-extensions.png" /></p>
+</div>
+<div>
+<p>Icono del engranaje de una extensión instalada:</p>
+<ul>
+<li><strong>Disable</strong>: para todos los proyectos o solo para el espacio de trabajo.</li>
+<li><strong>Uninstall</strong>.</li>
+<li>Ajustes y registro de cambios.</li>
+</ul>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>code<span class="w"> </span>--list-extensions
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>code<span class="w"> </span>--install-extension<span class="w"> </span>ms-python.python
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>code<span class="w"> </span>--uninstall-extension<span class="w"> </span>ms-python.python
+</span></code></pre></div>
+</div>
+</div>
+<div class="admonition tip">
+<p class="admonition-title"><code>.vscode/extensions.json</code> recomienda extensiones a todos los que abran el proyecto.</p>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 1: extensiones</p>
+<ol>
+<li>Instala VS Code y abre una carpeta nueva vacía <code>vscode-practice</code>.</li>
+<li>Instala <strong>Extension Pack for Java</strong>, <strong>C/C++</strong> y <strong>Python</strong>.</li>
+<li>Instala <strong>Code Runner</strong>, desactívala solo para este espacio de trabajo y desinstálala.</li>
+<li>Lista tus extensiones desde el terminal integrado (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-grave">`</kbd></span>).</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 1</summary>
+<ol>
+<li>Engranaje &gt; <strong>Disable (Workspace)</strong>, después engranaje &gt; <strong>Uninstall</strong>. 4. <code>code --list-extensions</code>: el paquete de Java instala varias extensiones, así que la lista es más larga.</li>
+</ol>
+</details>
+<h3 id="4-ejecutar-programas-en-distintos-lenguajes">4. Ejecutar programas en distintos lenguajes<a class="headerlink" href="#4-ejecutar-programas-en-distintos-lenguajes" title="Permanent link">&para;</a></h3>
+<p><img alt="VS Code no incluye compiladores: sus extensiones usan el JDK, GCC o Python que instalaste, y la salida aparece en el terminal" src="../../UD02/img/slides-run-vscode.svg" /></p>
+<h3 class="small" id="4-ejecutar-programas-como">4. Ejecutar programas: cómo<a class="headerlink" href="#4-ejecutar-programas-como" title="Permanent link">&para;</a></h3>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:3"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><input id="__tabbed_2_3" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.5 6.08s-6.84 1.71-3.56 5.48c.97 1.11-.25 2.11-.25 2.11s2.45-1.25 1.31-2.85c-1.06-1.47-1.86-2.2 2.5-4.74m-4.47 1.2C16.08 4.08 14 2 14 2c.84 3.3-2.96 4.3-4.33 6.36-.94 1.4.46 2.91 2.33 4.64-.71-1.7-3.22-3.16.03-5.72M9.37 17.47c-3.08.86 1.88 2.63 5.79.96-.38-.15-.75-.33-1.1-.54-1.36.31-2.76.37-4.14.18-1.31-.16-.55-.6-.55-.6m5.32-1.68c-1.75.38-3.56.47-5.34.26-1.31-.13-.45-.77-.45-.77-3.4 1.13 1.88 2.4 6.6 1.02-.29-.11-.57-.3-.81-.51m3.42 3.3s.57.47-.61.83c-2.28.68-9.43.89-11.41.03-.71-.31.63-.74 1.05-.83.23-.06.46-.08.69-.08-.79-.54-5.13 1.1-2.19 1.56 7.97 1.3 14.54-.6 12.47-1.51m-2.74-4.86c.29-.19.6-.35.92-.49 0 0-1.51.26-3.02.4-1.6.16-3.21.18-4.81.06-2.35-.31 1.29-1.2 1.29-1.2-1.1 0-2.18.26-3.16.75-2.05 1 5.1 1.45 8.78.48m.9 2.42c-.02.04-.04.07-.08.1 5.01-1.31 3.17-4.64.77-3.81-.13.06-.24.14-.31.25.14-.05.28-.09.43-.12 1.2-.24 2.92 1.63-.81 3.58m.13 4.61c-3.01.52-6.09.56-9.12.14 0 0 .46.38 2.81.53 3.6.23 9.13-.13 9.26-1.83.03.01-.23.65-2.95 1.16"/></svg></span> Java</label><label for="__tabbed_2_2"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m15.45 15.97.42 2.44c-.26.14-.68.27-1.24.39-.57.13-1.24.2-2.01.2-2.21-.04-3.87-.7-4.98-1.96-1.14-1.27-1.68-2.88-1.68-4.83C6 9.9 6.68 8.13 8 6.89 9.28 5.64 10.92 5 12.9 5c.75 0 1.4.07 1.94.19s.94.25 1.2.4l-.6 2.49-1.04-.34c-.4-.1-.87-.15-1.4-.15-1.15-.01-2.11.36-2.86 1.1-.76.73-1.14 1.85-1.18 3.34.01 1.36.37 2.42 1.08 3.2.71.77 1.7 1.17 2.99 1.18l1.33-.12c.43-.08.79-.19 1.09-.32"/></svg></span> C</label><label for="__tabbed_2_3"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.14 7.5A2.86 2.86 0 0 1 22 10.36v3.78A2.86 2.86 0 0 1 19.14 17H12c0 .39.32.96.71.96H17v1.68a2.86 2.86 0 0 1-2.86 2.86H9.86A2.86 2.86 0 0 1 7 19.64v-3.75a2.85 2.85 0 0 1 2.86-2.85h5.25a2.85 2.85 0 0 0 2.85-2.86V7.5zm-4.28 11.79c-.4 0-.72.3-.72.89s.32.71.72.71a.71.71 0 0 0 .71-.71c0-.59-.32-.89-.71-.89m-10-1.79A2.86 2.86 0 0 1 2 14.64v-3.78A2.86 2.86 0 0 1 4.86 8H12c0-.39-.32-.96-.71-.96H7V5.36A2.86 2.86 0 0 1 9.86 2.5h4.28A2.86 2.86 0 0 1 17 5.36v3.75a2.85 2.85 0 0 1-2.86 2.85H8.89a2.85 2.85 0 0 0-2.85 2.86v2.68zM9.14 5.71c.4 0 .72-.3.72-.89s-.32-.71-.72-.71c-.39 0-.71.12-.71.71s.32.89.71.89"/></svg></span> Python</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="cols wide-right" markdown>
+<div markdown>
+<p>Haz clic en <strong>Run</strong> encima de <code>main</code> o en el botón <strong>▷</strong>. La salida va al <strong>Terminal</strong>.</p>
+<p>¿No encuentra el <abbr title="Java Development Kit">JDK</abbr>? <strong>Java: Configure Java Runtime</strong>.</p>
+</div>
+<div markdown>
+<p><img alt="Test.java abierto en VS Code con los enlaces Run y Debug encima de main" src="../../UD02/img/vscode-run-java.png" /></p>
+</div>
+</div>
+</div>
+<div class="tabbed-block">
+<p><strong>▷</strong> &gt; <strong>Run C/C++ File</strong>. La primera vez, elige <strong>C/C++: gcc build active file</strong>. Crea <code>test</code> (o <code>test.exe</code>) en la misma carpeta. ¿No encuentra <code>gcc</code>? Revisa el <code>PATH</code> (UD01).</p>
+</div>
+<div class="tabbed-block">
+<p><strong>▷</strong> &gt; <strong>Run Python File</strong>. La barra de estado muestra el intérprete; haz clic en él para elegir otro.</p>
+</div>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 2: tres lenguajes, un editor</p>
+<p>En <code>vscode-practice</code>, crea <code>Test.java</code>, <code>test.c</code> y <code>test.py</code> con los programas <em>Hello</em> de la UD01 y ejecútalos.</p>
+<ol>
+<li>¿Qué ficheros aparecen en el Explorer después de ejecutar cada programa?</li>
+<li>Introduce un error de sintaxis en cada fichero. ¿Cómo lo muestra VS Code? ¿Dónde está la lista de errores?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 2</summary>
+<ol>
+<li>C: el ejecutable y <code>.vscode/tasks.json</code>. Java: ningún <code>.class</code> en la carpeta. Python: nada.</li>
+<li>Línea ondulada roja. El panel <strong>Problems</strong> (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-m">M</kbd></span>) lista todos los errores.</li>
+</ol>
+</details>
+<h3 id="5-funciones-de-edicion">5. Funciones de edición<a class="headerlink" href="#5-funciones-de-edicion" title="Permanent link">&para;</a></h3>
+<p><strong>IntelliSense</strong> es el autocompletado de VS Code (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-space">Space</kbd></span>).</p>
+<div class="cards grid-3">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m11.5 11 6.38 5.37-.88.18-.64.12c-.63.13-.99.83-.71 1.4l.27.58 1.36 2.94-1.42.66-1.36-2.93-.26-.58a.985.985 0 0 0-1.52-.36l-.51.4-.71.57zm-.74-2.31a.76.76 0 0 0-.76.76V20.9c0 .42.34.76.76.76.19 0 .35-.06.48-.16l1.91-1.55 1.66 3.62c.13.27.4.43.69.43.11 0 .22 0 .33-.08l2.76-1.28c.38-.18.56-.64.36-1.01L17.28 18l2.41-.45a.9.9 0 0 0 .43-.26c.27-.32.23-.79-.12-1.08l-8.74-7.35-.01.01a.76.76 0 0 0-.49-.18M15 10V8h5v2zm-1.17-5.24 2.83-2.83 1.41 1.41-2.83 2.83zM10 0h2v5h-2zM3.93 14.66l2.83-2.83 1.41 1.41-2.83 2.83zm0-11.32 1.41-1.41 2.83 2.83-1.41 1.41zM7 10H2V8h5z"/></svg></span> <strong>Multicursor</strong></p>
+<p><span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-left-button">Left Button</kbd></span> añade un cursor. <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-d">D</kbd></span> selecciona la siguiente aparición.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 3h1v2H3V4a1 1 0 0 1 1-1m16 0a1 1 0 0 1 1 1v1h-2V3zm-5 2V3h2v2zm-4 0V3h2v2zM7 5V3h2v2zm14 15a1 1 0 0 1-1 1h-1v-2h2zm-6 1v-2h2v2zm-4 0v-2h2v2zm-4 0v-2h2v2zm-3 0a1 1 0 0 1-1-1v-1h2v2zm-1-6h2v2H3zm18 0v2h-2v-2zM3 11h2v2H3zm18 0v2h-2v-2zM3 7h2v2H3zm18 0v2h-2V7z"/></svg></span> <strong>Selección en bloque</strong></p>
+<p><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-alt">Alt</kbd></span> + arrastrar selecciona un rectángulo.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 3h18v2H3zm0 4h12v2H3zm0 4h18v2H3zm0 4h12v2H3zm0 4h18v2H3z"/></svg></span> <strong>Formatear el documento</strong></p>
+<p><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-f">F</kbd></span> sangra y formatea el fichero.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m15 16-4 4h10v-4zm-2.94-8.81L3 16.25V20h3.75l9.06-9.06zM5.92 18H5v-.92L12.06 10l.94.94zm12.79-9.96c.39-.39.39-1.04 0-1.41l-2.34-2.34a1.001 1.001 0 0 0-1.41 0l-1.83 1.83 3.75 3.75z"/></svg></span> <strong>Renombrar símbolo</strong></p>
+<p><span class="keys"><kbd class="key-f2">F2</kbd></span> renombra en todos los sitios donde se usa.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 2v2.07A8 8 0 0 0 4.07 11H2v2h2.07A8 8 0 0 0 11 19.93V22h2v-2.07A8 8 0 0 0 19.93 13H22v-2h-2.07A8 8 0 0 0 13 4.07V2m-2 4.08V8h2V6.09c2.5.41 4.5 2.41 4.92 4.91H16v2h1.91c-.41 2.5-2.41 4.5-4.91 4.92V16h-2v1.91C8.5 17.5 6.5 15.5 6.08 13H8v-2H6.09C6.5 8.5 8.5 6.5 11 6.08M12 11a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"/></svg></span> <strong>Ir a la definición</strong></p>
+<p><span class="keys"><kbd class="key-f12">F12</kbd></span> salta a la declaración.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 5h8v14h-8zM3 5h8v2H3zm0 6V9h8v2zm0 8v-2h8v2zm0-4v-2h8v2z"/></svg></span> <strong>Dividir el editor</strong></p>
+<p><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-backslash">\</kbd></span>: dos ficheros uno al lado del otro.</p>
+</div>
+</div>
+<h3 class="smaller" id="51-atajos-de-teclado">5.1. Atajos de teclado<a class="headerlink" href="#51-atajos-de-teclado" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Acción</th>
+<th>Windows / Linux</th>
+<th>macOS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paleta de comandos</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-p">P</kbd></span></td>
+</tr>
+<tr>
+<td>Abrir un fichero rápido</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-p">P</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-p">P</kbd></span></td>
+</tr>
+<tr>
+<td>Ajustes</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-comma">,</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-comma">,</kbd></span></td>
+</tr>
+<tr>
+<td>Mostrar / ocultar la barra lateral</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-b">B</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-b">B</kbd></span></td>
+</tr>
+<tr>
+<td>Terminal integrado</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-grave">`</kbd></span></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-grave">`</kbd></span></td>
+</tr>
+<tr>
+<td>Comentar la línea</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-slash">/</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-slash">/</kbd></span></td>
+</tr>
+<tr>
+<td>Mover la línea arriba / abajo</td>
+<td><span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-arrow-up">Up</kbd></span> / <span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-arrow-down">Down</kbd></span></td>
+<td><span class="keys"><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-arrow-up">Up</kbd></span> / <span class="keys"><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-arrow-down">Down</kbd></span></td>
+</tr>
+<tr>
+<td>Copiar la línea arriba / abajo</td>
+<td><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-arrow-up">Up</kbd></span> / <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-arrow-down">Down</kbd></span></td>
+<td><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-arrow-up">Up</kbd></span> / <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-arrow-down">Down</kbd></span></td>
+</tr>
+<tr>
+<td>Borrar la línea</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-k">K</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-k">K</kbd></span></td>
+</tr>
+<tr>
+<td>Buscar en todos los ficheros</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f">F</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f">F</kbd></span></td>
+</tr>
+</tbody>
+</table>
+<p>En Linux, <em>Format document</em> es <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-i">I</kbd></span>. Hojas imprimibles: <em>Help &gt; Keyboard Shortcuts Reference</em>.</p>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 3: edita más rápido</p>
+<div class="cols wide-right" markdown>
+<div markdown>
+<div class="language-java highlight"><span class="filename">Names.java</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Names</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="n">String</span><span class="w"> </span><span class="n">name1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"ana"</span><span class="p">;</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="n">String</span><span class="w"> </span><span class="n">name2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"luis"</span><span class="p">;</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">name1</span><span class="p">);</span>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">name2</span><span class="p">);</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="p">}</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="p">}</span>
+</span></code></pre></div>
+</div>
+<div markdown>
+<ol>
+<li>Formatea el documento con un atajo.</li>
+<li>Con <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-d">D</kbd></span>, cambia todos los <code>println(</code> por <code>println("Name: " +</code> de una vez.</li>
+<li><strong>Rename symbol</strong>: <code>name1</code> → <code>firstName</code>.</li>
+<li>Duplica la última línea <code>println</code>.</li>
+</ol>
+</div>
+</div>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 3</summary>
+<ol>
+<li><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-f">F</kbd></span>. 2. Selecciona <code>println(</code> y pulsa <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-d">D</kbd></span>, <span class="keys"><kbd class="key-arrow-right">Right</kbd></span> y escribe. 3. <span class="keys"><kbd class="key-f2">F2</kbd></span>. 4. <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-arrow-down">Down</kbd></span>.</li>
+</ol>
+</details>
+<h3 id="61-ajustes">6.1. Ajustes<a class="headerlink" href="#61-ajustes" title="Permanent link">&para;</a></h3>
+<p><img alt="Ajustes de VS Code: los del espacio de trabajo tienen prioridad sobre los de usuario, y los de usuario sobre los predeterminados" src="../../UD02/img/slides-settings-levels.svg" /></p>
+<p>Ábrelos con <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-comma">,</kbd></span>. Tema de colores: <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-k">K</kbd></span> <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-t">T</kbd></span>. Atajos: <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-k">K</kbd></span> <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span>.</p>
+<h3 id="61-ajustes-en-json">6.1. Ajustes en <abbr title="JavaScript Object Notation">JSON</abbr><a class="headerlink" href="#61-ajustes-en-json" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<div class="language-json highlight"><span class="filename">settings.json</span><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">    </span><span class="nt">"editor.fontSize"</span><span class="p">:</span><span class="w"> </span><span class="mi">16</span><span class="p">,</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="nt">"editor.formatOnSave"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">    </span><span class="nt">"files.autoSave"</span><span class="p">:</span><span class="w"> </span><span class="s2">"afterDelay"</span><span class="p">,</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">    </span><span class="nt">"editor.rulers"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">100</span><span class="p">]</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>Paleta de comandos &gt; <strong>Preferences: Open User Settings (<abbr title="JavaScript Object Notation">JSON</abbr>)</strong>.</p>
+</div>
+<div>
+<div class="cards stack">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18a6 6 0 0 1-6-6c0-1 .25-1.97.7-2.8L5.24 7.74A7.93 7.93 0 0 0 4 12a8 8 0 0 0 8 8v3l4-4-4-4m0-11V1L8 5l4 4V6a6 6 0 0 1 6 6c0 1-.25 1.97-.7 2.8l1.46 1.46A7.93 7.93 0 0 0 20 12a8 8 0 0 0-8-8"/></svg></span> <strong>Settings Sync</strong></p>
+<p>El mismo VS Code en todos los ordenadores, con tu cuenta de GitHub o de Microsoft.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16 9c6 0 6 4 6 4v2h-6v-2s0-1.69-1.15-3.2c-.17-.23-.38-.45-.6-.66C14.77 9.06 15.34 9 16 9m-8 2c3.5 0 3.94 1.56 4 2H4c.06-.44.5-2 4-2m0-2c-6 0-6 4-6 4v2h12v-2s0-4-6-4m1 8v2h6v-2l3 3-3 3v-2H9v2l-3-3zM8 3c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1m0-2C6.34 1 5 2.34 5 4s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3m8 0c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3"/></svg></span> <strong>Perfiles</strong></p>
+<p>Un conjunto de extensiones y ajustes para Java, otro para web…</p>
+</div>
+</div>
+</div>
+</div>
+<h3 class="small" id="62-fragmentos-snippets">6.2. Fragmentos (<em>snippets</em>)<a class="headerlink" href="#62-fragmentos-snippets" title="Permanent link">&para;</a></h3>
+<p>Un <strong>snippet</strong> es una plantilla que insertas escribiendo una palabra corta.</p>
+<div class="cols wide-left">
+<div>
+<div class="language-json highlight"><span class="filename">java.json</span><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nt">"Class with main"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">    </span><span class="nt">"prefix"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mainclass"</span><span class="p">,</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">    </span><span class="nt">"body"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">        </span><span class="s2">"public class ${TM_FILENAME_BASE} {"</span><span class="p">,</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">        </span><span class="s2">"    public static void main(String[] args) {"</span><span class="p">,</span>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">        </span><span class="s2">"        $0"</span><span class="p">,</span>
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w">        </span><span class="s2">"    }"</span><span class="p">,</span>
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="w">        </span><span class="s2">"}"</span>
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="w">    </span><span class="p">]</span>
+</span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="p">}</span>
+</span></code></pre></div>
+</div>
+<div>
+<p class="big"><code>mainclass</code> + <span class="keys"><kbd class="key-tab">Tab</kbd></span></p>
+<ul>
+<li><strong>Snippets: Configure Snippets</strong> &gt; <code>java</code>.</li>
+<li><code>${TM_FILENAME_BASE}</code>: nombre del fichero sin la extensión.</li>
+<li><code>$0</code>: posición final del cursor.</li>
+</ul>
+</div>
+</div>
+<h3 class="small" id="63-tareas">6.3. Tareas<a class="headerlink" href="#63-tareas" title="Permanent link">&para;</a></h3>
+<p>Una <strong>tarea</strong> (<em>task</em>) ejecuta una orden externa desde VS Code. Tarea de construcción por defecto: <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-b">B</kbd></span>.</p>
+<div class="language-json highlight"><span class="filename">.vscode/tasks.json</span><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="p">{</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">    </span><span class="nt">"version"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2.0.0"</span><span class="p">,</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">    </span><span class="nt">"tasks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">        </span><span class="p">{</span>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">            </span><span class="nt">"label"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Compile C file"</span><span class="p">,</span>
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">            </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"shell"</span><span class="p">,</span>
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">            </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"gcc"</span><span class="p">,</span>
+</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="w">            </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"-Wall"</span><span class="p">,</span><span class="w"> </span><span class="s2">"${file}"</span><span class="p">,</span><span class="w"> </span><span class="s2">"-o"</span><span class="p">,</span><span class="w"> </span><span class="s2">"${fileDirname}/${fileBasenameNoExtension}"</span><span class="p">],</span>
+</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="w">            </span><span class="nt">"group"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"kind"</span><span class="p">:</span><span class="w"> </span><span class="s2">"build"</span><span class="p">,</span><span class="w"> </span><span class="nt">"isDefault"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a><span class="w">            </span><span class="nt">"problemMatcher"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"$gcc"</span><span class="p">]</span>
+</span><span id="__span-5-11"><a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a><span class="w">        </span><span class="p">}</span>
+</span><span id="__span-5-12"><a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a><span class="w">    </span><span class="p">]</span>
+</span><span id="__span-5-13"><a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a><span class="p">}</span>
+</span></code></pre></div>
+<p><code>${file}</code>: el fichero abierto. <code>-Wall</code>: todos los avisos. <code>problemMatcher</code>: los errores del compilador van a <strong>Problems</strong>.</p>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 4: personaliza y automatiza</p>
+<ol>
+<li>Ajustes de usuario: letra de 15, formatear al guardar y guardado automático tras un retardo. Compruébalos en <code>settings.json</code>.</li>
+<li>Crea el <em>snippet</em> <code>mainclass</code> y úsalo para crear <code>Greeting.java</code>.</li>
+<li>Crea la tarea para compilar ficheros C y úsala con <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-b">B</kbd></span> sobre <code>test.c</code>. Ejecuta el ejecutable desde el terminal.</li>
+</ol>
+</div>
+<h2 class="intellij" id="3-intellij-idea">3. IntelliJ IDEA<a class="headerlink" href="#3-intellij-idea" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 0v24h24V0zm3.723 3.111h5v1.834h-1.39v6.277h1.39v1.834h-5v-1.834h1.444V4.945H3.723zm11.055 0H17v6.5c0 .612-.055 1.111-.222 1.556-.167.444-.39.777-.723 1.11-.277.279-.666.557-1.11.668a3.9 3.9 0 0 1-1.445.278c-.778 0-1.444-.167-1.944-.445a4.8 4.8 0 0 1-1.279-1.056l1.39-1.555a3.2 3.2 0 0 0 .833.722c.277.167.611.278.945.278.389 0 .721-.111 1-.389.221-.278.333-.667.333-1.278zM2.222 19.5h9V21h-9z"/></svg></span></p>
+</div>
+<p>El <abbr title="Integrated Development Environment">IDE</abbr> de JetBrains (2001) especializado en <strong>Java</strong> y <strong>Kotlin</strong>. El <abbr title="Integrated Development Environment">IDE</abbr> más usado por los desarrolladores Java profesionales. Android Studio está basado en él.</p>
+<p>Apuntes: <a href="3.intellij.idea.html">3. IntelliJ IDEA</a></p>
+<h3 id="1-licencia-e-instalacion">1. Licencia e instalación<a class="headerlink" href="#1-licencia-e-instalacion" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3 1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9zm6.82 6L12 12.72 5.18 9 12 5.28zM17 16l-5 2.72L7 16v-3.73L12 15l5-2.73z"/></svg></span> <strong>Gratis para estudiantes</strong></p>
+<p>Las funciones básicas son gratuitas; el resto necesita suscripción. Con el <a href="https://www.jetbrains.com/academy/student-pack/">Student Pack</a> y tu correo <code>@alu.edu.gva.es</code>, todo es gratis.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 5v6h1.17L12 13.17 9.83 11H11V5zm2-2H9v6H5l7 7 7-7h-4zm4 15H5v2h14z"/></svg></span> <strong>Instalar</strong></p>
+<p><strong>JetBrains Toolbox App</strong> (recomendada): instala y actualiza todos los <abbr title="Integrated Development Environment">IDE</abbr> de JetBrains. O el instalador directo.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 10.12h-6.78l2.74-2.82c-2.73-2.7-7.15-2.8-9.88-.1a6.887 6.887 0 0 0 0 9.8c2.73 2.7 7.15 2.7 9.88 0 1.36-1.35 2.04-2.92 2.04-4.9h2c0 1.98-.88 4.55-2.64 6.29-3.51 3.48-9.21 3.48-12.72 0-3.5-3.47-3.53-9.11-.02-12.58a8.987 8.987 0 0 1 12.65 0L21 3zM12.5 8v4.25l3.5 2.08-.72 1.21L11 13V8z"/></svg></span> <strong>Actualizar</strong></p>
+<p>Desde la Toolbox, o <em>Settings &gt; … &gt; Updates</em>: versiones <strong>estables</strong> o <strong>Early Access</strong>.</p>
+</div>
+</div>
+<p><strong>Ajustes</strong>: <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-s">S</kbd></span> (<span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-comma">,</kbd></span> en macOS), con un cuadro de búsqueda arriba.</p>
+<h3 class="small" id="2-crear-un-proyecto-java">2. Crear un proyecto Java<a class="headerlink" href="#2-crear-un-proyecto-java" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><strong>New Project</strong> &gt; <strong>Java</strong>:</p>
+<ul>
+<li><strong>Build system</strong>: <strong>IntelliJ</strong> para proyectos sencillos (Maven y Gradle más adelante).</li>
+<li><strong><abbr title="Java Development Kit">JDK</abbr></strong>: 25. O <strong>Add <abbr title="Java Development Kit">JDK</abbr>…</strong> / <strong>Download <abbr title="Java Development Kit">JDK</abbr>…</strong></li>
+<li><strong>Add sample code</strong>: una clase <code>Main</code>.</li>
+<li><strong>Create Git repository</strong>: todavía no (UD04).</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">Abre la <strong>carpeta del proyecto</strong> (<em>File &gt; Open</em>), no un fichero <code>.java</code> suelto.</p>
+</div>
+</div>
+<div>
+<p><img alt="Cuadro de diálogo New Project de IntelliJ IDEA con Java seleccionado y el JDK 25" src="../../UD02/img/intellij-new-project.png" style="max-height: 300px" /></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>my-project/
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>├── .idea/          ← ajustes de IntelliJ
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>├── src/            ← ficheros .java
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>├── out/            ← ficheros .class
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>└── my-project.iml
+</span></code></pre></div>
+</div>
+</div>
+<h3 id="3-el-entorno-de-trabajo">3. El entorno de trabajo<a class="headerlink" href="#3-el-entorno-de-trabajo" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<p><img alt="La ventana de IntelliJ IDEA" src="../../UD02/img/intellij-window.svg" /></p>
+</div>
+<div>
+<ul>
+<li><strong>A. Barra principal</strong>: configuración de ejecución, <strong>Run</strong> y <strong>Debug</strong>.</li>
+<li><strong>B. Barras de ventanas de herramientas</strong>.</li>
+<li><strong>C. Project</strong> (<span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-1">1</kbd></span>).</li>
+<li><strong>D. Editor</strong>. El <strong>margen</strong> (<em>gutter</em>): números de línea, ▶ y puntos de ruptura.</li>
+<li><strong>E. Ventana inferior</strong>: Run, Terminal (<span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-f12">F12</kbd></span>).</li>
+<li><strong>F. Barra de estado</strong>.</li>
+</ul>
+</div>
+</div>
+<h3 id="search-everywhere">Search Everywhere<a class="headerlink" href="#search-everywhere" title="Permanent link">&para;</a></h3>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg></span></p>
+</div>
+<p>Si solo recuerdas un atajo de IntelliJ, que sea este:</p>
+<p class="big"><span class="keys"><kbd class="key-shift">Shift</kbd></span> <span class="keys"><kbd class="key-shift">Shift</kbd></span></p>
+<p>Ficheros, clases, símbolos, ajustes y acciones. <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-a">A</kbd></span> busca solo acciones.</p>
+<h3 id="41-ejecutar">4.1. Ejecutar<a class="headerlink" href="#41-ejecutar" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8m0-18A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m-2 14.5 6-4.5-6-4.5z"/></svg></span> <strong>Run</strong></p>
+<p>Haz clic en el ▶ del margen junto a la clase o a <code>main</code> &gt; <strong>Run</strong>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 17H7v-3l-4 4 4 4v-3h12v-6h-2M7 7h10v3l4-4-4-4v3H5v6h2z"/></svg></span> <strong>Volver a ejecutar</strong></p>
+<p><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f10">F10</kbd></span> repite la última <strong>configuración de ejecución</strong>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 17v2h6v-2zM3 5v2h10V5zm10 16v-2h8v-2h-8v-2h-2v6zM7 9v2H3v2h4v2h2V9zm14 4v-2H11v2zm-6-4h2V7h4V5h-4V3h-2z"/></svg></span> <strong>Configurar</strong></p>
+<p><em>Run &gt; Edit Configurations…</em>: clase, <abbr title="Java Development Kit">JDK</abbr> y argumentos de <code>main</code>.</p>
+</div>
+</div>
+<p>IntelliJ compila en <code>out/</code> y muestra la salida en la ventana <strong>Run</strong>.</p>
+<h3 id="42-depurar">4.2. Depurar<a class="headerlink" href="#42-depurar" title="Permanent link">&para;</a></h3>
+<p><strong>Punto de ruptura</strong>: clic en el margen (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f8">F8</kbd></span>) · <strong>Debug</strong> (<span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f9">F9</kbd></span>): se detiene <strong>antes</strong> de esa línea.</p>
+<p><img alt="Controles del depurador: Step Over ejecuta la línea, Step Into entra en el método, Step Out vuelve al que llamó y Resume ejecuta hasta el siguiente punto de ruptura" src="../../UD02/img/slides-debug-steps.svg" /></p>
+<h3 id="42-depurar-en-intellij-idea">4.2. Depurar en IntelliJ IDEA<a class="headerlink" href="#42-depurar-en-intellij-idea" title="Permanent link">&para;</a></h3>
+<p><img alt="IntelliJ IDEA detenido en un punto de ruptura dentro del bucle, con los valores de i y total" src="../../UD02/img/intellij-debug.png" style="max-height: 420px" /></p>
+<p>Valores junto al código y en <strong>Threads &amp; Variables</strong>. Detener: <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f2">F2</kbd></span>.</p>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 1: ejecutar y depurar</p>
+<div class="cols" markdown>
+<div markdown>
+<div class="language-java highlight"><span class="filename">Test.java</span><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Test</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">5</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="w">            </span><span class="n">total</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">i</span><span class="p">;</span>
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="w">        </span><span class="p">}</span>
+</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">"Total: "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">total</span><span class="p">);</span>
+</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-7-9"><a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a><span class="p">}</span>
+</span></code></pre></div>
+</div>
+<div markdown>
+<ol>
+<li>Activa tu licencia de estudiante.</li>
+<li>Crea el proyecto <code>intellij-practice</code> y la clase <code>Test</code>. Ejecútalo.</li>
+<li>Punto de ruptura en <code>total = total + i;</code>. Anota <code>i</code> y <code>total</code> en cada parada.</li>
+<li>¿Dónde está <code>Test.class</code>?</li>
+</ol>
+</div>
+</div>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 1</summary>
+<ol>
+<li>(1, 0), (2, 1), (3, 3), (4, 6), (5, 10); después <code>Total: 15</code>. 4. <code>out/production/intellij-practice/</code>.</li>
+</ol>
+</details>
+<h3 class="small" id="5-funciones-de-edicion_1">5. Funciones de edición<a class="headerlink" href="#5-funciones-de-edicion_1" title="Permanent link">&para;</a></h3>
+<div class="cols wide-left">
+<div>
+<table>
+<thead>
+<tr>
+<th>Función</th>
+<th>Atajo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11h3v2h-3zM1 11h3v2H1zM13 1v3h-2V1zM4.92 3.5l2.13 2.14-1.42 1.41L3.5 4.93zm12.03 2.13 2.12-2.13 1.43 1.43-2.13 2.12zM12 6a6 6 0 0 1 6 6c0 2.22-1.21 4.16-3 5.2V19a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-1.8c-1.79-1.04-3-2.98-3-5.2a6 6 0 0 1 6-6m2 15v1a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-1zm-3-3h2v-2.13c1.73-.44 3-2.01 3-3.87a4 4 0 0 0-4-4 4 4 0 0 0-4 4c0 1.86 1.27 3.43 3 3.87z"/></svg></span> <strong>Correcciones rápidas</strong></td>
+<td><span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span></td>
+</tr>
+<tr>
+<td>Autocompletado básico</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-space">Space</kbd></span></td>
+</tr>
+<tr>
+<td>Reformatear el código</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-l">L</kbd></span></td>
+</tr>
+<tr>
+<td>Renombrar</td>
+<td><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f6">F6</kbd></span></td>
+</tr>
+<tr>
+<td>Ir a la declaración</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-b">B</kbd></span></td>
+</tr>
+<tr>
+<td>Duplicar / borrar la línea</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-d">D</kbd></span> / <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-y">Y</kbd></span></td>
+</tr>
+<tr>
+<td>Mover la sentencia</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-arrow-up">Up</kbd></span></td>
+</tr>
+<tr>
+<td>Ampliar la selección</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-w">W</kbd></span></td>
+</tr>
+<tr>
+<td>Ficheros recientes</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-e">E</kbd></span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div>
+<p><img alt="Menú de acciones de intención que ofrece importar la clase Scanner" src="../../UD02/img/intellij-alt-enter.png" /></p>
+<p><span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span>: <strong>el atajo más útil de IntelliJ</strong>. macOS: <span class="keys"><kbd class="key-control">Ctrl</kbd></span> → <span class="keys"><kbd class="key-command">Cmd</kbd></span>, <span class="keys"><kbd class="key-alt">Alt</kbd></span> → <span class="keys"><kbd class="key-option">Option</kbd></span>.</p>
+</div>
+</div>
+<h3 id="51-live-templates-y-completado-postfijo">5.1. <em>Live templates</em> y completado postfijo<a class="headerlink" href="#51-live-templates-y-completado-postfijo" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><strong>Live templates</strong>: abreviatura + <span class="keys"><kbd class="key-tab">Tab</kbd></span></p>
+<p class="big"><code>sout</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 15V9h8V4.16L19.84 12 12 19.84V15z"/></svg></span> <small><code>System.out.println();</code></small></p>
+<table>
+<thead>
+<tr>
+<th>Escribe</th>
+<th>Genera</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>psvm</code>, <code>main</code></td>
+<td>método <code>main</code></td>
+</tr>
+<tr>
+<td><code>fori</code></td>
+<td><code>for</code> con índice</td>
+</tr>
+<tr>
+<td><code>iter</code></td>
+<td>bucle <code>for-each</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div>
+<p><strong>Completado postfijo</strong>: detrás de la expresión</p>
+<p class="big"><code>total.sout</code> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 15V9h8V4.16L19.84 12 12 19.84V15z"/></svg></span> <small><code>System.out.println(total);</code></small></p>
+<table>
+<thead>
+<tr>
+<th>Escribe</th>
+<th>Obtiene</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>names.for</code></td>
+<td><code>for (String name : names)</code></td>
+</tr>
+<tr>
+<td><code>x &gt; 0.if</code></td>
+<td><code>if (x &gt; 0) { }</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p><em>Settings &gt; Editor &gt; Live Templates</em> para verlas, cambiarlas y crearlas.</p>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 2: deja que IntelliJ escriba por ti</p>
+<ol>
+<li>Crea una clase <code>Greeting</code> y escribe <code>main</code> con una <em>live template</em>.</li>
+<li>Escribe <code>String name = "Ana";</code> y muéstralo con <code>name.sout</code>.</li>
+<li>Escribe <code>Scanner sc = new Scanner(System.in);</code> sin el <code>import</code>. ¿Qué pasa? Corrígelo con <span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span>.</li>
+<li>Renombra <code>name</code> como <code>userName</code> y reformatea el fichero.</li>
+<li>Crea tu propia <em>live template</em> <code>hello</code> para <code>System.out.println("Hello, world!");</code>.</li>
+</ol>
+</div>
+<h3 id="6-personalizar-intellij-idea">6. Personalizar IntelliJ IDEA<a class="headerlink" href="#6-personalizar-intellij-idea" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 13.5c0 1.76-1.3 3.22-3 3.46V20a2 2 0 0 1-2 2h-3.8v-.3a2.7 2.7 0 0 0-2.7-2.7c-1.5 0-2.7 1.21-2.7 2.7v.3H4a2 2 0 0 1-2-2v-3.8h.3C3.79 16.2 5 15 5 13.5s-1.21-2.7-2.7-2.7H2V7a2 2 0 0 1 2-2h3.04c.24-1.7 1.7-3 3.46-3s3.22 1.3 3.46 3H17a2 2 0 0 1 2 2v3.04c1.7.24 3 1.7 3 3.46M17 15h1.5a1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-1.5-1.5H17V7h-5V5.5A1.5 1.5 0 0 0 10.5 4 1.5 1.5 0 0 0 9 5.5V7H4v2.12c1.76.68 3 2.38 3 4.38s-1.25 3.7-3 4.38V20h2.12a4.7 4.7 0 0 1 4.38-3c2 0 3.7 1.25 4.38 3H17z"/></svg></span> <strong><em>Plugins</em></strong>: <em>Settings &gt; Plugins</em></p>
+<ul>
+<li><strong>Marketplace</strong>: instalar.</li>
+<li><strong>Installed</strong>: desactivar o desinstalar.</li>
+<li>La mayoría de los cambios necesitan <strong>reiniciar</strong>.</li>
+<li>Key Promoter X, Rainbow Brackets, SonarQube for <abbr title="Integrated Development Environment">IDE</abbr>…</li>
+</ul>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 2a2 2 0 0 0-2 2 2 2 0 0 0 2 2 2 2 0 0 0 2-2 2 2 0 0 0-2-2m-2 12c-.25 0-.46-.18-.5-.42l-.37-2.65c-.63-.25-1.17-.59-1.69-.99l-2.49 1.01c-.22.08-.49 0-.61-.22l-2-3.46a.493.493 0 0 1 .12-.64l2.11-1.66L4.5 12l.07-1-2.11-1.63a.493.493 0 0 1-.12-.64l2-3.46c.12-.22.39-.31.61-.22l2.49 1c.52-.39 1.06-.73 1.69-.98l.37-2.65c.04-.24.25-.42.5-.42h4c.25 0 .46.18.5.42l.37 2.65c.63.25 1.17.59 1.69.98l2.49-1c.22-.09.49 0 .61.22l2 3.46c.13.22.07.49-.12.64L19.43 11l.07 1-.07 1 2.11 1.63c.19.15.25.42.12.64l-2 3.46c-.12.22-.39.31-.61.22l-2.49-1c-.52.39-1.06.73-1.69.98l-.37 2.65c-.04.24-.25.42-.5.42zm1.25-18-.37 2.61c-1.2.25-2.26.89-3.03 1.78L5.44 7.35l-.75 1.3L6.8 10.2a5.55 5.55 0 0 0 0 3.6l-2.12 1.56.75 1.3 2.43-1.04c.77.88 1.82 1.52 3.01 1.76l.37 2.62h1.52l.37-2.61c1.19-.25 2.24-.89 3.01-1.77l2.43 1.04.75-1.3-2.12-1.55c.4-1.17.4-2.44 0-3.61l2.11-1.55-.75-1.3-2.41 1.04a5.42 5.42 0 0 0-3.03-1.77L12.75 4z"/></svg></span> <strong>Ajustes que conviene conocer</strong></p>
+<ul>
+<li>Tema: <em>Appearance</em>. Letra: <em>Editor &gt; Font</em>.</li>
+<li><strong>Keymap</strong>: combinaciones de VS Code o Eclipse.</li>
+<li>Estilo de código: <em>Editor &gt; Code Style &gt; Java</em>.</li>
+<li><em>Tools &gt; Actions on Save</em>.</li>
+<li><em>Backup and Sync</em>.</li>
+</ul>
+</div>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 3: <em>plugins</em> y ajustes</p>
+<ol>
+<li>Instala <strong>Key Promoter X</strong> y haz clic varias veces en <strong>Run</strong> con el ratón: ¿qué muestra?</li>
+<li>Reformatea el código y optimiza los <em>imports</em> cada vez que guardas.</li>
+<li>Desactiva un <em>plugin</em> incluido, reinicia y vuelve a activarlo.</li>
+<li>Revisa tus ajustes de actualización: ¿comprobaciones automáticas? ¿Qué canal?</li>
+</ol>
+</div>
+<h3 id="7-el-mismo-codigo-en-dos-entornos">7. El mismo código en dos entornos<a class="headerlink" href="#7-el-mismo-codigo-en-dos-entornos" title="Permanent link">&para;</a></h3>
+<p><img alt="El mismo Test.java se ejecuta en el terminal, en VS Code y en IntelliJ IDEA: los tres usan el JDK, solo cambia la carpeta de Test.class" class="h-md" src="../../UD02/img/slides-same-jdk.svg" /></p>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 4: ejecuta <code>Test.java</code> en los tres entornos. ¿Dónde está el <code>.class</code>? ¿La misma salida?</p>
+</div>
+<h2 class="other-ides" id="4-otros-ide">4. Otros <abbr title="Integrated Development Environment">IDE</abbr><a class="headerlink" href="#4-otros-ide" title="Permanent link">&para;</a></h2>
+<div class="slide-icon">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.109.024a16 16 0 0 0-.737.023C6.728.361 3.469 2.517 1.579 5.86a12.5 12.5 0 0 0-1.558 5.25c-.04.517-.02 1.745.035 2.208.306 2.682 1.353 5.06 3.07 6.965 1.962 2.173 4.586 3.467 7.437 3.663.42.032 1.043.04 1.02.012a2.4 2.4 0 0 0-.338-.074c-1.674-.33-3.388-1.13-4.777-2.232a12.3 12.3 0 0 1-2.45-2.636A12.4 12.4 0 0 1 1.884 12.5a12.4 12.4 0 0 1 .56-4.274c.785-2.522 2.37-4.726 4.475-6.228A11.1 11.1 0 0 1 11.156.122l.443-.098zm1.474.51C10.646.65 8.807 1.299 7.301 2.4 5.426 3.77 3.995 5.644 3.22 7.746c-.145.397-.282.82-.282.879 0 .012 3.828.024 10.31.024 8.463 0 10.315-.008 10.315-.036 0-.047-.153-.525-.283-.878a14 14 0 0 0-.82-1.722c-.4-.683-.91-1.373-1.474-1.992-1.65-1.82-3.593-2.934-5.82-3.334-.785-.141-1.8-.2-2.585-.153zM23.83 9.97c-.02 0-4.792 0-10.609.004l-10.573.008-.011.059c-.036.16-.134 1.081-.134 1.242 0 .028 1.785.032 10.746.032H24v-.075c0-.102-.07-.791-.106-1.054-.02-.16-.04-.216-.063-.216zm-10.573 2.635c-9.37-.004-10.73 0-10.742.035-.02.04.024.557.075.973.02.157.035.298.035.314 0 .027 2.137.035 10.624.035h10.624l.024-.188c.043-.326.102-.97.094-1.067l-.008-.094zm.003 2.718c-8.882 0-10.321.004-10.321.035 0 .02.054.208.12.42a11.1 11.1 0 0 0 2.072 3.741c.282.342.945 1.036 1.228 1.287 1.568 1.4 3.247 2.216 5.18 2.53.605.094.886.113 1.75.11.91 0 1.297-.032 2.023-.177 2.11-.416 3.914-1.451 5.53-3.17 1.267-1.348 2.106-2.76 2.628-4.41l.117-.366z"/></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17 8.5-4.75 3.82L17 16zM4.7 18.4 2 16.7v-9l3-1 4.3 3.33L18 2l4 2.5V20l-5 2-7.66-7.34zM5 14l1.86-1.72L5 10.5z"/></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22.858 6.121a.28.28 0 0 0-.121-.21C22.738 5.91 12.119.032 12.119.03a.25.25 0 0 0-.238 0c-.003 0-10.613 5.878-10.614 5.88a.28.28 0 0 0-.124.212V17.96c.014.056.017.125.07.16.019.08 10.618 5.8 10.67 5.851a.25.25 0 0 0 .234 0c.003-.001 10.614-5.795 10.615-5.798a.29.29 0 0 0 .125-.213zm-17.633 9.33-3.593 2.083V6.54l3.593 2.011zm13.55-6.9 3.593-2.01v10.993l-3.592-2.084zm-.74-.145L12 11.8 5.965 8.405 12 4.935zm-12.32 7.041v-6.62l6.04 3.397v6.545zm6.53 3.322v-6.544l6.04-3.398v6.62zM12 .525l10.11 5.598-3.578 2.003-6.41-3.686a.24.24 0 0 0-.244 0l-6.41 3.686L1.89 6.123zM5.473 15.873l6.282 3.455v4.014l-9.868-5.39zm6.772 7.469v-4.014l6.282-3.455 3.586 2.079z"/></svg></span></p>
+</div>
+<p>Eclipse, Visual Studio, NetBeans, Geany… Qué tienen en común todos los <abbr title="Integrated Development Environment">IDE</abbr> y qué hace distinto a cada uno.</p>
+<p>Apuntes: <a href="4.other.ides.html">4. Otros <abbr title="Integrated Development Environment">IDE</abbr></a></p>
+<h3 id="1-eclipse">1. Eclipse<a class="headerlink" href="#1-eclipse" title="Permanent link">&para;</a></h3>
+<p><span class="twemoji card-icon logo-eclipse"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.109.024a16 16 0 0 0-.737.023C6.728.361 3.469 2.517 1.579 5.86a12.5 12.5 0 0 0-1.558 5.25c-.04.517-.02 1.745.035 2.208.306 2.682 1.353 5.06 3.07 6.965 1.962 2.173 4.586 3.467 7.437 3.663.42.032 1.043.04 1.02.012a2.4 2.4 0 0 0-.338-.074c-1.674-.33-3.388-1.13-4.777-2.232a12.3 12.3 0 0 1-2.45-2.636A12.4 12.4 0 0 1 1.884 12.5a12.4 12.4 0 0 1 .56-4.274c.785-2.522 2.37-4.726 4.475-6.228A11.1 11.1 0 0 1 11.156.122l.443-.098zm1.474.51C10.646.65 8.807 1.299 7.301 2.4 5.426 3.77 3.995 5.644 3.22 7.746c-.145.397-.282.82-.282.879 0 .012 3.828.024 10.31.024 8.463 0 10.315-.008 10.315-.036 0-.047-.153-.525-.283-.878a14 14 0 0 0-.82-1.722c-.4-.683-.91-1.373-1.474-1.992-1.65-1.82-3.593-2.934-5.82-3.334-.785-.141-1.8-.2-2.585-.153zM23.83 9.97c-.02 0-4.792 0-10.609.004l-10.573.008-.011.059c-.036.16-.134 1.081-.134 1.242 0 .028 1.785.032 10.746.032H24v-.075c0-.102-.07-.791-.106-1.054-.02-.16-.04-.216-.063-.216zm-10.573 2.635c-9.37-.004-10.73 0-10.742.035-.02.04.024.557.075.973.02.157.035.298.035.314 0 .027 2.137.035 10.624.035h10.624l.024-.188c.043-.326.102-.97.094-1.067l-.008-.094zm.003 2.718c-8.882 0-10.321.004-10.321.035 0 .02.054.208.12.42a11.1 11.1 0 0 0 2.072 3.741c.282.342.945 1.036 1.228 1.287 1.568 1.4 3.247 2.216 5.18 2.53.605.094.886.113 1.75.11.91 0 1.297-.032 2.023-.177 2.11-.416 3.914-1.451 5.53-3.17 1.267-1.348 2.106-2.76 2.628-4.41l.117-.366z"/></svg></span> Libre y de código abierto (<strong>Eclipse Foundation</strong>). <em>Plugins</em>: <strong><abbr title="Java Development Tools">JDT</abbr></strong> (Java), <strong><abbr title="C/C++ Development Tooling">CDT</abbr></strong> (C/C++), <strong><abbr title="PHP Development Tools">PDT</abbr></strong> (<abbr title="PHP: Hypertext Preprocessor">PHP</abbr>).</p>
+<p><img alt="Eclipse: una carpeta workspace contiene tus proyectos; una perspectiva es una disposición de vistas para una tarea, como Java o Debug" class="h-sm" src="../../UD02/img/slides-eclipse-concepts.svg" /></p>
+<p><strong>Eclipse <abbr title="Integrated Development Environment">IDE</abbr> for Java Developers</strong>: descomprime y ejecuta <code>eclipse</code>. <em>File &gt; New &gt; Java Project</em>. Ejecutar: <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f11">F11</kbd></span>. Bytecode en <code>bin/</code>.</p>
+<h3 class="small" id="14-atajos-de-teclado-de-eclipse">1.4. Atajos de teclado de Eclipse<a class="headerlink" href="#14-atajos-de-teclado-de-eclipse" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Acción</th>
+<th>Windows / Linux</th>
+<th>macOS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Corrección rápida</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-1">1</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-1">1</kbd></span></td>
+</tr>
+<tr>
+<td>Formatear el código</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f">F</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f">F</kbd></span></td>
+</tr>
+<tr>
+<td>Organizar los <em>imports</em></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-o">O</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-o">O</kbd></span></td>
+</tr>
+<tr>
+<td>Renombrar</td>
+<td><span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-r">R</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-r">R</kbd></span></td>
+</tr>
+<tr>
+<td>Borrar la línea</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-d">D</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-d">D</kbd></span></td>
+</tr>
+<tr>
+<td>Acceso rápido</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-3">3</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-3">3</kbd></span></td>
+</tr>
+<tr>
+<td>Ejecutar / Depurar</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f11">F11</kbd></span> / <span class="keys"><kbd class="key-f11">F11</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f11">F11</kbd></span> / <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-f11">F11</kbd></span></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">La misma acción, distinto atajo</p>
+<p><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-d">D</kbd></span> <strong>duplica</strong> una línea en IntelliJ pero la <strong>borra</strong> en Eclipse. Puedes usar el mismo mapa de teclas en todos tus <abbr title="Integrated Development Environment">IDE</abbr>.</p>
+</div>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Ejercicios 1 y 2: Eclipse</p>
+<ol>
+<li>Crea un <em>workspace</em> y un proyecto Java con la clase <code>Test</code> de la página 3. Ejecútala.</li>
+<li>Depúrala con un punto de ruptura dentro del bucle. ¿Qué perspectiva se abre?</li>
+<li>Busca los ficheros <code>.java</code> y <code>.class</code> en tu explorador de ficheros.</li>
+<li>Instala <strong>Eclipse <abbr title="C/C++ Development Tooling">CDT</abbr></strong> (<em>Help &gt; Eclipse Marketplace</em>) y construye un <em>Hello World <abbr title="American National Standards Institute">ANSI</abbr> C Project</em>. ¿Qué compilador usa Eclipse?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicios 1 y 2</summary>
+<ol>
+<li>La perspectiva <strong>Debug</strong>. 3. <code>&lt;proyecto&gt;/src/</code> y <code>&lt;proyecto&gt;/bin/</code>. 4. El <strong><abbr title="GNU Compiler Collection">GCC</abbr></strong> instalado en tu sistema: la <em>Console</em> muestra las órdenes <code>gcc</code>.</li>
+</ol>
+</details>
+<h3 id="2-visual-studio">2. Visual Studio<a class="headerlink" href="#2-visual-studio" title="Permanent link">&para;</a></h3>
+<div class="cols">
+<div>
+<p><span class="twemoji card-icon logo-visualstudio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17 8.5-4.75 3.82L17 16zM4.7 18.4 2 16.7v-9l3-1 4.3 3.33L18 2l4 2.5V20l-5 2-7.66-7.34zM5 14l1.86-1.72L5 10.5z"/></svg></span> El <abbr title="Integrated Development Environment">IDE</abbr> de Microsoft (1997): la referencia para <strong>C#</strong> y <strong>.NET</strong>, también <strong>C++</strong> en Windows. Diseñadores visuales, depurador potente.</p>
+<ul>
+<li><strong>Community</strong> (gratuita), Professional, Enterprise.</li>
+<li>Solo <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 12V6.75l6-1.32v6.48zm17-9v8.75l-10 .15V5.21zM3 13l6 .09v6.81l-6-1.15zm17 .25V22l-10-1.91V13.1z"/></svg></span> <strong>Windows</strong>.</li>
+<li><strong>Cargas de trabajo</strong> (<em>workloads</em>): el <em>Visual Studio Installer</em> instala los compiladores y las plantillas de cada tipo de proyecto, y las actualizaciones.</li>
+</ul>
+</div>
+<div>
+<table>
+<thead>
+<tr>
+<th>Acción</th>
+<th>Atajo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ejecutar sin / con depurador</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f5">F5</kbd></span> / <span class="keys"><kbd class="key-f5">F5</kbd></span></td>
+</tr>
+<tr>
+<td>Construir la solución</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-b">B</kbd></span></td>
+</tr>
+<tr>
+<td>Acciones rápidas</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-period">.</kbd></span></td>
+</tr>
+<tr>
+<td>Renombrar</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-r">R</kbd></span> <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-r">R</kbd></span></td>
+</tr>
+<tr>
+<td>Formatear el documento</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-k">K</kbd></span> <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-d">D</kbd></span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<h3 id="3-netbeans-y-4-geany">3. NetBeans y 4. Geany<a class="headerlink" href="#3-netbeans-y-4-geany" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon logo-netbeans"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22.858 6.121a.28.28 0 0 0-.121-.21C22.738 5.91 12.119.032 12.119.03a.25.25 0 0 0-.238 0c-.003 0-10.613 5.878-10.614 5.88a.28.28 0 0 0-.124.212V17.96c.014.056.017.125.07.16.019.08 10.618 5.8 10.67 5.851a.25.25 0 0 0 .234 0c.003-.001 10.614-5.795 10.615-5.798a.29.29 0 0 0 .125-.213zm-17.633 9.33-3.593 2.083V6.54l3.593 2.011zm13.55-6.9 3.593-2.01v10.993l-3.592-2.084zm-.74-.145L12 11.8 5.965 8.405 12 4.935zm-12.32 7.041v-6.62l6.04 3.397v6.545zm6.53 3.322v-6.544l6.04-3.398v6.62zM12 .525l10.11 5.598-3.578 2.003-6.41-3.686a.24.24 0 0 0-.244 0l-6.41 3.686L1.89 6.123zM5.473 15.873l6.282 3.455v4.014l-9.868-5.39zm6.772 7.469v-4.014l6.282-3.455 3.586 2.079z"/></svg></span> <strong>Apache NetBeans</strong></p>
+<ul>
+<li>Libre y de código abierto (Apache Software Foundation).</li>
+<li>Java, <abbr title="PHP: Hypertext Preprocessor">PHP</abbr>, <abbr title="HyperText Markup Language">HTML</abbr>, JavaScript.</li>
+<li>Fácil para empezar.</li>
+<li><strong>Diseñador de interfaces</strong> para aplicaciones de escritorio Java (Swing).</li>
+</ul>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 2s-7.64-.37-13.66 7.88C3.72 16.21 2 22 2 22l1.94-1c1.44-2.5 2.19-3.53 3.6-5 2.53.74 5.17.65 7.46-2-2-.56-3.6-.43-5.96-.19C11.69 12 13.5 11.6 16 12l1-2c-1.8-.34-3-.37-4.78.04C14.19 8.65 15.56 7.87 18 8l1.21-1.93c-1.56-.11-2.5.06-4.29.5 1.61-1.46 3.08-2.12 5.22-2.25 0 0 1.05-1.89 1.86-2.32"/></svg></span> <strong>Geany</strong></p>
+<ul>
+<li>Ligero, libre y de código abierto. Arranca en un segundo.</li>
+<li><strong>Guarda antes el fichero con su extensión</strong>: así detecta el lenguaje.</li>
+<li>Menú <strong>Build</strong>: Compile <span class="keys"><kbd class="key-f8">F8</kbd></span>, Build <span class="keys"><kbd class="key-f9">F9</kbd></span>, Execute <span class="keys"><kbd class="key-f5">F5</kbd></span>.</li>
+<li><em>Tools &gt; Plugin Manager</em>.</li>
+</ul>
+</div>
+</div>
+<h3 id="5-otros-entornos">5. Otros entornos<a class="headerlink" href="#5-otros-entornos" title="Permanent link">&para;</a></h3>
+<div class="cards grid-3">
+<div>
+<p><span class="twemoji card-icon logo-androidstudio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.27 10.337a.604.604 0 0 0-.603.603v9.832h-1.738l-3.336-6.94c.476-.538.68-1.285.525-2a2.29 2.29 0 0 0-1.29-1.625v-.812a.847.847 0 0 0-.844-.864.85.85 0 0 0-.432.118.86.86 0 0 0-.412.766v.72a2.3 2.3 0 0 0-1.487 2.52 2.3 2.3 0 0 0 .591 1.21l-3.21 6.907H4.094a1.996 1.996 0 0 1-1.983-1.99V5.017c-.006 1.102.883 2 1.986 2.006a2 2 0 0 0 .132-.004h14.745s2.535-.218 2.862 1.54a.495.495 0 0 0-.445.489c0 .711-.579 1.29-1.302 1.29zm-2.048 12.2a.973.973 0 0 1-.45 1.3 1 1 0 0 1-.402.093 1 1 0 0 1-.32-.045c-.024-.008-.046-.021-.07-.031a1 1 0 0 1-.227-.132q-.038-.029-.072-.06a1 1 0 0 1-.21-.276l-1.256-2.614-1.558-3.245a.77.77 0 0 0-.7-.444h-.002a.79.79 0 0 0-.709.444l-1.51 3.245-1.233 2.646a.97.97 0 0 1-.798.58c-.063.005-.124-.002-.185-.009q-.052-.003-.103-.012c-.048-.01-.095-.028-.142-.045-.03-.012-.06-.02-.09-.034a1 1 0 0 1-.14-.09q-.033-.02-.066-.044a1 1 0 0 1-.169-.185.98.98 0 0 1-.07-.985l.846-1.822 3.268-7.031a1.8 1.8 0 0 1-.708-1.164c-.155-.98.513-1.9 1.493-2.056V9.395a.35.35 0 0 1 .168-.316.35.35 0 0 1 .354 0 .35.35 0 0 1 .167.316v1.159l.013.006a1.8 1.8 0 0 1 1.288 1.378 1.78 1.78 0 0 1-.644 1.784l3.389 7.05zm-4.238-10.231a1.1 1.1 0 0 0-1.093-1.108 1.12 1.12 0 0 0-.786.321 1.1 1.1 0 0 0-.323.772 1.1 1.1 0 0 0 1.093 1.108h.008c.605 0 1.097-.488 1.101-1.093m-1.027 5.277a.29.29 0 0 0-.257.155l-1.413 3.034h3.374l-1.457-3.033a.27.27 0 0 0-.247-.156m8.143-6.746h-.83a.103.103 0 0 0-.103.103v12.91a.103.103 0 0 0 .096.103h.844a1.79 1.79 0 0 0 1.783-1.79V9.047a1.79 1.79 0 0 1-1.79 1.79M2.61 5.017v.018a1.5 1.5 0 0 0 1.487 1.487l.131-.003h1.129a6.6 6.6 0 0 1 1.638-3.486H4.099A1.99 1.99 0 0 0 2.18 4.53c.242.036.43.235.43.486m6.338-2.899L7.91.328a.22.22 0 0 1 0-.218.24.24 0 0 1 .187-.11.22.22 0 0 1 .187.11l1.05 1.815a6.5 6.5 0 0 1 5.318 0L15.696.11a.219.219 0 0 1 .373.22l-1.03 1.79a6.12 6.12 0 0 1 3.098 4.401L5.85 6.52a6.12 6.12 0 0 1 3.097-4.4m5.377 2.62a.515.515 0 0 0 .527.503.515.515 0 0 0 .516-.515.521.521 0 0 0-.889-.367.52.52 0 0 0-.154.38m-5.717-.006a.515.515 0 0 0 .52.51.5.5 0 0 0 .367-.149.522.522 0 1 0-.734-.734.52.52 0 0 0-.153.373"/></svg></span> <strong>Android Studio</strong></p>
+<p>Aplicaciones Android. Basado en IntelliJ IDEA.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon logo-xcode"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.06 5.333c.452-.194.774-.258 1.097-.194.516.13.774.516.968.71.194.387.903.774 1.226.839.258.064.71-.645 1.033-1.29.322-.582.516-1.356.451-1.55-.064-.193-.968-.58-1.161-.58-.13 0-.388.129-.84.064-.45-.064-.903-.58-1.16-.968-.453-.645-1.098-1.032-1.679-1.355C18.35.686 17.64.493 16.93.364 15.898.105 14.865-.088 13.833.04c-.58.064-1.29.129-1.807.323-.065 0-.194.193-.065.193s.581.065.581.065-.58.129-.58.258c0 .13.064.13.129.13.064 0 1.484-.065 2.065 0 .645.128 1.355.45 1.807 1.225.774 1.42.451 2.775.258 3.227-.968 2.13-8.648 15.23-9.035 16.133s-.516 1.484.581 2.065 1.678.322 2-.065c.388-.516 7.034-17.165 9.293-18.262m-3.614 8.711h1.549c1.032 0 1.226.517 1.226.71.065.516-.194 1.162-1.226 1.162h-.968l.774 1.29c.452.775.258 1.162 0 1.42-.387.387-1.226.387-1.677-.452l-.904-1.548c-.645 1.42-1.29 2.968-2.065 4.775h4.001c1.936 0 3.55-1.613 3.55-3.55V6.56c-.065-.13-.194-.065-.259 0-.387.451-1.484 2-4 7.485m-9.808 8.002h-.323a4.186 4.186 0 0 1-4.195-4.194V7.01a4.186 4.186 0 0 1 4.195-4.195h9.357c-.194-.194-.968-.516-1.742-.452-.323 0-.968.13-1.356-.129-.387-.322-.322-.516-.903-.516H4.928A4.764 4.764 0 0 0 .152 6.494V18.24c0 2.646 2.13 4.775 4.453 4.71.645 0 .839-.516 1.032-.903m14.777-15.1v10.906a4.186 4.186 0 0 1-4.194 4.194h-4.324s-.387 1.033.839 1.033h3.872a4.764 4.764 0 0 0 4.775-4.776V8.817c.065-.903-.71-1.484-.968-1.871M1.83 7.01v10.84c0 1.937 1.613 3.55 3.55 3.55h.58c0-.064.774-1.42 2.452-4.26.194-.386.452-.773.71-1.225h-4.71c-.581 0-.904-.387-.969-.71-.129-.516.194-1.162.904-1.162h2.387l3.034-5.291s-.71-1.29-.904-1.613c-.258-.452-.129-.904.13-1.162.386-.387 1.032-.58 1.677.452l.258.387.258-.387c.58-.84.968-.775 1.29-.71.517.129.84.71.388 1.613l-4.001 6.711h1.355c.452-.774.904-1.548 1.355-2.387-.064-.323-.129-.71-.064-1.033.064-.516.323-.968.645-1.355l.387.645c1.227-2.13 2.13-3.936 2.388-4.646.13-.387.323-1.162.13-1.807H5.38c-2.001 0-3.55 1.613-3.55 3.55m2.775 10.776c0-.064.774-1.42.774-1.42 1.227-.322 1.807.452 1.872.517 0 0-.84 1.484-1.097 1.742s-.581.323-.904.258c-.516-.129-.839-.645-.645-1.097"/></svg></span> <strong>Xcode</strong></p>
+<p>Aplicaciones para iPhone, iPad y Mac (Swift). Solo macOS.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M2.345 23.997A2.347 2.347 0 0 1 0 21.652V10.988C0 9.665.535 8.37 1.473 7.433l5.965-5.961A5 5 0 0 1 10.989 0h10.666A2.347 2.347 0 0 1 24 2.345v10.664a5.06 5.06 0 0 1-1.473 3.554l-5.965 5.965A5.02 5.02 0 0 1 13.007 24v-.003zm8.969-6.854H5.486v1.371h5.828zM3.963 6.514h13.523v13.519l4.257-4.257a3.94 3.94 0 0 0 1.146-2.767V2.345c0-.678-.552-1.234-1.234-1.234H10.989a3.9 3.9 0 0 0-2.767 1.145zm-.192.192L2.256 8.22a3.94 3.94 0 0 0-1.145 2.768v10.664c0 .678.552 1.234 1.234 1.234h10.666a3.9 3.9 0 0 0 2.767-1.146l1.512-1.511H3.771z"/></svg></span> <strong>PyCharm, WebStorm, CLion…</strong></p>
+<p><abbr title="Integrated Development Environment">IDE</abbr> de JetBrains para Python, JavaScript, C/C++.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 2h10l-3.5 7H17l-7 13v-8H7zm2 2v8h3v2.66L14 11h-3.76l3.52-7z"/></svg></span> <strong>Sublime Text, Vim, Neovim</strong></p>
+<p>Editores muy rápidos y personalizables.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.5 15.5c0 1.11-.89 2-2 2s-2-.89-2-2 .9-2 2-2 2 .9 2 2m-9-2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.89 2-2-.89-2-2-2M23 15v3c0 .55-.45 1-1 1h-1v1c0 1.11-.89 2-2 2H5a2 2 0 0 1-2-2v-1H2c-.55 0-1-.45-1-1v-3c0-.55.45-1 1-1h1c0-3.87 3.13-7 7-7h1V5.73c-.6-.34-1-.99-1-1.73 0-1.1.9-2 2-2s2 .9 2 2c0 .74-.4 1.39-1 1.73V7h1c3.87 0 7 3.13 7 7h1c.55 0 1 .45 1 1m-2 1h-2v-2c0-2.76-2.24-5-5-5h-4c-2.76 0-5 2.24-5 5v2H3v1h2v3h14v-3h2z"/></svg></span> <strong>Cursor, Zed…</strong></p>
+<p>Editores construidos en torno a asistentes de IA.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.5 20q-2.28 0-3.89-1.57Q1 16.85 1 14.58q0-1.95 1.17-3.48 1.18-1.53 3.08-1.95.63-2.3 2.5-3.72Q9.63 4 12 4q2.93 0 4.96 2.04Q19 8.07 19 11q1.73.2 2.86 1.5 1.14 1.28 1.14 3 0 1.88-1.31 3.19T18.5 20m-12-2h12q1.05 0 1.77-.73.73-.72.73-1.77t-.73-1.77Q19.55 13 18.5 13H17v-2q0-2.07-1.46-3.54Q14.08 6 12 6 9.93 6 8.46 7.46 7 8.93 7 11h-.5q-1.45 0-2.47 1.03Q3 13.05 3 14.5T4.03 17q1.02 1 2.47 1m5.5-6"/></svg></span> <strong>Codespaces, Replit</strong></p>
+<p>Un entorno completo en el navegador.</p>
+</div>
+</div>
+<h3 id="61-caracteristicas-comunes">6.1. Características comunes<a class="headerlink" href="#61-caracteristicas-comunes" title="Permanent link">&para;</a></h3>
+<p>Casi todos los <abbr title="Integrated Development Environment">IDE</abbr> ofrecen:</p>
+<div class="cards grid-3">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.06 9 .94.94L5.92 19H5v-.92zm3.6-6c-.25 0-.51.1-.7.29l-1.83 1.83 3.75 3.75 1.83-1.83c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.2-.2-.45-.29-.71-.29m-3.6 3.19L3 17.25V21h3.75L17.81 9.94z"/></svg></span> <strong>Editor</strong>: resaltado, autocompletado, plegado, errores mientras escribes.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8m0-18A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m-2 14.5 6-4.5-6-4.5z"/></svg></span> <strong>Construir y ejecutar</strong> con un clic.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 8h-2.81c-.45-.8-1.07-1.5-1.82-2L17 4.41 15.59 3l-2.17 2.17a6 6 0 0 0-2.83 0L8.41 3 7 4.41 8.62 6c-.75.5-1.36 1.21-1.81 2H4v2h2.09c-.06.33-.09.66-.09 1v1H4v2h2v1c0 .34.03.67.09 1H4v2h2.81A5.99 5.99 0 0 0 15 20.18c.91-.52 1.67-1.28 2.19-2.18H20v-2h-2.09c.06-.33.09-.66.09-1v-1h2v-2h-2v-1c0-.34-.03-.67-.09-1H20zm-4 7a4 4 0 0 1-4 4 4 4 0 0 1-4-4v-4a4 4 0 0 1 4-4 4 4 0 0 1 4 4zm-2-5v2h-4v-2zm-4 4h4v2h-4z"/></svg></span> <strong>Depurador</strong>: puntos de ruptura, paso a paso, variables.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 14c-3.36 0-4.46 1.35-4.82 2.24C9.25 16.7 10 17.76 10 19a3 3 0 0 1-3 3 3 3 0 0 1-3-3c0-1.31.83-2.42 2-2.83V7.83A2.99 2.99 0 0 1 4 5a3 3 0 0 1 3-3 3 3 0 0 1 3 3c0 1.31-.83 2.42-2 2.83v5.29c.88-.65 2.16-1.12 4-1.12 2.67 0 3.56-1.34 3.85-2.23A3.01 3.01 0 0 1 14 7a3 3 0 0 1 3-3 3 3 0 0 1 3 3c0 1.34-.88 2.5-2.09 2.86C17.65 11.29 16.68 14 13 14m-6 4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1M7 4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m10 2a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"/></svg></span> <strong>Git</strong> y un <strong>terminal integrado</strong>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 13.5c0 1.76-1.3 3.22-3 3.46V20a2 2 0 0 1-2 2h-3.8v-.3a2.7 2.7 0 0 0-2.7-2.7c-1.5 0-2.7 1.21-2.7 2.7v.3H4a2 2 0 0 1-2-2v-3.8h.3C3.79 16.2 5 15 5 13.5s-1.21-2.7-2.7-2.7H2V7a2 2 0 0 1 2-2h3.04c.24-1.7 1.7-3 3.46-3s3.22 1.3 3.46 3H17a2 2 0 0 1 2 2v3.04c1.7.24 3 1.7 3 3.46M17 15h1.5a1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-1.5-1.5H17V7h-5V5.5A1.5 1.5 0 0 0 10.5 4 1.5 1.5 0 0 0 9 5.5V7H4v2.12c1.76.68 3 2.38 3 4.38s-1.25 3.7-3 4.38V20h2.12a4.7 4.7 0 0 1 4.38-3c2 0 3.7 1.25 4.38 3H17z"/></svg></span> <strong><em>Plugins</em></strong> con un <em>marketplace</em>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 22A10 10 0 0 1 2 12 10 10 0 0 1 12 2c5.5 0 10 4 10 9a6 6 0 0 1-6 6h-1.8c-.3 0-.5.2-.5.5 0 .1.1.2.1.3.4.5.6 1.1.6 1.7.1 1.4-1 2.5-2.4 2.5m0-18a8 8 0 0 0-8 8 8 8 0 0 0 8 8c.3 0 .5-.2.5-.5 0-.2-.1-.3-.1-.4-.4-.5-.6-1-.6-1.6 0-1.4 1.1-2.5 2.5-2.5H16a4 4 0 0 0 4-4c0-3.9-3.6-7-8-7m-5.5 6c.8 0 1.5.7 1.5 1.5S7.3 13 6.5 13 5 12.3 5 11.5 5.7 10 6.5 10m3-4c.8 0 1.5.7 1.5 1.5S10.3 9 9.5 9 8 8.3 8 7.5 8.7 6 9.5 6m5 0c.8 0 1.5.7 1.5 1.5S15.3 9 14.5 9 13 8.3 13 7.5 13.7 6 14.5 6m3 4c.8 0 1.5.7 1.5 1.5s-.7 1.5-1.5 1.5-1.5-.7-1.5-1.5.7-1.5 1.5-1.5"/></svg></span> <strong>Personalización</strong> y un <strong>sistema de actualizaciones</strong>.</p>
+</div>
+</div>
+<h3 class="small" id="62-caracteristicas-especificas">6.2. Características específicas<a class="headerlink" href="#62-caracteristicas-especificas" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><span class="twemoji logo-vscode"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 16.47V7.39l-6 4.54M2.22 9.19a.86.86 0 0 1-.02-1.15l1.2-1.11c.2-.18.69-.26 1.05 0l3.42 2.61 7.93-7.25c.32-.32.87-.45 1.5-.12l4 1.91c.36.21.7.54.7 1.15v13.5c0 .4-.29.83-.6 1l-4.4 2.1c-.32.13-.92.01-1.13-.2l-8.02-7.3-3.4 2.6c-.38.26-.85.19-1.05 0l-1.2-1.1c-.32-.33-.28-.87.05-1.2l3-2.7"/></svg></span> VS Code</th>
+<th><span class="twemoji logo-intellij"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 0v24h24V0zm3.723 3.111h5v1.834h-1.39v6.277h1.39v1.834h-5v-1.834h1.444V4.945H3.723zm11.055 0H17v6.5c0 .612-.055 1.111-.222 1.556-.167.444-.39.777-.723 1.11-.277.279-.666.557-1.11.668a3.9 3.9 0 0 1-1.445.278c-.778 0-1.444-.167-1.944-.445a4.8 4.8 0 0 1-1.279-1.056l1.39-1.555a3.2 3.2 0 0 0 .833.722c.277.167.611.278.945.278.389 0 .721-.111 1-.389.221-.278.333-.667.333-1.278zM2.222 19.5h9V21h-9z"/></svg></span> IntelliJ IDEA</th>
+<th><span class="twemoji logo-eclipse"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.109.024a16 16 0 0 0-.737.023C6.728.361 3.469 2.517 1.579 5.86a12.5 12.5 0 0 0-1.558 5.25c-.04.517-.02 1.745.035 2.208.306 2.682 1.353 5.06 3.07 6.965 1.962 2.173 4.586 3.467 7.437 3.663.42.032 1.043.04 1.02.012a2.4 2.4 0 0 0-.338-.074c-1.674-.33-3.388-1.13-4.777-2.232a12.3 12.3 0 0 1-2.45-2.636A12.4 12.4 0 0 1 1.884 12.5a12.4 12.4 0 0 1 .56-4.274c.785-2.522 2.37-4.726 4.475-6.228A11.1 11.1 0 0 1 11.156.122l.443-.098zm1.474.51C10.646.65 8.807 1.299 7.301 2.4 5.426 3.77 3.995 5.644 3.22 7.746c-.145.397-.282.82-.282.879 0 .012 3.828.024 10.31.024 8.463 0 10.315-.008 10.315-.036 0-.047-.153-.525-.283-.878a14 14 0 0 0-.82-1.722c-.4-.683-.91-1.373-1.474-1.992-1.65-1.82-3.593-2.934-5.82-3.334-.785-.141-1.8-.2-2.585-.153zM23.83 9.97c-.02 0-4.792 0-10.609.004l-10.573.008-.011.059c-.036.16-.134 1.081-.134 1.242 0 .028 1.785.032 10.746.032H24v-.075c0-.102-.07-.791-.106-1.054-.02-.16-.04-.216-.063-.216zm-10.573 2.635c-9.37-.004-10.73 0-10.742.035-.02.04.024.557.075.973.02.157.035.298.035.314 0 .027 2.137.035 10.624.035h10.624l.024-.188c.043-.326.102-.97.094-1.067l-.008-.094zm.003 2.718c-8.882 0-10.321.004-10.321.035 0 .02.054.208.12.42a11.1 11.1 0 0 0 2.072 3.741c.282.342.945 1.036 1.228 1.287 1.568 1.4 3.247 2.216 5.18 2.53.605.094.886.113 1.75.11.91 0 1.297-.032 2.023-.177 2.11-.416 3.914-1.451 5.53-3.17 1.267-1.348 2.106-2.76 2.628-4.41l.117-.366z"/></svg></span> Eclipse</th>
+<th><span class="twemoji logo-visualstudio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17 8.5-4.75 3.82L17 16zM4.7 18.4 2 16.7v-9l3-1 4.3 3.33L18 2l4 2.5V20l-5 2-7.66-7.34zM5 14l1.86-1.72L5 10.5z"/></svg></span> Visual Studio</th>
+<th><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 2s-7.64-.37-13.66 7.88C3.72 16.21 2 22 2 22l1.94-1c1.44-2.5 2.19-3.53 3.6-5 2.53.74 5.17.65 7.46-2-2-.56-3.6-.43-5.96-.19C11.69 12 13.5 11.6 16 12l1-2c-1.8-.34-3-.37-4.78.04C14.19 8.65 15.56 7.87 18 8l1.21-1.93c-1.56-.11-2.5.06-4.29.5 1.61-1.46 3.08-2.12 5.22-2.25 0 0 1.05-1.89 1.86-2.32"/></svg></span> Geany</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tipo</strong></td>
+<td>Editor + extensiones</td>
+<td>Específico (Java, Kotlin)</td>
+<td>General (<em>plugins</em>)</td>
+<td>Específico (.NET, C++)</td>
+<td>Editor ligero</td>
+</tr>
+<tr>
+<td><strong>Licencia</strong></td>
+<td>Gratuito (<abbr title="Massachusetts Institute of Technology">MIT</abbr>)</td>
+<td>Funciones gratuitas + suscripción</td>
+<td>Código abierto</td>
+<td>Community gratuita</td>
+<td>Código abierto</td>
+</tr>
+<tr>
+<td><strong>Plataformas</strong></td>
+<td>Win, Linux, macOS</td>
+<td>Win, Linux, macOS</td>
+<td>Win, Linux, macOS</td>
+<td>Windows</td>
+<td>Win, Linux, macOS</td>
+</tr>
+<tr>
+<td><strong>Recursos</strong></td>
+<td>Medios</td>
+<td>Altos</td>
+<td>Altos</td>
+<td>Muy altos</td>
+<td>Muy bajos</td>
+</tr>
+<tr>
+<td><strong>Proyectos</strong></td>
+<td>Carpetas</td>
+<td>Proyectos / módulos</td>
+<td><em>Workspace</em> + proyectos</td>
+<td>Soluciones + proyectos</td>
+<td>Ficheros sueltos</td>
+</tr>
+<tr>
+<td><strong>Puntos fuertes</strong></td>
+<td>Cualquier lenguaje, extensiones</td>
+<td>Análisis de código, refactorización</td>
+<td>Gratuito, modular</td>
+<td>C#/.NET, diseñadores</td>
+<td>Inmediato, sencillo</td>
+</tr>
+<tr>
+<td><strong><em>Plugins</em></strong></td>
+<td>Vista Extensions</td>
+<td><em>Settings &gt; Plugins</em></td>
+<td>Marketplace</td>
+<td>Extensiones + cargas de trabajo</td>
+<td>Plugin Manager</td>
+</tr>
+<tr>
+<td><strong>Actualizaciones</strong></td>
+<td>Automáticas (mensuales)</td>
+<td>Toolbox o el <abbr title="Integrated Development Environment">IDE</abbr></td>
+<td><em>Check for Updates</em></td>
+<td>VS Installer</td>
+<td>Gestor de paquetes</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<div class="admonition question">
+<p class="admonition-title">Ejercicios 3 y 4: comparar</p>
+<ol>
+<li>En una encuesta reciente a desarrolladores (<a href="https://survey.stackoverflow.co/">Stack Overflow</a>, <a href="https://www.jetbrains.com/lp/devecosystem-2025/">JetBrains</a>): ¿los tres <abbr title="Integrated Development Environment">IDE</abbr> más usados? ¿El más usado por los desarrolladores Java?</li>
+<li>Para VS Code, IntelliJ IDEA y Eclipse, averigua cómo cambiar el tema y la letra, gestionar <em>plugins</em>, buscar actualizaciones, formatear y renombrar, y dónde van los ficheros <code>.class</code>. Preséntalo en una tabla y añade tu <abbr title="Integrated Development Environment">IDE</abbr> favorito y por qué.</li>
+</ol>
+</div>
+<h3 id="lo-que-has-aprendido">Lo que has aprendido<a class="headerlink" href="#lo-que-has-aprendido" title="Permanent link">&para;</a></h3>
+<div class="cards">
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 8.5 11 10l-3 3 3 3-1.5 1.5L5 13zm5 9L13 16l3-3-3-3 1.5-1.5L19 13zM21 2H3a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2m0 18H3V6h18z"/></svg></span> <strong><abbr title="Integrated Development Environment">IDE</abbr></strong></p>
+<p>Una aplicación con editor, compilador, depurador, construcción, Git, terminal y <em>plugins</em>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon logo-vscode"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 16.47V7.39l-6 4.54M2.22 9.19a.86.86 0 0 1-.02-1.15l1.2-1.11c.2-.18.69-.26 1.05 0l3.42 2.61 7.93-7.25c.32-.32.87-.45 1.5-.12l4 1.91c.36.21.7.54.7 1.15v13.5c0 .4-.29.83-.6 1l-4.4 2.1c-.32.13-.92.01-1.13-.2l-8.02-7.3-3.4 2.6c-.38.26-.85.19-1.05 0l-1.2-1.1c-.32-.33-.28-.87.05-1.2l3-2.7"/></svg></span> <strong>VS Code</strong></p>
+<p>Carpetas, paleta de comandos, extensiones, ajustes, <em>snippets</em> y tareas.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon logo-intellij"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 0v24h24V0zm3.723 3.111h5v1.834h-1.39v6.277h1.39v1.834h-5v-1.834h1.444V4.945H3.723zm11.055 0H17v6.5c0 .612-.055 1.111-.222 1.556-.167.444-.39.777-.723 1.11-.277.279-.666.557-1.11.668a3.9 3.9 0 0 1-1.445.278c-.778 0-1.444-.167-1.944-.445a4.8 4.8 0 0 1-1.279-1.056l1.39-1.555a3.2 3.2 0 0 0 .833.722c.277.167.611.278.945.278.389 0 .721-.111 1-.389.221-.278.333-.667.333-1.278zM2.222 19.5h9V21h-9z"/></svg></span> <strong>IntelliJ IDEA</strong></p>
+<p>Proyectos, configuraciones de ejecución, depurador, <span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span>, <em>live templates</em>.</p>
+</div>
+<div>
+<p><span class="twemoji card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 21h8v-8H3m2 2h4v4H5m-2-8h8V3H3m2 2h4v4H5m8-6v8h8V3m-2 6h-4V5h4m-1 11h3v2h-3v3h-2v-3h-3v-2h3v-3h2Z"/></svg></span> <strong>Otros</strong></p>
+<p>Mismas funciones, distintos nombres y atajos. Elige según el proyecto y el equipo.</p>
+</div>
+</div>
+<p>Ahora: lee los <a href="index.html">apuntes</a> y haz todos los ejercicios.</p>
+  </div>
+
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+    
+  <script id="slides-palette" type="application/json">[{"accent": "light blue", "primary": "deep purple", "scheme": "default", "toggle": {"icon": "material/weather-night", "name": "Switch to dark mode"}}, {"accent": "light blue", "primary": "deep purple", "scheme": "slate", "toggle": {"icon": "material/weather-sunny", "name": "Switch to light mode"}}]</script>
+  <script src="../../reveal/dist/reveal.js"></script>
+  <script src="../../reveal/plugin/notes/notes.js"></script>
+  <script src="../../reveal/plugin/zoom/zoom.js"></script>
+  <script src="../../js/mermaid-material.js"></script>
+  <script src="../../js/slides.js"></script>
+
+  </body>
+</html>

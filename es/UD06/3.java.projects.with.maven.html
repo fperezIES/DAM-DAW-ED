@@ -1,0 +1,2632 @@
+<!DOCTYPE html><html lang="es" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/es/UD06/3.java.projects.with.maven.html">
+      
+      
+        <link rel="prev" href="2.object.oriented.programming.html">
+      
+      
+        <link rel="next" href="4.classes.from.diagrams.html">
+      
+      
+        
+          <link rel="alternate" href="../../UD06/3.java.projects.with.maven.html" hreflang="en">
+        
+          <link rel="alternate" href="3.java.projects.with.maven.html" hreflang="es">
+        
+      
+      
+      <link rel="icon" href="../../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>3. Proyectos Java con Maven - Entornos de Desarrollo</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#3-proyectos-java-con-maven" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../index.html" title="Entornos de Desarrollo" class="md-header__button md-logo" aria-label="Entornos de Desarrollo" data-md-component="logo">
+      
+  <img src="../../img/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Entornos de Desarrollo
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              3. Proyectos Java con Maven
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Seleccionar idioma">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"></path></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../UD06/3.java.projects.with.maven.html" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="3.java.projects.with.maven.html" hreflang="es" class="md-select__link">
+              Español
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Entornos de Desarrollo" class="md-nav__button md-logo" aria-label="Entornos de Desarrollo" data-md-component="logo">
+      
+  <img src="../../img/logo.svg" alt="logo">
+
+    </a>
+    Entornos de Desarrollo
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entornos de Desarrollo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD01/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD01. Programas y compiladores
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD01. Programas y compiladores
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD01/1.software.and.languages.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Software, lenguajes y compiladores
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD01/2.first.steps.java.c.python.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Primeros pasos con Java, C y Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD02/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD02. IDE
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD02. IDE
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/1.ide.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Entornos de desarrollo integrados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/2.vscode.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Visual Studio Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/3.intellij.idea.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. IntelliJ IDEA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/4.other.ides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Otros IDE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD02
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD03/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD03. Ciclo de vida y metodologías
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD03. Ciclo de vida y metodologías
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/1.software.life.cycle.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Ciclo de vida del software
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/2.traditional.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Metodologías tradicionales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/3.agile.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Metodologías ágiles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/4.scrum.and.kanban.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Scrum y Kanban
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/5.agile.tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Herramientas ágiles de gestión de proyectos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD03
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD04/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD04. Git y GitHub
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD04. Git y GitHub
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/1.version.control.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Control de versiones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/2.git.basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Fundamentos de Git
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/3.github.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Repositorios remotos y GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/4.git.branches.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Ramas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/5.github.collaboration.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Colaborar en GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/6.git.in.the.ide.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Git en el IDE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD04
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD05/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD05. Requisitos y UML
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD05. Requisitos y UML
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/1.requirements.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Requisitos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/2.uml.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Introducción a UML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/3.use.case.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Diagramas de casos de uso
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/4.activity.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Diagramas de actividad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/5.state.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Diagramas de máquina de estados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/6.class.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Diagramas de clases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/7.sequence.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Diagramas de secuencia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD05
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked="">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD06. Java, del diseño al código
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD06. Java, del diseño al código
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1.from.csharp.to.java.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. De C# a Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="2.object.oriented.programming.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Programación orientada a objetos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Proyectos Java con Maven
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="3.java.projects.with.maven.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Proyectos Java con Maven
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-packages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Paquetes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Paquetes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-namespaces-and-packages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1. Namespaces y paquetes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-package-names-and-folders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2. Nombres de los paquetes y carpetas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-organising-a-project-in-packages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3. Organizar un proyecto en paquetes
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-build-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Herramientas de construcción
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Herramientas de construcción">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-why-you-need-a-build-tool" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. Por qué necesitas una herramienta de construcción
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-what-maven-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2. Qué hace Maven
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-the-standard-folder-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3. La estructura de carpetas estándar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-the-pomxml-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4. El fichero pom.xml
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5. Dependencias
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-build-lifecycle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. El ciclo de vida de la construcción
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. El ciclo de vida de la construcción">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-running-maven" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Ejecutar Maven
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-running-the-jar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Ejecutar el JAR
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-working-with-an-existing-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Trabajar con un proyecto que ya existe
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Trabajar con un proyecto que ya existe">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-opening-the-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1. Abrir el proyecto
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-finding-your-way-in-the-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2. Orientarte en el código
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-following-the-execution-with-the-debugger" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3. Seguir la ejecución con el depurador
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Resumen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Referencias
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="4.classes.from.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. De los diagramas de clases a las clases Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="5.enums.records.and.associations.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Enumeraciones, records y asociaciones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="6.inheritance.and.interfaces.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Herencia, interfaces y polimorfismo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD06
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="3-proyectos-java-con-maven">3. Proyectos Java con Maven<a class="headerlink" href="#3-proyectos-java-con-maven" title="Permanent link">¶</a></h1>
+<p>Las aplicaciones reales no son un solo fichero: tienen decenas de clases, usan bibliotecas escritas por otras personas, tienen pruebas y hay que empaquetarlas para instalarlas. En esta página organizarás el código en <strong>paquetes</strong>, usarás <strong>Maven</strong> para construir proyectos como lo hacen las empresas y aprenderás a orientarte en un proyecto <strong>escrito por otra persona</strong>.</p>
+<div class="admonition tip">
+<p class="admonition-title">Qué necesitas</p>
+<ul>
+<li>IntelliJ IDEA y el <abbr title="Java Development Kit">JDK</abbr> 25 (UD02).</li>
+<li>El proyecto de ejemplo de esta unidad: <a href="../../UD06/assets/sports-centre.zip">descarga sports-centre.zip</a>. Es una pequeña aplicación para reservar las pistas de un polideportivo, el mismo sistema que analizaste en la UD05.</li>
+</ul>
+</div>
+<h2 id="1-packages">1. Paquetes<a class="headerlink" href="#1-packages" title="Permanent link">¶</a></h2>
+<h3 id="11-namespaces-and-packages">1.1. <em>Namespaces</em> y paquetes<a class="headerlink" href="#11-namespaces-and-packages" title="Permanent link">¶</a></h3>
+<p>Un <strong>paquete</strong> (<em>package</em>) agrupa clases relacionadas, como un <strong><em>namespace</em></strong> en C#. Evita los conflictos de nombres (puede haber dos clases llamadas <code>User</code> en paquetes distintos) y organiza en partes un proyecto grande.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">C#</label><label for="__tabbed_1_2">Java</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="language-csharp highlight"><span class="filename">Court.cs</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">using</span><span class="w"> </span><span class="nn">System.Text</span><span class="p">;</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="k">namespace</span><span class="w"> </span><span class="nn">SportsCentre.Model</span><span class="p">;</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">Court</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="language-java highlight"><span class="filename">Court.java</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">package</span><span class="w"> </span><span class="nn">com.example.sportscentre.model</span><span class="p">;</span><span class="w"> </span><span class="c1">// (1)!</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="kn">import</span><span class="w"> </span><span class="nn">java.util.Objects</span><span class="p">;</span><span class="w"> </span><span class="c1">// (2)!</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Court</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+</span></code></pre></div>
+<ol>
+<li>La declaración <code>package</code> es la primera línea del fichero.</li>
+<li><code>import</code> es el equivalente de <code>using</code>, pero importa <strong>una clase</strong>. <code>import java.util.*;</code> importa todas las clases de un paquete, pero es mejor importarlas una a una (IntelliJ lo hace por ti).</li>
+</ol>
+</div>
+</div>
+</div>
+<h3 id="12-package-names-and-folders">1.2. Nombres de los paquetes y carpetas<a class="headerlink" href="#12-package-names-and-folders" title="Permanent link">¶</a></h3>
+<p>Hay dos diferencias importantes con C#:</p>
+<ol>
+<li>Los nombres de los paquetes se escriben en <strong>minúsculas</strong> y empiezan por el <strong>dominio de la empresa al revés</strong>: una empresa con el dominio <code>example.com</code> usa <code>com.example</code>, y después el nombre del proyecto y de la parte: <code>com.example.sportscentre.model</code>. Así los nombres son únicos en el mundo.</li>
+<li>Cada paquete <strong>debe</strong> ser una carpeta, y las carpetas deben coincidir exactamente con el nombre. C# no lo exige, pero Java sí.</li>
+</ol>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>src/main/java/
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>└── com/
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    └── example/
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>        └── sportscentre/
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>            ├── app/          → package com.example.sportscentre.app
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>            │   └── Main.java
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>            ├── model/        → package com.example.sportscentre.model
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>            │   ├── Booking.java
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>            │   ├── Court.java
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>            │   └── ...
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>            └── service/      → package com.example.sportscentre.service
+</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>                ├── BookingService.java
+</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>                └── ...
+</span></code></pre></div>
+<p>No hace falta crear las carpetas a mano. En IntelliJ IDEA, botón derecho sobre la carpeta <code>java</code> &gt; <em>New &gt; Package</em> y escribe <code>com.example.sportscentre.model</code>: crea todas las carpetas. Si mueves una clase a otro paquete con <em>Refactor &gt; Move</em> (<span class="keys"><kbd class="key-f6">F6</kbd></span>), IntelliJ también actualiza la línea <code>package</code> y todos los <code>import</code>.</p>
+<div class="admonition note">
+<p class="admonition-title">Clases que no hace falta importar</p>
+<p>Las clases del paquete <strong><code>java.lang</code></strong> están siempre disponibles: <code>String</code>, <code>Math</code>, <code>Integer</code>, <code>System</code>, las excepciones… Las clases del mismo paquete también están disponibles sin <code>import</code>. Cualquier otra clase necesita un <code>import</code>: <code>java.util.Scanner</code>, <code>java.util.List</code>, <code>java.time.LocalDate</code>…</p>
+</div>
+<h3 id="13-organising-a-project-in-packages">1.3. Organizar un proyecto en paquetes<a class="headerlink" href="#13-organising-a-project-in-packages" title="Permanent link">¶</a></h3>
+<p>Una forma habitual de organizar una aplicación pequeña es por <strong>capas</strong>, en las que cada paquete tiene una responsabilidad:</p>
+<figure>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../UD06/img/package-layers.svg" data-desc-position="bottom"><img alt="Tres paquetes en capas: app usa service y model, y service usa model" src="../../UD06/img/package-layers.svg"></a></p>
+<figcaption>
+<p>Un proyecto organizado en capas. Cada paquete tiene una responsabilidad.</p>
+</figcaption>
+</figure>
+<p>Las flechas indican <strong>quién usa a quién</strong>: la interfaz usa los servicios, y los dos usan el modelo. El modelo no sabe nada de la interfaz. Estudiarás las ventajas de esta organización en la UD09.</p>
+<h2 id="2-build-tools">2. Herramientas de construcción<a class="headerlink" href="#2-build-tools" title="Permanent link">¶</a></h2>
+<h3 id="21-why-you-need-a-build-tool">2.1. Por qué necesitas una herramienta de construcción<a class="headerlink" href="#21-why-you-need-a-build-tool" title="Permanent link">¶</a></h3>
+<p>Para convertir un proyecto real en una aplicación tienes que:</p>
+<ul>
+<li>descargar las <strong>bibliotecas</strong> que usa (y las bibliotecas que usan esas bibliotecas);</li>
+<li><strong>compilar</strong> cientos de ficheros <code>.java</code> en el orden adecuado;</li>
+<li>ejecutar las <strong>pruebas</strong>;</li>
+<li><strong>empaquetarlo</strong> todo en un fichero que se pueda instalar.</li>
+</ul>
+<p>Hacerlo a mano con <code>javac</code> es imposible. Una <strong>herramienta de construcción</strong> (<em>build tool</em>) lo automatiza. En .NET usas la orden <code>dotnet</code> y el fichero <code>.csproj</code>. En Java hay dos herramientas principales: <strong>Maven</strong> (la más usada, desde 2004) y <strong>Gradle</strong> (habitual en Android). En este módulo usarás Maven.</p>
+<h3 id="22-what-maven-does">2.2. Qué hace Maven<a class="headerlink" href="#22-what-maven-does" title="Permanent link">¶</a></h3>
+<figure>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../UD06/img/maven-overview.svg" data-desc-position="bottom"><img alt="Maven lee pom.xml y src, descarga las bibliotecas y genera la carpeta target" src="../../UD06/img/maven-overview.svg"></a></p>
+<figcaption>
+<p>Maven lee la descripción del proyecto (<code>pom.xml</code>) y el código (<code>src/</code>), descarga las bibliotecas que necesita y escribe los resultados en <code>target/</code>.</p>
+</figcaption>
+</figure>
+<p>Las bibliotecas se descargan de <strong>Maven Central</strong>, el repositorio público de bibliotecas de Java (el NuGet de Java), y se guardan en una carpeta local de tu ordenador, <code>~/.m2/repository</code>. La siguiente vez, Maven las coge de ahí.</p>
+<h3 id="23-the-standard-folder-structure">2.3. La estructura de carpetas estándar<a class="headerlink" href="#23-the-standard-folder-structure" title="Permanent link">¶</a></h3>
+<p>Todos los proyectos Maven tienen <strong>la misma estructura</strong>. Cuando abres un proyecto Maven que nunca has visto, ya sabes dónde está todo:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>sports-centre/
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>├── pom.xml                ← descripción del proyecto
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>├── mvnw, mvnw.cmd         ← Maven Wrapper: ejecuta Maven sin instalarlo
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>├── .mvn/                  ← configuración del wrapper
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>├── src/
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>│   ├── main/
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>│   │   ├── java/          ← código fuente de la aplicación
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>│   │   └── resources/     ← otros ficheros: configuración, imágenes… (opcional)
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>│   └── test/
+</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>│       └── java/          ← pruebas (UD07)
+</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>└── target/                ← lo genera Maven. No lo edites nunca ni hagas nunca commit de él
+</span></code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">No hagas <em>commit</em> de <code>target/</code></p>
+<p><code>target/</code> se genera cada vez que construyes el proyecto. Añádelo a <code>.gitignore</code> (UD04), junto con los ficheros de IntelliJ:</p>
+<div class="language-text highlight"><span class="filename">.gitignore</span><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>target/
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>.idea/
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>*.iml
+</span></code></pre></div>
+</div>
+<h3 id="24-the-pomxml-file">2.4. El fichero <code>pom.xml</code><a class="headerlink" href="#24-the-pomxml-file" title="Permanent link">¶</a></h3>
+<p>El <strong><abbr title="Project Object Model">POM</abbr></strong> (<em>Project Object Model</em>) describe el proyecto en <abbr title="eXtensible Markup Language">XML</abbr>. Este es el <code>pom.xml</code> del proyecto de ejemplo:</p>
+<div class="language-xml highlight"><span class="filename">pom.xml</span><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="nt">&lt;project</span><span class="w"> </span><span class="na">xmlns=</span><span class="s">"http://maven.apache.org/POM/4.0.0"</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">         </span><span class="na">xmlns:xsi=</span><span class="s">"http://www.w3.org/2001/XMLSchema-instance"</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">         </span><span class="na">xsi:schemaLocation=</span><span class="s">"http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd"</span><span class="nt">&gt;</span>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">    </span><span class="nt">&lt;modelVersion&gt;</span>4.0.0<span class="nt">&lt;/modelVersion&gt;</span>
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">    </span><span class="nt">&lt;groupId&gt;</span>com.example<span class="nt">&lt;/groupId&gt;</span><span class="w">          </span><span class="cm">&lt;!-- (1)! --&gt;</span>
+</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="w">    </span><span class="nt">&lt;artifactId&gt;</span>sports-centre<span class="nt">&lt;/artifactId&gt;</span><span class="w">  </span><span class="cm">&lt;!-- (2)! --&gt;</span>
+</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="w">    </span><span class="nt">&lt;version&gt;</span>1.0.0<span class="nt">&lt;/version&gt;</span><span class="w">                </span><span class="cm">&lt;!-- (3)! --&gt;</span>
+</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a>
+</span><span id="__span-5-11"><a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a><span class="w">    </span><span class="nt">&lt;properties&gt;</span>
+</span><span id="__span-5-12"><a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a><span class="w">        </span><span class="nt">&lt;maven.compiler.release&gt;</span>25<span class="nt">&lt;/maven.compiler.release&gt;</span><span class="w"> </span><span class="cm">&lt;!-- (4)! --&gt;</span>
+</span><span id="__span-5-13"><a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a><span class="w">        </span><span class="nt">&lt;project.build.sourceEncoding&gt;</span>UTF-8<span class="nt">&lt;/project.build.sourceEncoding&gt;</span>
+</span><span id="__span-5-14"><a id="__codelineno-5-14" name="__codelineno-5-14" href="#__codelineno-5-14"></a><span class="w">    </span><span class="nt">&lt;/properties&gt;</span>
+</span><span id="__span-5-15"><a id="__codelineno-5-15" name="__codelineno-5-15" href="#__codelineno-5-15"></a>
+</span><span id="__span-5-16"><a id="__codelineno-5-16" name="__codelineno-5-16" href="#__codelineno-5-16"></a><span class="w">    </span><span class="nt">&lt;build&gt;</span>
+</span><span id="__span-5-17"><a id="__codelineno-5-17" name="__codelineno-5-17" href="#__codelineno-5-17"></a><span class="w">        </span><span class="nt">&lt;plugins&gt;</span>
+</span><span id="__span-5-18"><a id="__codelineno-5-18" name="__codelineno-5-18" href="#__codelineno-5-18"></a><span class="w">            </span><span class="nt">&lt;plugin&gt;</span><span class="w">                        </span><span class="cm">&lt;!-- (5)! --&gt;</span>
+</span><span id="__span-5-19"><a id="__codelineno-5-19" name="__codelineno-5-19" href="#__codelineno-5-19"></a><span class="w">                </span><span class="nt">&lt;groupId&gt;</span>org.apache.maven.plugins<span class="nt">&lt;/groupId&gt;</span>
+</span><span id="__span-5-20"><a id="__codelineno-5-20" name="__codelineno-5-20" href="#__codelineno-5-20"></a><span class="w">                </span><span class="nt">&lt;artifactId&gt;</span>maven-jar-plugin<span class="nt">&lt;/artifactId&gt;</span>
+</span><span id="__span-5-21"><a id="__codelineno-5-21" name="__codelineno-5-21" href="#__codelineno-5-21"></a><span class="w">                </span><span class="nt">&lt;version&gt;</span>3.4.2<span class="nt">&lt;/version&gt;</span>
+</span><span id="__span-5-22"><a id="__codelineno-5-22" name="__codelineno-5-22" href="#__codelineno-5-22"></a><span class="w">                </span><span class="nt">&lt;configuration&gt;</span>
+</span><span id="__span-5-23"><a id="__codelineno-5-23" name="__codelineno-5-23" href="#__codelineno-5-23"></a><span class="w">                    </span><span class="nt">&lt;archive&gt;</span>
+</span><span id="__span-5-24"><a id="__codelineno-5-24" name="__codelineno-5-24" href="#__codelineno-5-24"></a><span class="w">                        </span><span class="nt">&lt;manifest&gt;</span>
+</span><span id="__span-5-25"><a id="__codelineno-5-25" name="__codelineno-5-25" href="#__codelineno-5-25"></a><span class="w">                            </span><span class="nt">&lt;mainClass&gt;</span>com.example.sportscentre.app.Main<span class="nt">&lt;/mainClass&gt;</span>
+</span><span id="__span-5-26"><a id="__codelineno-5-26" name="__codelineno-5-26" href="#__codelineno-5-26"></a><span class="w">                        </span><span class="nt">&lt;/manifest&gt;</span>
+</span><span id="__span-5-27"><a id="__codelineno-5-27" name="__codelineno-5-27" href="#__codelineno-5-27"></a><span class="w">                    </span><span class="nt">&lt;/archive&gt;</span>
+</span><span id="__span-5-28"><a id="__codelineno-5-28" name="__codelineno-5-28" href="#__codelineno-5-28"></a><span class="w">                </span><span class="nt">&lt;/configuration&gt;</span>
+</span><span id="__span-5-29"><a id="__codelineno-5-29" name="__codelineno-5-29" href="#__codelineno-5-29"></a><span class="w">            </span><span class="nt">&lt;/plugin&gt;</span>
+</span><span id="__span-5-30"><a id="__codelineno-5-30" name="__codelineno-5-30" href="#__codelineno-5-30"></a><span class="w">        </span><span class="nt">&lt;/plugins&gt;</span>
+</span><span id="__span-5-31"><a id="__codelineno-5-31" name="__codelineno-5-31" href="#__codelineno-5-31"></a><span class="w">    </span><span class="nt">&lt;/build&gt;</span>
+</span><span id="__span-5-32"><a id="__codelineno-5-32" name="__codelineno-5-32" href="#__codelineno-5-32"></a><span class="nt">&lt;/project&gt;</span>
+</span></code></pre></div>
+<ol>
+<li><strong>groupId</strong>: la organización, normalmente su dominio al revés.</li>
+<li><strong>artifactId</strong>: el nombre del proyecto. También es el nombre del fichero <abbr title="Java ARchive">JAR</abbr>.</li>
+<li><strong>version</strong>: la versión del proyecto. En la UD11 verás cómo numerar las versiones.</li>
+<li>La versión de Java que se usa para compilar.</li>
+<li>Configuración del <em>plugin</em> que crea el <abbr title="Java ARchive">JAR</abbr>: indica qué clase tiene el método <code>main</code>, para que el <abbr title="Java ARchive">JAR</abbr> se pueda ejecutar directamente.</li>
+</ol>
+<p><code>groupId</code>, <code>artifactId</code> y <code>version</code> son las <strong>coordenadas</strong> del proyecto: juntas lo identifican en el mundo, como una dirección.</p>
+<h3 id="25-dependencies">2.5. Dependencias<a class="headerlink" href="#25-dependencies" title="Permanent link">¶</a></h3>
+<p>Una <strong>dependencia</strong> es una biblioteca que necesita tu proyecto. Para añadir una, búscala en <a href="https://central.sonatype.com/">Maven Central</a>, copia sus coordenadas y pégalas dentro de <code>&lt;dependencies&gt;</code> en el <code>pom.xml</code>. Por ejemplo, <strong>JUnit</strong>, la biblioteca de pruebas que usarás en la UD07:</p>
+<div class="language-xml highlight"><span class="filename">pom.xml (fragment)</span><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nt">&lt;dependencies&gt;</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">    </span><span class="nt">&lt;dependency&gt;</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">        </span><span class="nt">&lt;groupId&gt;</span>org.junit.jupiter<span class="nt">&lt;/groupId&gt;</span>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">        </span><span class="nt">&lt;artifactId&gt;</span>junit-jupiter<span class="nt">&lt;/artifactId&gt;</span>
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="w">        </span><span class="nt">&lt;version&gt;</span>6.1.3<span class="nt">&lt;/version&gt;</span>
+</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="w">        </span><span class="nt">&lt;scope&gt;</span>test<span class="nt">&lt;/scope&gt;</span><span class="w">   </span><span class="cm">&lt;!-- solo hace falta para las pruebas, no en el JAR final --&gt;</span>
+</span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="w">    </span><span class="nt">&lt;/dependency&gt;</span>
+</span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="nt">&lt;/dependencies&gt;</span>
+</span></code></pre></div>
+<p>Cuando cambia el <code>pom.xml</code>, IntelliJ muestra un pequeño icono de Maven en el editor: haz clic en él (o pulsa <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-o">O</kbd></span>) para <strong>cargar los cambios</strong> y descargar las bibliotecas.</p>
+<div class="admonition note">
+<p class="admonition-title">Dependencias transitivas</p>
+<p>Las bibliotecas también usan otras bibliotecas. Maven las descarga automáticamente: son las <strong>dependencias transitivas</strong>. En la ventana <em>Maven</em> de IntelliJ puedes ver todo el árbol en <em>Dependencies</em>.</p>
+</div>
+<h2 id="3-the-build-lifecycle">3. El ciclo de vida de la construcción<a class="headerlink" href="#3-the-build-lifecycle" title="Permanent link">¶</a></h2>
+<p>Maven construye un proyecto en una secuencia fija de pasos llamados <strong>fases</strong>. Cuando pides una fase, Maven ejecuta <strong>antes todas las fases anteriores</strong>:</p>
+<figure>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../UD06/img/maven-lifecycle.svg" data-desc-position="bottom"><img alt="Las fases del ciclo de vida de construcción de Maven en orden: validate, compile, test, package, verify e install" src="../../UD06/img/maven-lifecycle.svg"></a></p>
+<figcaption>
+<p>El ciclo de vida de la construcción. Están resaltadas las tres fases que más usarás: pedir <code>package</code> también ejecuta <code>validate</code>, <code>compile</code> y <code>test</code>.</p>
+</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Qué hace</th>
+<th>Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>validate</code></td>
+<td>Comprueba que el <code>pom.xml</code> es correcto.</td>
+<td></td>
+</tr>
+<tr>
+<td><code>compile</code></td>
+<td>Compila <code>src/main/java</code>.</td>
+<td><code>target/classes/*.class</code></td>
+</tr>
+<tr>
+<td><code>test</code></td>
+<td>Compila y ejecuta las pruebas de <code>src/test/java</code>.</td>
+<td><code>target/surefire-reports/</code></td>
+</tr>
+<tr>
+<td><code>package</code></td>
+<td>Empaqueta las clases compiladas.</td>
+<td><code>target/sports-centre-1.0.0.jar</code></td>
+</tr>
+<tr>
+<td><code>verify</code></td>
+<td>Ejecuta comprobaciones adicionales (análisis de código, UD08).</td>
+<td></td>
+</tr>
+<tr>
+<td><code>install</code></td>
+<td>Copia el <abbr title="Java ARchive">JAR</abbr> a <code>~/.m2</code> para que tus otros proyectos puedan usarlo.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>También está <strong><code>clean</code></strong>, que borra <code>target/</code>. Es útil cuando pasa algo raro: <code>clean package</code> lo construye todo desde cero.</p>
+<h3 id="31-running-maven">3.1. Ejecutar Maven<a class="headerlink" href="#31-running-maven" title="Permanent link">¶</a></h3>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:3"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio"><input id="__tabbed_2_2" name="__tabbed_2" type="radio"><input id="__tabbed_2_3" name="__tabbed_2" type="radio"><div class="tabbed-labels"><label for="__tabbed_2_1">IntelliJ IDEA</label><label for="__tabbed_2_2">Terminal (Linux / macOS)</label><label for="__tabbed_2_3">Terminal (Windows)</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>Abre la ventana <strong>Maven</strong> (el icono <code>m</code> del lateral derecho, o <em>View &gt; Tool Windows &gt; Maven</em>). En <em>Lifecycle</em>, haz doble clic en una fase para ejecutarla. La salida aparece en la ventana <em>Run</em>.</p>
+<figure>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../UD06/img/intellij-maven-window.svg" data-desc-position="bottom"><img alt="IntelliJ IDEA con el proyecto sports-centre, la ventana Maven y la salida de package" src="../../UD06/img/intellij-maven-window.svg"></a></p>
+<figcaption>
+<p>El proyecto de ejemplo después de ejecutar <code>package</code>: <strong>A</strong> paquetes del proyecto, <strong>B</strong> la ventana <strong>Maven</strong>, <strong>C</strong> las fases del <em>Lifecycle</em> (<code>package</code> seleccionada) y <strong>D</strong> la ventana <em>Run</em> con <code>BUILD SUCCESS</code>.</p>
+</figcaption>
+</figure>
+</div>
+<div class="tabbed-block">
+<p>En la carpeta del proyecto, usa el <strong>Maven Wrapper</strong>:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="gp">$ </span>./mvnw<span class="w"> </span>package
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="go">...</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="go">[INFO] BUILD SUCCESS</span>
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<p>En la carpeta del proyecto, usa el <strong>Maven Wrapper</strong>:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="go">&gt; mvnw.cmd package</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="go">...</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="go">[INFO] BUILD SUCCESS</span>
+</span></code></pre></div>
+</div>
+</div>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">El Maven Wrapper</p>
+<p><code>mvnw</code> (<em>Maven Wrapper</em>) es un pequeño <em>script</em> incluido en el proyecto. La primera vez, descarga automáticamente la versión adecuada de Maven, así que <strong>no necesitas instalar Maven</strong> y todo el equipo usa la misma versión. IntelliJ IDEA también incluye su propio Maven.</p>
+</div>
+<h3 id="32-running-the-jar">3.2. Ejecutar el <abbr title="Java ARchive">JAR</abbr><a class="headerlink" href="#32-running-the-jar" title="Permanent link">¶</a></h3>
+<p>Un <strong><abbr title="Java ARchive">JAR</abbr></strong> (<em>Java ARchive</em>) es un fichero ZIP con las clases compiladas y un fichero de descripción llamado <em>manifest</em>. Si el <em>manifest</em> indica cuál es la clase principal (el <code>maven-jar-plugin</code> del <code>pom.xml</code>), puedes ejecutar la aplicación con <code>java -jar</code>:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="gp">$ </span>./mvnw<span class="w"> </span>package
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="gp">$ </span>java<span class="w"> </span>-jar<span class="w"> </span>target/sports-centre-1.0.0.jar
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="go">Booking rejected: The court Padel 1 is already booked</span>
+</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="go">Bookings of 2027-01-20:</span>
+</span><span id="__span-9-5"><a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="go">  Padel 1 (Padel) | 2027-01-20 18:00-19:30 | Ana García | 14,40 € | CONFIRMED</span>
+</span><span id="__span-9-6"><a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a><span class="go">  Padel 1 (Padel) | 2027-01-20 20:00-21:00 | Leo Martín | 15,00 € | CONFIRMED</span>
+</span><span id="__span-9-7"><a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a><span class="go">  Tennis (Tennis) | 2027-01-20 10:00-11:00 | Eva Ruiz | 5,00 € | CONFIRMED</span>
+</span><span id="__span-9-8"><a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a><span class="go">  Pavilion (Basketball) | 2027-01-20 21:00-22:00 | Leo Martín | 20,00 € | CONFIRMED</span>
+</span></code></pre></div>
+<p>Este <abbr title="Java ARchive">JAR</abbr> es lo que les darías a los usuarios: solo necesitan un entorno de ejecución de Java para ejecutarlo, en cualquier sistema operativo.</p>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 1</p>
+<p>Crea un proyecto Maven nuevo en IntelliJ IDEA: <em>New Project &gt; Java</em>, <strong>Build system: Maven</strong>, <abbr title="Java Development Kit">JDK</abbr> 25. Abre <em>Advanced Settings</em> y usa <code>com.example</code> como <em>GroupId</em> y <code>converter</code> como <em>ArtifactId</em>.</p>
+<figure>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../UD06/img/intellij-maven-new-project.png" data-desc-position="bottom"><img alt="Cuadro de diálogo New Project de IntelliJ IDEA con Maven, JDK 25, GroupId com.example y ArtifactId converter" src="../../UD06/img/intellij-maven-new-project.png" width="75%"></a></p>
+<figcaption>
+<p><em>New Project &gt; Java</em> con <strong>Build system: Maven</strong>. El <em>ArtifactId</em> toma el nombre del proyecto. <em>Add sample code</em> está desmarcado porque escribirás tú la clase <code>Main</code>.</p>
+</figcaption>
+</figure>
+<ol>
+<li>Crea el paquete <code>com.example.converter</code> y, dentro, una clase <code>Main</code> que pida una temperatura en grados Celsius y la muestre en Fahrenheit (<code>F = C × 9 / 5 + 32</code>).</li>
+<li>Ejecuta la fase <code>package</code>. ¿Qué ficheros aparecen en <code>target/</code>?</li>
+<li>Intenta ejecutar el <abbr title="Java ARchive">JAR</abbr> con <code>java -jar</code>. ¿Qué pasa? Corrige el <code>pom.xml</code> para que funcione.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 1</summary>
+<div class="language-java highlight"><span class="filename">src/main/java/com/example/converter/Main.java</span><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="kn">package</span><span class="w"> </span><span class="nn">com.example.converter</span><span class="p">;</span>
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="kn">import</span><span class="w"> </span><span class="nn">java.util.Scanner</span><span class="p">;</span>
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a>
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Main</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="w">        </span><span class="n">Scanner</span><span class="w"> </span><span class="n">scanner</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Scanner</span><span class="p">(</span><span class="n">System</span><span class="p">.</span><span class="na">in</span><span class="p">);</span>
+</span><span id="__span-10-8"><a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a><span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">"Celsius: "</span><span class="p">);</span>
+</span><span id="__span-10-9"><a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a><span class="w">        </span><span class="kt">double</span><span class="w"> </span><span class="n">celsius</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Double</span><span class="p">.</span><span class="na">parseDouble</span><span class="p">(</span><span class="n">scanner</span><span class="p">.</span><span class="na">nextLine</span><span class="p">());</span>
+</span><span id="__span-10-10"><a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a><span class="w">        </span><span class="kt">double</span><span class="w"> </span><span class="n">fahrenheit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">celsius</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">9</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">5</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">32</span><span class="p">;</span>
+</span><span id="__span-10-11"><a id="__codelineno-10-11" name="__codelineno-10-11" href="#__codelineno-10-11"></a><span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">printf</span><span class="p">(</span><span class="s">"%.1f °C = %.1f °F%n"</span><span class="p">,</span><span class="w"> </span><span class="n">celsius</span><span class="p">,</span><span class="w"> </span><span class="n">fahrenheit</span><span class="p">);</span>
+</span><span id="__span-10-12"><a id="__codelineno-10-12" name="__codelineno-10-12" href="#__codelineno-10-12"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-10-13"><a id="__codelineno-10-13" name="__codelineno-10-13" href="#__codelineno-10-13"></a><span class="p">}</span>
+</span></code></pre></div>
+<ol>
+<li><code>target/classes/</code> con <code>Main.class</code> dentro de las carpetas <code>com/example/converter/</code>, y el fichero <code>converter-1.0-SNAPSHOT.jar</code> (<em>SNAPSHOT</em> significa «versión en desarrollo»).</li>
+<li><code>java -jar</code> muestra <code>no main manifest attribute</code>: el <abbr title="Java ARchive">JAR</abbr> no indica qué clase hay que ejecutar. Añade el apartado <code>&lt;build&gt;</code> del <code>pom.xml</code> de ejemplo con <code>&lt;mainClass&gt;com.example.converter.Main&lt;/mainClass&gt;</code>, vuelve a ejecutar <code>package</code> y funciona.</li>
+</ol>
+</details>
+<h2 id="4-working-with-an-existing-project">4. Trabajar con un proyecto que ya existe<a class="headerlink" href="#4-working-with-an-existing-project" title="Permanent link">¶</a></h2>
+<p>En una empresa rara vez empezarás un proyecto desde cero. Tu primera tarea será normalmente <strong>entender código escrito por otras personas</strong>. El <abbr title="Integrated Development Environment">IDE</abbr> tiene herramientas que lo facilitan mucho.</p>
+<h3 id="41-opening-the-project">4.1. Abrir el proyecto<a class="headerlink" href="#41-opening-the-project" title="Permanent link">¶</a></h3>
+<div class="tabbed-set tabbed-alternate" data-tabs="3:2"><input checked="checked" id="__tabbed_3_1" name="__tabbed_3" type="radio"><input id="__tabbed_3_2" name="__tabbed_3" type="radio"><div class="tabbed-labels"><label for="__tabbed_3_1">Desde un fichero ZIP</label><label for="__tabbed_3_2">Desde un repositorio Git</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>Descomprime <code>sports-centre.zip</code>. En IntelliJ IDEA: <em>File &gt; Open</em>, elige la carpeta <code>sports-centre</code> (la que contiene <code>pom.xml</code>) y haz clic en <strong>Trust Project</strong>.</p>
+</div>
+<div class="tabbed-block">
+<p>Si tienes el enlace de un repositorio: <em>File &gt; New &gt; Project from Version Control</em>, pega la <abbr title="Uniform Resource Locator">URL</abbr> y haz clic en <strong>Clone</strong> (UD04).</p>
+</div>
+</div>
+</div>
+<p>IntelliJ detecta el <code>pom.xml</code>, importa el proyecto como proyecto Maven y descarga lo que necesita. Espera a que termine la barra de progreso de abajo. Después abre <code>Main</code> y ejecútalo con el botón verde ▶ que hay junto a <code>main</code>.</p>
+<h3 id="42-finding-your-way-in-the-code">4.2. Orientarte en el código<a class="headerlink" href="#42-finding-your-way-in-the-code" title="Permanent link">¶</a></h3>
+<p>Empieza por la <strong>visión general</strong> (paquetes y clases) y después entra en los detalles. Estos atajos son los más útiles:</p>
+<table>
+<thead>
+<tr>
+<th>Acción</th>
+<th>Windows / Linux</th>
+<th>macOS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Buscar en todas partes (clases, ficheros, ajustes…)</td>
+<td><span class="keys"><kbd class="key-shift">Shift</kbd></span> <span class="keys"><kbd class="key-shift">Shift</kbd></span></td>
+<td><span class="keys"><kbd class="key-shift">Shift</kbd></span> <span class="keys"><kbd class="key-shift">Shift</kbd></span></td>
+</tr>
+<tr>
+<td>Ir a una clase por su nombre</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-n">N</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-o">O</kbd></span></td>
+</tr>
+<tr>
+<td>Ir a la declaración de un método o de una clase</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-b">B</kbd></span> o <span class="keys"><kbd class="key-control">Ctrl</kbd></span> + clic</td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-b">B</kbd></span> o <span class="keys"><kbd class="key-command">Cmd</kbd></span> + clic</td>
+</tr>
+<tr>
+<td>Buscar dónde se usa algo</td>
+<td><span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-f7">F7</kbd></span></td>
+<td><span class="keys"><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-f7">F7</kbd></span></td>
+</tr>
+<tr>
+<td>Estructura del fichero actual</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f12">F12</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-f12">F12</kbd></span></td>
+</tr>
+<tr>
+<td>Documentación de un método</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-q">Q</kbd></span></td>
+<td><span class="keys"><kbd class="key-f1">F1</kbd></span></td>
+</tr>
+<tr>
+<td>Volver al sitio anterior</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-arrow-left">Left</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-bracket-left">[</kbd></span></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition example">
+<p class="admonition-title">Leer el proyecto de ejemplo</p>
+<p>Un buen orden para leer un proyecto desconocido:</p>
+<ol>
+<li><strong><code>pom.xml</code></strong>: versión de Java y bibliotecas.</li>
+<li><strong>Paquetes</strong>: <code>app</code>, <code>model</code>, <code>service</code>. Cada nombre dice lo que contiene.</li>
+<li><strong>El punto de entrada</strong>: <code>Main.main()</code>. Crea pistas y usuarios y reserva algunas pistas. Son los objetos del diagrama de secuencia de la página 2.</li>
+<li><strong>Sigue una llamada</strong>: <span class="keys"><kbd class="key-control">Ctrl</kbd></span> + clic sobre <code>service.book(...)</code> te lleva a <code>BookingService.book()</code>. Desde allí, <span class="keys"><kbd class="key-control">Ctrl</kbd></span> + clic sobre <code>calculatePrice</code> te lleva a la interfaz <code>PricingPolicy</code>. Pulsa <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-b">B</kbd></span> (<em>Go to implementation</em>) para llegar a <code>StandardPricing</code>, donde se calcula el precio.</li>
+</ol>
+</div>
+<h3 id="43-following-the-execution-with-the-debugger">4.3. Seguir la ejecución con el depurador<a class="headerlink" href="#43-following-the-execution-with-the-debugger" title="Permanent link">¶</a></h3>
+<p>Leer el código te dice lo que el programa <strong>debería</strong> hacer. El <strong>depurador</strong> te muestra lo que hace <strong>de verdad</strong>. Lo viste en la UD02; aquí tienes un recordatorio rápido:</p>
+<table>
+<thead>
+<tr>
+<th>Acción</th>
+<th>Windows / Linux</th>
+<th>macOS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Poner o quitar un punto de ruptura</td>
+<td>clic en el número de línea, o <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f8">F8</kbd></span></td>
+<td>clic en el número de línea, o <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-f8">F8</kbd></span></td>
+</tr>
+<tr>
+<td>Empezar a depurar</td>
+<td>botón 🐞, o <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f9">F9</kbd></span></td>
+<td>botón 🐞, o <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-d">D</kbd></span></td>
+</tr>
+<tr>
+<td>Paso a paso por encima (línea siguiente)</td>
+<td><span class="keys"><kbd class="key-f8">F8</kbd></span></td>
+<td><span class="keys"><kbd class="key-f8">F8</kbd></span></td>
+</tr>
+<tr>
+<td>Paso a paso por dentro (entrar en el método)</td>
+<td><span class="keys"><kbd class="key-f7">F7</kbd></span></td>
+<td><span class="keys"><kbd class="key-f7">F7</kbd></span></td>
+</tr>
+<tr>
+<td>Continuar hasta el siguiente punto de ruptura</td>
+<td><span class="keys"><kbd class="key-f9">F9</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-r">R</kbd></span></td>
+</tr>
+<tr>
+<td>Evaluar una expresión</td>
+<td><span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-f8">F8</kbd></span></td>
+<td><span class="keys"><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-f8">F8</kbd></span></td>
+</tr>
+</tbody>
+</table>
+<p>Mientras el programa está detenido, el panel <strong>Threads &amp; Variables</strong> muestra el valor de cada variable, y puedes abrir los objetos para ver sus atributos. Estudiarás el depurador a fondo en la UD07.</p>
+<figure>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../UD06/img/intellij-debug-pricing.png" data-desc-position="bottom"><img alt="IntelliJ IDEA detenido en un punto de ruptura de StandardPricing.calculatePrice con las variables user, court y slot desplegadas" src="../../UD06/img/intellij-debug-pricing.png"></a></p>
+<figcaption>
+<p><code>Main</code> detenido en el punto de ruptura (punto rojo) de la primera línea de <code>StandardPricing.calculatePrice()</code>. A la izquierda de la ventana <strong>Debug</strong>, la pila de llamadas: <code>main</code> llamó a <code>book</code>, que llamó a <code>calculatePrice</code>. A la derecha, los parámetros <code>user</code>, <code>court</code> y <code>slot</code> abiertos para mostrar sus atributos: la reserva de Leo de <em>Padel 1</em> de 20:00 a 21:00.</p>
+</figcaption>
+</figure>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 2</p>
+<p>Abre el proyecto de ejemplo y responde a estas preguntas <strong>con el depurador</strong>, no solo leyendo el código:</p>
+<ol>
+<li>Pon un punto de ruptura en la primera línea de <code>StandardPricing.calculatePrice()</code> y depura <code>Main</code>. ¿Cuántas veces se detiene el programa? ¿Por qué no coincide con el número de llamadas a <code>book</code> de <code>Main</code>?</li>
+<li>Leo reserva <em>Padel 1</em> de 20:00 a 21:00 y el <em>Pavilion</em> (pabellón) de 21:00 a 22:00. Las dos reservas terminan después de las 20:00. Usa el depurador para averiguar por qué solo una de ellas paga el recargo por la luz.</li>
+<li>¿Cuál es el valor de <code>price</code> justo antes de que se sume el recargo en la reserva de pádel de Leo?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 2</summary>
+<ol>
+<li>Se detiene <strong>4 veces</strong>, pero <code>Main</code> llama 5 veces a <code>book</code>. La quinta reserva (Eva, <em>Padel 1</em> de 19:00 a 20:00) se rechaza en <code>BookingService.book()</code> antes de calcular el precio, porque Ana ya tiene reservada la pista hasta las 19:30: <code>isAvailable()</code> devuelve <code>false</code> y se lanza una <code>IllegalStateException</code>.</li>
+<li>El recargo solo es para las pistas <strong>exteriores</strong>: <code>court.isOutdoor()</code> es <code>false</code> para el <em>Pavilion</em>. Puedes verlo abriendo el objeto <code>court</code> en el panel <em>Variables</em>, o evaluando <code>court.isOutdoor()</code> con <span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-f8">F8</kbd></span>.</li>
+<li><code>12.0</code>: el pádel cuesta 12 € la hora, 1 hora, y Leo no tiene descuento porque no está empadronado. Después se suma el recargo de 3 €: 15 €.</li>
+</ol>
+</details>
+<h2 id="5-summary">5. Resumen<a class="headerlink" href="#5-summary" title="Permanent link">¶</a></h2>
+<ul>
+<li>Un <strong>paquete</strong> es como un <em>namespace</em>: nombres en minúsculas, dominio al revés y una carpeta por paquete.</li>
+<li><strong>Maven</strong> construye los proyectos Java: descarga las dependencias, compila, ejecuta las pruebas y crea el <abbr title="Java ARchive">JAR</abbr>.</li>
+<li>Todos los proyectos Maven tienen la misma estructura: <code>pom.xml</code>, <code>src/main/java</code>, <code>src/test/java</code>, <code>target/</code>.</li>
+<li>Las <strong>fases</strong> principales son <code>compile</code>, <code>test</code> y <code>package</code>; cada fase ejecuta las anteriores.</li>
+<li>Usa el <strong>Maven Wrapper</strong> (<code>mvnw</code>) para construir sin instalar Maven.</li>
+<li>Para entender un proyecto que ya existe, ve de los paquetes a los detalles, y usa los atajos de navegación y el depurador.</li>
+</ul>
+<h2 id="6-references">6. Referencias<a class="headerlink" href="#6-references" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html">Maven in 5 Minutes</a> (Apache Maven).</li>
+<li><a href="https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html">Introduction to the Build Lifecycle</a> (Apache Maven).</li>
+<li><a href="https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html">Introduction to the Standard Directory Layout</a> (Apache Maven).</li>
+<li><a href="https://maven.apache.org/tools/wrapper/">Maven Wrapper</a> (Apache Maven).</li>
+<li><a href="https://central.sonatype.com/">Maven Central</a>: buscar bibliotecas.</li>
+<li><a href="https://www.jetbrains.com/help/idea/maven-support.html">Maven in IntelliJ IDEA</a> (JetBrains).</li>
+<li><a href="https://dev.java/learn/packages/">Packages</a> (dev.java).</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie">
+        
+          
+          <a href="2.object.oriented.programming.html" class="md-footer__link md-footer__link--prev" aria-label="Anterior: 2. Programación orientada a objetos">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                2. Programación orientada a objetos
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="4.classes.from.diagrams.html" class="md-footer__link md-footer__link--next" aria-label="Siguiente: 4. De los diagramas de clases a las clases Java">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Siguiente
+              </span>
+              <div class="md-ellipsis">
+                4. De los diagramas de clases a las clases Java
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2026-2027 Francisco Pérez
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.top", "navigation.tracking", "toc.integrate", "toc.follow", "navigation.footer", "content.tooltips", "navigation.indexes", "content.code.annotate", "announce.dismiss", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+        <script src="../../js/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

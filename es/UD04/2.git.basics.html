@@ -1,0 +1,2919 @@
+<!DOCTYPE html><html lang="es" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/es/UD04/2.git.basics.html">
+      
+      
+        <link rel="prev" href="1.version.control.html">
+      
+      
+        <link rel="next" href="3.github.html">
+      
+      
+        
+          <link rel="alternate" href="../../UD04/2.git.basics.html" hreflang="en">
+        
+          <link rel="alternate" href="2.git.basics.html" hreflang="es">
+        
+      
+      
+      <link rel="icon" href="../../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>2. Fundamentos de Git - Entornos de Desarrollo</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#2-fundamentos-de-git" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../index.html" title="Entornos de Desarrollo" class="md-header__button md-logo" aria-label="Entornos de Desarrollo" data-md-component="logo">
+      
+  <img src="../../img/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Entornos de Desarrollo
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              2. Fundamentos de Git
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Seleccionar idioma">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"></path></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../UD04/2.git.basics.html" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="2.git.basics.html" hreflang="es" class="md-select__link">
+              Español
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Entornos de Desarrollo" class="md-nav__button md-logo" aria-label="Entornos de Desarrollo" data-md-component="logo">
+      
+  <img src="../../img/logo.svg" alt="logo">
+
+    </a>
+    Entornos de Desarrollo
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entornos de Desarrollo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD01/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD01. Programas y compiladores
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD01. Programas y compiladores
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD01/1.software.and.languages.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Software, lenguajes y compiladores
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD01/2.first.steps.java.c.python.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Primeros pasos con Java, C y Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD02/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD02. IDE
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD02. IDE
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/1.ide.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Entornos de desarrollo integrados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/2.vscode.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Visual Studio Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/3.intellij.idea.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. IntelliJ IDEA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/4.other.ides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Otros IDE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD02
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD03/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD03. Ciclo de vida y metodologías
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD03. Ciclo de vida y metodologías
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/1.software.life.cycle.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Ciclo de vida del software
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/2.traditional.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Metodologías tradicionales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/3.agile.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Metodologías ágiles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/4.scrum.and.kanban.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Scrum y Kanban
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/5.agile.tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Herramientas ágiles de gestión de proyectos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD03
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked="">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD04. Git y GitHub
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD04. Git y GitHub
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1.version.control.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Control de versiones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Fundamentos de Git
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="2.git.basics.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Fundamentos de Git
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Instalación
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Instalación">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-git-credential-manager" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1. Git Credential Manager
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-first-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Primera configuración
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-creating-a-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Crear un repositorio
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-recording-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Registrar cambios
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Registrar cambios">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-stage-changes-with-git-add" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1. Preparar cambios con git add
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-save-a-snapshot-with-git-commit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2. Guardar una instantánea con git commit
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-writing-good-commit-messages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3. Escribir buenos mensajes de commit
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-deleting-and-renaming-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4. Borrar y renombrar ficheros
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-viewing-the-history-and-the-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Ver la historia y los cambios
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Ver la historia y los cambios">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-git-log" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1. git log
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-git-diff-and-git-show" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2. git diff y git show
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-ignoring-files-gitignore" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Ignorar ficheros: .gitignore
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-undoing-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Deshacer cambios
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Deshacer cambios">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-discard-changes-in-the-working-directory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1. Descartar cambios en el directorio de trabajo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-unstage-a-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2. Sacar un fichero del área de preparación
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#73-fix-the-last-commit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.3. Corregir el último commit
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#74-undo-a-commit-with-git-revert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.4. Deshacer un commit con git revert
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#75-git-reset-rewriting-history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5. git reset: reescribir la historia
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Resumen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Referencias
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="3.github.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Repositorios remotos y GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="4.git.branches.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Ramas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="5.github.collaboration.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Colaborar en GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="6.git.in.the.ide.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Git en el IDE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD04
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD05/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD05. Requisitos y UML
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD05. Requisitos y UML
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/1.requirements.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Requisitos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/2.uml.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Introducción a UML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/3.use.case.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Diagramas de casos de uso
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/4.activity.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Diagramas de actividad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/5.state.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Diagramas de máquina de estados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/6.class.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Diagramas de clases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/7.sequence.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Diagramas de secuencia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD05
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD06/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD06. Java, del diseño al código
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD06. Java, del diseño al código
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/1.from.csharp.to.java.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. De C# a Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/2.object.oriented.programming.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Programación orientada a objetos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/3.java.projects.with.maven.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Proyectos Java con Maven
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/4.classes.from.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. De los diagramas de clases a las clases Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/5.enums.records.and.associations.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Enumeraciones, records y asociaciones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/6.inheritance.and.interfaces.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Herencia, interfaces y polimorfismo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD06
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="2-fundamentos-de-git">2. Fundamentos de Git<a class="headerlink" href="#2-fundamentos-de-git" title="Permanent link">¶</a></h1>
+<p>En esta página instalarás Git, lo configurarás y lo usarás en tu propio ordenador: crear un repositorio, guardar versiones, ver la historia y deshacer errores. Todo lo de esta página funciona <strong>sin Internet</strong> y sin GitHub.</p>
+<div class="admonition tip">
+<p class="admonition-title">Practica mientras lees</p>
+<p>Abre un terminal y escribe tú cada orden. Git se aprende con los dedos, no leyendo. En Windows usa <strong>Git Bash</strong> (se instala con Git) o el terminal de VS Code.</p>
+</div>
+<h2 id="1-installation">1. Instalación<a class="headerlink" href="#1-installation" title="Permanent link">¶</a></h2>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:3"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><input id="__tabbed_1_3" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Windows</label><label for="__tabbed_1_2">Linux</label><label for="__tabbed_1_3">macOS</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<ol>
+<li>Descarga el instalador de <a href="https://git-scm.com/downloads">git-scm.com/downloads</a>.</li>
+<li>Ejecútalo. Las opciones por defecto están bien. En la pantalla <em>Choosing the default editor used by Git</em> puedes elegir <strong>Visual Studio Code</strong>.</li>
+<li>En la pantalla <em>Adjusting the name of the initial branch in new repositories</em>, elige <strong>Override the default branch name</strong> y escribe <code>main</code>.</li>
+</ol>
+<p>El instalador incluye <strong>Git Bash</strong>, un terminal con las mismas órdenes que Linux, y <strong>Git Credential Manager</strong>, que guardará tu inicio de sesión de GitHub.</p>
+</div>
+<div class="tabbed-block">
+<p>Instala el paquete <code>git</code> con el gestor de paquetes de tu distribución:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>git<span class="w">        </span><span class="c1"># Debian, Ubuntu, Mint</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>sudo<span class="w"> </span>dnf<span class="w"> </span>install<span class="w"> </span>git<span class="w">        </span><span class="c1"># Fedora</span>
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<p>Ejecuta <code>git --version</code> en el Terminal. Si Git no está instalado, macOS te ofrecerá instalar las <em>Command Line Developer Tools</em>, que lo incluyen. También puedes instalarlo con <a href="https://brew.sh/">Homebrew</a>: <code>brew install git</code>.</p>
+</div>
+</div>
+</div>
+<p>Comprueba que funciona:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="gp">$ </span>git<span class="w"> </span>--version
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="go">git version 2.51.0</span>
+</span></code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">Ejemplos de línea de órdenes</p>
+<p>En esta unidad, las líneas que empiezan por <code>$</code> son órdenes que escribes tú (sin el <code>$</code>). Las demás líneas son la salida que muestra Git.</p>
+</div>
+<h3 id="11-git-credential-manager">1.1. Git Credential Manager<a class="headerlink" href="#11-git-credential-manager" title="Permanent link">¶</a></h3>
+<p>Cuando subas tu trabajo a GitHub (página 3), Git tendrá que demostrar quién eres. Tu contraseña de GitHub no sirve para eso. Git recurre a un <strong>gestor de credenciales</strong> (<em>credential helper</em>), un pequeño programa que obtiene tu inicio de sesión y lo guarda para que no tengas que escribirlo cada vez.</p>
+<p><strong>Git Credential Manager</strong> (<abbr title="Git Credential Manager">GCM</abbr>) es el gestor de credenciales que recomienda GitHub. La primera vez que te conectas a GitHub, abre una ventana del navegador para iniciar sesión. Después guarda un <strong>token</strong> (un código secreto largo que funciona como una contraseña temporal) en el almacén seguro de tu sistema: el Llavero en macOS y el anillo de claves (<em>keyring</em>) del escritorio en Linux.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:3"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio"><input id="__tabbed_2_2" name="__tabbed_2" type="radio"><input id="__tabbed_2_3" name="__tabbed_2" type="radio"><div class="tabbed-labels"><label for="__tabbed_2_1">Windows</label><label for="__tabbed_2_2">Linux</label><label for="__tabbed_2_3">macOS</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>No hay que hacer nada: el instalador de Git ya incluye <abbr title="Git Credential Manager">GCM</abbr> y lo configura.</p>
+</div>
+<div class="tabbed-block">
+<ol>
+<li>Descarga la última versión de la <a href="https://github.com/git-ecosystem/git-credential-manager/releases/latest">página de versiones de <abbr title="Git Credential Manager">GCM</abbr></a>. Elige <code>x64</code> para un <abbr title="Personal Computer">PC</abbr> normal o <code>arm64</code> para un ordenador <abbr title="Advanced RISC Machine">ARM</abbr> (por ejemplo, una Raspberry Pi).</li>
+<li>
+<p>Instálalo y dile a Git que lo use:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="c1"># Debian, Ubuntu, Mint: el paquete .deb</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>sudo<span class="w"> </span>dpkg<span class="w"> </span>-i<span class="w"> </span>gcm-linux-x64-&lt;version&gt;.deb
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="c1"># Otras distribuciones: el fichero .tar.gz</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>sudo<span class="w"> </span>tar<span class="w"> </span>-xvf<span class="w"> </span>gcm-linux-x64-&lt;version&gt;.tar.gz<span class="w"> </span>-C<span class="w"> </span>/usr/local/bin
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>git-credential-manager<span class="w"> </span>configure
+</span></code></pre></div>
+</li>
+<li>
+<p>Elige dónde guarda <abbr title="Git Credential Manager">GCM</abbr> tus credenciales. En Linux no hay un almacén por defecto, así que este paso es obligatorio:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>credential.credentialStore<span class="w"> </span>secretservice
+</span></code></pre></div>
+<p><code>secretservice</code> usa el anillo de claves de tu escritorio (GNOME Keyring o KWallet), el mismo que guarda tus contraseñas de la wifi.</p>
+</li>
+</ol>
+<div class="admonition warning">
+<p class="admonition-title">Sin escritorio, no hay anillo de claves</p>
+<p>En un servidor o en un terminal sin sesión gráfica (<abbr title="Secure Shell">SSH</abbr>, WSL, Docker), <code>secretservice</code> no funciona. Usa <code>cache</code> en su lugar: guarda las credenciales en memoria durante 15 minutos y después las olvida.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>credential.credentialStore<span class="w"> </span>cache
+</span></code></pre></div>
+<p>No uses <code>plaintext</code>: guarda tu token en un fichero normal que puede leer cualquiera con acceso a tu cuenta.</p>
+</div>
+</div>
+<div class="tabbed-block">
+<p>Instálalo con <a href="https://brew.sh/">Homebrew</a>:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>brew<span class="w"> </span>install<span class="w"> </span>--cask<span class="w"> </span>git-credential-manager
+</span></code></pre></div>
+<p>El instalador configura Git por ti y guarda las credenciales en el <strong>Llavero de macOS</strong>. Sin Homebrew, descarga el fichero <code>.pkg</code> para tu Mac (<code>arm64</code> para Apple Silicon, <code>x64</code> para Intel) de la <a href="https://github.com/git-ecosystem/git-credential-manager/releases/latest">página de versiones de <abbr title="Git Credential Manager">GCM</abbr></a> y haz doble clic en él.</p>
+</div>
+</div>
+</div>
+<p>Comprueba que Git usa <abbr title="Git Credential Manager">GCM</abbr>:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="gp">$ </span>git<span class="w"> </span>config<span class="w"> </span>credential.helper
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="go">/usr/local/bin/git-credential-manager</span>
+</span></code></pre></div>
+<p>La ruta puede ser distinta en tu ordenador (en Windows muestra <code>manager</code>). Si la salida está vacía, ejecuta <code>git-credential-manager configure</code>.</p>
+<div class="admonition note">
+<p class="admonition-title">Otras opciones</p>
+<p><abbr title="Git Credential Manager">GCM</abbr> no es la única forma de autenticarse en GitHub. La página 3 también explica <strong>GitHub <abbr title="Command-Line Interface">CLI</abbr></strong> y las <strong>claves <abbr title="Secure Shell">SSH</abbr></strong>.</p>
+</div>
+<h2 id="2-first-configuration">2. Primera configuración<a class="headerlink" href="#2-first-configuration" title="Permanent link">¶</a></h2>
+<p>Git guarda el <strong>nombre</strong> y el <strong>correo</strong> del autor en cada <em>commit</em>. Tienes que configurarlos una vez en cada ordenador:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>user.name<span class="w"> </span><span class="s2">"Ana García"</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>user.email<span class="w"> </span><span class="s2">"ana.garcia@example.com"</span>
+</span></code></pre></div>
+<p>Otros ajustes útiles:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>init.defaultBranch<span class="w"> </span>main<span class="w">     </span><span class="c1"># nombre de la primera rama</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>core.editor<span class="w"> </span><span class="s2">"code --wait"</span><span class="w">   </span><span class="c1"># editor para los mensajes de commit (VS Code)</span>
+</span></code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">¿<code>main</code> o <code>master</code>?</p>
+<p>La primera rama de un repositorio tiene un nombre por defecto, y no es el mismo en todas partes:</p>
+<table>
+<thead>
+<tr>
+<th>Herramienta</th>
+<th>Nombre por defecto de la primera rama</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Git (<code>git init</code>)</td>
+<td><strong><code>master</code></strong>, salvo que cambies el ajuste <code>init.defaultBranch</code>. Git muestra un aviso sobre ello al crear un repositorio.</td>
+</tr>
+<tr>
+<td>GitHub, GitLab, Bitbucket (repositorios creados en la web)</td>
+<td><strong><code>main</code></strong> (GitHub lo cambió en octubre de 2020).</td>
+</tr>
+<tr>
+<td>Instalador de Git for Windows</td>
+<td>El que elijas en la pantalla <em>Adjusting the name of the initial branch</em>.</td>
+</tr>
+</tbody>
+</table>
+<p>Los dos nombres funcionan exactamente igual; solo cambia el nombre. Pero si tu repositorio usa <code>master</code> y después lo subes a un repositorio de GitHub que usa <code>main</code> (página 3), acabarás con <strong>dos ramas distintas</strong>. Para evitarlo, configura Git una vez para que los repositorios nuevos también usen <code>main</code>:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>init.defaultBranch<span class="w"> </span>main
+</span></code></pre></div>
+<p>En tutoriales y proyectos antiguos todavía encontrarás <code>master</code>. En estos apuntes usamos siempre <code>main</code>.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Usa el mismo correo que en GitHub</p>
+<p>Si el correo es el mismo que el de tu cuenta de GitHub, GitHub enlazará tus <em>commits</em> con tu perfil. Si no quieres mostrar tu correo real en los repositorios públicos, GitHub te da una dirección privada del tipo <code>12345678+user@users.noreply.github.com</code> (en <em>Settings &gt; Emails</em>).</p>
+</div>
+<p><code>git config</code> funciona en tres niveles. Cada nivel tiene prioridad sobre el anterior:</p>
+<table>
+<thead>
+<tr>
+<th>Nivel</th>
+<th>Opción</th>
+<th>Se aplica a</th>
+<th>Se guarda en</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sistema</td>
+<td><code>--system</code></td>
+<td>Todos los usuarios del ordenador</td>
+<td>Carpeta de instalación de Git</td>
+</tr>
+<tr>
+<td>Global</td>
+<td><code>--global</code></td>
+<td>Tu usuario, todos tus repositorios</td>
+<td><code>~/.gitconfig</code></td>
+</tr>
+<tr>
+<td>Local</td>
+<td>(ninguna)</td>
+<td>Solo el repositorio actual</td>
+<td><code>.git/config</code></td>
+</tr>
+</tbody>
+</table>
+<p>Para ver tu configuración y de dónde sale cada valor:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>git<span class="w"> </span>config<span class="w"> </span>--list<span class="w"> </span>--show-origin
+</span></code></pre></div>
+<h2 id="3-creating-a-repository">3. Crear un repositorio<a class="headerlink" href="#3-creating-a-repository" title="Permanent link">¶</a></h2>
+<p>Crea una carpeta para el proyecto, entra en ella y ejecuta <code>git init</code>:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="gp">$ </span>mkdir<span class="w"> </span>my-web
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="gp">$ </span><span class="nb">cd</span><span class="w"> </span>my-web
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="gp">$ </span>git<span class="w"> </span>init
+</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="go">Initialized empty Git repository in /home/ana/my-web/.git/</span>
+</span></code></pre></div>
+<p>Git crea una carpeta oculta llamada <code>.git</code>. <strong>Esa carpeta es el repositorio</strong>: contiene todos los <em>commits</em> y la configuración. El resto de la carpeta es el directorio de trabajo.</p>
+<div class="admonition warning">
+<p class="admonition-title">Errores típicos con <code>git init</code></p>
+<ul>
+<li><strong>No borres la carpeta <code>.git</code></strong>: perderías toda la historia.</li>
+<li><strong>No ejecutes <code>git init</code> en tu carpeta personal ni en el Escritorio</strong>: Git haría el seguimiento de todos tus ficheros personales. Ejecútalo siempre dentro de la carpeta del proyecto.</li>
+<li><strong>No crees un repositorio dentro de otro repositorio.</strong></li>
+<li>Evita las carpetas sincronizadas con OneDrive, Google Drive o Dropbox: pueden corromper la carpeta <code>.git</code>.</li>
+</ul>
+</div>
+<p>La orden que más usarás es <code>git status</code>. Te dice la rama actual y el estado de cada fichero:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="gp">$ </span>git<span class="w"> </span>status
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="go">On branch main</span>
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a>
+</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="go">No commits yet</span>
+</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a>
+</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a><span class="go">nothing to commit (create/copy files and use "git add" to track)</span>
+</span></code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">¿Qué es una rama?</p>
+<p>Una <strong>rama</strong> (<em>branch</em>) es una línea de trabajo dentro del repositorio. Por ahora tu repositorio solo tiene una, llamada <code>main</code>, y es todo lo que necesitas en esta página. Aprenderás a crear y unir ramas en la página 4.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 1</p>
+<ol>
+<li>Configura tu nombre y tu correo en Git.</li>
+<li>Crea una carpeta llamada <code>git-practice</code> e inicializa un repositorio en ella.</li>
+<li>Muestra los ficheros ocultos de la carpeta (<code>ls -a</code> en Git Bash, Linux o macOS) y comprueba que existe <code>.git</code>.</li>
+<li>Ejecuta <code>git status</code>. ¿En qué rama estás?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 1</summary>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>user.name<span class="w"> </span><span class="s2">"Your Name"</span>
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>user.email<span class="w"> </span><span class="s2">"you@example.com"</span>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>mkdir<span class="w"> </span>git-practice
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="nb">cd</span><span class="w"> </span>git-practice
+</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a>git<span class="w"> </span>init
+</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a>ls<span class="w"> </span>-a<span class="w">          </span><span class="c1"># muestra .  ..  .git</span>
+</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a>git<span class="w"> </span>status<span class="w">     </span><span class="c1"># On branch main</span>
+</span></code></pre></div>
+<p>Si la rama se llama <code>master</code>, <code>init.defaultBranch</code> no está configurado: <code>master</code> sigue siendo el nombre por defecto de Git. Cambia el nombre de la rama de este repositorio con <code>git branch -m master main</code> y ejecuta <code>git config --global init.defaultBranch main</code> para que los siguientes repositorios usen <code>main</code>.</p>
+</details>
+<h2 id="4-recording-changes">4. Registrar cambios<a class="headerlink" href="#4-recording-changes" title="Permanent link">¶</a></h2>
+<h3 id="41-stage-changes-with-git-add">4.1. Preparar cambios con <code>git add</code><a class="headerlink" href="#41-stage-changes-with-git-add" title="Permanent link">¶</a></h3>
+<p>Crea un fichero llamado <code>index.html</code> con cualquier contenido y comprueba el estado:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="gp">$ </span>git<span class="w"> </span>status
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="go">On branch main</span>
+</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>
+</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a><span class="go">No commits yet</span>
+</span><span id="__span-14-5"><a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a>
+</span><span id="__span-14-6"><a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a><span class="go">Untracked files:</span>
+</span><span id="__span-14-7"><a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a><span class="go">  (use "git add &lt;file&gt;..." to include in what will be committed)</span>
+</span><span id="__span-14-8"><a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a><span class="go">        index.html</span>
+</span><span id="__span-14-9"><a id="__codelineno-14-9" name="__codelineno-14-9" href="#__codelineno-14-9"></a>
+</span><span id="__span-14-10"><a id="__codelineno-14-10" name="__codelineno-14-10" href="#__codelineno-14-10"></a><span class="go">nothing added to commit but untracked files present (use "git add" to track)</span>
+</span></code></pre></div>
+<p>El fichero está <strong>sin seguimiento</strong> (<em>untracked</em>). Añádelo al área de preparación:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>git<span class="w"> </span>add<span class="w"> </span>index.html<span class="w">      </span><span class="c1"># un fichero</span>
+</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a>git<span class="w"> </span>add<span class="w"> </span>css/<span class="w">            </span><span class="c1"># una carpeta entera</span>
+</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a>git<span class="w"> </span>add<span class="w"> </span>*.html<span class="w">          </span><span class="c1"># todos los ficheros que coinciden con un patrón</span>
+</span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a>git<span class="w"> </span>add<span class="w"> </span>.<span class="w">               </span><span class="c1"># todos los cambios de la carpeta actual y sus subcarpetas</span>
+</span></code></pre></div>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a><span class="gp">$ </span>git<span class="w"> </span>status
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a><span class="go">On branch main</span>
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>
+</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a><span class="go">No commits yet</span>
+</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a>
+</span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a><span class="go">Changes to be committed:</span>
+</span><span id="__span-16-7"><a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a><span class="go">  (use "git rm --cached &lt;file&gt;..." to unstage)</span>
+</span><span id="__span-16-8"><a id="__codelineno-16-8" name="__codelineno-16-8" href="#__codelineno-16-8"></a><span class="go">        new file:   index.html</span>
+</span></code></pre></div>
+<div class="admonition tip">
+<p class="admonition-title">Un estado más corto</p>
+<p><code>git status -s</code> muestra una línea por fichero. La primera columna es el área de preparación y la segunda el directorio de trabajo: <code>??</code> sin seguimiento, <code>A</code> añadido, <code>M</code> modificado, <code>D</code> borrado.</p>
+</div>
+<h3 id="42-save-a-snapshot-with-git-commit">4.2. Guardar una instantánea con <code>git commit</code><a class="headerlink" href="#42-save-a-snapshot-with-git-commit" title="Permanent link">¶</a></h3>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="gp">$ </span>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Add home page"</span>
+</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a><span class="go">[main (root-commit) 3f2a1c9] Add home page</span>
+</span><span id="__span-17-3"><a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a><span class="go"> 1 file changed, 10 insertions(+)</span>
+</span><span id="__span-17-4"><a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a><span class="go"> create mode 100644 index.html</span>
+</span></code></pre></div>
+<p>La opción <code>-m</code> indica el <strong>mensaje del <em>commit</em></strong>. Si te olvidas de ella, Git abre el editor para que lo escribas.</p>
+<p>Un <em>commit</em> solo contiene lo que está en el área de preparación. Si modificas un fichero después de <code>git add</code>, tienes que volver a añadirlo.</p>
+<div class="admonition tip">
+<p class="admonition-title"><code>git commit -a</code></p>
+<p><code>git commit -a -m "mensaje"</code> prepara <strong>todos los ficheros con seguimiento que estén modificados</strong> y hace el <em>commit</em> en un solo paso. <strong>No</strong> incluye los ficheros nuevos (sin seguimiento): para esos sigue haciendo falta <code>git add</code>.</p>
+</div>
+<h3 id="43-writing-good-commit-messages">4.3. Escribir buenos mensajes de <em>commit</em><a class="headerlink" href="#43-writing-good-commit-messages" title="Permanent link">¶</a></h3>
+<p>La historia solo es útil si los mensajes explican qué cambió. Sigue estas reglas:</p>
+<ul>
+<li>Una línea, de <strong>50 caracteres o menos</strong>, que resuma el cambio.</li>
+<li>En inglés se usa el <strong>imperativo</strong>, como si dieras una orden: <em>Add contact form</em>, no <em>Added contact form</em> ni <em>Adding stuff</em>.</li>
+<li>Explica <strong>qué</strong> y <strong>por qué</strong>, no cómo (el código ya muestra el cómo).</li>
+<li>Un <em>commit</em> = un cambio lógico. No mezcles la corrección de un error con una funcionalidad nueva.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>❌ Mensaje malo</th>
+<th>✅ Mensaje bueno</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>changes</code></td>
+<td><code>Add footer with contact email</code></td>
+</tr>
+<tr>
+<td><code>asdf</code></td>
+<td><code>Fix broken link to the CSS file</code></td>
+</tr>
+<tr>
+<td><code>fixed everything</code></td>
+<td><code>Validate email field in sign-up form</code></td>
+</tr>
+<tr>
+<td><code>Monday work</code></td>
+<td><code>Translate home page into Spanish</code></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Conventional Commits</p>
+<p>Muchas empresas usan el formato <a href="https://www.conventionalcommits.org/es/v1.0.0/">Conventional Commits</a>, que añade un tipo al principio: <code>feat: add contact form</code>, <code>fix: correct CSS path</code>, <code>docs: update README</code>. Así, hay herramientas que pueden generar automáticamente registros de cambios.</p>
+</div>
+<h3 id="44-deleting-and-renaming-files">4.4. Borrar y renombrar ficheros<a class="headerlink" href="#44-deleting-and-renaming-files" title="Permanent link">¶</a></h3>
+<p>Si borras o renombras un fichero con seguimiento, Git también tiene que registrarlo. Estas órdenes hacen el cambio y lo preparan a la vez:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>git<span class="w"> </span>rm<span class="w"> </span>old-page.html<span class="w">              </span><span class="c1"># borra el fichero y prepara el borrado</span>
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>git<span class="w"> </span>mv<span class="w"> </span>style.css<span class="w"> </span>styles.css<span class="w">       </span><span class="c1"># renombra el fichero y prepara el cambio</span>
+</span></code></pre></div>
+<p>Si borras o renombras el fichero con el explorador de ficheros, <code>git add .</code> también prepara el cambio.</p>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 2</p>
+<p>En tu repositorio <code>git-practice</code>:</p>
+<ol>
+<li>Crea <code>notes.txt</code> con la línea <code>My first Git notes</code>.</li>
+<li>Comprueba el estado, prepara el fichero y haz un <em>commit</em> con el mensaje <code>Add notes file</code>.</li>
+<li>Añade a <code>notes.txt</code> una segunda línea con tu nombre. Comprueba el estado: ¿en qué estado está el fichero?</li>
+<li>Haz un <em>commit</em> del cambio con <code>git commit -a</code> y un buen mensaje.</li>
+<li>Crea <code>todo.txt</code>, prueba <code>git commit -a -m "Add todo list"</code> y comprueba el estado. ¿Qué ha pasado?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 2</summary>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">"My first Git notes"</span><span class="w"> </span>&gt;<span class="w"> </span>notes.txt
+</span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a>git<span class="w"> </span>status<span class="w">                          </span><span class="c1"># notes.txt está sin seguimiento</span>
+</span><span id="__span-19-3"><a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a>git<span class="w"> </span>add<span class="w"> </span>notes.txt
+</span><span id="__span-19-4"><a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Add notes file"</span>
+</span><span id="__span-19-5"><a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">"Ana García"</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>notes.txt
+</span><span id="__span-19-6"><a id="__codelineno-19-6" name="__codelineno-19-6" href="#__codelineno-19-6"></a>git<span class="w"> </span>status<span class="w">                          </span><span class="c1"># notes.txt está modificado (sin preparar)</span>
+</span><span id="__span-19-7"><a id="__codelineno-19-7" name="__codelineno-19-7" href="#__codelineno-19-7"></a>git<span class="w"> </span>commit<span class="w"> </span>-a<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Add author to notes"</span>
+</span><span id="__span-19-8"><a id="__codelineno-19-8" name="__codelineno-19-8" href="#__codelineno-19-8"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">"Study Git"</span><span class="w"> </span>&gt;<span class="w"> </span>todo.txt
+</span><span id="__span-19-9"><a id="__codelineno-19-9" name="__codelineno-19-9" href="#__codelineno-19-9"></a>git<span class="w"> </span>commit<span class="w"> </span>-a<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Add todo list"</span><span class="w">    </span><span class="c1"># nothing added to commit</span>
+</span><span id="__span-19-10"><a id="__codelineno-19-10" name="__codelineno-19-10" href="#__codelineno-19-10"></a>git<span class="w"> </span>status<span class="w">                          </span><span class="c1"># todo.txt sigue sin seguimiento</span>
+</span></code></pre></div>
+<p><code>git commit -a</code> no tiene en cuenta los ficheros sin seguimiento. Antes hace falta <code>git add todo.txt</code>.</p>
+</details>
+<h2 id="5-viewing-the-history-and-the-changes">5. Ver la historia y los cambios<a class="headerlink" href="#5-viewing-the-history-and-the-changes" title="Permanent link">¶</a></h2>
+<h3 id="51-git-log">5.1. <code>git log</code><a class="headerlink" href="#51-git-log" title="Permanent link">¶</a></h3>
+<p><code>git log</code> muestra los <em>commits</em>, del más reciente al más antiguo:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="gp">$ </span>git<span class="w"> </span>log
+</span><span id="__span-20-2"><a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a><span class="go">commit a71b3e04c55d9f0e4b2d1a8c3f6e7d9b0a1c2d3e (HEAD -&gt; main)</span>
+</span><span id="__span-20-3"><a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a><span class="go">Author: Ana García &lt;ana.garcia@example.com&gt;</span>
+</span><span id="__span-20-4"><a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a><span class="go">Date:   Tue Oct 20 18:42:11 2026 +0200</span>
+</span><span id="__span-20-5"><a id="__codelineno-20-5" name="__codelineno-20-5" href="#__codelineno-20-5"></a>
+</span><span id="__span-20-6"><a id="__codelineno-20-6" name="__codelineno-20-6" href="#__codelineno-20-6"></a><span class="go">    Add author to notes</span>
+</span><span id="__span-20-7"><a id="__codelineno-20-7" name="__codelineno-20-7" href="#__codelineno-20-7"></a>
+</span><span id="__span-20-8"><a id="__codelineno-20-8" name="__codelineno-20-8" href="#__codelineno-20-8"></a><span class="go">commit 3f2a1c9d8e7b6a5f4e3d2c1b0a9f8e7d6c5b4a39</span>
+</span><span id="__span-20-9"><a id="__codelineno-20-9" name="__codelineno-20-9" href="#__codelineno-20-9"></a><span class="go">Author: Ana García &lt;ana.garcia@example.com&gt;</span>
+</span><span id="__span-20-10"><a id="__codelineno-20-10" name="__codelineno-20-10" href="#__codelineno-20-10"></a><span class="go">Date:   Tue Oct 20 18:30:05 2026 +0200</span>
+</span><span id="__span-20-11"><a id="__codelineno-20-11" name="__codelineno-20-11" href="#__codelineno-20-11"></a>
+</span><span id="__span-20-12"><a id="__codelineno-20-12" name="__codelineno-20-12" href="#__codelineno-20-12"></a><span class="go">    Add notes file</span>
+</span></code></pre></div>
+<p><code>HEAD</code> marca el <em>commit</em> en el que estás trabajando ahora. Aprenderás más sobre él en la página 4.</p>
+<p>Opciones útiles:</p>
+<table>
+<thead>
+<tr>
+<th>Orden</th>
+<th>Qué muestra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>git log --oneline</code></td>
+<td>Una línea por <em>commit</em>: <em>hash</em> corto y mensaje.</td>
+</tr>
+<tr>
+<td><code>git log --oneline --graph --all</code></td>
+<td>La historia dibujada como un grafo, con todas las ramas. <strong>La más útil</strong> cuando trabajas con ramas (página 4).</td>
+</tr>
+<tr>
+<td><code>git log -3</code></td>
+<td>Solo los tres últimos <em>commits</em>.</td>
+</tr>
+<tr>
+<td><code>git log --stat</code></td>
+<td>Los ficheros que cambian en cada <em>commit</em>.</td>
+</tr>
+<tr>
+<td><code>git log -p index.html</code></td>
+<td>La historia de un fichero, con sus cambios.</td>
+</tr>
+<tr>
+<td><code>git log --author="Ana"</code></td>
+<td>Solo los <em>commits</em> de un autor.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Crea un alias</p>
+<p>Escribir <code>git log --oneline --graph --all</code> es largo. Crea un atajo:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>alias.lg<span class="w"> </span><span class="s2">"log --oneline --graph --all"</span>
+</span></code></pre></div>
+<p>Ahora <code>git lg</code> hace lo mismo.</p>
+</div>
+<h3 id="52-git-diff-and-git-show">5.2. <code>git diff</code> y <code>git show</code><a class="headerlink" href="#52-git-diff-and-git-show" title="Permanent link">¶</a></h3>
+<p><code>git diff</code> compara versiones línea a línea. Las líneas eliminadas empiezan por <code>-</code> (en rojo) y las añadidas por <code>+</code> (en verde):</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="gp">$ </span>git<span class="w"> </span>diff
+</span><span id="__span-22-2"><a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a><span class="go">diff --git a/index.html b/index.html</span>
+</span><span id="__span-22-3"><a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a><span class="go">index 8d1e2f3..b4c5a6d 100644</span>
+</span><span id="__span-22-4"><a id="__codelineno-22-4" name="__codelineno-22-4" href="#__codelineno-22-4"></a><span class="go">--- a/index.html</span>
+</span><span id="__span-22-5"><a id="__codelineno-22-5" name="__codelineno-22-5" href="#__codelineno-22-5"></a><span class="go">+++ b/index.html</span>
+</span><span id="__span-22-6"><a id="__codelineno-22-6" name="__codelineno-22-6" href="#__codelineno-22-6"></a><span class="go">@@ -5,6 +5,7 @@</span>
+</span><span id="__span-22-7"><a id="__codelineno-22-7" name="__codelineno-22-7" href="#__codelineno-22-7"></a><span class="go">   &lt;body&gt;</span>
+</span><span id="__span-22-8"><a id="__codelineno-22-8" name="__codelineno-22-8" href="#__codelineno-22-8"></a><span class="go">     &lt;h1&gt;My web&lt;/h1&gt;</span>
+</span><span id="__span-22-9"><a id="__codelineno-22-9" name="__codelineno-22-9" href="#__codelineno-22-9"></a><span class="go">-    &lt;p&gt;Welcome!&lt;/p&gt;</span>
+</span><span id="__span-22-10"><a id="__codelineno-22-10" name="__codelineno-22-10" href="#__codelineno-22-10"></a><span class="go">+    &lt;p&gt;Welcome to my web page!&lt;/p&gt;</span>
+</span><span id="__span-22-11"><a id="__codelineno-22-11" name="__codelineno-22-11" href="#__codelineno-22-11"></a><span class="go">+    &lt;img src="logo.png" alt="Logo"&gt;</span>
+</span><span id="__span-22-12"><a id="__codelineno-22-12" name="__codelineno-22-12" href="#__codelineno-22-12"></a><span class="go">   &lt;/body&gt;</span>
+</span></code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Orden</th>
+<th>Compara</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>git diff</code></td>
+<td>El directorio de trabajo con el área de preparación: los cambios <strong>todavía sin preparar</strong>.</td>
+</tr>
+<tr>
+<td><code>git diff --staged</code></td>
+<td>El área de preparación con el último <em>commit</em>: lo que irá en el <strong>siguiente <em>commit</em></strong>.</td>
+</tr>
+<tr>
+<td><code>git diff 3f2a1c9 a71b3e0</code></td>
+<td>Dos <em>commits</em>.</td>
+</tr>
+<tr>
+<td><code>git show</code></td>
+<td>El último <em>commit</em>: mensaje y cambios.</td>
+</tr>
+<tr>
+<td><code>git show 3f2a1c9</code></td>
+<td>Un <em>commit</em> concreto.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Revisa antes de hacer el <em>commit</em></p>
+<p>Ejecuta <code>git diff --staged</code> antes de cada <em>commit</em>. Es la forma más fácil de no guardar contraseñas, código de depuración o ficheros que no querías.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 3</p>
+<p>En tu repositorio <code>git-practice</code>:</p>
+<ol>
+<li>Muestra la historia con una línea por <em>commit</em>.</li>
+<li>Modifica <code>notes.txt</code> y muestra el cambio con <code>git diff</code>.</li>
+<li>Prepara el cambio. ¿Qué muestran ahora <code>git diff</code> y <code>git diff --staged</code>?</li>
+<li>Haz el <em>commit</em> y usa <code>git show</code> para verlo.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 3</summary>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>git<span class="w"> </span>log<span class="w"> </span>--oneline
+</span><span id="__span-23-2"><a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">"Git is a DVCS"</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>notes.txt
+</span><span id="__span-23-3"><a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a>git<span class="w"> </span>diff<span class="w">              </span><span class="c1"># muestra la línea nueva con +</span>
+</span><span id="__span-23-4"><a id="__codelineno-23-4" name="__codelineno-23-4" href="#__codelineno-23-4"></a>git<span class="w"> </span>add<span class="w"> </span>notes.txt
+</span><span id="__span-23-5"><a id="__codelineno-23-5" name="__codelineno-23-5" href="#__codelineno-23-5"></a>git<span class="w"> </span>diff<span class="w">              </span><span class="c1"># no muestra nada: no hay cambios sin preparar</span>
+</span><span id="__span-23-6"><a id="__codelineno-23-6" name="__codelineno-23-6" href="#__codelineno-23-6"></a>git<span class="w"> </span>diff<span class="w"> </span>--staged<span class="w">     </span><span class="c1"># muestra la línea nueva: está preparada</span>
+</span><span id="__span-23-7"><a id="__codelineno-23-7" name="__codelineno-23-7" href="#__codelineno-23-7"></a>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Add definition of Git to notes"</span>
+</span><span id="__span-23-8"><a id="__codelineno-23-8" name="__codelineno-23-8" href="#__codelineno-23-8"></a>git<span class="w"> </span>show
+</span></code></pre></div>
+</details>
+<h2 id="6-ignoring-files-gitignore">6. Ignorar ficheros: <code>.gitignore</code><a class="headerlink" href="#6-ignoring-files-gitignore" title="Permanent link">¶</a></h2>
+<p>Algunos ficheros <strong>nunca</strong> deberían estar en un repositorio:</p>
+<ul>
+<li>Ficheros compilados y resultados de la construcción: <code>*.class</code>, <code>*.exe</code>, <code>target/</code>, <code>build/</code>, <code>dist/</code>.</li>
+<li>Dependencias que se pueden volver a descargar: <code>node_modules/</code>, <code>venv/</code>.</li>
+<li>Ajustes del <abbr title="Integrated Development Environment">IDE</abbr> y del sistema operativo: <code>.idea/</code>, <code>.vscode/</code>, <code>.DS_Store</code>, <code>Thumbs.db</code>.</li>
+<li>Secretos: ficheros <code>.env</code>, contraseñas, claves de <abbr title="Application Programming Interface">API</abbr>.</li>
+<li>Registros (<em>logs</em>) y ficheros temporales: <code>*.log</code>, <code>*.tmp</code>.</li>
+</ul>
+<p>Crea un fichero llamado <code>.gitignore</code> en la raíz del proyecto y escribe un patrón por línea:</p>
+<div class="language-text highlight"><span class="filename">.gitignore</span><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a># Ficheros compilados
+</span><span id="__span-24-2"><a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>*.class
+</span><span id="__span-24-3"><a id="__codelineno-24-3" name="__codelineno-24-3" href="#__codelineno-24-3"></a>target/
+</span><span id="__span-24-4"><a id="__codelineno-24-4" name="__codelineno-24-4" href="#__codelineno-24-4"></a>
+</span><span id="__span-24-5"><a id="__codelineno-24-5" name="__codelineno-24-5" href="#__codelineno-24-5"></a># IDE y sistema operativo
+</span><span id="__span-24-6"><a id="__codelineno-24-6" name="__codelineno-24-6" href="#__codelineno-24-6"></a>.idea/
+</span><span id="__span-24-7"><a id="__codelineno-24-7" name="__codelineno-24-7" href="#__codelineno-24-7"></a>.vscode/
+</span><span id="__span-24-8"><a id="__codelineno-24-8" name="__codelineno-24-8" href="#__codelineno-24-8"></a>.DS_Store
+</span><span id="__span-24-9"><a id="__codelineno-24-9" name="__codelineno-24-9" href="#__codelineno-24-9"></a>Thumbs.db
+</span><span id="__span-24-10"><a id="__codelineno-24-10" name="__codelineno-24-10" href="#__codelineno-24-10"></a>
+</span><span id="__span-24-11"><a id="__codelineno-24-11" name="__codelineno-24-11" href="#__codelineno-24-11"></a># Secretos y registros
+</span><span id="__span-24-12"><a id="__codelineno-24-12" name="__codelineno-24-12" href="#__codelineno-24-12"></a>.env
+</span><span id="__span-24-13"><a id="__codelineno-24-13" name="__codelineno-24-13" href="#__codelineno-24-13"></a>*.log
+</span><span id="__span-24-14"><a id="__codelineno-24-14" name="__codelineno-24-14" href="#__codelineno-24-14"></a>
+</span><span id="__span-24-15"><a id="__codelineno-24-15" name="__codelineno-24-15" href="#__codelineno-24-15"></a># Excepción: conservar este fichero aunque coincida con *.log
+</span><span id="__span-24-16"><a id="__codelineno-24-16" name="__codelineno-24-16" href="#__codelineno-24-16"></a>!important.log
+</span></code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Patrón</th>
+<th>Ignora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>*.log</code></td>
+<td>Cualquier fichero que termine en <code>.log</code>, en cualquier carpeta.</td>
+</tr>
+<tr>
+<td><code>build/</code></td>
+<td>La carpeta <code>build</code> y todo lo que contiene.</td>
+</tr>
+<tr>
+<td><code>/config.txt</code></td>
+<td><code>config.txt</code> solo en la carpeta raíz.</td>
+</tr>
+<tr>
+<td><code>docs/**/*.pdf</code></td>
+<td>Los ficheros <abbr title="Portable Document Format">PDF</abbr> de <code>docs</code> y de sus subcarpetas.</td>
+</tr>
+<tr>
+<td><code>!keep.log</code></td>
+<td>Excepción: <strong>no</strong> ignorar <code>keep.log</code>.</td>
+</tr>
+<tr>
+<td><code># texto</code></td>
+<td>Un comentario.</td>
+</tr>
+</tbody>
+</table>
+<p>Hay que hacer <em>commit</em> del fichero <code>.gitignore</code>, para que todo el equipo ignore los mismos ficheros.</p>
+<div class="admonition warning">
+<p class="admonition-title"><code>.gitignore</code> no afecta a los ficheros que ya tienen seguimiento</p>
+<p>Si un fichero se guardó en un <em>commit</em> antes de añadirlo a <code>.gitignore</code>, Git sigue haciendo su seguimiento. Quítalo del repositorio (pero no de tu disco) con:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>git<span class="w"> </span>rm<span class="w"> </span>--cached<span class="w"> </span>config.txt<span class="w">          </span><span class="c1"># un fichero</span>
+</span><span id="__span-25-2"><a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a>git<span class="w"> </span>rm<span class="w"> </span>-r<span class="w"> </span>--cached<span class="w"> </span>.idea/<span class="w">           </span><span class="c1"># una carpeta</span>
+</span><span id="__span-25-3"><a id="__codelineno-25-3" name="__codelineno-25-3" href="#__codelineno-25-3"></a>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Stop tracking IDE settings"</span>
+</span></code></pre></div>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Plantillas</p>
+<p>No hace falta escribir los ficheros <code>.gitignore</code> desde cero. GitHub mantiene una <a href="https://github.com/github/gitignore">colección de plantillas</a> para cada lenguaje e <abbr title="Integrated Development Environment">IDE</abbr>, y te deja elegir una al crear un repositorio.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 4</p>
+<p>En <code>git-practice</code>:</p>
+<ol>
+<li>Crea los ficheros <code>debug.log</code>, <code>app.class</code> y la carpeta <code>.vscode/</code> con un fichero <code>settings.json</code> dentro.</li>
+<li>Ejecuta <code>git status</code>: ¿qué ficheros aparecen?</li>
+<li>Crea un <code>.gitignore</code> para que se ignoren esos tres elementos. Vuelve a comprobar <code>git status</code>.</li>
+<li>Haz un <em>commit</em> del fichero <code>.gitignore</code>.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 4</summary>
+<div class="language-text highlight"><span class="filename">.gitignore</span><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>*.log
+</span><span id="__span-26-2"><a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a>*.class
+</span><span id="__span-26-3"><a id="__codelineno-26-3" name="__codelineno-26-3" href="#__codelineno-26-3"></a>.vscode/
+</span></code></pre></div>
+<p>Antes de crear <code>.gitignore</code>, <code>git status</code> muestra <code>debug.log</code>, <code>app.class</code> y <code>.vscode/</code> sin seguimiento. Después solo muestra <code>.gitignore</code>.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>git<span class="w"> </span>add<span class="w"> </span>.gitignore
+</span><span id="__span-27-2"><a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Add .gitignore"</span>
+</span></code></pre></div>
+</details>
+<h2 id="7-undoing-changes">7. Deshacer cambios<a class="headerlink" href="#7-undoing-changes" title="Permanent link">¶</a></h2>
+<p>Los errores pasan. La orden adecuada depende de <strong>dónde</strong> está el cambio:</p>
+<pre class="mermaid"><code>flowchart TD
+    Q{¿Dónde está el cambio&lt;br&gt;que quieres deshacer?}
+    Q --&gt;|"Editado, sin preparar"| R1["git restore fichero&lt;br&gt;&lt;small&gt;descarta los cambios ⚠️&lt;/small&gt;"]
+    Q --&gt;|"Preparado, sin commit"| R2["git restore --staged fichero&lt;br&gt;&lt;small&gt;conserva los cambios, los saca del área de preparación&lt;/small&gt;"]
+    Q --&gt;|"En el último commit"| R3["git commit --amend&lt;br&gt;&lt;small&gt;corrige el mensaje o añade ficheros&lt;/small&gt;"]
+    Q --&gt;|"En un commit anterior"| R4["git revert hash&lt;br&gt;&lt;small&gt;nuevo commit que lo deshace&lt;/small&gt;"]
+    classDef safe fill:#E8F5E9,stroke:#2E7D32,color:#212121
+    classDef warn fill:#FFF3E0,stroke:#EF6C00,color:#212121
+    class R2,R4 safe
+    class R1,R3 warn</code></pre>
+<h3 id="71-discard-changes-in-the-working-directory">7.1. Descartar cambios en el directorio de trabajo<a class="headerlink" href="#71-discard-changes-in-the-working-directory" title="Permanent link">¶</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>git<span class="w"> </span>restore<span class="w"> </span>index.html<span class="w">      </span><span class="c1"># vuelve a la última versión guardada (o preparada)</span>
+</span><span id="__span-28-2"><a id="__codelineno-28-2" name="__codelineno-28-2" href="#__codelineno-28-2"></a>git<span class="w"> </span>restore<span class="w"> </span>.<span class="w">               </span><span class="c1"># descarta todos los cambios sin preparar</span>
+</span></code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">No hay vuelta atrás</p>
+<p><code>git restore</code> tira tus cambios. Git no puede recuperarlos porque nunca se guardaron en un <em>commit</em>.</p>
+</div>
+<h3 id="72-unstage-a-file">7.2. Sacar un fichero del área de preparación<a class="headerlink" href="#72-unstage-a-file" title="Permanent link">¶</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>git<span class="w"> </span>restore<span class="w"> </span>--staged<span class="w"> </span>index.html<span class="w">     </span><span class="c1"># los cambios se quedan en el directorio de trabajo</span>
+</span></code></pre></div>
+<h3 id="73-fix-the-last-commit">7.3. Corregir el último <em>commit</em><a class="headerlink" href="#73-fix-the-last-commit" title="Permanent link">¶</a></h3>
+<p>Si te has olvidado un fichero o has escrito mal el mensaje:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-30-1"><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>git<span class="w"> </span>add<span class="w"> </span>forgotten-file.css
+</span><span id="__span-30-2"><a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a>git<span class="w"> </span>commit<span class="w"> </span>--amend<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Add home page with styles"</span>
+</span></code></pre></div>
+<p><code>--amend</code> no modifica el último <em>commit</em>: lo <strong>sustituye</strong> por un <em>commit</em> nuevo, con otro <em>hash</em>. El <em>commit</em> antiguo desaparece de la historia.</p>
+<h3 id="74-undo-a-commit-with-git-revert">7.4. Deshacer un <em>commit</em> con <code>git revert</code><a class="headerlink" href="#74-undo-a-commit-with-git-revert" title="Permanent link">¶</a></h3>
+<p><code>git revert</code> crea un <strong>commit nuevo</strong> que hace lo contrario que uno anterior. No desaparece nada de la historia: sigues viendo el <em>commit</em> erróneo y el <em>commit</em> que lo deshizo.</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-31-1"><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a><span class="gp">$ </span>git<span class="w"> </span>log<span class="w"> </span>--oneline
+</span><span id="__span-31-2"><a id="__codelineno-31-2" name="__codelineno-31-2" href="#__codelineno-31-2"></a><span class="go">c4d5e6f (HEAD -&gt; main) Add banner with wrong colours</span>
+</span><span id="__span-31-3"><a id="__codelineno-31-3" name="__codelineno-31-3" href="#__codelineno-31-3"></a><span class="go">a71b3e0 Add author to notes</span>
+</span><span id="__span-31-4"><a id="__codelineno-31-4" name="__codelineno-31-4" href="#__codelineno-31-4"></a><span class="go">3f2a1c9 Add notes file</span>
+</span><span id="__span-31-5"><a id="__codelineno-31-5" name="__codelineno-31-5" href="#__codelineno-31-5"></a><span class="gp">$ </span>git<span class="w"> </span>revert<span class="w"> </span>c4d5e6f<span class="w"> </span>--no-edit
+</span><span id="__span-31-6"><a id="__codelineno-31-6" name="__codelineno-31-6" href="#__codelineno-31-6"></a><span class="go">[main 9e8d7c6] Revert "Add banner with wrong colours"</span>
+</span></code></pre></div>
+<h3 id="75-git-reset-rewriting-history">7.5. <code>git reset</code>: reescribir la historia<a class="headerlink" href="#75-git-reset-rewriting-history" title="Permanent link">¶</a></h3>
+<p><code>git reset</code> lleva la rama hacia atrás, a un <em>commit</em> anterior, y <strong>borra de la historia los <em>commits</em> más recientes</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Orden</th>
+<th><em>Commits</em> posteriores al destino</th>
+<th>Área de preparación</th>
+<th>Directorio de trabajo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>git reset --soft HEAD~1</code></td>
+<td>Eliminados</td>
+<td>Conserva los cambios</td>
+<td>Conserva los cambios</td>
+</tr>
+<tr>
+<td><code>git reset HEAD~1</code> (<code>--mixed</code>)</td>
+<td>Eliminados</td>
+<td>Vaciada</td>
+<td>Conserva los cambios</td>
+</tr>
+<tr>
+<td><code>git reset --hard HEAD~1</code></td>
+<td>Eliminados</td>
+<td>Vaciada</td>
+<td><strong>Cambios perdidos</strong> ⚠️</td>
+</tr>
+</tbody>
+</table>
+<p><code>HEAD~1</code> significa <em>el commit anterior a HEAD</em>; <code>HEAD~3</code> significa tres <em>commits</em> atrás.</p>
+<div class="admonition note">
+<p class="admonition-title">Reescribir la historia</p>
+<p><code>git commit --amend</code> y <code>git reset</code> <strong>reescriben la historia</strong>: quitan <em>commits</em> y ponen otros en su lugar. En tu propio ordenador no pasa nada. Cuando ya has compartido tus <em>commits</em> con otras personas, causa problemas serios; la página 3 explica por qué y qué hacer en su lugar.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 5</p>
+<p>En <code>git-practice</code>, resuelve cada situación con la orden adecuada:</p>
+<ol>
+<li>Has editado <code>notes.txt</code> y quieres volver a la última versión guardada.</li>
+<li>Ejecutaste <code>git add .</code> y preparaste <code>secret.txt</code> por error. Quieres conservar el fichero, pero no incluirlo en el <em>commit</em>.</li>
+<li>Acabas de hacer un <em>commit</em> con el mensaje <code>fix</code>. Cambia el mensaje por <code>Fix typo in notes</code>.</li>
+<li>Hace tres <em>commits</em> añadiste a <code>notes.txt</code> una línea que ya no quieres. Deshaz ese <em>commit</em>, pero deja constancia en la historia.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 5</summary>
+<ol>
+<li><code>git restore notes.txt</code></li>
+<li><code>git restore --staged secret.txt</code> (y añádelo a <code>.gitignore</code> para que no vuelva a pasar).</li>
+<li><code>git commit --amend -m "Fix typo in notes"</code></li>
+<li><code>git revert &lt;hash del commit&gt;</code>. Usa <code>git log --oneline</code> para encontrar el <em>hash</em>.</li>
+</ol>
+</details>
+<h2 id="8-summary">8. Resumen<a class="headerlink" href="#8-summary" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Orden</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>git config --global user.name "…"</code></td>
+<td>Configura tu nombre (también <code>user.email</code>).</td>
+</tr>
+<tr>
+<td><code>git init</code></td>
+<td>Crea un repositorio en la carpeta actual.</td>
+</tr>
+<tr>
+<td><code>git status</code></td>
+<td>Muestra el estado de los ficheros.</td>
+</tr>
+<tr>
+<td><code>git add &lt;fichero&gt;</code> / <code>git add .</code></td>
+<td>Prepara cambios.</td>
+</tr>
+<tr>
+<td><code>git commit -m "…"</code></td>
+<td>Guarda una instantánea del área de preparación.</td>
+</tr>
+<tr>
+<td><code>git log --oneline --graph --all</code></td>
+<td>Muestra la historia.</td>
+</tr>
+<tr>
+<td><code>git diff</code> / <code>git diff --staged</code></td>
+<td>Muestra los cambios sin preparar / preparados.</td>
+</tr>
+<tr>
+<td><code>git show &lt;commit&gt;</code></td>
+<td>Muestra un <em>commit</em>.</td>
+</tr>
+<tr>
+<td><code>git rm</code> / <code>git mv</code></td>
+<td>Borra / renombra un fichero con seguimiento.</td>
+</tr>
+<tr>
+<td><code>git restore &lt;fichero&gt;</code></td>
+<td>Descarta los cambios sin preparar.</td>
+</tr>
+<tr>
+<td><code>git restore --staged &lt;fichero&gt;</code></td>
+<td>Saca un fichero del área de preparación.</td>
+</tr>
+<tr>
+<td><code>git commit --amend</code></td>
+<td>Sustituye el último <em>commit</em>.</td>
+</tr>
+<tr>
+<td><code>git revert &lt;commit&gt;</code></td>
+<td>Crea un <em>commit</em> que deshace otro.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="9-references">9. Referencias<a class="headerlink" href="#9-references" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://git-scm.com/book/es/v2/Fundamentos-de-Git-Obteniendo-un-repositorio-Git"><em>Pro Git</em>, capítulo 2: Fundamentos de Git</a> (en castellano).</li>
+<li><a href="https://git-scm.com/docs">Manual de referencia de Git</a>: documentación oficial de cada orden. También puedes ejecutar <code>git help &lt;orden&gt;</code>.</li>
+<li><a href="https://education.github.com/git-cheat-sheet-education.pdf">Hoja de referencia de Git de GitHub</a> (<abbr title="Portable Document Format">PDF</abbr>, en inglés).</li>
+<li><a href="https://github.com/github/gitignore">Plantillas de gitignore</a> (GitHub).</li>
+<li><a href="https://www.conventionalcommits.org/es/v1.0.0/">Conventional Commits</a> (en castellano).</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie">
+        
+          
+          <a href="1.version.control.html" class="md-footer__link md-footer__link--prev" aria-label="Anterior: 1. Control de versiones">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                1. Control de versiones
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="3.github.html" class="md-footer__link md-footer__link--next" aria-label="Siguiente: 3. Repositorios remotos y GitHub">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Siguiente
+              </span>
+              <div class="md-ellipsis">
+                3. Repositorios remotos y GitHub
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2026-2027 Francisco Pérez
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.top", "navigation.tracking", "toc.integrate", "toc.follow", "navigation.footer", "content.tooltips", "navigation.indexes", "content.code.annotate", "announce.dismiss", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+        <script src="../../js/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

@@ -1,0 +1,2686 @@
+<!DOCTYPE html><html lang="es" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/es/UD01/2.first.steps.java.c.python.html">
+      
+      
+        <link rel="prev" href="1.software.and.languages.html">
+      
+      
+        <link rel="next" href="../UD02/index.html">
+      
+      
+        
+          <link rel="alternate" href="../../UD01/2.first.steps.java.c.python.html" hreflang="en">
+        
+          <link rel="alternate" href="2.first.steps.java.c.python.html" hreflang="es">
+        
+      
+      
+      <link rel="icon" href="../../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>2. Primeros pasos con Java, C y Python - Entornos de Desarrollo</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#2-primeros-pasos-con-java-c-y-python" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../index.html" title="Entornos de Desarrollo" class="md-header__button md-logo" aria-label="Entornos de Desarrollo" data-md-component="logo">
+      
+  <img src="../../img/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Entornos de Desarrollo
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              2. Primeros pasos con Java, C y Python
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Seleccionar idioma">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"></path></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../UD01/2.first.steps.java.c.python.html" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="2.first.steps.java.c.python.html" hreflang="es" class="md-select__link">
+              Español
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Entornos de Desarrollo" class="md-nav__button md-logo" aria-label="Entornos de Desarrollo" data-md-component="logo">
+      
+  <img src="../../img/logo.svg" alt="logo">
+
+    </a>
+    Entornos de Desarrollo
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entornos de Desarrollo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked="">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD01. Programas y compiladores
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD01. Programas y compiladores
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1.software.and.languages.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Software, lenguajes y compiladores
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Primeros pasos con Java, C y Python
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="2.first.steps.java.c.python.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Primeros pasos con Java, C y Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-the-terminal-and-the-path" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. El terminal y el PATH
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. El terminal y el PATH">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-basic-terminal-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1. Órdenes básicas del terminal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-the-path-environment-variable" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2. La variable de entorno PATH
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-java" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Java
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Java">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-the-java-language" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. El lenguaje Java
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-jdk-jre-and-distributions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2. JDK, JRE y distribuciones
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-installing-the-jdk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3. Instalar el JDK
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-compiling-and-running" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4. Compilar y ejecutar
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-c" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. C
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. C">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-the-c-and-c-languages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Los lenguajes C y C++
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-installing-a-c-compiler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Instalar un compilador de C
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-from-source-code-to-executable" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Del código fuente al ejecutable
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-python" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Python
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Python">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-the-python-language" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1. El lenguaje Python
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-installing-python" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2. Instalar Python
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-running-python-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3. Ejecutar código Python
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Resumen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Referencias
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD02/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD02. IDE
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD02. IDE
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/1.ide.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Entornos de desarrollo integrados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/2.vscode.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Visual Studio Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/3.intellij.idea.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. IntelliJ IDEA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/4.other.ides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Otros IDE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD02
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD03/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD03. Ciclo de vida y metodologías
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD03. Ciclo de vida y metodologías
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/1.software.life.cycle.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Ciclo de vida del software
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/2.traditional.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Metodologías tradicionales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/3.agile.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Metodologías ágiles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/4.scrum.and.kanban.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Scrum y Kanban
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/5.agile.tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Herramientas ágiles de gestión de proyectos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD03
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD04/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD04. Git y GitHub
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD04. Git y GitHub
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/1.version.control.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Control de versiones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/2.git.basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Fundamentos de Git
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/3.github.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Repositorios remotos y GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/4.git.branches.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Ramas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/5.github.collaboration.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Colaborar en GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/6.git.in.the.ide.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Git en el IDE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD04
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD05/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD05. Requisitos y UML
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD05. Requisitos y UML
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/1.requirements.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Requisitos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/2.uml.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Introducción a UML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/3.use.case.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Diagramas de casos de uso
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/4.activity.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Diagramas de actividad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/5.state.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Diagramas de máquina de estados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/6.class.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Diagramas de clases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/7.sequence.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Diagramas de secuencia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD05
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD06/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD06. Java, del diseño al código
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD06. Java, del diseño al código
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/1.from.csharp.to.java.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. De C# a Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/2.object.oriented.programming.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Programación orientada a objetos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/3.java.projects.with.maven.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Proyectos Java con Maven
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/4.classes.from.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. De los diagramas de clases a las clases Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/5.enums.records.and.associations.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Enumeraciones, records y asociaciones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/6.inheritance.and.interfaces.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Herencia, interfaces y polimorfismo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD06
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="2-primeros-pasos-con-java-c-y-python">2. Primeros pasos con Java, C y Python<a class="headerlink" href="#2-primeros-pasos-con-java-c-y-python" title="Permanent link">¶</a></h1>
+<p>En la página anterior aprendiste que hay lenguajes compilados, interpretados y con máquina virtual. Ahora lo verás en la práctica: instalarás las herramientas de un lenguaje de cada tipo, <strong>Java</strong>, <strong>C</strong> y <strong>Python</strong>, y traducirás y ejecutarás el mismo programa desde el terminal. Así verás con tus propios ojos el código fuente, el código objeto, el bytecode y los ejecutables.</p>
+<div class="admonition tip">
+<p class="admonition-title">Usa el terminal</p>
+<p>En esta página no usarás ningún <abbr title="Integrated Development Environment">IDE</abbr>: solo un editor de texto y el terminal. Los <abbr title="Integrated Development Environment">IDE</abbr> hacen estos pasos por ti, y los usarás en la UD02, pero es importante saber qué ocurre detrás de los botones.</p>
+</div>
+<h2 id="1-the-terminal-and-the-path">1. El terminal y el PATH<a class="headerlink" href="#1-the-terminal-and-the-path" title="Permanent link">¶</a></h2>
+<h3 id="11-basic-terminal-commands">1.1. Órdenes básicas del terminal<a class="headerlink" href="#11-basic-terminal-commands" title="Permanent link">¶</a></h3>
+<p>El <strong>terminal</strong> (o <em>línea de órdenes</em>) es un programa en el que escribes órdenes en lugar de hacer clic. En Windows puedes usar <strong>PowerShell</strong> o la aplicación <strong>Terminal</strong>; en Linux y macOS, la aplicación <strong>Terminal</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Acción</th>
+<th>Windows (PowerShell)</th>
+<th>Linux / macOS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mostrar la carpeta actual</td>
+<td><code>pwd</code></td>
+<td><code>pwd</code></td>
+</tr>
+<tr>
+<td>Listar ficheros</td>
+<td><code>dir</code> o <code>ls</code></td>
+<td><code>ls</code> (<code>ls -l</code> para ver detalles)</td>
+</tr>
+<tr>
+<td>Entrar en una carpeta</td>
+<td><code>cd carpeta</code></td>
+<td><code>cd carpeta</code></td>
+</tr>
+<tr>
+<td>Subir una carpeta</td>
+<td><code>cd ..</code></td>
+<td><code>cd ..</code></td>
+</tr>
+<tr>
+<td>Crear una carpeta</td>
+<td><code>mkdir carpeta</code></td>
+<td><code>mkdir carpeta</code></td>
+</tr>
+<tr>
+<td>Limpiar la pantalla</td>
+<td><code>cls</code></td>
+<td><code>clear</code></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Ahorra tiempo</p>
+<p>Pulsa <span class="keys"><kbd class="key-tab">Tab</kbd></span> para completar nombres de ficheros y carpetas, y la tecla <span class="keys"><kbd class="key-arrow-up">Up</kbd></span> para repetir órdenes anteriores.</p>
+</div>
+<h3 id="12-the-path-environment-variable">1.2. La variable de entorno PATH<a class="headerlink" href="#12-the-path-environment-variable" title="Permanent link">¶</a></h3>
+<p>Cuando escribes una orden como <code>javac</code>, el sistema operativo tiene que encontrar el fichero del programa (<code>javac.exe</code> en Windows). Lo busca en las carpetas que aparecen en una <strong>variable de entorno</strong> llamada <strong><code>PATH</code></strong>. Una variable de entorno es un nombre con un valor que el sistema operativo pone a disposición de todos los programas.</p>
+<p>Si la carpeta de un programa no está en el <code>PATH</code>, obtendrás un error como este:</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Windows</label><label for="__tabbed_1_2">Linux / macOS</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="language-console highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="go">PS&gt; javac -version</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="go">javac : The term 'javac' is not recognized as the name of a cmdlet, function, script file, or operable program.</span>
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="language-console highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="gp">$ </span>javac<span class="w"> </span>-version
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="go">bash: javac: command not found</span>
+</span></code></pre></div>
+</div>
+</div>
+</div>
+<p>Para ver las carpetas de tu <code>PATH</code>:</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio"><input id="__tabbed_2_2" name="__tabbed_2" type="radio"><div class="tabbed-labels"><label for="__tabbed_2_1">Windows</label><label for="__tabbed_2_2">Linux / macOS</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="language-powershell highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nv">$env:Path</span> <span class="n">-split</span> <span class="s1">';'</span>
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nb">echo</span><span class="w"> </span><span class="nv">$PATH</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>tr<span class="w"> </span><span class="s1">':'</span><span class="w"> </span><span class="s1">'\n'</span>
+</span></code></pre></div>
+</div>
+</div>
+</div>
+<p>Para añadir una carpeta al <code>PATH</code>:</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="3:3"><input checked="checked" id="__tabbed_3_1" name="__tabbed_3" type="radio"><input id="__tabbed_3_2" name="__tabbed_3" type="radio"><input id="__tabbed_3_3" name="__tabbed_3" type="radio"><div class="tabbed-labels"><label for="__tabbed_3_1">Windows</label><label for="__tabbed_3_2">Linux</label><label for="__tabbed_3_3">macOS</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<ol>
+<li>Abre el menú Inicio y busca <strong>Editar las variables de entorno del sistema</strong> (<em>Edit the system environment variables</em>). Haz clic en <strong>Variables de entorno…</strong>.</li>
+<li>En <em>Variables de usuario</em>, selecciona <strong>Path</strong> y haz clic en <strong>Editar…</strong>.</li>
+<li>Haz clic en <strong>Nuevo</strong>, escribe la carpeta (por ejemplo <code>C:\Program Files\Java\jdk-25\bin</code>) y acepta.</li>
+<li><strong>Cierra el terminal y vuelve a abrirlo</strong>: los terminales abiertos no ven el cambio.</li>
+</ol>
+</div>
+<div class="tabbed-block">
+<p>Añade una línea al final del fichero <code>~/.bashrc</code> y vuelve a cargarlo:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s1">'export PATH="$PATH:/home/ana/tools/jdk-25/bin"'</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.bashrc
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="nb">source</span><span class="w"> </span>~/.bashrc
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<p>macOS usa el intérprete de órdenes <code>zsh</code>, cuyo fichero de configuración es <code>~/.zshrc</code>:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s1">'export PATH="$PATH:/Users/ana/tools/jdk-25/Contents/Home/bin"'</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.zshrc
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="nb">source</span><span class="w"> </span>~/.zshrc
+</span></code></pre></div>
+</div>
+</div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Pocas veces lo necesitarás</p>
+<p>La mayoría de los instaladores añaden su carpeta al <code>PATH</code> por ti. Pero cuando una orden «no existe» después de instalar algo, el <code>PATH</code> es lo primero que hay que revisar.</p>
+</div>
+<h2 id="2-java">2. Java<a class="headerlink" href="#2-java" title="Permanent link">¶</a></h2>
+<h3 id="21-the-java-language">2.1. El lenguaje Java<a class="headerlink" href="#21-the-java-language" title="Permanent link">¶</a></h3>
+<p><strong>Java</strong> lo creó <em>Sun Microsystems</em> en 1995 y pertenece a <strong>Oracle</strong> desde 2010. Es un lenguaje orientado a objetos que se compila a bytecode y se ejecuta en la <strong><abbr title="Java Virtual Machine">JVM</abbr></strong>, así que el mismo programa funciona en cualquier sistema operativo.</p>
+<p>Es uno de los lenguajes más usados en las empresas: aplicaciones y servicios web (con <em>frameworks</em> como <strong>Spring</strong>), aplicaciones Android (junto con <strong>Kotlin</strong>), herramientas de <em>big data</em> y aplicaciones de escritorio. Es el lenguaje que usarás en la segunda parte de este módulo.</p>
+<h3 id="22-jdk-jre-and-distributions">2.2. <abbr title="Java Development Kit">JDK</abbr>, <abbr title="Java Runtime Environment">JRE</abbr> y distribuciones<a class="headerlink" href="#22-jdk-jre-and-distributions" title="Permanent link">¶</a></h3>
+<ul>
+<li><strong><abbr title="Java Runtime Environment">JRE</abbr></strong> (<em>Java Runtime Environment</em>): la <abbr title="Java Virtual Machine">JVM</abbr> y las bibliotecas estándar. Basta para <strong>ejecutar</strong> programas Java.</li>
+<li><strong><abbr title="Java Development Kit">JDK</abbr></strong> (<em>Java Development Kit</em>): el <abbr title="Java Runtime Environment">JRE</abbr> más las herramientas de desarrollo: el compilador <code>javac</code>, <code>javap</code>, <code>jar</code>, <code>javadoc</code>… Lo necesitas para <strong>desarrollar</strong>.</li>
+</ul>
+<p>Java es de código abierto: su implementación de referencia es <strong>OpenJDK</strong>. Varias empresas la compilan y la distribuyen, y todas funcionan igual:</p>
+<table>
+<thead>
+<tr>
+<th>Distribución</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://adoptium.net/temurin/releases/">Eclipse Temurin</a> (Adoptium)</td>
+<td>Gratuita, con actualizaciones a largo plazo. <strong>Recomendada</strong>.</td>
+</tr>
+<tr>
+<td><a href="https://www.oracle.com/java/technologies/downloads/">Oracle <abbr title="Java Development Kit">JDK</abbr></a></td>
+<td>De uso gratuito, pero con condiciones de licencia para algunas versiones y usos.</td>
+</tr>
+<tr>
+<td><a href="https://jdk.java.net/">Oracle OpenJDK builds</a></td>
+<td>Gratuita, pero cada versión solo recibe actualizaciones durante seis meses.</td>
+</tr>
+<tr>
+<td><a href="https://aws.amazon.com/corretto/">Amazon Corretto</a>, Microsoft Build of OpenJDK, Azul Zulu…</td>
+<td>Distribuciones gratuitas de otras empresas.</td>
+</tr>
+</tbody>
+</table>
+<p>Cada seis meses sale una nueva versión de Java. Cada dos años, una de ellas es una versión <strong><abbr title="Long-Term Support">LTS</abbr></strong> (<em>Long-Term Support</em>, soporte a largo plazo), que recibe actualizaciones durante años. Las empresas suelen usar versiones <abbr title="Long-Term Support">LTS</abbr>: <strong>8, 11, 17, 21 y 25</strong>.</p>
+<div class="admonition note">
+<p class="admonition-title">Nuestra versión</p>
+<p>En este módulo usamos <strong>Java 25 (<abbr title="Long-Term Support">LTS</abbr>)</strong> con la distribución <strong>Eclipse Temurin</strong>.</p>
+</div>
+<h3 id="23-installing-the-jdk">2.3. Instalar el <abbr title="Java Development Kit">JDK</abbr><a class="headerlink" href="#23-installing-the-jdk" title="Permanent link">¶</a></h3>
+<div class="tabbed-set tabbed-alternate" data-tabs="4:3"><input checked="checked" id="__tabbed_4_1" name="__tabbed_4" type="radio"><input id="__tabbed_4_2" name="__tabbed_4" type="radio"><input id="__tabbed_4_3" name="__tabbed_4" type="radio"><div class="tabbed-labels"><label for="__tabbed_4_1">Windows</label><label for="__tabbed_4_2">Linux</label><label for="__tabbed_4_3">macOS</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<ol>
+<li>Ve a <a href="https://adoptium.net/temurin/releases/">adoptium.net</a>, elige <em>Windows</em>, <em>x64</em>, <em><abbr title="Java Development Kit">JDK</abbr></em>, versión <em>25</em> y descarga el instalador <strong><code>.msi</code></strong>.</li>
+<li>Ejecútalo. En la pantalla <em>Custom Setup</em>, activa <strong>Set JAVA_HOME variable</strong> y comprueba que <strong>Add to PATH</strong> también está activado.</li>
+<li>Abre un terminal <strong>nuevo</strong>.</li>
+</ol>
+</div>
+<div class="tabbed-block">
+<p>En Ubuntu y las distribuciones basadas en Debian:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>update
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>openjdk-25-jdk
+</span></code></pre></div>
+<p>Si tu distribución todavía no tiene la versión 25, sigue las instrucciones para Linux de <a href="https://adoptium.net/installation/linux/">adoptium.net</a>, o usa <a href="https://sdkman.io/">SDKMAN!</a>, una herramienta para instalar varias versiones de Java y cambiar entre ellas: <code>sdk install java 25-tem</code>.</p>
+</div>
+<div class="tabbed-block">
+<p>Descarga el instalador <strong><code>.pkg</code></strong> de <a href="https://adoptium.net/temurin/releases/">adoptium.net</a> (elige <em>aarch64</em> para los procesadores Apple Silicon y <em>x64</em> para Intel) y ejecútalo. Con <a href="https://brew.sh/">Homebrew</a> también puedes ejecutar <code>brew install --cask temurin@25</code>.</p>
+</div>
+</div>
+</div>
+<p>Comprueba la instalación:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="gp">$ </span>java<span class="w"> </span>-version
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="go">openjdk version "25.0.1" 2025-10-21 LTS</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="go">OpenJDK Runtime Environment Temurin-25.0.1+8 (build 25.0.1+8-LTS)</span>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="go">OpenJDK 64-Bit Server VM Temurin-25.0.1+8 (build 25.0.1+8-LTS, mixed mode, sharing)</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="gp">$ </span>javac<span class="w"> </span>-version
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="go">javac 25.0.1</span>
+</span></code></pre></div>
+<p>Tus números de versión pueden ser algo distintos. Si <code>java</code> funciona pero <code>javac</code> no, has instalado un <abbr title="Java Runtime Environment">JRE</abbr> y no un <abbr title="Java Development Kit">JDK</abbr>, o la carpeta <code>bin</code> del <abbr title="Java Development Kit">JDK</abbr> no está en el <code>PATH</code>.</p>
+<div class="admonition note">
+<p class="admonition-title"><code>JAVA_HOME</code></p>
+<p>Muchas herramientas (Maven, Gradle, algunos <abbr title="Integrated Development Environment">IDE</abbr>) buscan Java en otra variable de entorno, <strong><code>JAVA_HOME</code></strong>, que debe contener la <strong>carpeta principal</strong> del <abbr title="Java Development Kit">JDK</abbr> (la que contiene <code>bin</code>), por ejemplo <code>C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot</code>. El instalador de Temurin la crea si activas la opción.</p>
+</div>
+<h3 id="24-compiling-and-running">2.4. Compilar y ejecutar<a class="headerlink" href="#24-compiling-and-running" title="Permanent link">¶</a></h3>
+<p>Crea una carpeta para tus ejercicios y, dentro de ella, un fichero <code>Test.java</code> con cualquier editor de texto (Bloc de notas, <code>nano</code>, TextEdit en modo texto plano…):</p>
+<div class="language-java highlight"><span class="filename">Test.java</span><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Test</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">"Hello"</span><span class="p">);</span>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="p">}</span>
+</span></code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">El nombre del fichero debe coincidir con el de la clase</p>
+<p>Una clase pública llamada <code>Test</code> debe guardarse en <code>Test.java</code>, con las mismas mayúsculas. Si no, <code>javac</code> muestra un error.</p>
+</div>
+<p><strong>Compílalo</strong> con <code>javac</code>. Si no hay errores, no muestra nada y crea el fichero de bytecode <code>Test.class</code>:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="gp">$ </span>javac<span class="w"> </span>Test.java
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="gp">$ </span>ls
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="go">Test.class  Test.java</span>
+</span></code></pre></div>
+<p><strong>Ejecútalo</strong> con <code>java</code>, que arranca la <abbr title="Java Virtual Machine">JVM</abbr>. Escribe el nombre de la clase, <strong>sin</strong> la extensión <code>.class</code>:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="gp">$ </span>java<span class="w"> </span>Test
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="go">Hello</span>
+</span></code></pre></div>
+<p>Puedes ver el bytecode con <code>javap -c</code>. No hace falta que lo entiendas, pero puedes ver que no es código máquina para tu procesador: está formado por instrucciones para la <abbr title="Java Virtual Machine">JVM</abbr>, como <code>getstatic</code>, <code>ldc</code> e <code>invokevirtual</code>:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="gp">$ </span>javap<span class="w"> </span>-c<span class="w"> </span>Test
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="go">public class Test {</span>
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="go">  ...</span>
+</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="go">  public static void main(java.lang.String[]);</span>
+</span><span id="__span-11-5"><a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="go">    Code:</span>
+</span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a><span class="go">       0: getstatic     #7    // Field java/lang/System.out:Ljava/io/PrintStream;</span>
+</span><span id="__span-11-7"><a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="go">       3: ldc           #13   // String Hello</span>
+</span><span id="__span-11-8"><a id="__codelineno-11-8" name="__codelineno-11-8" href="#__codelineno-11-8"></a><span class="go">       5: invokevirtual #15   // Method java/io/PrintStream.println:(Ljava/lang/String;)V</span>
+</span><span id="__span-11-9"><a id="__codelineno-11-9" name="__codelineno-11-9" href="#__codelineno-11-9"></a><span class="go">       8: return</span>
+</span><span id="__span-11-10"><a id="__codelineno-11-10" name="__codelineno-11-10" href="#__codelineno-11-10"></a><span class="go">}</span>
+</span></code></pre></div>
+<div class="admonition tip">
+<p class="admonition-title">Atajos en el Java moderno</p>
+<ul>
+<li>Desde Java 11, <code>java Test.java</code> compila <strong>en memoria</strong> y ejecuta en un solo paso un programa de un único fichero, sin crear <code>Test.class</code>. Útil para pruebas rápidas.</li>
+<li>
+<p>Desde Java 25, un programa sencillo no necesita declarar una clase. Este <code>Hello.java</code> es válido:</p>
+<div class="language-java highlight"><span class="filename">Hello.java</span><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="w">    </span><span class="n">IO</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">"Hello"</span><span class="p">);</span>
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="p">}</span>
+</span></code></pre></div>
+</li>
+</ul>
+<p>En este módulo escribiremos clases completas, porque es lo que encontrarás en los proyectos reales.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 1</p>
+<ol>
+<li>Instala el <abbr title="Java Development Kit">JDK</abbr> y comprueba las versiones de <code>java</code> y <code>javac</code>.</li>
+<li>Crea, compila y ejecuta <code>Test.java</code>. Cambia el mensaje y vuelve a ejecutar <code>java Test</code> <strong>sin compilar</strong>. ¿Qué mensaje aparece? ¿Por qué?</li>
+<li>Borra <code>Test.java</code> y vuelve a ejecutar <code>java Test</code>. ¿Funciona? ¿Qué te dice eso del bytecode?</li>
+<li>Copia <code>Test.class</code> al ordenador de un compañero con otro sistema operativo y ejecútalo allí.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 1</summary>
+<ol>
+<li>Aparece el mensaje antiguo: la <abbr title="Java Virtual Machine">JVM</abbr> ejecuta el bytecode de <code>Test.class</code>, que no ha cambiado. Hay que volver a ejecutar <code>javac Test.java</code> después de cada cambio.</li>
+<li>Sí, funciona. La <abbr title="Java Virtual Machine">JVM</abbr> solo necesita el bytecode, no el código fuente.</li>
+<li>Funciona en cualquier sistema operativo con una <abbr title="Java Virtual Machine">JVM</abbr> de la misma versión o de una más reciente. Es la portabilidad del bytecode.</li>
+</ol>
+</details>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 2</p>
+<p>Introduce a propósito un error en <code>Test.java</code>: quita el <code>;</code> del final de la línea del <code>println</code>. Compílalo y lee el mensaje de error. ¿En qué línea está el error? Corrígelo y vuelve a compilar.</p>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 2</summary>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="gp">$ </span>javac<span class="w"> </span>Test.java
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="go">Test.java:3: error: ';' expected</span>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="go">        System.out.println("Hello")</span>
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="go">                                   ^</span>
+</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="go">1 error</span>
+</span></code></pre></div>
+<p>El compilador te indica el fichero, el número de línea (3) y el problema, y señala la posición con <code>^</code>. No se genera ningún fichero <code>.class</code> hasta que el código es correcto. Es una ventaja de compilar: los errores de sintaxis se detectan antes de ejecutar.</p>
+</details>
+<h2 id="3-c">3. C<a class="headerlink" href="#3-c" title="Permanent link">¶</a></h2>
+<h3 id="31-the-c-and-c-languages">3.1. Los lenguajes C y C++<a class="headerlink" href="#31-the-c-and-c-languages" title="Permanent link">¶</a></h3>
+<p><strong>C</strong> se creó a principios de los años 70 en los Laboratorios Bell para escribir el sistema operativo Unix. Es un lenguaje compilado, muy rápido, que da acceso directo a la memoria mediante <strong>punteros</strong>. Muchos lenguajes posteriores (C++, Java, C#, JavaScript, <abbr title="PHP: Hypertext Preprocessor">PHP</abbr>) copiaron su sintaxis. Hoy se usa en sistemas operativos (los núcleos de Linux y Windows), controladores, sistemas empotrados y microcontroladores, bases de datos y los intérpretes de otros lenguajes (el intérprete principal de Python está escrito en C).</p>
+<p><strong>C++</strong> amplió C en los años 80 con clases y objetos. Se usa en motores de videojuegos (Unreal Engine), navegadores, aplicaciones de alto rendimiento y sistemas financieros.</p>
+<h3 id="32-installing-a-c-compiler">3.2. Instalar un compilador de C<a class="headerlink" href="#32-installing-a-c-compiler" title="Permanent link">¶</a></h3>
+<p>Usamos <strong><abbr title="GNU Compiler Collection">GCC</abbr></strong> (<em><abbr title="GNU's Not Unix">GNU</abbr> Compiler Collection</em>), un compilador libre de C y C++, mediante la orden <code>gcc</code>.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="5:3"><input checked="checked" id="__tabbed_5_1" name="__tabbed_5" type="radio"><input id="__tabbed_5_2" name="__tabbed_5" type="radio"><input id="__tabbed_5_3" name="__tabbed_5" type="radio"><div class="tabbed-labels"><label for="__tabbed_5_1">Windows</label><label for="__tabbed_5_2">Linux</label><label for="__tabbed_5_3">macOS</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>La forma más sencilla de tener <abbr title="GNU Compiler Collection">GCC</abbr> en Windows es <strong>MSYS2</strong>:</p>
+<ol>
+<li>Descarga y ejecuta el instalador de <a href="https://www.msys2.org/">msys2.org</a>.</li>
+<li>
+<p>Abre el terminal <strong>MSYS2 UCRT64</strong> desde el menú Inicio y ejecuta:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>pacman<span class="w"> </span>-S<span class="w"> </span>mingw-w64-ucrt-x86_64-gcc
+</span></code></pre></div>
+</li>
+<li>
+<p>Añade la carpeta <code>C:\msys64\ucrt64\bin</code> al <code>PATH</code> (apartado 1.2) y abre un terminal nuevo.</p>
+</li>
+</ol>
+</div>
+<div class="tabbed-block">
+<p>En Ubuntu y las distribuciones basadas en Debian:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>build-essential
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<p>Instala las herramientas de línea de órdenes de Apple:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>xcode-select<span class="w"> </span>--install
+</span></code></pre></div>
+<p>En macOS, <code>gcc</code> es en realidad el compilador <strong>Clang</strong>, que acepta las mismas opciones.</p>
+</div>
+</div>
+</div>
+<p>Compruébalo:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="gp">$ </span>gcc<span class="w"> </span>--version
+</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a><span class="go">gcc (GCC) 15.2.0</span>
+</span></code></pre></div>
+<h3 id="33-from-source-code-to-executable">3.3. Del código fuente al ejecutable<a class="headerlink" href="#33-from-source-code-to-executable" title="Permanent link">¶</a></h3>
+<p>Crea <code>test.c</code>:</p>
+<div class="language-c highlight"><span class="filename">test.c</span><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;stdio.h&gt;</span>
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>
+</span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-18-4"><a id="__codelineno-18-4" name="__codelineno-18-4" href="#__codelineno-18-4"></a><span class="w">    </span><span class="n">printf</span><span class="p">(</span><span class="s">"Hello</span><span class="se">\n</span><span class="s">"</span><span class="p">);</span>
+</span><span id="__span-18-5"><a id="__codelineno-18-5" name="__codelineno-18-5" href="#__codelineno-18-5"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+</span><span id="__span-18-6"><a id="__codelineno-18-6" name="__codelineno-18-6" href="#__codelineno-18-6"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>Vamos a hacer por separado los dos pasos del apartado 4.1 de la página anterior.</p>
+<p><strong>1. Compila</strong> a código objeto con <code>-c</code>:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="gp">$ </span>gcc<span class="w"> </span>-c<span class="w"> </span>test.c
+</span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a><span class="gp">$ </span>ls
+</span><span id="__span-19-3"><a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a><span class="go">test.c  test.o</span>
+</span></code></pre></div>
+<p><code>test.o</code> contiene código máquina, pero no es un programa completo: el código de <code>printf</code> todavía no está ahí.</p>
+<p><strong>2. Enlaza</strong> el código objeto con la biblioteca estándar de C para obtener el ejecutable. La opción <code>-o</code> indica el nombre del fichero de salida:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="gp">$ </span>gcc<span class="w"> </span>test.o<span class="w"> </span>-o<span class="w"> </span><span class="nb">test</span>
+</span></code></pre></div>
+<p><strong>3. Ejecuta</strong> el ejecutable directamente, sin ningún otro programa:</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="6:2"><input checked="checked" id="__tabbed_6_1" name="__tabbed_6" type="radio"><input id="__tabbed_6_2" name="__tabbed_6" type="radio"><div class="tabbed-labels"><label for="__tabbed_6_1">Windows</label><label for="__tabbed_6_2">Linux / macOS</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="language-console highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="go">PS&gt; .\test.exe</span>
+</span><span id="__span-21-2"><a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a><span class="go">Hello</span>
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="language-console highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="gp">$ </span>./test
+</span><span id="__span-22-2"><a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a><span class="go">Hello</span>
+</span></code></pre></div>
+</div>
+</div>
+</div>
+<p><code>./</code> significa <em>en la carpeta actual</em>. Linux y macOS no buscan órdenes en la carpeta actual salvo que se lo indiques.</p>
+<p>En el trabajo diario los dos pasos se hacen con una sola orden: <code>gcc test.c -o test</code>. Los pasos por separado son útiles en proyectos grandes: cuando cambias un fichero, solo se vuelve a compilar ese fichero y después se enlaza todo.</p>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 3</p>
+<ol>
+<li>Instala <abbr title="GNU Compiler Collection">GCC</abbr> y compila <code>test.c</code> en dos pasos, como arriba.</li>
+<li>Compara los tamaños de <code>test.c</code>, <code>test.o</code> y el ejecutable (<code>ls -l</code> o <code>dir</code>). ¿Por qué el ejecutable es más grande que el fichero objeto?</li>
+<li>Intenta ejecutar <code>test.o</code> directamente. ¿Qué ocurre?</li>
+<li>Abre el ejecutable con un editor de texto. ¿Puedes leerlo? ¿Encuentras el texto <code>Hello</code>?</li>
+<li>Copia el ejecutable a un ordenador con otro sistema operativo. ¿Se ejecuta?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 3</summary>
+<ol>
+<li>El código fuente es el más pequeño (unos pocos bytes). El ejecutable es más grande que el fichero objeto porque el enlazador añade código para iniciar y terminar el programa y para conectar con la biblioteca de C y con el sistema operativo.</li>
+<li>Falla: el sistema operativo no lo reconoce como un programa (<em>cannot execute binary file</em> o <em>permission denied</em>). El código objeto no es ejecutable.</li>
+<li>Solo ves símbolos raros, porque es código máquina binario. Pero el texto <code>Hello</code> está guardado dentro tal cual, así que puedes encontrarlo.</li>
+<li>No. El ejecutable es propio de un sistema operativo y de un procesador. Hay que volver a compilar el código fuente en la otra plataforma.</li>
+</ol>
+</details>
+<h2 id="4-python">4. Python<a class="headerlink" href="#4-python" title="Permanent link">¶</a></h2>
+<h3 id="41-the-python-language">4.1. El lenguaje Python<a class="headerlink" href="#41-the-python-language" title="Permanent link">¶</a></h3>
+<p><strong>Python</strong> lo creó Guido van Rossum y se publicó en 1991. Es interpretado, de tipado dinámico y su código es corto y fácil de leer, así que muchos centros lo usan para enseñar a programar. Se usa para <em>scripts</em> de automatización, servidores web (Django, Flask), análisis de datos, inteligencia artificial y aprendizaje automático (<em>machine learning</em>), y cálculo científico.</p>
+<h3 id="42-installing-python">4.2. Instalar Python<a class="headerlink" href="#42-installing-python" title="Permanent link">¶</a></h3>
+<div class="tabbed-set tabbed-alternate" data-tabs="7:3"><input checked="checked" id="__tabbed_7_1" name="__tabbed_7" type="radio"><input id="__tabbed_7_2" name="__tabbed_7" type="radio"><input id="__tabbed_7_3" name="__tabbed_7" type="radio"><div class="tabbed-labels"><label for="__tabbed_7_1">Windows</label><label for="__tabbed_7_2">Linux</label><label for="__tabbed_7_3">macOS</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>Descarga Python de <a href="https://www.python.org/downloads/">python.org/downloads</a> y sigue el instalador. Si usas el instalador clásico, activa <strong>Add python.exe to PATH</strong> en la primera pantalla. En Windows el intérprete se llama <code>python</code> y también hay un lanzador llamado <code>py</code>.</p>
+</div>
+<div class="tabbed-block">
+<p>Python 3 viene instalado en la mayoría de las distribuciones. Si no:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>python3
+</span></code></pre></div>
+<p>El intérprete se llama <code>python3</code>.</p>
+</div>
+<div class="tabbed-block">
+<p>Descarga el instalador de <a href="https://www.python.org/downloads/">python.org/downloads</a> o usa Homebrew: <code>brew install python</code>. El intérprete se llama <code>python3</code>.</p>
+</div>
+</div>
+</div>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="gp">$ </span>python3<span class="w"> </span>--version
+</span><span id="__span-24-2"><a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a><span class="go">Python 3.14.0</span>
+</span></code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">Python 2</p>
+<p>Python 2 no se mantiene desde 2020. Usa siempre Python 3. En sistemas antiguos, <code>python</code> todavía puede ser Python 2: usa <code>python3</code>.</p>
+</div>
+<h3 id="43-running-python-code">4.3. Ejecutar código Python<a class="headerlink" href="#43-running-python-code" title="Permanent link">¶</a></h3>
+<p>Crea <code>test.py</code>:</p>
+<div class="language-python highlight"><span class="filename">test.py</span><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"Hello"</span><span class="p">)</span>
+</span></code></pre></div>
+<p>Ejecútalo con el intérprete. No hay paso de compilación ni ejecutable:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="gp">$ </span>python3<span class="w"> </span>test.py
+</span><span id="__span-26-2"><a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a><span class="go">Hello</span>
+</span></code></pre></div>
+<p>También puedes arrancar el intérprete sin fichero y escribir las instrucciones una a una. Es el <strong>modo interactivo</strong> o <strong><abbr title="Read-Eval-Print Loop">REPL</abbr></strong> (<em>Read–Eval–Print Loop</em>, bucle de leer, evaluar e imprimir). Escribe <code>exit()</code> para salir:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="gp">$ </span>python3
+</span><span id="__span-27-2"><a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a><span class="go">&gt;&gt;&gt; 2 + 3</span>
+</span><span id="__span-27-3"><a id="__codelineno-27-3" name="__codelineno-27-3" href="#__codelineno-27-3"></a><span class="go">5</span>
+</span><span id="__span-27-4"><a id="__codelineno-27-4" name="__codelineno-27-4" href="#__codelineno-27-4"></a><span class="go">&gt;&gt;&gt; print("Hello")</span>
+</span><span id="__span-27-5"><a id="__codelineno-27-5" name="__codelineno-27-5" href="#__codelineno-27-5"></a><span class="go">Hello</span>
+</span><span id="__span-27-6"><a id="__codelineno-27-6" name="__codelineno-27-6" href="#__codelineno-27-6"></a><span class="go">&gt;&gt;&gt; exit()</span>
+</span></code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">Python también usa bytecode</p>
+<p>Internamente, el intérprete de Python primero traduce el código fuente a bytecode y después lo ejecuta en su propia máquina virtual. Cuando importas módulos, guarda ese bytecode en ficheros <code>.pyc</code> dentro de una carpeta <code>__pycache__</code> para arrancar más rápido la próxima vez. Pero siempre se distribuye y se ejecuta el código fuente <code>.py</code>, así que en la práctica Python se comporta como un lenguaje interpretado.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 4</p>
+<ol>
+<li>Instala Python y ejecuta <code>test.py</code>.</li>
+<li>Añade una segunda línea con un error que solo esté en esa línea, por ejemplo <code>print("Bye"</code> (falta el paréntesis). Ejecútalo. ¿Se escribe <code>Hello</code>?</li>
+<li>Ahora sustituye la segunda línea por <code>print(5 / 0)</code> y vuelve a ejecutarlo. ¿Se escribe <code>Hello</code> esta vez? ¿Por qué es distinto?</li>
+<li>Usa el <abbr title="Read-Eval-Print Loop">REPL</abbr> como calculadora: ¿cuánto es <code>2 ** 100</code>?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 4</summary>
+<ol>
+<li><code>Hello</code> <strong>no</strong> se escribe: Python comprueba la sintaxis de todo el fichero antes de ejecutarlo, y un paréntesis que falta es un error de sintaxis (<code>SyntaxError</code>).</li>
+<li><code>Hello</code> <strong>sí</strong> se escribe y después el programa se detiene con <code>ZeroDivisionError</code>. La división entre cero no es un error de sintaxis: solo se detecta cuando se ejecuta esa línea. En los lenguajes interpretados, muchos errores solo aparecen durante la ejecución.</li>
+<li><code>1267650600228229401496703205376</code>. Los enteros de Python no tienen límite de tamaño.</li>
+</ol>
+</details>
+<h2 id="5-summary">5. Resumen<a class="headerlink" href="#5-summary" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>C</th>
+<th>Java</th>
+<th>Python</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tipo</td>
+<td>Compilado</td>
+<td>Máquina virtual</td>
+<td>Interpretado</td>
+</tr>
+<tr>
+<td>Herramienta que instalas</td>
+<td>Compilador (<abbr title="GNU Compiler Collection">GCC</abbr>)</td>
+<td><abbr title="Java Development Kit">JDK</abbr> (compilador + <abbr title="Java Virtual Machine">JVM</abbr>)</td>
+<td>Intérprete</td>
+</tr>
+<tr>
+<td>Traducir</td>
+<td><code>gcc -c test.c</code> → <code>test.o</code>, después <code>gcc test.o -o test</code></td>
+<td><code>javac Test.java</code> → <code>Test.class</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Ejecutar</td>
+<td><code>./test</code></td>
+<td><code>java Test</code></td>
+<td><code>python3 test.py</code></td>
+</tr>
+<tr>
+<td>Qué distribuyes</td>
+<td>Un ejecutable para cada plataforma</td>
+<td>Bytecode (<code>.class</code>, <code>.jar</code>)</td>
+<td>Código fuente (<code>.py</code>)</td>
+</tr>
+<tr>
+<td>El usuario necesita</td>
+<td>Nada más</td>
+<td>Una <abbr title="Java Virtual Machine">JVM</abbr></td>
+<td>El intérprete</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 5</p>
+<p>Escribe un programa que muestre los números del 1 al 5 en Java, C y Python (busca el bucle <code>for</code> de cada lenguaje) y ejecuta los tres desde el terminal. Después completa una tabla con, para cada lenguaje: número de líneas, órdenes que has usado para ejecutarlo y ficheros que se han generado.</p>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 5</summary>
+<div class="tabbed-set tabbed-alternate" data-tabs="8:3"><input checked="checked" id="__tabbed_8_1" name="__tabbed_8" type="radio"><input id="__tabbed_8_2" name="__tabbed_8" type="radio"><input id="__tabbed_8_3" name="__tabbed_8" type="radio"><div class="tabbed-labels"><label for="__tabbed_8_1">Java</label><label for="__tabbed_8_2">C</label><label for="__tabbed_8_3">Python</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="language-java highlight"><span class="filename">Numbers.java</span><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Numbers</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-28-2"><a id="__codelineno-28-2" name="__codelineno-28-2" href="#__codelineno-28-2"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-28-3"><a id="__codelineno-28-3" name="__codelineno-28-3" href="#__codelineno-28-3"></a><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">5</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-28-4"><a id="__codelineno-28-4" name="__codelineno-28-4" href="#__codelineno-28-4"></a><span class="w">            </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">i</span><span class="p">);</span>
+</span><span id="__span-28-5"><a id="__codelineno-28-5" name="__codelineno-28-5" href="#__codelineno-28-5"></a><span class="w">        </span><span class="p">}</span>
+</span><span id="__span-28-6"><a id="__codelineno-28-6" name="__codelineno-28-6" href="#__codelineno-28-6"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-28-7"><a id="__codelineno-28-7" name="__codelineno-28-7" href="#__codelineno-28-7"></a><span class="p">}</span>
+</span></code></pre></div>
+<p><code>javac Numbers.java</code> y <code>java Numbers</code>. Genera <code>Numbers.class</code>.</p>
+</div>
+<div class="tabbed-block">
+<div class="language-c highlight"><span class="filename">numbers.c</span><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;stdio.h&gt;</span>
+</span><span id="__span-29-2"><a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a>
+</span><span id="__span-29-3"><a id="__codelineno-29-3" name="__codelineno-29-3" href="#__codelineno-29-3"></a><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-29-4"><a id="__codelineno-29-4" name="__codelineno-29-4" href="#__codelineno-29-4"></a><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">5</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-29-5"><a id="__codelineno-29-5" name="__codelineno-29-5" href="#__codelineno-29-5"></a><span class="w">        </span><span class="n">printf</span><span class="p">(</span><span class="s">"%d</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">);</span>
+</span><span id="__span-29-6"><a id="__codelineno-29-6" name="__codelineno-29-6" href="#__codelineno-29-6"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-29-7"><a id="__codelineno-29-7" name="__codelineno-29-7" href="#__codelineno-29-7"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+</span><span id="__span-29-8"><a id="__codelineno-29-8" name="__codelineno-29-8" href="#__codelineno-29-8"></a><span class="p">}</span>
+</span></code></pre></div>
+<p><code>gcc numbers.c -o numbers</code> y <code>./numbers</code>. Genera el ejecutable <code>numbers</code> (<code>numbers.exe</code> en Windows).</p>
+</div>
+<div class="tabbed-block">
+<div class="language-python highlight"><span class="filename">numbers.py</span><pre><span></span><code><span id="__span-30-1"><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">6</span><span class="p">):</span>
+</span><span id="__span-30-2"><a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
+</span></code></pre></div>
+<p><code>python3 numbers.py</code>. No genera nada.</p>
+</div>
+</div>
+</div>
+</details>
+<h2 id="6-references">6. Referencias<a class="headerlink" href="#6-references" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://adoptium.net/installation/">Guía de instalación de Eclipse Temurin</a> (Adoptium).</li>
+<li><a href="https://docs.oracle.com/en/java/javase/25/docs/specs/man/javac.html">La orden <code>javac</code></a> y <a href="https://docs.oracle.com/en/java/javase/25/docs/specs/man/java.html">la orden <code>java</code></a> (documentación de Oracle Java <abbr title="Standard Edition">SE</abbr> 25).</li>
+<li><a href="https://openjdk.org/jeps/512"><abbr title="JDK Enhancement Proposal">JEP</abbr> 512: Compact Source Files and Instance Main Methods</a> (OpenJDK).</li>
+<li><a href="https://gcc.gnu.org/onlinedocs/">Documentación en línea de <abbr title="GNU Compiler Collection">GCC</abbr></a> (<abbr title="GNU's Not Unix">GNU</abbr>).</li>
+<li><a href="https://docs.python.org/es/3/tutorial/">El tutorial de Python</a> (documentación de Python en castellano).</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie">
+        
+          
+          <a href="1.software.and.languages.html" class="md-footer__link md-footer__link--prev" aria-label="Anterior: 1. Software, lenguajes y compiladores">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                1. Software, lenguajes y compiladores
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../UD02/index.html" class="md-footer__link md-footer__link--next" aria-label="Siguiente: UD02. Entornos de desarrollo integrados">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Siguiente
+              </span>
+              <div class="md-ellipsis">
+                UD02. Entornos de desarrollo integrados
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2026-2027 Francisco Pérez
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.top", "navigation.tracking", "toc.integrate", "toc.follow", "navigation.footer", "content.tooltips", "navigation.indexes", "content.code.annotate", "announce.dismiss", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+        <script src="../../js/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

@@ -11,7 +11,7 @@
 // En la vista general (Esc u O) las flechas se mueven por columnas y filas.
 // T cambia entre el tema claro y el oscuro (se guarda igual que en los apuntes).
 // Pie (abajo a la izquierda): enlace al apartado de los apuntes que resume la diapositiva. Sale del
-// enlace "Notes: [...]" de la diapositiva de título de la columna y del número del título ###
+// enlace "Notes: [...]" (o "Apuntes: [...]" en castellano) de la diapositiva de título de la columna y del número del título ###
 // (### 2.2. The Command Palette → apartado 2.2. de esa página); sin número, el de la anterior.
 
 (function () {
@@ -70,7 +70,7 @@
 
     // Página de apuntes de cada columna y número del apartado de cada diapositiva
     for (const column of slides.children) {
-      const notes = [...column.querySelectorAll(".title-slide p")].find((p) => /^Notes:/.test(p.textContent.trim()));
+      const notes = [...column.querySelectorAll(".title-slide p")].find((p) => /^(Notes|Apuntes):/.test(p.textContent.trim()));
       const link = notes && notes.querySelector("a");
       let number = "";
       for (const s of column.querySelectorAll("section")) {
@@ -188,10 +188,13 @@
     footer.append(text);
   }
 
+  // Texto del pie cuando la diapositiva no tiene apuntes: según el idioma de la página (/es/ con el plugin i18n)
+  const UNIT_NOTES = document.documentElement.lang === "es" ? "Apuntes de la unidad" : "Notes of the unit";
+
   function updateFooter() {
     const slide = Reveal.getCurrentSlide();
     const { notes, notesTitle, section } = slide.dataset;
-    if (!notes) return setFooter("index.html", "Notes of the unit");
+    if (!notes) return setFooter("index.html", UNIT_NOTES);
     setFooter(notes, notesTitle);
     if (!section) return;
     loadHeadings(notes).then((map) => {

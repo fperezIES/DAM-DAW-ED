@@ -1,0 +1,2460 @@
+<!DOCTYPE html><html lang="es" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/es/UD02/4.other.ides.html">
+      
+      
+        <link rel="prev" href="3.intellij.idea.html">
+      
+      
+        <link rel="next" href="slides.html">
+      
+      
+        
+          <link rel="alternate" href="../../UD02/4.other.ides.html" hreflang="en">
+        
+          <link rel="alternate" href="4.other.ides.html" hreflang="es">
+        
+      
+      
+      <link rel="icon" href="../../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>4. Otros IDE - Entornos de Desarrollo</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#4-otros-ide" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../index.html" title="Entornos de Desarrollo" class="md-header__button md-logo" aria-label="Entornos de Desarrollo" data-md-component="logo">
+      
+  <img src="../../img/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Entornos de Desarrollo
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              4. Otros IDE
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Seleccionar idioma">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"></path></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../UD02/4.other.ides.html" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="4.other.ides.html" hreflang="es" class="md-select__link">
+              Español
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Entornos de Desarrollo" class="md-nav__button md-logo" aria-label="Entornos de Desarrollo" data-md-component="logo">
+      
+  <img src="../../img/logo.svg" alt="logo">
+
+    </a>
+    Entornos de Desarrollo
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entornos de Desarrollo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD01/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD01. Programas y compiladores
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD01. Programas y compiladores
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD01/1.software.and.languages.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Software, lenguajes y compiladores
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD01/2.first.steps.java.c.python.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Primeros pasos con Java, C y Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked="">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD02. IDE
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD02. IDE
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1.ide.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Entornos de desarrollo integrados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="2.vscode.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Visual Studio Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="3.intellij.idea.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. IntelliJ IDEA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Otros IDE
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="4.other.ides.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Otros IDE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-eclipse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Eclipse
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Eclipse">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1. Instalación
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-the-work-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2. El entorno de trabajo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-plugins-and-updates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3. Plugins y actualizaciones
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-keyboard-shortcuts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4. Atajos de teclado
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-visual-studio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Visual Studio
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-netbeans" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. NetBeans
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-geany" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Geany
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-other-environments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Otros entornos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-comparing-ides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Comparar IDE
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Comparar IDE">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-common-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1. Características comunes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-specific-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2. Características específicas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Referencias
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD02
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD03/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD03. Ciclo de vida y metodologías
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD03. Ciclo de vida y metodologías
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/1.software.life.cycle.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Ciclo de vida del software
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/2.traditional.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Metodologías tradicionales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/3.agile.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Metodologías ágiles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/4.scrum.and.kanban.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Scrum y Kanban
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/5.agile.tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Herramientas ágiles de gestión de proyectos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD03
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD04/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD04. Git y GitHub
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD04. Git y GitHub
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/1.version.control.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Control de versiones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/2.git.basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Fundamentos de Git
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/3.github.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Repositorios remotos y GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/4.git.branches.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Ramas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/5.github.collaboration.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Colaborar en GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/6.git.in.the.ide.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Git en el IDE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD04
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD05/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD05. Requisitos y UML
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD05. Requisitos y UML
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/1.requirements.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Requisitos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/2.uml.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Introducción a UML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/3.use.case.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Diagramas de casos de uso
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/4.activity.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Diagramas de actividad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/5.state.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Diagramas de máquina de estados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/6.class.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Diagramas de clases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/7.sequence.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Diagramas de secuencia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD05
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD06/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD06. Java, del diseño al código
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD06. Java, del diseño al código
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/1.from.csharp.to.java.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. De C# a Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/2.object.oriented.programming.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Programación orientada a objetos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/3.java.projects.with.maven.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Proyectos Java con Maven
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/4.classes.from.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. De los diagramas de clases a las clases Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/5.enums.records.and.associations.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Enumeraciones, records y asociaciones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/6.inheritance.and.interfaces.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Herencia, interfaces y polimorfismo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD06
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="4-otros-ide">4. Otros <abbr title="Integrated Development Environment">IDE</abbr><a class="headerlink" href="#4-otros-ide" title="Permanent link">¶</a></h1>
+<p>VS Code e IntelliJ IDEA no son las únicas opciones. En tu vida profesional encontrarás equipos que usan <strong>Eclipse</strong>, <strong>Visual Studio</strong>, <strong>NetBeans</strong> o editores ligeros como <strong>Geany</strong>. En esta página los conocerás y compararás qué tienen en común todos los <abbr title="Integrated Development Environment">IDE</abbr> y qué hace distinto a cada uno.</p>
+<h2 id="1-eclipse">1. Eclipse<a class="headerlink" href="#1-eclipse" title="Permanent link">¶</a></h2>
+<p><span class="twemoji ide-logo logo-eclipse"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.109.024a16 16 0 0 0-.737.023C6.728.361 3.469 2.517 1.579 5.86a12.5 12.5 0 0 0-1.558 5.25c-.04.517-.02 1.745.035 2.208.306 2.682 1.353 5.06 3.07 6.965 1.962 2.173 4.586 3.467 7.437 3.663.42.032 1.043.04 1.02.012a2.4 2.4 0 0 0-.338-.074c-1.674-.33-3.388-1.13-4.777-2.232a12.3 12.3 0 0 1-2.45-2.636A12.4 12.4 0 0 1 1.884 12.5a12.4 12.4 0 0 1 .56-4.274c.785-2.522 2.37-4.726 4.475-6.228A11.1 11.1 0 0 1 11.156.122l.443-.098zm1.474.51C10.646.65 8.807 1.299 7.301 2.4 5.426 3.77 3.995 5.644 3.22 7.746c-.145.397-.282.82-.282.879 0 .012 3.828.024 10.31.024 8.463 0 10.315-.008 10.315-.036 0-.047-.153-.525-.283-.878a14 14 0 0 0-.82-1.722c-.4-.683-.91-1.373-1.474-1.992-1.65-1.82-3.593-2.934-5.82-3.334-.785-.141-1.8-.2-2.585-.153zM23.83 9.97c-.02 0-4.792 0-10.609.004l-10.573.008-.011.059c-.036.16-.134 1.081-.134 1.242 0 .028 1.785.032 10.746.032H24v-.075c0-.102-.07-.791-.106-1.054-.02-.16-.04-.216-.063-.216zm-10.573 2.635c-9.37-.004-10.73 0-10.742.035-.02.04.024.557.075.973.02.157.035.298.035.314 0 .027 2.137.035 10.624.035h10.624l.024-.188c.043-.326.102-.97.094-1.067l-.008-.094zm.003 2.718c-8.882 0-10.321.004-10.321.035 0 .02.054.208.12.42a11.1 11.1 0 0 0 2.072 3.741c.282.342.945 1.036 1.228 1.287 1.568 1.4 3.247 2.216 5.18 2.53.605.094.886.113 1.75.11.91 0 1.297-.032 2.023-.177 2.11-.416 3.914-1.451 5.53-3.17 1.267-1.348 2.106-2.76 2.628-4.41l.117-.366z"></path></svg></span> <a href="https://eclipseide.org/">Eclipse</a> es un <abbr title="Integrated Development Environment">IDE</abbr> libre y de código abierto creado por IBM en 2001 y mantenido hoy por la <strong>Eclipse Foundation</strong>. Durante muchos años fue el <abbr title="Integrated Development Environment">IDE</abbr> de Java más usado, y muchas empresas y universidades lo siguen usando. Su arquitectura de <em>plugins</em> le permite trabajar con muchos lenguajes: <strong><abbr title="Java Development Tools">JDT</abbr></strong> para Java, <strong><abbr title="C/C++ Development Tooling">CDT</abbr></strong> para C/C++, <strong><abbr title="PHP Development Tools">PDT</abbr></strong> para <abbr title="PHP: Hypertext Preprocessor">PHP</abbr>…</p>
+<h3 id="11-installation">1.1. Instalación<a class="headerlink" href="#11-installation" title="Permanent link">¶</a></h3>
+<p>Descárgalo de la <a href="https://www.eclipse.org/downloads/packages/">página de descargas de Eclipse</a>. Hay <strong>paquetes</strong> preparados para distintos usos: elige <strong>Eclipse <abbr title="Integrated Development Environment">IDE</abbr> for Java Developers</strong>. Es un fichero comprimido: descomprímelo en cualquier carpeta y ejecuta el ejecutable <code>eclipse</code> que hay dentro. (También puedes usar el <strong>Eclipse Installer</strong>, que te permite elegir el paquete).</p>
+<p>Las versiones recientes incluyen su propio entorno de ejecución de Java para ejecutar el <abbr title="Integrated Development Environment">IDE</abbr>, pero para compilar tus programas usa el <abbr title="Java Development Kit">JDK</abbr> que instalaste (<em>Window &gt; Preferences &gt; Java &gt; Installed <abbr title="Java Runtime Environments">JREs</abbr></em>).</p>
+<h3 id="12-the-work-environment">1.2. El entorno de trabajo<a class="headerlink" href="#12-the-work-environment" title="Permanent link">¶</a></h3>
+<ul>
+<li><strong>Workspace</strong> (espacio de trabajo): cuando Eclipse arranca, te pide un <strong>workspace</strong>, la carpeta donde guarda tus proyectos y sus ajustes. Puedes tener varios, por ejemplo uno por módulo.</li>
+<li><strong>Perspectivas</strong>: una disposición de vistas para un tipo de tarea. La perspectiva <strong>Java</strong> muestra el <em>Package Explorer</em> y el editor; la perspectiva <strong>Debug</strong> muestra las variables y los puntos de ruptura. Cambia de perspectiva con los botones de la esquina superior derecha.</li>
+<li><strong>Vistas</strong>: los paneles de la ventana: <em>Package Explorer</em>, <em>Outline</em>, <em>Problems</em>, <em>Console</em>…</li>
+</ul>
+<p>Para crear un proyecto: <em>File &gt; New &gt; Java Project</em>. Después, botón derecho sobre <code>src</code> &gt; <em>New &gt; Class</em>. Ejecútalo con el botón ▶ o <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f11">F11</kbd></span>. El bytecode se guarda en la carpeta <code>bin</code> del proyecto.</p>
+<h3 id="13-plugins-and-updates">1.3. <em>Plugins</em> y actualizaciones<a class="headerlink" href="#13-plugins-and-updates" title="Permanent link">¶</a></h3>
+<ul>
+<li><strong>Eclipse Marketplace</strong> (<em>Help &gt; Eclipse Marketplace…</em>): busca e instala <em>plugins</em>, por ejemplo <strong>Eclipse <abbr title="C/C++ Development Tooling">CDT</abbr></strong> para C/C++.</li>
+<li><strong>Desinstalar</strong> <em>plugins</em>: <em>Help &gt; About Eclipse <abbr title="Integrated Development Environment">IDE</abbr> &gt; Installation Details</em>, selecciona el <em>plugin</em> y haz clic en <strong>Uninstall</strong>.</li>
+<li><strong>Actualizaciones</strong>: <em>Help &gt; Check for Updates</em>. Las comprobaciones automáticas se configuran en <em>Window &gt; Preferences &gt; Install/Update &gt; Automatic Updates</em>.</li>
+</ul>
+<h3 id="14-keyboard-shortcuts">1.4. Atajos de teclado<a class="headerlink" href="#14-keyboard-shortcuts" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Acción</th>
+<th>Windows / Linux</th>
+<th>macOS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Autocompletado</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-space">Space</kbd></span></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-space">Space</kbd></span></td>
+</tr>
+<tr>
+<td>Corrección rápida (como <span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-enter">Enter</kbd></span> en IntelliJ)</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-1">1</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-1">1</kbd></span></td>
+</tr>
+<tr>
+<td>Formatear el código</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f">F</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f">F</kbd></span></td>
+</tr>
+<tr>
+<td>Organizar los <em>imports</em></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-o">O</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-o">O</kbd></span></td>
+</tr>
+<tr>
+<td>Renombrar</td>
+<td><span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-r">R</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-r">R</kbd></span></td>
+</tr>
+<tr>
+<td>Borrar la línea</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-d">D</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-d">D</kbd></span></td>
+</tr>
+<tr>
+<td>Comentar la línea</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-slash">/</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-slash">/</kbd></span></td>
+</tr>
+<tr>
+<td>Acceso rápido a cualquier comando</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-3">3</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-3">3</kbd></span></td>
+</tr>
+<tr>
+<td>Ejecutar / Depurar</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f11">F11</kbd></span> / <span class="keys"><kbd class="key-f11">F11</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f11">F11</kbd></span> / <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-f11">F11</kbd></span></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">La misma acción, distinto atajo</p>
+<p><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-d">D</kbd></span> <strong>duplica</strong> una línea en IntelliJ pero la <strong>borra</strong> en Eclipse. Si cambias de <abbr title="Integrated Development Environment">IDE</abbr> a menudo, puedes configurar el mismo mapa de teclas en todos (IntelliJ tiene un mapa de teclas de Eclipse, y VS Code tiene extensiones con los mapas de teclas de IntelliJ y de Eclipse).</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 1</p>
+<ol>
+<li>Descarga Eclipse <abbr title="Integrated Development Environment">IDE</abbr> for Java Developers y crea un <em>workspace</em> para este módulo.</li>
+<li>Crea un proyecto Java y copia la clase <code>Test</code> de la página anterior (la del bucle). Ejecútala.</li>
+<li>Depúrala con un punto de ruptura dentro del bucle. ¿Qué perspectiva se abre?</li>
+<li>Busca los ficheros <code>.java</code> y <code>.class</code> del proyecto en tu explorador de ficheros.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 1</summary>
+<ol>
+<li><em>File &gt; New &gt; Java Project</em>, ponle nombre, <strong>Finish</strong>. Botón derecho sobre <code>src</code> &gt; <em>New &gt; Class</em>, nombre <code>Test</code>. Pega el código y pulsa <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f11">F11</kbd></span>.</li>
+<li>Haz doble clic en el margen izquierdo de la línea para añadir un punto de ruptura y pulsa <span class="keys"><kbd class="key-f11">F11</kbd></span>. Eclipse te pide cambiar a la perspectiva <strong>Debug</strong>, que muestra las vistas <em>Variables</em> y <em>Breakpoints</em>.</li>
+<li>Dentro de la carpeta del <em>workspace</em>: <code>Test.java</code> está en <code>&lt;proyecto&gt;/src/</code> y <code>Test.class</code> en <code>&lt;proyecto&gt;/bin/</code>.</li>
+</ol>
+</details>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 2</p>
+<p>Instala <strong>Eclipse <abbr title="C/C++ Development Tooling">CDT</abbr></strong> desde el Eclipse Marketplace y crea un proyecto en C (<em>File &gt; New &gt; C/C++ Project</em>, elige <em>C Managed Build</em> y <em>Hello World <abbr title="American National Standards Institute">ANSI</abbr> C Project</em>). Constrúyelo y ejecútalo. ¿Qué compilador usa Eclipse?</p>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 2</summary>
+<p><em>Help &gt; Eclipse Marketplace…</em>, busca <em><abbr title="C/C++ Development Tooling">CDT</abbr></em>, <strong>Install</strong> y reinicia. Después de crear el proyecto, constrúyelo con el botón del martillo (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-b">B</kbd></span>) y ejecútalo con ▶. Eclipse usa el compilador <strong><abbr title="GNU Compiler Collection">GCC</abbr></strong> instalado en tu sistema (MinGW/MSYS2 en Windows): la vista <em>Console</em> muestra las órdenes <code>gcc</code> que ejecuta. Es un ejemplo de construir programas en <strong>distintos lenguajes con el mismo <abbr title="Integrated Development Environment">IDE</abbr></strong>.</p>
+</details>
+<h2 id="2-visual-studio">2. Visual Studio<a class="headerlink" href="#2-visual-studio" title="Permanent link">¶</a></h2>
+<p><span class="twemoji ide-logo logo-visualstudio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17 8.5-4.75 3.82L17 16zM4.7 18.4 2 16.7v-9l3-1 4.3 3.33L18 2l4 2.5V20l-5 2-7.66-7.34zM5 14l1.86-1.72L5 10.5z"></path></svg></span> <a href="https://visualstudio.microsoft.com/">Visual Studio</a> es el <abbr title="Integrated Development Environment">IDE</abbr> de Microsoft, publicado por primera vez en 1997. Es el <abbr title="Integrated Development Environment">IDE</abbr> de referencia para <strong>C#</strong> y la plataforma <strong>.NET</strong>, y también se usa mucho para <strong>C++</strong> en Windows. Tiene diseñadores visuales excelentes para interfaces de escritorio (Windows Forms, <abbr title="Windows Presentation Foundation">WPF</abbr>), un depurador muy potente y herramientas de análisis de rendimiento (<em>profiling</em>).</p>
+<ul>
+<li><strong>Ediciones</strong>: <strong>Community</strong> (gratuita para estudiantes, proyectos de código abierto y equipos pequeños), <strong>Professional</strong> y <strong>Enterprise</strong> (de pago).</li>
+<li><strong>Plataforma</strong>: solo <strong>Windows</strong>. (Visual Studio for Mac se abandonó en 2024).</li>
+<li><strong>Cargas de trabajo</strong> (<em>workloads</em>): el instalador (<em>Visual Studio Installer</em>) te pregunta qué <strong>cargas de trabajo</strong> quieres, por ejemplo <em>.NET desktop development</em> o <em>Desktop development with C++</em>. Cada carga de trabajo instala los compiladores, bibliotecas y plantillas que necesita. Puedes añadir o quitar cargas de trabajo más adelante desde el mismo instalador, que también gestiona las <strong>actualizaciones</strong>.</li>
+</ul>
+<p>Para crear un programa: <em>File &gt; New &gt; Project</em>, elige <strong>Console App</strong> (C#), ponle un nombre y haz clic en <strong>Create</strong>. Ejecútalo con <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f5">F5</kbd></span> (sin depurar) o <span class="keys"><kbd class="key-f5">F5</kbd></span> (con el depurador).</p>
+<table>
+<thead>
+<tr>
+<th>Acción</th>
+<th>Atajo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ejecutar sin / con depuración</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-f5">F5</kbd></span> / <span class="keys"><kbd class="key-f5">F5</kbd></span></td>
+</tr>
+<tr>
+<td>Construir la solución</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-b">B</kbd></span></td>
+</tr>
+<tr>
+<td>Acciones y correcciones rápidas</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-period">.</kbd></span></td>
+</tr>
+<tr>
+<td>Renombrar</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-r">R</kbd></span> <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-r">R</kbd></span></td>
+</tr>
+<tr>
+<td>Formatear el documento</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-k">K</kbd></span> <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-d">D</kbd></span></td>
+</tr>
+<tr>
+<td>Paso a paso por encima / por dentro (depuración)</td>
+<td><span class="keys"><kbd class="key-f10">F10</kbd></span> / <span class="keys"><kbd class="key-f11">F11</kbd></span></td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-netbeans">3. NetBeans<a class="headerlink" href="#3-netbeans" title="Permanent link">¶</a></h2>
+<p><span class="twemoji ide-logo logo-netbeans"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22.858 6.121a.28.28 0 0 0-.121-.21C22.738 5.91 12.119.032 12.119.03a.25.25 0 0 0-.238 0c-.003 0-10.613 5.878-10.614 5.88a.28.28 0 0 0-.124.212V17.96c.014.056.017.125.07.16.019.08 10.618 5.8 10.67 5.851a.25.25 0 0 0 .234 0c.003-.001 10.614-5.795 10.615-5.798a.29.29 0 0 0 .125-.213zm-17.633 9.33-3.593 2.083V6.54l3.593 2.011zm13.55-6.9 3.593-2.01v10.993l-3.592-2.084zm-.74-.145L12 11.8 5.965 8.405 12 4.935zm-12.32 7.041v-6.62l6.04 3.397v6.545zm6.53 3.322v-6.544l6.04-3.398v6.62zM12 .525l10.11 5.598-3.578 2.003-6.41-3.686a.24.24 0 0 0-.244 0l-6.41 3.686L1.89 6.123zM5.473 15.873l6.282 3.455v4.014l-9.868-5.39zm6.772 7.469v-4.014l6.282-3.455 3.586 2.079z"></path></svg></span> <a href="https://netbeans.apache.org/">Apache NetBeans</a> es un <abbr title="Integrated Development Environment">IDE</abbr> libre y de código abierto, creado originalmente por Sun Microsystems y mantenido ahora por la Apache Software Foundation. Admite Java, <abbr title="PHP: Hypertext Preprocessor">PHP</abbr>, <abbr title="HyperText Markup Language">HTML</abbr>, <abbr title="Cascading Style Sheets">CSS</abbr> y JavaScript. Es conocido por ser fácil para empezar y por su <strong>diseñador de interfaces gráficas</strong> para aplicaciones de escritorio Java (Swing), en el que diseñas ventanas arrastrando componentes.</p>
+<h2 id="4-geany">4. Geany<a class="headerlink" href="#4-geany" title="Permanent link">¶</a></h2>
+<p><a href="https://www.geany.org/">Geany</a> es un editor de código ligero, libre y de código abierto, con funciones básicas de <abbr title="Integrated Development Environment">IDE</abbr>. Arranca en un segundo y funciona bien en ordenadores antiguos.</p>
+<ul>
+<li>Admite muchos lenguajes: C, C++, Java, Python, <abbr title="PHP: Hypertext Preprocessor">PHP</abbr>, <abbr title="HyperText Markup Language">HTML</abbr>…</li>
+<li><strong>Guarda el fichero con su extensión antes de escribir</strong>: Geany detecta el lenguaje por la extensión y entonces activa el resaltado, el autocompletado y las órdenes de construcción.</li>
+<li>El menú <strong>Build</strong> ejecuta el compilador y el programa: <strong>Compile</strong> (<span class="keys"><kbd class="key-f8">F8</kbd></span>), <strong>Build</strong> (<span class="keys"><kbd class="key-f9">F9</kbd></span>) y <strong>Execute</strong> (<span class="keys"><kbd class="key-f5">F5</kbd></span>). Las órdenes de cada lenguaje se pueden cambiar en <em>Build &gt; Set Build Commands</em>. Los errores del compilador aparecen en la pestaña <em>Compiler</em> de abajo, y puedes hacer clic en ellos para ir a la línea.</li>
+<li>Los <strong><em>plugins</em></strong> se activan en <em>Tools &gt; Plugin Manager</em> (hay más <em>plugins</em> en el paquete <code>geany-plugins</code>).</li>
+</ul>
+<h2 id="5-other-environments">5. Otros entornos<a class="headerlink" href="#5-other-environments" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Entorno</th>
+<th>Especializado en</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="twemoji logo-androidstudio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.27 10.337a.604.604 0 0 0-.603.603v9.832h-1.738l-3.336-6.94c.476-.538.68-1.285.525-2a2.29 2.29 0 0 0-1.29-1.625v-.812a.847.847 0 0 0-.844-.864.85.85 0 0 0-.432.118.86.86 0 0 0-.412.766v.72a2.3 2.3 0 0 0-1.487 2.52 2.3 2.3 0 0 0 .591 1.21l-3.21 6.907H4.094a1.996 1.996 0 0 1-1.983-1.99V5.017c-.006 1.102.883 2 1.986 2.006a2 2 0 0 0 .132-.004h14.745s2.535-.218 2.862 1.54a.495.495 0 0 0-.445.489c0 .711-.579 1.29-1.302 1.29zm-2.048 12.2a.973.973 0 0 1-.45 1.3 1 1 0 0 1-.402.093 1 1 0 0 1-.32-.045c-.024-.008-.046-.021-.07-.031a1 1 0 0 1-.227-.132q-.038-.029-.072-.06a1 1 0 0 1-.21-.276l-1.256-2.614-1.558-3.245a.77.77 0 0 0-.7-.444h-.002a.79.79 0 0 0-.709.444l-1.51 3.245-1.233 2.646a.97.97 0 0 1-.798.58c-.063.005-.124-.002-.185-.009q-.052-.003-.103-.012c-.048-.01-.095-.028-.142-.045-.03-.012-.06-.02-.09-.034a1 1 0 0 1-.14-.09q-.033-.02-.066-.044a1 1 0 0 1-.169-.185.98.98 0 0 1-.07-.985l.846-1.822 3.268-7.031a1.8 1.8 0 0 1-.708-1.164c-.155-.98.513-1.9 1.493-2.056V9.395a.35.35 0 0 1 .168-.316.35.35 0 0 1 .354 0 .35.35 0 0 1 .167.316v1.159l.013.006a1.8 1.8 0 0 1 1.288 1.378 1.78 1.78 0 0 1-.644 1.784l3.389 7.05zm-4.238-10.231a1.1 1.1 0 0 0-1.093-1.108 1.12 1.12 0 0 0-.786.321 1.1 1.1 0 0 0-.323.772 1.1 1.1 0 0 0 1.093 1.108h.008c.605 0 1.097-.488 1.101-1.093m-1.027 5.277a.29.29 0 0 0-.257.155l-1.413 3.034h3.374l-1.457-3.033a.27.27 0 0 0-.247-.156m8.143-6.746h-.83a.103.103 0 0 0-.103.103v12.91a.103.103 0 0 0 .096.103h.844a1.79 1.79 0 0 0 1.783-1.79V9.047a1.79 1.79 0 0 1-1.79 1.79M2.61 5.017v.018a1.5 1.5 0 0 0 1.487 1.487l.131-.003h1.129a6.6 6.6 0 0 1 1.638-3.486H4.099A1.99 1.99 0 0 0 2.18 4.53c.242.036.43.235.43.486m6.338-2.899L7.91.328a.22.22 0 0 1 0-.218.24.24 0 0 1 .187-.11.22.22 0 0 1 .187.11l1.05 1.815a6.5 6.5 0 0 1 5.318 0L15.696.11a.219.219 0 0 1 .373.22l-1.03 1.79a6.12 6.12 0 0 1 3.098 4.401L5.85 6.52a6.12 6.12 0 0 1 3.097-4.4m5.377 2.62a.515.515 0 0 0 .527.503.515.515 0 0 0 .516-.515.521.521 0 0 0-.889-.367.52.52 0 0 0-.154.38m-5.717-.006a.515.515 0 0 0 .52.51.5.5 0 0 0 .367-.149.522.522 0 1 0-.734-.734.52.52 0 0 0-.153.373"></path></svg></span> <a href="https://developer.android.com/studio">Android Studio</a></td>
+<td>Aplicaciones Android (Kotlin y Java). Basado en IntelliJ IDEA. Gratuito.</td>
+</tr>
+<tr>
+<td><span class="twemoji logo-xcode"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.06 5.333c.452-.194.774-.258 1.097-.194.516.13.774.516.968.71.194.387.903.774 1.226.839.258.064.71-.645 1.033-1.29.322-.582.516-1.356.451-1.55-.064-.193-.968-.58-1.161-.58-.13 0-.388.129-.84.064-.45-.064-.903-.58-1.16-.968-.453-.645-1.098-1.032-1.679-1.355C18.35.686 17.64.493 16.93.364 15.898.105 14.865-.088 13.833.04c-.58.064-1.29.129-1.807.323-.065 0-.194.193-.065.193s.581.065.581.065-.58.129-.58.258c0 .13.064.13.129.13.064 0 1.484-.065 2.065 0 .645.128 1.355.45 1.807 1.225.774 1.42.451 2.775.258 3.227-.968 2.13-8.648 15.23-9.035 16.133s-.516 1.484.581 2.065 1.678.322 2-.065c.388-.516 7.034-17.165 9.293-18.262m-3.614 8.711h1.549c1.032 0 1.226.517 1.226.71.065.516-.194 1.162-1.226 1.162h-.968l.774 1.29c.452.775.258 1.162 0 1.42-.387.387-1.226.387-1.677-.452l-.904-1.548c-.645 1.42-1.29 2.968-2.065 4.775h4.001c1.936 0 3.55-1.613 3.55-3.55V6.56c-.065-.13-.194-.065-.259 0-.387.451-1.484 2-4 7.485m-9.808 8.002h-.323a4.186 4.186 0 0 1-4.195-4.194V7.01a4.186 4.186 0 0 1 4.195-4.195h9.357c-.194-.194-.968-.516-1.742-.452-.323 0-.968.13-1.356-.129-.387-.322-.322-.516-.903-.516H4.928A4.764 4.764 0 0 0 .152 6.494V18.24c0 2.646 2.13 4.775 4.453 4.71.645 0 .839-.516 1.032-.903m14.777-15.1v10.906a4.186 4.186 0 0 1-4.194 4.194h-4.324s-.387 1.033.839 1.033h3.872a4.764 4.764 0 0 0 4.775-4.776V8.817c.065-.903-.71-1.484-.968-1.871M1.83 7.01v10.84c0 1.937 1.613 3.55 3.55 3.55h.58c0-.064.774-1.42 2.452-4.26.194-.386.452-.773.71-1.225h-4.71c-.581 0-.904-.387-.969-.71-.129-.516.194-1.162.904-1.162h2.387l3.034-5.291s-.71-1.29-.904-1.613c-.258-.452-.129-.904.13-1.162.386-.387 1.032-.58 1.677.452l.258.387.258-.387c.58-.84.968-.775 1.29-.71.517.129.84.71.388 1.613l-4.001 6.711h1.355c.452-.774.904-1.548 1.355-2.387-.064-.323-.129-.71-.064-1.033.064-.516.323-.968.645-1.355l.387.645c1.227-2.13 2.13-3.936 2.388-4.646.13-.387.323-1.162.13-1.807H5.38c-2.001 0-3.55 1.613-3.55 3.55m2.775 10.776c0-.064.774-1.42.774-1.42 1.227-.322 1.807.452 1.872.517 0 0-.84 1.484-1.097 1.742s-.581.323-.904.258c-.516-.129-.839-.645-.645-1.097"></path></svg></span> <a href="https://developer.apple.com/xcode/">Xcode</a></td>
+<td>Aplicaciones para iPhone, iPad y Mac (Swift). Solo para macOS. Gratuito.</td>
+</tr>
+<tr>
+<td><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M2.345 23.997A2.347 2.347 0 0 1 0 21.652V10.988C0 9.665.535 8.37 1.473 7.433l5.965-5.961A5 5 0 0 1 10.989 0h10.666A2.347 2.347 0 0 1 24 2.345v10.664a5.06 5.06 0 0 1-1.473 3.554l-5.965 5.965A5.02 5.02 0 0 1 13.007 24v-.003zm8.969-6.854H5.486v1.371h5.828zM3.963 6.514h13.523v13.519l4.257-4.257a3.94 3.94 0 0 0 1.146-2.767V2.345c0-.678-.552-1.234-1.234-1.234H10.989a3.9 3.9 0 0 0-2.767 1.145zm-.192.192L2.256 8.22a3.94 3.94 0 0 0-1.145 2.768v10.664c0 .678.552 1.234 1.234 1.234h10.666a3.9 3.9 0 0 0 2.767-1.146l1.512-1.511H3.771z"></path></svg></span> <a href="https://www.jetbrains.com/pycharm/">PyCharm</a>, <a href="https://www.jetbrains.com/webstorm/">WebStorm</a>, <a href="https://www.jetbrains.com/clion/">CLion</a>…</td>
+<td><abbr title="Integrated Development Environment">IDE</abbr> de JetBrains para Python, JavaScript, C/C++… Misma interfaz que IntelliJ IDEA.</td>
+</tr>
+<tr>
+<td><span class="twemoji logo-sublimetext"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.953.004a.4.4 0 0 0-.18.017L3.225 5.585c-.175.055-.323.214-.402.398a.4.4 0 0 0-.06.22v5.726a.4.4 0 0 0 .06.22c.079.183.227.341.402.397l7.454 2.364-7.454 2.363c-.255.08-.463.374-.463.655v5.688c0 .282.208.444.463.363l17.55-5.565c.237-.075.426-.336.452-.6.003-.022.013-.04.013-.065V12.06c0-.281-.208-.575-.463-.656L13.4 9.065l7.375-2.339c.255-.08.462-.375.462-.656V.384c0-.211-.117-.355-.283-.38z"></path></svg></span> <a href="https://www.sublimetext.com/">Sublime Text</a>, <span class="twemoji logo-vim"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M24 11.986h-.027l-4.318-4.318 4.303-4.414V1.461l-.649-.648h-8.198l-.66.605v1.045L12.015.027V0L12 .014 11.986 0v.027l-1.29 1.291-.538-.539H2.035l-.638.692v1.885l.616.616h.72v5.31L.027 11.987H0L.014 12 0 12.014h.027l2.706 2.706v6.467l.907.523h2.322l1.857-1.904 4.166 4.166V24l.015-.014.014.014v-.028l2.51-2.509h.485c.111 0 .211-.07.25-.179l.146-.426a.26.26 0 0 0-.037-.239l1.462-1.462-.612 1.962a.265.265 0 0 0 .255.344h1.824a.27.27 0 0 0 .243-.163l.165-.394a.27.27 0 0 0-.247-.365h-.075l.84-2.644h1.232l-1.016 3.221a.266.266 0 0 0 .255.344h2.002c.11 0 .207-.066.248-.17l.164-.428a.266.266 0 0 0-.249-.358h-.145l1.131-3.673a.26.26 0 0 0-.039-.24l-.375-.504-.003-.005a.27.27 0 0 0-.209-.102h-1.436a.27.27 0 0 0-.19.081l-.4.439h-.624l-.042-.046 4.445-4.445H24L23.986 12zM9.838 21.139l1.579-4.509h-.501l.297-.304h1.659l-1.563 4.555h.623l-.079.258zm3.695-7.516.15.151-.269.922-.225.226h-.969l-.181-.181.311-.871.288-.247zM5.59 20.829H3.877l-.262-.15V3.091H2.379l-.1-.1V1.815l.143-.154h7.371l.213.214v1.108l-.142.173H8.785v8.688l8.807-8.688h-2.086l-.175-.188V1.805l.121-.111h7.49l.132.133v1.07L12.979 13.25h-.373q-.022-.001-.042.001l-.02.003a.26.26 0 0 0-.119.06l-.343.295-.004.003a.3.3 0 0 0-.073.111l-.296.83zm14.768-3.952.474-.519h1.334l.309.415-1.265 4.107h.493l-.08.209H19.84l1.124-3.564h-2.015l-1.077 3.391h.424l-.073.174h-1.605l1.107-3.548h-2.096l-1.062 3.339h.436l-.072.209H13.27l1.514-4.46h-.586l.091-.271h1.65l.519.537h.906l.491-.554h1.061l.489.535z"></path></svg></span> <a href="https://www.vim.org/">Vim</a> / <span class="twemoji logo-neovim"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M2.214 4.954v13.615L7.655 24V10.314L3.312 3.845zm4.999 17.98-4.557-4.548V5.136l.59-.596 3.967 5.908v12.485zm14.573-4.457-.862.937-4.24-6.376V0l5.068 5.092zM7.431.001l12.998 19.835-3.637 3.637L3.787 3.683 7.43 0z"></path></svg></span> <a href="https://neovim.io/">Neovim</a></td>
+<td>Editores de código muy rápidos y muy personalizables.</td>
+</tr>
+<tr>
+<td>Editores centrados en la IA: <a href="https://cursor.com/">Cursor</a>, <span class="twemoji logo-zed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M2.25 1.5a.75.75 0 0 0-.75.75v16.5H0V2.25A2.25 2.25 0 0 1 2.25 0h20.095c1.002 0 1.504 1.212.795 1.92L10.764 14.298h3.486V12.75h1.5v1.922a1.125 1.125 0 0 1-1.125 1.125H9.264l-2.578 2.578h11.689V9h1.5v9.375a1.5 1.5 0 0 1-1.5 1.5H5.185L2.562 22.5H21.75a.75.75 0 0 0 .75-.75V5.25H24v16.5A2.25 2.25 0 0 1 21.75 24H1.655C.653 24 .151 22.788.86 22.08L13.19 9.75H9.75v1.5h-1.5V9.375A1.125 1.125 0 0 1 9.375 8.25h5.314l2.625-2.625H5.625V15h-1.5V5.625a1.5 1.5 0 0 1 1.5-1.5h13.19L21.438 1.5z"></path></svg></span> <a href="https://zed.dev/">Zed</a>…</td>
+<td>Editores construidos en torno a asistentes de IA. Cursor está basado en VS Code.</td>
+</tr>
+<tr>
+<td>En la nube: <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg></span> <a href="https://github.com/features/codespaces">GitHub Codespaces</a>, <span class="twemoji logo-replit"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M2 1.5A1.5 1.5 0 0 1 3.5 0h7A1.5 1.5 0 0 1 12 1.5V8H3.5A1.5 1.5 0 0 1 2 6.5ZM12 8h8.5A1.5 1.5 0 0 1 22 9.5v5a1.5 1.5 0 0 1-1.5 1.5H12ZM2 17.5A1.5 1.5 0 0 1 3.5 16H12v6.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 2 22.5Z"></path></svg></span> <a href="https://replit.com/">Replit</a></td>
+<td>Un entorno completo en el navegador, sin nada que instalar.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="6-comparing-ides">6. Comparar <abbr title="Integrated Development Environment">IDE</abbr><a class="headerlink" href="#6-comparing-ides" title="Permanent link">¶</a></h2>
+<h3 id="61-common-features">6.1. Características comunes<a class="headerlink" href="#61-common-features" title="Permanent link">¶</a></h3>
+<p>Casi todos los <abbr title="Integrated Development Environment">IDE</abbr> ofrecen:</p>
+<ul>
+<li>Un editor con resaltado de sintaxis, autocompletado, plegado y detección de errores mientras escribes.</li>
+<li>Integración con compiladores e intérpretes para construir y ejecutar programas con un clic.</li>
+<li>Un depurador con puntos de ruptura, ejecución paso a paso e inspección de variables.</li>
+<li>Gestión de proyectos: ficheros, carpetas y ajustes de cada proyecto.</li>
+<li>Integración con el control de versiones (Git).</li>
+<li>Un terminal integrado.</li>
+<li><em>Plugins</em> o extensiones, con un <em>marketplace</em>.</li>
+<li>Personalización: temas, tipos de letra, atajos, estilo de código.</li>
+<li>Un sistema de actualizaciones.</li>
+</ul>
+<h3 id="62-specific-features">6.2. Características específicas<a class="headerlink" href="#62-specific-features" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><span class="twemoji logo-vscode"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 16.47V7.39l-6 4.54M2.22 9.19a.86.86 0 0 1-.02-1.15l1.2-1.11c.2-.18.69-.26 1.05 0l3.42 2.61 7.93-7.25c.32-.32.87-.45 1.5-.12l4 1.91c.36.21.7.54.7 1.15v13.5c0 .4-.29.83-.6 1l-4.4 2.1c-.32.13-.92.01-1.13-.2l-8.02-7.3-3.4 2.6c-.38.26-.85.19-1.05 0l-1.2-1.1c-.32-.33-.28-.87.05-1.2l3-2.7"></path></svg></span> VS Code</th>
+<th><span class="twemoji logo-intellij"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 0v24h24V0zm3.723 3.111h5v1.834h-1.39v6.277h1.39v1.834h-5v-1.834h1.444V4.945H3.723zm11.055 0H17v6.5c0 .612-.055 1.111-.222 1.556-.167.444-.39.777-.723 1.11-.277.279-.666.557-1.11.668a3.9 3.9 0 0 1-1.445.278c-.778 0-1.444-.167-1.944-.445a4.8 4.8 0 0 1-1.279-1.056l1.39-1.555a3.2 3.2 0 0 0 .833.722c.277.167.611.278.945.278.389 0 .721-.111 1-.389.221-.278.333-.667.333-1.278zM2.222 19.5h9V21h-9z"></path></svg></span> IntelliJ IDEA</th>
+<th><span class="twemoji logo-eclipse"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.109.024a16 16 0 0 0-.737.023C6.728.361 3.469 2.517 1.579 5.86a12.5 12.5 0 0 0-1.558 5.25c-.04.517-.02 1.745.035 2.208.306 2.682 1.353 5.06 3.07 6.965 1.962 2.173 4.586 3.467 7.437 3.663.42.032 1.043.04 1.02.012a2.4 2.4 0 0 0-.338-.074c-1.674-.33-3.388-1.13-4.777-2.232a12.3 12.3 0 0 1-2.45-2.636A12.4 12.4 0 0 1 1.884 12.5a12.4 12.4 0 0 1 .56-4.274c.785-2.522 2.37-4.726 4.475-6.228A11.1 11.1 0 0 1 11.156.122l.443-.098zm1.474.51C10.646.65 8.807 1.299 7.301 2.4 5.426 3.77 3.995 5.644 3.22 7.746c-.145.397-.282.82-.282.879 0 .012 3.828.024 10.31.024 8.463 0 10.315-.008 10.315-.036 0-.047-.153-.525-.283-.878a14 14 0 0 0-.82-1.722c-.4-.683-.91-1.373-1.474-1.992-1.65-1.82-3.593-2.934-5.82-3.334-.785-.141-1.8-.2-2.585-.153zM23.83 9.97c-.02 0-4.792 0-10.609.004l-10.573.008-.011.059c-.036.16-.134 1.081-.134 1.242 0 .028 1.785.032 10.746.032H24v-.075c0-.102-.07-.791-.106-1.054-.02-.16-.04-.216-.063-.216zm-10.573 2.635c-9.37-.004-10.73 0-10.742.035-.02.04.024.557.075.973.02.157.035.298.035.314 0 .027 2.137.035 10.624.035h10.624l.024-.188c.043-.326.102-.97.094-1.067l-.008-.094zm.003 2.718c-8.882 0-10.321.004-10.321.035 0 .02.054.208.12.42a11.1 11.1 0 0 0 2.072 3.741c.282.342.945 1.036 1.228 1.287 1.568 1.4 3.247 2.216 5.18 2.53.605.094.886.113 1.75.11.91 0 1.297-.032 2.023-.177 2.11-.416 3.914-1.451 5.53-3.17 1.267-1.348 2.106-2.76 2.628-4.41l.117-.366z"></path></svg></span> Eclipse</th>
+<th><span class="twemoji logo-visualstudio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17 8.5-4.75 3.82L17 16zM4.7 18.4 2 16.7v-9l3-1 4.3 3.33L18 2l4 2.5V20l-5 2-7.66-7.34zM5 14l1.86-1.72L5 10.5z"></path></svg></span> Visual Studio</th>
+<th>Geany</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tipo</strong></td>
+<td>Editor de código + extensiones</td>
+<td><abbr title="Integrated Development Environment">IDE</abbr> específico (Java, Kotlin)</td>
+<td><abbr title="Integrated Development Environment">IDE</abbr> general (<em>plugins</em>)</td>
+<td><abbr title="Integrated Development Environment">IDE</abbr> específico (.NET, C++)</td>
+<td>Editor ligero</td>
+</tr>
+<tr>
+<td><strong>Licencia</strong></td>
+<td>Gratuito (código fuente <abbr title="Massachusetts Institute of Technology">MIT</abbr>)</td>
+<td>Funciones gratuitas + suscripción</td>
+<td>Gratuito, de código abierto</td>
+<td>Community gratuita; ediciones de pago</td>
+<td>Gratuito, de código abierto</td>
+</tr>
+<tr>
+<td><strong>Plataformas</strong></td>
+<td>Windows, Linux, macOS</td>
+<td>Windows, Linux, macOS</td>
+<td>Windows, Linux, macOS</td>
+<td>Windows</td>
+<td>Windows, Linux, macOS</td>
+</tr>
+<tr>
+<td><strong>Recursos</strong></td>
+<td>Medios</td>
+<td>Altos</td>
+<td>Altos</td>
+<td>Muy altos</td>
+<td>Muy bajos</td>
+</tr>
+<tr>
+<td><strong>Proyectos</strong></td>
+<td>Carpetas</td>
+<td>Proyectos / módulos</td>
+<td><em>Workspace</em> + proyectos</td>
+<td>Soluciones + proyectos</td>
+<td>Ficheros sueltos</td>
+</tr>
+<tr>
+<td><strong>Puntos fuertes</strong></td>
+<td>Cualquier lenguaje, enorme ecosistema de extensiones, ligero</td>
+<td>Análisis de código, refactorización, <em>frameworks</em> de Java</td>
+<td>Gratuito, modular, usado en muchas empresas y universidades</td>
+<td>C#/.NET, diseñadores visuales, depurador</td>
+<td>Arranca al instante, sencillo</td>
+</tr>
+<tr>
+<td><strong><em>Plugins</em> / extensiones</strong></td>
+<td>Vista Extensions</td>
+<td><em>Settings &gt; Plugins</em></td>
+<td>Eclipse Marketplace</td>
+<td>Extensiones + cargas de trabajo</td>
+<td>Plugin Manager</td>
+</tr>
+<tr>
+<td><strong>Actualizaciones</strong></td>
+<td>Automáticas (mensuales)</td>
+<td>Toolbox App o el propio <abbr title="Integrated Development Environment">IDE</abbr></td>
+<td><em>Help &gt; Check for Updates</em></td>
+<td>Visual Studio Installer</td>
+<td>Gestor de paquetes / nuevo instalador</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 3</p>
+<p>Lee el apartado sobre <abbr title="Integrated Development Environment">IDE</abbr> de una encuesta reciente a desarrolladores, como la <a href="https://survey.stackoverflow.co/">Stack Overflow Developer Survey</a> (<em>Technology &gt; Integrated development environment</em>) o el informe <a href="https://www.jetbrains.com/lp/devecosystem-2025/">JetBrains State of Developer Ecosystem</a>, y responde:</p>
+<ol>
+<li>¿Cuáles son los tres <abbr title="Integrated Development Environment">IDE</abbr> o editores más usados?</li>
+<li>¿Qué <abbr title="Integrated Development Environment">IDE</abbr> es el más usado por los desarrolladores Java?</li>
+<li>¿Falta algún <abbr title="Integrated Development Environment">IDE</abbr> de esta unidad? ¿Por qué crees que es?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 3</summary>
+<p>Las respuestas dependen de la edición de la encuesta. En los últimos años, <strong>Visual Studio Code</strong> ha sido con diferencia la herramienta más usada, seguida de <strong>Visual Studio</strong> e <strong>IntelliJ IDEA</strong>, con Notepad++, Vim y Android Studio muy cerca. Entre los desarrolladores Java, <strong>IntelliJ IDEA</strong> es el <abbr title="Integrated Development Environment">IDE</abbr> más usado, seguido de VS Code y Eclipse. Puede que Geany o NetBeans no aparezcan o tengan porcentajes pequeños: se usan sobre todo en la enseñanza o en grupos pequeños de desarrolladores.</p>
+</details>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 4</p>
+<p>Compara los tres <abbr title="Integrated Development Environment">IDE</abbr> que tienes instalados (VS Code, IntelliJ IDEA y Eclipse). Para cada uno, averigua:</p>
+<ol>
+<li>Cómo cambiar el tema y el tamaño de letra.</li>
+<li>Cómo instalar y desinstalar un <em>plugin</em>.</li>
+<li>Cómo comprobar si hay actualizaciones.</li>
+<li>El atajo para formatear el código y para renombrar una variable.</li>
+<li>Dónde se guardan los ficheros <code>.class</code> compilados de un proyecto Java.</li>
+</ol>
+<p>Presenta las respuestas en una tabla y añade una fila con tu <abbr title="Integrated Development Environment">IDE</abbr> favorito y por qué.</p>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 4</summary>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>VS Code</th>
+<th>IntelliJ IDEA</th>
+<th>Eclipse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tema y letra</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-k">K</kbd></span> <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-t">T</kbd></span>; ajuste <code>editor.fontSize</code></td>
+<td><em>Settings &gt; Appearance</em> y <em>Editor &gt; Font</em></td>
+<td><em>Window &gt; Preferences &gt; General &gt; Appearance</em> y <em>Colors and Fonts</em></td>
+</tr>
+<tr>
+<td><em>Plugins</em></td>
+<td>Vista Extensions (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-x">X</kbd></span>) &gt; Install / Uninstall</td>
+<td><em>Settings &gt; Plugins</em> &gt; Marketplace / Installed</td>
+<td><em>Help &gt; Eclipse Marketplace</em>; desinstalar en <em>Installation Details</em></td>
+</tr>
+<tr>
+<td>Actualizaciones</td>
+<td><em>Help &gt; Check for Updates</em></td>
+<td><em>Help &gt; Check for Updates</em> o Toolbox App</td>
+<td><em>Help &gt; Check for Updates</em></td>
+</tr>
+<tr>
+<td>Formatear / renombrar</td>
+<td><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-f">F</kbd></span> / <span class="keys"><kbd class="key-f2">F2</kbd></span></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-l">L</kbd></span> / <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f6">F6</kbd></span></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f">F</kbd></span> / <span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-r">R</kbd></span></td>
+</tr>
+<tr>
+<td>Ficheros <code>.class</code></td>
+<td>Carpeta de trabajo de la extensión de Java</td>
+<td><code>out/production/&lt;proyecto&gt;/</code></td>
+<td><code>bin/</code></td>
+</tr>
+</tbody>
+</table>
+</details>
+<h2 id="7-references">7. Referencias<a class="headerlink" href="#7-references" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://help.eclipse.org/latest/index.jsp">Documentación de Eclipse <abbr title="Integrated Development Environment">IDE</abbr></a> (Eclipse Foundation).</li>
+<li><a href="https://learn.microsoft.com/es-es/visualstudio/">Documentación de Visual Studio</a> (Microsoft Learn, en castellano).</li>
+<li><a href="https://netbeans.apache.org/tutorial/main/kb/docs/java/quickstart/">Apache NetBeans: Java quick start tutorial</a> (Apache).</li>
+<li><a href="https://www.geany.org/manual/current/index.html">Manual de Geany</a> (Geany).</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie">
+        
+          
+          <a href="3.intellij.idea.html" class="md-footer__link md-footer__link--prev" aria-label="Anterior: 3. IntelliJ IDEA">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                3. IntelliJ IDEA
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="slides.html" class="md-footer__link md-footer__link--next" aria-label="Siguiente: Presentación de la UD02">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Siguiente
+              </span>
+              <div class="md-ellipsis">
+                Presentación de la UD02
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2026-2027 Francisco Pérez
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.top", "navigation.tracking", "toc.integrate", "toc.follow", "navigation.footer", "content.tooltips", "navigation.indexes", "content.code.annotate", "announce.dismiss", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+        <script src="../../js/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

@@ -1,0 +1,2504 @@
+<!DOCTYPE html><html lang="es" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/es/UD05/Assignments/5.T1.sports.booking.html">
+      
+      
+      
+      
+        
+          <link rel="alternate" href="../../../UD05/Assignments/5.T1.sports.booking.html" hreflang="en">
+        
+          <link rel="alternate" href="5.T1.sports.booking.html" hreflang="es">
+        
+      
+      
+      <link rel="icon" href="../../../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>Tarea 5.T1: Análisis de las reservas de un polideportivo - Entornos de Desarrollo</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#tarea-5t1-analisis-de-las-reservas-de-un-polideportivo" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../../index.html" title="Entornos de Desarrollo" class="md-header__button md-logo" aria-label="Entornos de Desarrollo" data-md-component="logo">
+      
+  <img src="../../../img/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Entornos de Desarrollo
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Tarea 5.T1: Análisis de las reservas de un polideportivo
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Seleccionar idioma">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"></path></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../../UD05/Assignments/5.T1.sports.booking.html" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="5.T1.sports.booking.html" hreflang="es" class="md-select__link">
+              Español
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../index.html" title="Entornos de Desarrollo" class="md-nav__button md-logo" aria-label="Entornos de Desarrollo" data-md-component="logo">
+      
+  <img src="../../../img/logo.svg" alt="logo">
+
+    </a>
+    Entornos de Desarrollo
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entornos de Desarrollo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../UD01/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD01. Programas y compiladores
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD01. Programas y compiladores
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD01/1.software.and.languages.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Software, lenguajes y compiladores
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD01/2.first.steps.java.c.python.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Primeros pasos con Java, C y Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../UD02/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD02. IDE
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD02. IDE
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD02/1.ide.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Entornos de desarrollo integrados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD02/2.vscode.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Visual Studio Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD02/3.intellij.idea.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. IntelliJ IDEA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD02/4.other.ides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Otros IDE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD02/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD02
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../UD03/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD03. Ciclo de vida y metodologías
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD03. Ciclo de vida y metodologías
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD03/1.software.life.cycle.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Ciclo de vida del software
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD03/2.traditional.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Metodologías tradicionales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD03/3.agile.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Metodologías ágiles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD03/4.scrum.and.kanban.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Scrum y Kanban
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD03/5.agile.tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Herramientas ágiles de gestión de proyectos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD03/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD03
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../UD04/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD04. Git y GitHub
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD04. Git y GitHub
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD04/1.version.control.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Control de versiones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD04/2.git.basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Fundamentos de Git
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD04/3.github.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Repositorios remotos y GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD04/4.git.branches.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Ramas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD04/5.github.collaboration.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Colaborar en GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD04/6.git.in.the.ide.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Git en el IDE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD04/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD04
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD05. Requisitos y UML
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD05. Requisitos y UML
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1.requirements.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Requisitos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2.uml.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Introducción a UML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../3.use.case.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Diagramas de casos de uso
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../4.activity.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Diagramas de actividad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5.state.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Diagramas de máquina de estados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../6.class.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Diagramas de clases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../7.sequence.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Diagramas de secuencia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD05
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../UD06/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD06. Java, del diseño al código
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD06. Java, del diseño al código
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD06/1.from.csharp.to.java.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. De C# a Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD06/2.object.oriented.programming.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Programación orientada a objetos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD06/3.java.projects.with.maven.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Proyectos Java con Maven
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD06/4.classes.from.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. De los diagramas de clases a las clases Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD06/5.enums.records.and.associations.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Enumeraciones, records y asociaciones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD06/6.inheritance.and.interfaces.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Herencia, interfaces y polimorfismo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD06/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD06
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="tarea-5t1-analisis-de-las-reservas-de-un-polideportivo">Tarea 5.T1: Análisis de las reservas de un polideportivo<a class="headerlink" href="#tarea-5t1-analisis-de-las-reservas-de-un-polideportivo" title="Permanent link">¶</a></h1>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../UD05/img/5.T1-banner.svg" data-desc-position="bottom"><img alt="Un dosier del cliente con notas y correos junto a un calendario de reservas de pistas deportivas" src="../../../UD05/img/5.T1-banner.svg"></a></p>
+<p>El ayuntamiento de <strong>Villanueva del Mar</strong> quiere una aplicación nueva para reservar las pistas de su polideportivo municipal. Eres el analista de la empresa que la va a desarrollar. Nadie te va a dar una lista limpia de requisitos: recibirás los <strong>documentos</strong> que ha enviado el cliente, con información incompleta, dispersa y a veces contradictoria, como en un proyecto real. Tu trabajo es convertirlos en una <strong>especificación de requisitos</strong> clara y en los <strong>diagramas <abbr title="Unified Modeling Language">UML</abbr></strong> que usarán los desarrolladores.</p>
+<div class="grid cards">
+<ul>
+<li>
+<p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 2v2.07A8 8 0 0 0 4.07 11H2v2h2.07A8 8 0 0 0 11 19.93V22h2v-2.07A8 8 0 0 0 19.93 13H22v-2h-2.07A8 8 0 0 0 13 4.07V2m-2 4.08V8h2V6.09c2.5.41 4.5 2.41 4.92 4.91H16v2h1.91c-.41 2.5-2.41 4.5-4.91 4.92V16h-2v1.91C8.5 17.5 6.5 15.5 6.08 13H8v-2H6.09C6.5 8.5 8.5 6.5 11 6.08M12 11a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"></path></svg></span> <strong>Objetivo</strong></p>
+<hr>
+<p>Analizar un proyecto con aspecto real: encontrar huecos y contradicciones, redactar los requisitos y modelar el sistema con <abbr title="Unified Modeling Language">UML</abbr>.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5M12 8v11.5c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5m1 3.5c1.11-.68 2.6-1 4.5-1 .91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23q-2.655 0-4.5.84zm4.5.17c-1.71 0-3.21.26-4.5.79v1.69c1.11-.65 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23m2.5 2.9c-.87-.16-1.71-.24-2.5-.24-1.83 0-3.33.27-4.5.8v1.69c1.11-.66 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24z"></path></svg></span> <strong>Se basa en</strong></p>
+<hr>
+<p>Todas las páginas de la <a href="../index.html">UD05</a>. La parte del repositorio usa lo que aprendiste en la <a href="../../UD04/index.html">UD04</a>.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 4a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 10c4.42 0 8 1.79 8 4v2H4v-2c0-2.21 3.58-4 8-4"></path></svg></span> <strong>Trabajo individual</strong></p>
+<hr>
+<p>Cada alumno tiene una <strong>variante</strong> (A, B, C o D) con reglas de negocio distintas. Tu variante se muestra en <strong>Aules</strong>, en el apartado de esta tarea.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m8.58 17.25.92-3.89-3-2.58 3.95-.37L12 6.8l1.55 3.65 3.95.33-3 2.58.92 3.89L12 15.19zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 2a8 8 0 0 0-8 8 8 8 0 0 0 8 8 8 8 0 0 0 8-8 8 8 0 0 0-8-8"></path></svg></span> <strong>Nota</strong></p>
+<hr>
+<p>10 puntos, con una rúbrica de sí/no que también usarás para autoevaluarte.</p>
+</li>
+</ul>
+</div>
+<h2 id="1-before-you-start">1. Antes de empezar<a class="headerlink" href="#1-before-you-start" title="Permanent link">¶</a></h2>
+<div class="admonition warning">
+<p class="admonition-title">Normas</p>
+<ul>
+<li>La tarea es <strong>individual</strong>. Las variantes cambian varias reglas de negocio, así que un análisis copiado no encaja con tu variante y es fácil de detectar.</li>
+<li>Usa solo la información del dosier y de <strong>tu variante</strong>. Cuando falte algo o haya contradicciones, no te lo inventes sin decirlo: anótalo como un hueco y haz una <strong>suposición</strong> explícita (consulta la parte 1).</li>
+<li>Trabaja en un <strong>repositorio Git local</strong> y haz <em>commits</em> a medida que avances (al menos <strong>5 <em>commits</em></strong> en días distintos). Si además lo subes a GitHub, haz que el repositorio sea <strong>privado</strong>.</li>
+<li>Puedes usar herramientas de IA para pedir explicaciones, pero el análisis tiene que ser tuyo. En el examen del bloque tendrás que hacer un análisis parecido sin ayuda.</li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">¿Dónde está mi variante?</p>
+<p>Abre el apartado de esta tarea en <strong>Aules</strong>: verás un mensaje con tu letra. Si no ves ninguno, escribe al profesor antes de empezar.</p>
+</div>
+<h3 id="11-writing-in-markdown">1.1. Escribir en Markdown<a class="headerlink" href="#11-writing-in-markdown" title="Permanent link">¶</a></h3>
+<p>Todos los ficheros de la tarea son <strong>Markdown</strong> (<code>.md</code>): texto plano con unos pocos símbolos para dar formato. Viste lo básico en la <a href="../../UD04/3.github.html#21-the-readme-file">UD04, apartado 2.1 de GitHub</a>. Aquí tienes lo que necesitas para esta tarea.</p>
+<p><strong>Editor</strong>: usa <strong>Visual Studio Code</strong> (UD02). Muestra el resultado mientras escribes:</p>
+<table>
+<thead>
+<tr>
+<th>Acción</th>
+<th>Windows / Linux</th>
+<th>macOS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Abrir la vista previa en una pestaña</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-v">V</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-v">V</kbd></span></td>
+</tr>
+<tr>
+<td>Abrir la vista previa junto al código</td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-k">K</kbd></span>, suelta, y después <span class="keys"><kbd class="key-v">V</kbd></span></td>
+<td><span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-k">K</kbd></span>, suelta, y después <span class="keys"><kbd class="key-v">V</kbd></span></td>
+</tr>
+<tr>
+<td>Alinear las columnas de una tabla (con <em>Markdown All in One</em>)</td>
+<td><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-f">F</kbd></span></td>
+<td><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-f">F</kbd></span></td>
+</tr>
+</tbody>
+</table>
+<p>También puedes hacer clic en el botón <strong>Open Preview to the Side</strong>, en la esquina superior derecha del editor, cuando tienes abierto un fichero <code>.md</code>.</p>
+<p><strong>Extensiones</strong> (opcionales, pero ayudan):</p>
+<ul>
+<li><a href="https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one">Markdown All in One</a>: atajos para la negrita y la cursiva, listas numeradas automáticas y formato de tablas.</li>
+<li><a href="https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio">Draw.io Integration</a>: abre y edita ficheros <code>.drawio</code> dentro de VS Code, así que los diagramas y el texto están en la misma ventana.</li>
+<li><a href="https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml">PlantUML</a>: vista previa de los ficheros <code>.puml</code>, solo si dibujas tus diagramas como código.</li>
+</ul>
+<p><strong>Los elementos que usarás</strong>:</p>
+<div class="language-markdown highlight"><span class="filename">Example.md</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="gh"># 2. Especificación de requisitos del software   ← título (uno por fichero)</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="gu">## 2.1. Requisitos funcionales                    ← apartado</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="gu">### Reservas                                      ← subapartado</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>Texto normal, <span class="gs">**negrita**</span>, <span class="ge">*cursiva*</span> y <span class="sb">`código`</span>.
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="k">-</span><span class="w"> </span>Lista con viñetas
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="k">-</span><span class="w"> </span>Otro elemento
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="k">1.</span> Lista numerada
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="k">2.</span> Otro paso
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>| ID    | Requisito                       | Prioridad |  ← fila de cabecera
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>|-------|---------------------------------|-----------|  ← separador: obligatorio
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>| FR-01 | Un usuario puede reservar pista. | Must      |
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>| FR-02 | Pasos:&lt;br&gt;1. Elegir&lt;br&gt;2. Pagar | Should    |  ← &lt;br&gt; = salto de línea dentro de una celda
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>![<span class="nt">Diagrama de casos de uso</span>](<span class="na">diagrams/use-cases.png</span>)  ← imagen: ruta relativa al fichero
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>&lt;!-- Un comentario: no se muestra en la vista previa --&gt;
+</span></code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">Problemas típicos con las tablas</p>
+<ul>
+<li>Deja una <strong>línea en blanco</strong> antes de la tabla, o se mostrará como texto normal.</li>
+<li>Cada fila tiene que estar en <strong>una línea</strong>. Para escribir varias líneas dentro de una celda (el flujo principal de un caso de uso), usa <code>&lt;br&gt;</code>.</li>
+<li>El carácter <code>|</code> dentro de una celda rompe la tabla: escríbelo como <code>\|</code>.</li>
+<li>No hace falta alinear las columnas en el código: <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-f">F</kbd></span> lo hace por ti.</li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Referencias</p>
+<p><a href="https://www.markdownguide.org/basic-syntax/">Markdown Guide: sintaxis básica</a> y <a href="https://www.markdownguide.org/extended-syntax/#tables">tablas</a> (en inglés), <a href="https://docs.github.com/es/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables">GitHub: organizar la información en tablas</a> y <a href="https://code.visualstudio.com/docs/languages/markdown">Markdown en VS Code</a> (en inglés).</p>
+</div>
+<h2 id="2-the-client-dossier">2. El dosier del cliente<a class="headerlink" href="#2-the-client-dossier" title="Permanent link">¶</a></h2>
+<p>Estos son los documentos que el cliente ha enviado a tu empresa. Léelos todos con atención: la información de cada documento completa, y a veces contradice, la de los demás.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:4"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><input id="__tabbed_1_3" name="__tabbed_1" type="radio"><input id="__tabbed_1_4" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">1. Transcripción de la reunión</label><label for="__tabbed_1_2">2. Correos</label><label for="__tabbed_1_3">3. Hoja de cálculo actual</label><label for="__tabbed_1_4">4. Quejas de los usuarios</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p><strong>Reunión de inicio.</strong> Asisten: <strong>Marta Ruiz</strong> (concejala de deportes, la persona que firma el contrato), <strong>Javier Soler</strong> (coordinador del polideportivo) y un analista de tu empresa.</p>
+<blockquote>
+<p><strong>Analista:</strong> ¿Para qué necesitáis la aplicación?</p>
+<p><strong>Marta:</strong> Ahora mismo la gente reserva las pistas por teléfono o en la recepción, y Lucía lo apunta todo en una hoja de cálculo. Es un caos. Queremos que los vecinos reserven desde el móvil, cuando quieran.</p>
+<p><strong>Analista:</strong> ¿Qué instalaciones se pueden reservar?</p>
+<p><strong>Javier:</strong> Cuatro pistas de pádel y dos de tenis al aire libre, y la pista de fútbol sala cubierta del pabellón. Todas las reservas duran una hora.</p>
+<p><strong>Marta:</strong> Bueno, el pádel es hora y media, Javier. La gente se queja de que una hora es poco.</p>
+<p><strong>Javier:</strong> Es verdad, el pádel es hora y media. Tenis y fútbol sala, una hora.</p>
+<p><strong>Analista:</strong> ¿Cuál es el horario?</p>
+<p><strong>Javier:</strong> De 8:00 a 22:00 entre semana y de 9:00 a 14:00 los fines de semana. A partir de las 20:00 las pistas exteriores necesitan la luz encendida, y eso cuesta un euro más.</p>
+<p><strong>Analista:</strong> ¿Quién puede reservar?</p>
+<p><strong>Marta:</strong> Cualquiera, pero los empadronados en el pueblo pagan menos: cuatro euros la hora en lugar de ocho. Los no empadronados… ya veremos.</p>
+<p><strong>Analista:</strong> ¿Cómo sabéis si alguien está empadronado?</p>
+<p><strong>Marta:</strong> Eso está en el padrón municipal. No sé cómo lo vais a comprobar.</p>
+<p><strong>Javier:</strong> Y acordaos de las escuelas deportivas municipales: las clases de fútbol, pádel y tenis usan algunas pistas todas las semanas en horarios fijos. Esas horas no deben estar disponibles para el público. Además, a veces cerramos una pista por mantenimiento.</p>
+<p><strong>Analista:</strong> ¿Qué pasa cuando llueve?</p>
+<p><strong>Javier:</strong> Las pistas exteriores se cierran. Ahora cancelamos las reservas y le mandamos un WhatsApp a cada persona, uno a uno. Se tarda una eternidad.</p>
+<p><strong>Marta:</strong> También me gustaría ver estadísticas: qué pistas se usan más, a qué horas, cuánto dinero recaudamos cada mes… Para los plenos del ayuntamiento.</p>
+<p><strong>Analista:</strong> ¿Con cuánta antelación se puede reservar?</p>
+<p><strong>Marta:</strong> Una semana. Cada lunes a las 8:00 se abre la semana siguiente, y la web actual se cae todos los lunes.</p>
+<p><strong>Javier:</strong> Aunque los clubes reservan antes que nadie.</p>
+<p><strong>Analista:</strong> ¿Qué clubes?</p>
+<p><strong>Marta:</strong> Eso lo hablamos otro día.</p>
+</blockquote>
+</div>
+<div class="tabbed-block">
+<blockquote>
+<p><strong>De:</strong> Pedro Gil (departamento de informática del ayuntamiento)</p>
+<p><strong>Para:</strong> analista</p>
+<p><strong>Asunto:</strong> Aspectos técnicos de la aplicación de reservas</p>
+<p>Hola. Algunos puntos del departamento de informática:</p>
+<ul>
+<li>Nuestros servidores funcionan con Linux y <strong>PostgreSQL</strong>. Nos gustaría que la aplicación se instalara en nuestros servidores, porque los datos de los ciudadanos deben quedar bajo nuestro control.</li>
+<li>No podemos mantener aplicaciones nativas para Android y iPhone. Debería ser una <strong>web adaptable</strong> (<em>responsive</em>) que funcione bien en los móviles.</li>
+<li>El ayuntamiento ya tiene un contrato con <strong>Redsys</strong> para los pagos con tarjeta (TPV virtual). Si hay pagos en línea, deben usarlo.</li>
+<li>Estaría muy bien que los ciudadanos pudieran identificarse con <strong>Cl@ve</strong>, el sistema de identificación de la Administración española, pero no sé si entra en el presupuesto.</li>
+<li>Hacemos copias de seguridad todas las noches de todos nuestros servidores.</li>
+</ul>
+<p>Un saludo, Pedro.</p>
+</blockquote>
+<hr>
+<blockquote>
+<p><strong>De:</strong> Marta Ruiz</p>
+<p><strong>Para:</strong> analista</p>
+<p><strong>Asunto:</strong> RE: Aspectos técnicos de la aplicación de reservas</p>
+<p>Pedro es siempre muy prudente. Yo creo que saldría más barato ponerlo <strong>en la nube</strong> y olvidarnos de los servidores. Ah, y cuando dije «una aplicación» en la reunión, me refería a una <strong>app</strong>, de las que se descargan de la tienda. Es lo que usan los jóvenes.</p>
+<p>Marta.</p>
+</blockquote>
+<hr>
+<blockquote>
+<p><strong>De:</strong> Lucía Pérez (recepción del polideportivo)</p>
+<p><strong>Para:</strong> analista</p>
+<p><strong>Asunto:</strong> Unas cuantas cosas</p>
+<p>¡Hola! Javier me ha pedido que te escriba. Muchos de nuestros usuarios son personas mayores que <strong>pagan en efectivo</strong> en la recepción y no usan Internet. Por favor, no te olvides de ellos: yo debería poder hacerles las reservas desde el ordenador de la recepción.</p>
+<p>Otro problema: la gente reserva y luego <strong>no se presenta</strong>, y la pista se queda vacía mientras otros la querían.</p>
+<p>¡Gracias! Lucía.</p>
+</blockquote>
+</div>
+<div class="tabbed-block">
+<p>Este es un extracto de la hoja de cálculo que usa ahora Lucía:</p>
+<table>
+<thead>
+<tr>
+<th>Fecha</th>
+<th>Hora</th>
+<th>Pista</th>
+<th>Nombre</th>
+<th>Teléfono</th>
+<th style="text-align: center;">Empadronado</th>
+<th style="text-align: center;">Pagado</th>
+<th style="text-align: right;">Importe</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>03/11</td>
+<td>18:00</td>
+<td>Pádel 1</td>
+<td>Antonio López</td>
+<td>600111222</td>
+<td style="text-align: center;">S</td>
+<td style="text-align: center;">S</td>
+<td style="text-align: right;">6,00</td>
+<td></td>
+</tr>
+<tr>
+<td>03/11</td>
+<td>18:00</td>
+<td>Pádel 2</td>
+<td>Sara Gómez</td>
+<td>611222333</td>
+<td style="text-align: center;">N</td>
+<td style="text-align: center;">N</td>
+<td style="text-align: right;">12,00</td>
+<td>Paga en recepción</td>
+</tr>
+<tr>
+<td>03/11</td>
+<td>19:00</td>
+<td>Tenis 1</td>
+<td>Club Tenis Villanueva</td>
+<td>622333444</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: right;">0,00</td>
+<td>Club, todos los martes</td>
+</tr>
+<tr>
+<td>03/11</td>
+<td>19:30</td>
+<td>Pádel 1</td>
+<td>Raúl Martín</td>
+<td>633444555</td>
+<td style="text-align: center;">S</td>
+<td style="text-align: center;">S</td>
+<td style="text-align: right;">6,00</td>
+<td></td>
+</tr>
+<tr>
+<td>03/11</td>
+<td>19:30</td>
+<td>Pádel 1</td>
+<td>Elena Ruiz</td>
+<td>644555666</td>
+<td style="text-align: center;">S</td>
+<td style="text-align: center;">N</td>
+<td style="text-align: right;">6,00</td>
+<td>¡¡Reserva duplicada!!</td>
+</tr>
+<tr>
+<td>03/11</td>
+<td>20:00</td>
+<td>Fútbol sala</td>
+<td>Escuela Municipal</td>
+<td>—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: right;">0,00</td>
+<td>Clase</td>
+</tr>
+<tr>
+<td>04/11</td>
+<td>20:30</td>
+<td>Tenis 2</td>
+<td>John Smith</td>
+<td>655666777</td>
+<td style="text-align: center;">N</td>
+<td style="text-align: center;">S</td>
+<td style="text-align: right;">9,00</td>
+<td>Turista. Luz</td>
+</tr>
+<tr>
+<td>05/11</td>
+<td>10:00</td>
+<td>Pádel 3</td>
+<td>Antonio López</td>
+<td>600111222</td>
+<td style="text-align: center;">S</td>
+<td style="text-align: center;">S</td>
+<td style="text-align: right;">6,00</td>
+<td>No se presentó</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tabbed-block">
+<p>Mensajes recibidos en el buzón de sugerencias del ayuntamiento sobre el sistema actual (teléfono y un formulario web básico):</p>
+<blockquote>
+<p><em>«Llamo para reservar y no contesta nadie. Lo he intentado cinco veces».</em></p>
+<p><em>«Reservé con el formulario pero nadie me lo confirmó. Cuando llegué, la pista estaba ocupada».</em></p>
+<p><em>«La web es imposible de usar en el móvil, hay que hacer zoom en todo».</em></p>
+<p><em>«Soy ciego y uso un lector de pantalla. El formulario de reserva no se puede usar con él. ¡Es un servicio público!».</em></p>
+<p><em>«Todos los lunes a las 8:00 la web no carga. Cuando por fin carga, está todo reservado».</em></p>
+<p><em>«I'm English and I live here half the year. Could it be in English?»</em> (Soy inglés y vivo aquí medio año. ¿Podría estar en inglés?)</p>
+<p><em>«Siempre son los mismos los que se quedan las pistas a las mejores horas».</em></p>
+</blockquote>
+</div>
+</div>
+</div>
+<h3 id="21-business-rules-of-your-variant">2.1. Reglas de negocio de tu variante<a class="headerlink" href="#21-business-rules-of-your-variant" title="Permanent link">¶</a></h3>
+<p>Después de la reunión, Marta envió un último correo con las reglas que ha aprobado el ayuntamiento. <strong>Cada variante recibió un correo distinto.</strong> Usa <strong>solo</strong> el de tu variante.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:4"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio"><input id="__tabbed_2_2" name="__tabbed_2" type="radio"><input id="__tabbed_2_3" name="__tabbed_2" type="radio"><input id="__tabbed_2_4" name="__tabbed_2" type="radio"><div class="tabbed-labels"><label for="__tabbed_2_1">Variante A</label><label for="__tabbed_2_2">Variante B</label><label for="__tabbed_2_3">Variante C</label><label for="__tabbed_2_4">Variante D</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<blockquote>
+<p><strong>De:</strong> Marta Ruiz · <strong>Asunto:</strong> Reglas aprobadas</p>
+<ul>
+<li>Las reservas se <strong>pagan en línea con tarjeta al reservar</strong>. La reserva no se confirma hasta que se paga. Si no se paga en <strong>15 minutos</strong>, la pista se libera.</li>
+<li>Una reserva se puede <strong>cancelar hasta 24 horas antes</strong>, con la devolución de todo el importe.</li>
+<li>Cada persona puede tener <strong>como máximo 2 reservas activas</strong>.</li>
+</ul>
+</blockquote>
+</div>
+<div class="tabbed-block">
+<blockquote>
+<p><strong>De:</strong> Marta Ruiz · <strong>Asunto:</strong> Reglas aprobadas</p>
+<ul>
+<li>Las reservas se <strong>pagan en la recepción</strong> antes de jugar, en efectivo o con tarjeta.</li>
+<li>Una reserva se puede <strong>cancelar hasta 12 horas antes</strong>.</li>
+<li>Cada persona puede tener <strong>como máximo 3 reservas activas</strong>.</li>
+<li>Si alguien no se presenta, recepción marca la reserva como <strong>no presentado</strong>. Tras <strong>3 ausencias</strong>, el usuario no puede reservar durante <strong>un mes</strong>.</li>
+</ul>
+</blockquote>
+</div>
+<div class="tabbed-block">
+<blockquote>
+<p><strong>De:</strong> Marta Ruiz · <strong>Asunto:</strong> Reglas aprobadas</p>
+<ul>
+<li>Las reservas se <strong>pagan en línea con tarjeta al reservar</strong>.</li>
+<li>Una reserva se puede cancelar hasta <strong>48 horas antes</strong> con la devolución de todo el importe. Las cancelaciones posteriores solo se devuelven al <strong>50 %</strong>.</li>
+<li>Cuando una pista está completa, los usuarios pueden apuntarse a una <strong>lista de espera</strong>. Cuando se cancela una reserva, se avisa a la primera persona de la lista, que tiene <strong>2 horas</strong> para confirmar y pagar. Si no lo hace, pasa a la siguiente.</li>
+</ul>
+</blockquote>
+</div>
+<div class="tabbed-block">
+<blockquote>
+<p><strong>De:</strong> Marta Ruiz · <strong>Asunto:</strong> Reglas aprobadas</p>
+<ul>
+<li>Las pistas no se pagan una a una: los usuarios compran en línea <strong>bonos de 10 usos</strong> (empadronados 35 €, no empadronados 70 €). Cada reserva consume <strong>un uso</strong>. Los bonos <strong>caducan a los 6 meses</strong> de la compra.</li>
+<li>Las reservas <strong>no se pueden cancelar</strong>, pero el personal puede cancelarlas si se cierra una pista (lluvia, mantenimiento), y entonces se devuelve el uso al bono.</li>
+<li>Cada persona puede tener <strong>como máximo 2 reservas activas</strong>.</li>
+</ul>
+</blockquote>
+</div>
+</div>
+</div>
+<h2 id="3-tasks">3. Tareas<a class="headerlink" href="#3-tasks" title="Permanent link">¶</a></h2>
+<p>Usa el <strong>repositorio plantilla</strong> como punto de partida: <a href="../../../UD05/Assignments/assets/5.T1-template.zip">5.T1-template.zip</a>. Descomprímelo, cambia el nombre de la carpeta por tus apellidos y tu nombre (<code>5.T1-garcia-ana</code>), ejecuta <code>git init</code> dentro y haz tu primer <em>commit</em>. Cada parte va en su propio fichero, como se muestra abajo.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>5.T1-&lt;apellido&gt;-&lt;nombre&gt;/
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>├── README.md              ← tu nombre, tu variante y un índice de los ficheros
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>├── 1-analysis.md          ← parte 1
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>├── 2-srs.md               ← parte 2
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>├── 3-use-cases.md         ← parte 3 (y la imagen del diagrama)
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>├── 6-ai-review.md         ← parte 6
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>├── self-assessment.md     ← rúbrica rellenada por ti
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>└── diagrams/              ← imágenes (.png o .svg) y ficheros fuente (.drawio o .puml)
+</span></code></pre></div>
+<h3 id="31-part-1-analysis-of-the-dossier-15-points">3.1. Parte 1: Análisis del dosier (1,5 puntos)<a class="headerlink" href="#31-part-1-analysis-of-the-dossier-15-points" title="Permanent link">¶</a></h3>
+<p>En <code>1-analysis.md</code>:</p>
+<ol>
+<li><strong>Contradicciones</strong>: enumera los puntos en los que dos documentos (o dos personas) dicen cosas distintas. Para cada uno, escribe quién dice qué.</li>
+<li><strong>Huecos</strong>: enumera la información que falta o que no está lo bastante clara para desarrollar el sistema.</li>
+<li>Para cada contradicción y cada hueco, escribe la <strong>pregunta</strong> que le harías al cliente, y a <strong>quién</strong> se la harías (Marta, Javier, Lucía o Pedro).</li>
+<li>Como no puedes preguntarles, escribe la <strong>suposición</strong> que haces para continuar, y por qué. Tus requisitos y tus diagramas deben ser coherentes con estas suposiciones.</li>
+</ol>
+<div class="admonition example">
+<p class="admonition-title">Ejemplo</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Tipo</th>
+<th>Descripción</th>
+<th>Pregunta (a quién)</th>
+<th>Suposición</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Hueco</td>
+<td>Nadie explica quiénes son los «clubes» ni cómo reservan.</td>
+<td>Marta: ¿Qué clubes pueden reservar por adelantado, con cuántos días de antelación y cuántas horas por semana?</td>
+<td>El personal da de alta a los clubes, que pueden reservar con 2 semanas de antelación. No pagan en línea.</td>
+</tr>
+</tbody>
+</table>
+<p>Encuentra al menos <strong>seis</strong> contradicciones y huecos (hay más).</p>
+</div>
+<h3 id="32-part-2-requirements-specification-2-points">3.2. Parte 2: Especificación de requisitos (2 puntos)<a class="headerlink" href="#32-part-2-requirements-specification-2-points" title="Permanent link">¶</a></h3>
+<p>En <code>2-srs.md</code>, escribe la <abbr title="Software Requirements Specification">SRS</abbr> con tres apartados: requisitos <strong>funcionales</strong>, <strong>no funcionales</strong> y <strong>de sistema</strong>. Escribe cada apartado como una tabla:</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requisito</th>
+<th>Prioridad</th>
+<th>Criterio de aceptación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-05</td>
+<td>Un usuario puede cancelar una reserva hasta 24 horas antes de su inicio.</td>
+<td>Must</td>
+<td>Intentar cancelar 23 horas antes muestra un error y la reserva sigue activa.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>ID</strong>: <code>FR-nn</code>, <code>NFR-nn</code> y <code>SR-nn</code>.</li>
+<li><strong>Prioridad</strong> con el método <strong>MoSCoW</strong>: <em>Must</em> (imprescindible), <em>Should</em> (importante), <em>Could</em> (deseable si hay tiempo), <em>Won't</em> (se acuerda dejarlo fuera esta vez).</li>
+<li><strong>Criterio de aceptación</strong>: cómo lo comprobarías. Los requisitos deben ser <strong>verificables</strong>.</li>
+</ul>
+<p>Los identificadores, MoSCoW y los criterios de aceptación se explican en la <a href="../1.requirements.html#4-writing-good-requirements">UD05, página 1, apartado 4</a>.
+- Deben aparecer las reglas de <strong>tu variante</strong>.</p>
+<h3 id="33-part-3-use-cases-2-points">3.3. Parte 3: Casos de uso (2 puntos)<a class="headerlink" href="#33-part-3-use-cases-2-points" title="Permanent link">¶</a></h3>
+<p>En <code>3-use-cases.md</code>:</p>
+<ol>
+<li>El <strong>diagrama de casos de uso</strong> de todo el sistema, con todos los actores (incluidos el personal y los sistemas externos) y las relaciones <code>«include»</code> y <code>«extend»</code> que tengan sentido.</li>
+<li>La <strong>especificación</strong> de dos casos de uso: <strong>Reservar una pista</strong> y otro a tu elección que dependa de tu variante (por ejemplo, <em>Cancelar una reserva</em>, <em>Registrar el pago en recepción</em>, <em>Apuntarse a la lista de espera</em> o <em>Comprar un bono</em>). Usa la tabla de la <a href="../3.use.case.diagrams.html#3-describing-a-use-case">UD05, página 3</a>: actores, precondiciones, flujo principal, flujos alternativos y postcondiciones.</li>
+</ol>
+<h3 id="34-part-4-activity-diagram-1-point">3.4. Parte 4: Diagrama de actividad (1 punto)<a class="headerlink" href="#34-part-4-activity-diagram-1-point" title="Permanent link">¶</a></h3>
+<p>En <code>diagrams/</code>, el <strong>diagrama de actividad</strong> del caso de uso <strong>Reservar una pista</strong>, coherente con su especificación: los mismos pasos y los mismos flujos alternativos, con decisiones y guardas. Debe aplicar las reglas de tu variante (límite de reservas, pago…). Usa particiones para el usuario y el sistema.</p>
+<h3 id="35-part-5-state-and-class-diagrams-25-points">3.5. Parte 5: Diagramas de estados y de clases (2,5 puntos)<a class="headerlink" href="#35-part-5-state-and-class-diagrams-25-points" title="Permanent link">¶</a></h3>
+<p>En <code>diagrams/</code>:</p>
+<ol>
+<li>El <strong>diagrama de máquina de estados</strong> de una <strong>reserva</strong> (1 punto): desde que se crea hasta que termina, con eventos, guardas y acciones (<code>evento [guarda] / acción</code>). Depende mucho de tu variante.</li>
+<li>El <strong>diagrama de clases</strong> del sistema (1,5 puntos): clases, atributos principales (la hoja de cálculo te ayudará), relaciones y multiplicidades. Los métodos no son obligatorios, pero puedes añadir los más importantes. Tu variante necesita algunas clases o atributos específicos.</li>
+</ol>
+<h3 id="36-part-6-review-of-an-ai-generated-analysis-1-point">3.6. Parte 6: Revisión de un análisis generado por IA (1 punto)<a class="headerlink" href="#36-part-6-review-of-an-ai-generated-analysis-1-point" title="Permanent link">¶</a></h3>
+<p>Un compañero le pidió a una IA que analizara este proyecto y pegó el resultado aquí abajo. Parece profesional, pero contiene <strong>12 errores</strong> de distintos tipos: requisitos mal clasificados, requisitos que no se pueden verificar, cosas que el cliente nunca pidió, decisiones que contradicen el dosier, un problema de seguridad y errores en <abbr title="Unified Modeling Language">UML</abbr>.</p>
+<p>En <code>6-ai-review.md</code>, haz una tabla con cada error que encuentres: <strong>dónde</strong> está, <strong>por qué</strong> es incorrecto y <strong>cómo</strong> lo corregirías.</p>
+<details class="abstract">
+<summary>Análisis generado por IA (haz clic para abrirlo)</summary>
+<p><strong>Requisitos funcionales</strong></p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requisito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-01</td>
+<td>Los usuarios pueden registrarse, iniciar sesión, reservar pistas y cancelar reservas.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-02</td>
+<td>Todas las reservas duran una hora.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-03</td>
+<td>El sistema debe ser rápido y fácil de usar.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-04</td>
+<td>Los usuarios pueden buscar las pistas disponibles por fecha, hora y deporte.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-04</td>
+<td>Si los usuarios olvidan su contraseña, el sistema se la envía por correo.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-05</td>
+<td>Los usuarios pueden valorar cada pista de 1 a 5 estrellas y escribir comentarios.</td>
+</tr>
+<tr>
+<td><abbr title="Functional Requirement">FR</abbr>-06</td>
+<td>El personal puede cerrar una pista y el sistema avisa a los usuarios afectados.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Requisitos no funcionales</strong></p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requisito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><abbr title="Non-Functional Requirement">NFR</abbr>-01</td>
+<td>Los datos se guardan en una base de datos PostgreSQL en los servidores del ayuntamiento.</td>
+</tr>
+<tr>
+<td><abbr title="Non-Functional Requirement">NFR</abbr>-02</td>
+<td>La aplicación se desarrollará en Java 25 con Spring Boot y React.</td>
+</tr>
+<tr>
+<td><abbr title="Non-Functional Requirement">NFR</abbr>-03</td>
+<td>La aplicación se publicará en Google Play y en la App Store.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Requisitos de sistema</strong></p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requisito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SR-01</td>
+<td>Una conexión a Internet.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Extracto del diagrama de casos de uso (PlantUML)</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>actor User
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>User --&gt; (Cancel booking)
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>(Cancel booking) .&gt; (Refund money) : include
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>(Book court) &lt;.. (Log in) : extend
+</span></code></pre></div>
+<p><strong>Extracto del diagrama de clases (Mermaid)</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>Booking "0..*" -- "1..*" Court : is for
+</span></code></pre></div>
+</details>
+<h3 id="37-self-assessment">3.7. Autoevaluación<a class="headerlink" href="#37-self-assessment" title="Permanent link">¶</a></h3>
+<p>Rellena <code>self-assessment.md</code> con la rúbrica del apartado 4: para cada indicador, marca <strong>Sí</strong>, <strong>En parte</strong> o <strong>No</strong> e indica dónde está la evidencia. El profesor usará la misma rúbrica.</p>
+<h2 id="4-assessment">4. Evaluación<a class="headerlink" href="#4-assessment" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Parte</th>
+<th>Indicador</th>
+<th style="text-align: center;">Puntos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Análisis</strong></td>
+<td>Encuentra al menos 6 contradicciones o huecos reales del dosier</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td></td>
+<td>Cada uno tiene una pregunta concreta dirigida a la persona adecuada</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td></td>
+<td>Las suposiciones son razonables y se aplican en el resto del trabajo</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td><strong>2. <abbr title="Software Requirements Specification">SRS</abbr></strong></td>
+<td>Los requisitos están bien clasificados en los tres tipos</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td></td>
+<td>Todos tienen un ID y una prioridad MoSCoW</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td></td>
+<td>Son verificables y tienen un criterio de aceptación</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td></td>
+<td>Las reglas de la variante están incluidas correctamente</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td><strong>3. Casos de uso</strong></td>
+<td>Actores correctos (incluidos el personal y los sistemas externos) y límite del sistema</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td></td>
+<td><code>«include»</code>, <code>«extend»</code> y la generalización se usan correctamente</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td></td>
+<td>Dos especificaciones completas, con flujos alternativos</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td><strong>4. Actividad</strong></td>
+<td>Coherente con la especificación de <em>Reservar una pista</em>, con decisiones, guardas y particiones</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td></td>
+<td>Aplica las reglas de la variante</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td><strong>5. Estados y clases</strong></td>
+<td>Diagrama de estados de la reserva: estados, eventos, guardas y acciones completos</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td></td>
+<td>El diagrama de estados sigue las reglas de la variante</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td></td>
+<td>Las clases y los atributos salen del dosier y de la hoja de cálculo</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td></td>
+<td>Relaciones y multiplicidades correctas</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td></td>
+<td>Incluye los elementos específicos de la variante</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td><strong>6. Revisión de la IA</strong></td>
+<td>0,1 puntos por cada error encontrado y bien explicado y corregido (hasta 1 punto: 10 de los 12 errores)</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td style="text-align: center;"><strong>10</strong></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Penalizaciones</p>
+<ul>
+<li>Trabajar con una variante que no es la tuya: los cuatro indicadores de la variante (2 puntos) valen 0.</li>
+<li>Un trabajo copiado (total o parcialmente) se califica con un <strong>0</strong>, para todos los alumnos implicados.</li>
+<li>Repositorio sin historia de Git, o con menos de 5 <em>commits</em>: <strong>−1 punto</strong>.</li>
+<li>Falta <code>self-assessment.md</code>: <strong>−0,5 puntos</strong>.</li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Lista de comprobación antes de entregar</p>
+<ul>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> <code>README.md</code> indica tu nombre y <strong>tu variante</strong>.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> Cada requisito tiene ID, prioridad y criterio de aceptación.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> Cada diagrama está en <code>diagrams/</code> como imagen <strong>y</strong> como fichero fuente (<code>.drawio</code> o <code>.puml</code>).</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> El diagrama de actividad, la especificación y el diagrama de estados cuentan la misma historia.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> Al menos 5 <em>commits</em> en días distintos (<code>git log --oneline</code>).</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> Entrega en Aules un <strong>zip de toda la carpeta, incluida la carpeta oculta <code>.git</code></strong>.</li>
+</ul>
+</div>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2026-2027 Francisco Pérez
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.instant", "navigation.top", "navigation.tracking", "toc.integrate", "toc.follow", "navigation.footer", "content.tooltips", "navigation.indexes", "content.code.annotate", "announce.dismiss", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+        <script src="../../../js/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

@@ -1,0 +1,2531 @@
+<!DOCTYPE html><html lang="es" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fperezies.github.io/DAM-DAW-ED/es/UD01/1.software.and.languages.html">
+      
+      
+        <link rel="prev" href="index.html">
+      
+      
+        <link rel="next" href="2.first.steps.java.c.python.html">
+      
+      
+        
+          <link rel="alternate" href="../../UD01/1.software.and.languages.html" hreflang="en">
+        
+          <link rel="alternate" href="1.software.and.languages.html" hreflang="es">
+        
+      
+      
+      <link rel="icon" href="../../img/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>1. Software, lenguajes y compiladores - Entornos de Desarrollo</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0.16.22/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#1-software-lenguajes-y-compiladores" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../index.html" title="Entornos de Desarrollo" class="md-header__button md-logo" aria-label="Entornos de Desarrollo" data-md-component="logo">
+      
+  <img src="../../img/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Entornos de Desarrollo
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              1. Software, lenguajes y compiladores
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="light-blue" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Seleccionar idioma">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"></path></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../UD01/1.software.and.languages.html" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="1.software.and.languages.html" hreflang="es" class="md-select__link">
+              Español
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Entornos de Desarrollo" class="md-nav__button md-logo" aria-label="Entornos de Desarrollo" data-md-component="logo">
+      
+  <img src="../../img/logo.svg" alt="logo">
+
+    </a>
+    Entornos de Desarrollo
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entornos de Desarrollo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked="">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD01. Programas y compiladores
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD01. Programas y compiladores
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Software, lenguajes y compiladores
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="1.software.and.languages.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Software, lenguajes y compiladores
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-software" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Software
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Software">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-software-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1. Componentes del software
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-software-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2. Tipos de software
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-programs-and-the-computer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Los programas y el ordenador
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-programming-languages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Lenguajes de programación
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Lenguajes de programación">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-level-of-abstraction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Nivel de abstracción
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-programming-paradigms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Paradigmas de programación
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-other-ways-of-classifying-languages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Otras formas de clasificar los lenguajes
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-language-processors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Procesadores de lenguaje
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Procesadores de lenguaje">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-compilers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1. Compiladores
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-interpreters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2. Intérpretes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-virtual-machines-and-bytecode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3. Máquinas virtuales y bytecode
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-popular-languages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Lenguajes populares
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Referencias
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="2.first.steps.java.c.python.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Primeros pasos con Java, C y Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD02/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD02. IDE
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD02. IDE
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/1.ide.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Entornos de desarrollo integrados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/2.vscode.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Visual Studio Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/3.intellij.idea.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. IntelliJ IDEA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/4.other.ides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Otros IDE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD02/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD02
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD03/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD03. Ciclo de vida y metodologías
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD03. Ciclo de vida y metodologías
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/1.software.life.cycle.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Ciclo de vida del software
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/2.traditional.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Metodologías tradicionales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/3.agile.methodologies.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Metodologías ágiles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/4.scrum.and.kanban.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Scrum y Kanban
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/5.agile.tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Herramientas ágiles de gestión de proyectos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD03/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD03
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD04/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD04. Git y GitHub
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD04. Git y GitHub
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/1.version.control.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Control de versiones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/2.git.basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Fundamentos de Git
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/3.github.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Repositorios remotos y GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/4.git.branches.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Ramas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/5.github.collaboration.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Colaborar en GitHub
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/6.git.in.the.ide.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Git en el IDE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD04/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD04
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD05/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD05. Requisitos y UML
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD05. Requisitos y UML
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/1.requirements.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Requisitos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/2.uml.introduction.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Introducción a UML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/3.use.case.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Diagramas de casos de uso
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/4.activity.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Diagramas de actividad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/5.state.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Diagramas de máquina de estados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/6.class.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Diagramas de clases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/7.sequence.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Diagramas de secuencia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD05/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD05
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UD06/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UD06. Java, del diseño al código
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UD06. Java, del diseño al código
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/1.from.csharp.to.java.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. De C# a Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/2.object.oriented.programming.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Programación orientada a objetos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/3.java.projects.with.maven.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Proyectos Java con Maven
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/4.classes.from.diagrams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. De los diagramas de clases a las clases Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/5.enums.records.and.associations.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Enumeraciones, records y asociaciones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/6.inheritance.and.interfaces.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Herencia, interfaces y polimorfismo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UD06/slides.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentación de la UD06
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="1-software-lenguajes-y-compiladores">1. Software, lenguajes y compiladores<a class="headerlink" href="#1-software-lenguajes-y-compiladores" title="Permanent link">¶</a></h1>
+<p>Cada aplicación que usas, desde WhatsApp hasta un videojuego, empezó siendo un fichero de texto escrito por un programador. En esta página aprenderás qué es el software, cómo usa un programa las partes de un ordenador, qué tipos de lenguajes de programación existen y cómo el código que escribes se convierte en algo que un procesador puede ejecutar.</p>
+<h2 id="1-software">1. Software<a class="headerlink" href="#1-software" title="Permanent link">¶</a></h2>
+<p>El <strong>software</strong> es el conjunto de programas, datos y documentación que forman una aplicación informática. Es lo contrario del <strong>hardware</strong>, las partes físicas del ordenador.</p>
+<p>Desarrollar software no es como fabricar teclados en una fábrica. Cada producto software es distinto: se hace para un cliente o un propósito concreto. Antes de escribir código, el equipo debe entender el problema, diseñar una solución y después construirla y probarla. Por eso el software se desarrolla como un <strong>proyecto</strong>, con un equipo de personas que trabajan de forma coordinada.</p>
+<div class="admonition note">
+<p class="admonition-title">El software no se desgasta</p>
+<p>El hardware se estropea con el uso. El software no se rompe solo, pero envejece: nuevos requisitos, problemas de seguridad y cambios en el sistema operativo obligan a actualizarlo. La mayor parte del coste de un programa llega <strong>después</strong> de su primera versión, en el mantenimiento.</p>
+</div>
+<h3 id="11-software-components">1.1. Componentes del software<a class="headerlink" href="#11-software-components" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Componente</th>
+<th>Qué es</th>
+<th>Ejemplo (una aplicación de biblioteca)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Programas</strong></td>
+<td>Conjuntos de instrucciones que proporcionan la funcionalidad. Se escriben en un lenguaje de programación.</td>
+<td>El código que busca un libro.</td>
+</tr>
+<tr>
+<td><strong>Datos</strong></td>
+<td>La información con la que trabajan los programas. Se guarda en ficheros o bases de datos.</td>
+<td>El catálogo de libros y de usuarios.</td>
+</tr>
+<tr>
+<td><strong>Documentación</strong></td>
+<td>Documentos que explican cómo usar el software y cómo está construido, para poder mantenerlo en el futuro.</td>
+<td>Manual de usuario, guía de instalación, diagramas de diseño.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="12-software-types">1.2. Tipos de software<a class="headerlink" href="#12-software-types" title="Permanent link">¶</a></h3>
+<ul>
+<li><strong>Software de sistema</strong>: gestiona el ordenador y da soporte a otros programas. Ejemplos: sistemas operativos (Windows, Linux, Android), controladores de dispositivos (<em>drivers</em>), compiladores.</li>
+<li><strong>Software de aplicación</strong>: da un servicio al usuario. Ejemplos: paquetes ofimáticos, navegadores web, videojuegos, software de gestión (nóminas, contabilidad), software de ingeniería (CAD, simuladores).</li>
+<li><strong>Software de programación</strong>: herramientas para construir otro software, como editores, compiladores, depuradores e <abbr title="Integrated Development Environment">IDE</abbr>. Trabajarás con todas ellas durante el curso.</li>
+</ul>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 1</p>
+<p>Clasifica estos programas como software de sistema, de aplicación o de programación: <em>Linux</em>, <em>Google Chrome</em>, <em>IntelliJ IDEA</em>, <em>el controlador de la impresora</em>, <em>Minecraft</em>, <em>el compilador de Java (<code>javac</code>)</em>, <em>Excel</em>.</p>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 1</summary>
+<ul>
+<li>Software de sistema: Linux, el controlador de la impresora.</li>
+<li>Software de aplicación: Google Chrome, Minecraft, Excel.</li>
+<li>Software de programación: IntelliJ IDEA, el compilador de Java.</li>
+</ul>
+<p>A veces el compilador también se considera software de sistema, porque da soporte a otros programas.</p>
+</details>
+<h2 id="2-programs-and-the-computer">2. Los programas y el ordenador<a class="headerlink" href="#2-programs-and-the-computer" title="Permanent link">¶</a></h2>
+<p>Para entender qué hace un compilador, necesitas saber qué ocurre cuando se ejecuta un programa. Un ordenador tiene estos componentes principales:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../UD01/img/computer-components.svg" data-desc-position="bottom"><img alt="Almacenamiento, RAM, CPU y periféricos" src="../../UD01/img/computer-components.svg"></a></p>
+<table>
+<thead>
+<tr>
+<th>Componente</th>
+<th>Papel para un programa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Almacenamiento</strong> (<abbr title="Solid-State Drive">SSD</abbr>, disco duro)</td>
+<td>Guarda el programa como fichero cuando el ordenador está apagado. Es permanente pero lento.</td>
+</tr>
+<tr>
+<td><strong>Memoria principal</strong> (<abbr title="Random Access Memory">RAM</abbr>)</td>
+<td>Cuando abres un programa, el sistema operativo lo <strong>carga</strong> en la <abbr title="Random Access Memory">RAM</abbr>: sus instrucciones y los datos que usa. La <abbr title="Random Access Memory">RAM</abbr> es rápida pero volátil: se borra cuando se va la corriente.</td>
+</tr>
+<tr>
+<td><strong>Procesador</strong> (<abbr title="Central Processing Unit">CPU</abbr>)</td>
+<td>Ejecuta las instrucciones una a una en un ciclo: <strong>busca</strong> la siguiente instrucción en la <abbr title="Random Access Memory">RAM</abbr> (<em>fetch</em>), la <strong>decodifica</strong> (<em>decode</em>) y la <strong>ejecuta</strong> (<em>execute</em>). Solo entiende <strong>código máquina</strong>: instrucciones binarias propias de cada familia de procesadores (x86-64, <abbr title="Advanced RISC Machine">ARM</abbr>…).</td>
+</tr>
+<tr>
+<td><strong>Periféricos</strong></td>
+<td>Dispositivos de entrada (teclado, ratón, micrófono) y de salida (pantalla, impresora, altavoces). Algunos, como la tarjeta de red o un disco <abbr title="Universal Serial Bus">USB</abbr>, son de los dos tipos.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition example">
+<p class="admonition-title">Qué ocurre cuando haces doble clic en un programa</p>
+<ol>
+<li>El sistema operativo encuentra el fichero ejecutable en el disco.</li>
+<li>Copia las instrucciones en la <abbr title="Random Access Memory">RAM</abbr> y reserva memoria para sus datos.</li>
+<li>La <abbr title="Central Processing Unit">CPU</abbr> empieza a ejecutar las instrucciones desde la <abbr title="Random Access Memory">RAM</abbr>.</li>
+<li>Cuando el programa lee el teclado o dibuja en la pantalla, se lo pide al sistema operativo, que se comunica con los periféricos mediante sus controladores.</li>
+</ol>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 2</p>
+<p>Responde brevemente:</p>
+<ol>
+<li>Estás escribiendo un documento y se va la luz. ¿Por qué pierdes los cambios que no habías guardado?</li>
+<li>Un programa compilado para un <abbr title="Personal Computer">PC</abbr> con Windows y procesador Intel no funciona en una Raspberry Pi con procesador <abbr title="Advanced RISC Machine">ARM</abbr>. ¿Por qué?</li>
+<li>¿Por qué los programas se abren más rápido la segunda vez, o cuando tienes más <abbr title="Random Access Memory">RAM</abbr>?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 2</summary>
+<ol>
+<li>Los cambios sin guardar solo están en la <abbr title="Random Access Memory">RAM</abbr>, que es volátil. Al guardar, se copian al almacenamiento permanente.</li>
+<li>Cada familia de procesadores tiene su propio código máquina. Además, cada sistema operativo tiene su propio formato de ejecutable.</li>
+<li>Leer de la <abbr title="Random Access Memory">RAM</abbr> es mucho más rápido que leer del disco. Con más <abbr title="Random Access Memory">RAM</abbr>, el sistema operativo puede mantener cargados más programas y ficheros (en una <em>caché</em>) en lugar de volver a leerlos del disco.</li>
+</ol>
+</details>
+<h2 id="3-programming-languages">3. Lenguajes de programación<a class="headerlink" href="#3-programming-languages" title="Permanent link">¶</a></h2>
+<p>Un <strong>lenguaje de programación</strong> es un lenguaje formal, con reglas estrictas, que se usa para escribir las instrucciones de un programa. El texto que escribes en un lenguaje de programación se llama <strong>código fuente</strong> y se guarda en ficheros de texto plano: <code>Test.java</code>, <code>test.c</code>, <code>test.py</code>…</p>
+<h3 id="31-level-of-abstraction">3.1. Nivel de abstracción<a class="headerlink" href="#31-level-of-abstraction" title="Permanent link">¶</a></h3>
+<ul>
+<li>Los <strong>lenguajes de bajo nivel</strong> están cerca de la máquina. Cada instrucción hace una tarea muy pequeña, como mover un número a un registro de la <abbr title="Central Processing Unit">CPU</abbr>. Son rápidos, pero difíciles de leer y dependen del procesador. Ejemplos: el <strong>código máquina</strong> (binario) y el <strong>lenguaje ensamblador</strong>, que usa palabras cortas (<code>MOV</code>, <code>ADD</code>) en lugar de números binarios.</li>
+<li>Los <strong>lenguajes de alto nivel</strong> están cerca del lenguaje humano. Una instrucción puede hacer mucho trabajo, el código es más fácil de leer y el mismo programa puede funcionar en ordenadores distintos. Ejemplos: Java, C#, Python, JavaScript, <abbr title="PHP: Hypertext Preprocessor">PHP</abbr>.</li>
+</ul>
+<p>El mismo programa, <em>escribir "Hello"</em>, en distintos niveles:</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:4"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><input id="__tabbed_1_3" name="__tabbed_1" type="radio"><input id="__tabbed_1_4" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Java</label><label for="__tabbed_1_2">C</label><label for="__tabbed_1_3">Python</label><label for="__tabbed_1_4">Ensamblador (x86-64, Linux)</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="language-java highlight"><span class="filename">Test.java</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Test</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">"Hello"</span><span class="p">);</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="p">}</span>
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="language-c highlight"><span class="filename">test.c</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;stdio.h&gt;</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">    </span><span class="n">printf</span><span class="p">(</span><span class="s">"Hello</span><span class="se">\n</span><span class="s">"</span><span class="p">);</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="p">}</span>
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="language-python highlight"><span class="filename">test.py</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"Hello"</span><span class="p">)</span>
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="language-nasm highlight"><span class="filename">test.asm</span><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="k">section</span><span class="w"> </span><span class="nv">.data</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">    </span><span class="nf">msg</span><span class="w"> </span><span class="nv">db</span><span class="w"> </span><span class="s">"Hello"</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="k">section</span><span class="w"> </span><span class="nv">.text</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">    </span><span class="k">global</span><span class="w"> </span><span class="nv">_start</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="nl">_start:</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">    </span><span class="nf">mov</span><span class="w"> </span><span class="nb">rax</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="w">        </span><span class="c1">; llamada al sistema: write</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">    </span><span class="nf">mov</span><span class="w"> </span><span class="nb">rdi</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="w">        </span><span class="c1">; a la pantalla (salida estándar)</span>
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="w">    </span><span class="nf">mov</span><span class="w"> </span><span class="nb">rsi</span><span class="p">,</span><span class="w"> </span><span class="nv">msg</span><span class="w">      </span><span class="c1">; texto que se escribe</span>
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="w">    </span><span class="nf">mov</span><span class="w"> </span><span class="nb">rdx</span><span class="p">,</span><span class="w"> </span><span class="mi">6</span><span class="w">        </span><span class="c1">; número de bytes</span>
+</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="w">    </span><span class="nf">syscall</span>
+</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="w">    </span><span class="nf">mov</span><span class="w"> </span><span class="nb">rax</span><span class="p">,</span><span class="w"> </span><span class="mi">60</span><span class="w">       </span><span class="c1">; llamada al sistema: exit</span>
+</span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="w">    </span><span class="nf">xor</span><span class="w"> </span><span class="nb">rdi</span><span class="p">,</span><span class="w"> </span><span class="nb">rdi</span>
+</span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="w">    </span><span class="nf">syscall</span>
+</span></code></pre></div>
+</div>
+</div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">C: un lenguaje de alto nivel con características de bajo nivel</p>
+<p>C es de alto nivel, pero permite trabajar directamente con direcciones de memoria (<strong>punteros</strong>). Por eso a veces se le llama lenguaje de <em>nivel medio</em>, y por eso se sigue usando para sistemas operativos, controladores y dispositivos empotrados.</p>
+</div>
+<h3 id="32-programming-paradigms">3.2. Paradigmas de programación<a class="headerlink" href="#32-programming-paradigms" title="Permanent link">¶</a></h3>
+<p>Un <strong>paradigma</strong> es una forma de organizar el código. Muchos lenguajes modernos admiten varios paradigmas.</p>
+<table>
+<thead>
+<tr>
+<th>Paradigma</th>
+<th>Idea</th>
+<th>Lenguajes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Imperativo / estructurado</strong></td>
+<td>Una secuencia de instrucciones con condiciones, bucles y funciones que cambian el estado del programa.</td>
+<td>C, Pascal</td>
+</tr>
+<tr>
+<td><strong>Orientado a objetos</strong></td>
+<td>El programa es un conjunto de <strong>objetos</strong> que combinan datos y comportamiento, creados a partir de <strong>clases</strong>.</td>
+<td>Java, C#, C++, Python</td>
+</tr>
+<tr>
+<td><strong>Funcional</strong></td>
+<td>El programa se construye combinando funciones sin modificar los datos.</td>
+<td>Haskell, Elixir; en parte JavaScript, Java (lambdas), Python</td>
+</tr>
+<tr>
+<td><strong>Declarativo</strong></td>
+<td>Describes <em>qué</em> quieres, no <em>cómo</em> conseguirlo.</td>
+<td><abbr title="Structured Query Language">SQL</abbr>, <abbr title="HyperText Markup Language">HTML</abbr>, <abbr title="Cascading Style Sheets">CSS</abbr></td>
+</tr>
+</tbody>
+</table>
+<h3 id="33-other-ways-of-classifying-languages">3.3. Otras formas de clasificar los lenguajes<a class="headerlink" href="#33-other-ways-of-classifying-languages" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Criterio</th>
+<th>Tipos</th>
+<th>Ejemplos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cómo se ejecutan</strong></td>
+<td>Compilados, interpretados, máquina virtual (siguiente apartado)</td>
+<td>C / Python / Java</td>
+</tr>
+<tr>
+<td><strong>Tipado</strong></td>
+<td><strong>Estático</strong>: el tipo de cada variable se comprueba antes de ejecutar. <strong>Dinámico</strong>: los tipos se comprueban durante la ejecución.</td>
+<td>Java, C# / Python, JavaScript</td>
+</tr>
+<tr>
+<td><strong>Propósito</strong></td>
+<td><strong>De propósito general</strong> o <strong>de dominio específico</strong> (diseñados para una tarea).</td>
+<td>Java, Python / <abbr title="Structured Query Language">SQL</abbr> (bases de datos), <abbr title="HyperText Markup Language">HTML</abbr> (páginas web)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4-language-processors">4. Procesadores de lenguaje<a class="headerlink" href="#4-language-processors" title="Permanent link">¶</a></h2>
+<p>La <abbr title="Central Processing Unit">CPU</abbr> no entiende Java ni Python: solo entiende código máquina. Un <strong>procesador de lenguaje</strong> es un programa que traduce el código fuente a algo que el ordenador puede ejecutar. Hay tres estrategias principales:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../UD01/img/language-processors.svg" data-desc-position="bottom"><img alt="Lenguajes compilados, con máquina virtual e interpretados" src="../../UD01/img/language-processors.svg"></a></p>
+<h3 id="41-compilers">4.1. Compiladores<a class="headerlink" href="#41-compilers" title="Permanent link">¶</a></h3>
+<p>Un <strong>compilador</strong> traduce todo el código fuente a código máquina <strong>antes</strong> de ejecutarlo. El proceso tiene dos pasos:</p>
+<ol>
+<li><strong>Compilación</strong>: cada fichero fuente (<code>test.c</code>) se traduce a un <strong>fichero objeto</strong> (<code>test.o</code> o <code>test.obj</code>). Contiene código máquina, pero todavía no está completo: puede usar funciones, como <code>printf</code>, que están en otros ficheros o bibliotecas.</li>
+<li><strong>Enlazado</strong> (<em>linking</em>): una herramienta llamada <strong>enlazador</strong> (<em>linker</em>) une los ficheros objeto y las bibliotecas en un fichero <strong>ejecutable</strong> (<code>test.exe</code> en Windows, <code>test</code> en Linux y macOS) que el sistema operativo puede ejecutar.</li>
+</ol>
+<p>Así que, cuando trabajas con un lenguaje compilado, hay tres tipos de código:</p>
+<table>
+<thead>
+<tr>
+<th>Tipo de código</th>
+<th>Qué es</th>
+<th>¿Se puede ejecutar?</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Código fuente</strong></td>
+<td>Texto escrito por el programador en un lenguaje de programación.</td>
+<td>No, hay que traducirlo.</td>
+<td><code>test.c</code></td>
+</tr>
+<tr>
+<td><strong>Código objeto</strong></td>
+<td>Código máquina que genera el compilador a partir de un fichero fuente, todavía sin enlazar.</td>
+<td>No, está incompleto.</td>
+<td><code>test.o</code></td>
+</tr>
+<tr>
+<td><strong>Código ejecutable</strong></td>
+<td>Programa completo en código máquina, listo para ejecutarse en una plataforma.</td>
+<td>Sí.</td>
+<td><code>test.exe</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>✅ El ejecutable es <strong>rápido</strong>: la traducción se hizo antes.</li>
+<li>✅ Puedes distribuir el ejecutable sin el código fuente.</li>
+<li>❌ El ejecutable solo funciona en una <strong>plataforma</strong> (sistema operativo + procesador). Hay que volver a compilar para cada plataforma.</li>
+<li>❌ Cada cambio en el código obliga a volver a compilar.</li>
+</ul>
+<p>Ejemplos: C, C++, Go, Rust.</p>
+<h3 id="42-interpreters">4.2. Intérpretes<a class="headerlink" href="#42-interpreters" title="Permanent link">¶</a></h3>
+<p>Un <strong>intérprete</strong> lee el código fuente y lo ejecuta <strong>a la vez que lo traduce</strong>, instrucción a instrucción. No hay fichero ejecutable: necesitas el código fuente y el intérprete cada vez que ejecutas el programa.</p>
+<ul>
+<li>✅ El mismo código fuente funciona en cualquier plataforma que tenga intérprete.</li>
+<li>✅ Ves el resultado al momento, sin paso de compilación. Ideal para <em>scripts</em> y para aprender.</li>
+<li>❌ Más lento, porque la traducción se hace cada vez que se ejecuta el programa.</li>
+<li>❌ Muchos errores solo aparecen cuando se ejecuta esa línea.</li>
+</ul>
+<p>Ejemplos: Python, <abbr title="PHP: Hypertext Preprocessor">PHP</abbr>, JavaScript (en el navegador), Bash.</p>
+<h3 id="43-virtual-machines-and-bytecode">4.3. Máquinas virtuales y bytecode<a class="headerlink" href="#43-virtual-machines-and-bytecode" title="Permanent link">¶</a></h3>
+<p>Java y C# usan una solución intermedia:</p>
+<ol>
+<li>El compilador (<code>javac</code>) traduce el código fuente a <strong>bytecode</strong> (<code>Test.class</code>): un <strong>código intermedio</strong> para un procesador imaginario, no para uno real.</li>
+<li>Una <strong>máquina virtual</strong> (la <strong><abbr title="Java Virtual Machine">JVM</abbr></strong>, <em>Java Virtual Machine</em>) ejecuta el bytecode en el ordenador real. Al principio lo interpreta, y las partes que se ejecutan muchas veces las compila a código máquina sobre la marcha el <strong>compilador <abbr title="Just-In-Time compiler">JIT</abbr></strong> (<em>Just-In-Time</em>), así que el programa llega a ser casi tan rápido como uno compilado.</li>
+</ol>
+<p>El mismo fichero <code>.class</code> funciona en cualquier ordenador con una <abbr title="Java Virtual Machine">JVM</abbr>: Windows, Linux, macOS, x86 o <abbr title="Advanced RISC Machine">ARM</abbr>. Es el famoso lema de Java: <strong><em>"Write once, run anywhere"</em></strong> («escríbelo una vez, ejecútalo en cualquier sitio»).</p>
+<table>
+<thead>
+<tr>
+<th>Característica del código intermedio</th>
+<th>Explicación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Portable</strong></td>
+<td>No depende del procesador ni del sistema operativo. Solo depende de ellos la máquina virtual.</td>
+</tr>
+<tr>
+<td><strong>Compacto y comprobado</strong></td>
+<td>El compilador ya ha comprobado la sintaxis y los tipos, así que muchos errores se detectan antes de ejecutar.</td>
+</tr>
+<tr>
+<td><strong>Necesita un entorno de ejecución</strong></td>
+<td>Hay que instalar la máquina virtual (<abbr title="Java Runtime Environment">JRE</abbr>/<abbr title="Java Development Kit">JDK</abbr> para Java, el <em>runtime</em> de .NET para C#) para ejecutarlo.</td>
+</tr>
+<tr>
+<td><strong>Más seguro</strong></td>
+<td>La máquina virtual comprueba el bytecode y controla el acceso a la memoria. Además, libera automáticamente la memoria que ya no se usa (<strong>recolector de basura</strong>, <em>garbage collector</em>).</td>
+</tr>
+</tbody>
+</table>
+<p>Otros lenguajes que se ejecutan en la <abbr title="Java Virtual Machine">JVM</abbr>: Kotlin (Android), Scala, Groovy. C#, F# y Visual Basic .NET usan la misma idea con el entorno de ejecución de <strong>.NET</strong> (<abbr title="Common Language Runtime">CLR</abbr>) y un código intermedio llamado <strong><abbr title="Common Intermediate Language">CIL</abbr></strong>.</p>
+<div class="admonition tip">
+<p class="admonition-title">Ver el bytecode</p>
+<p>Después de compilar una clase Java puedes ver su bytecode con <code>javap -c Test</code>. Lo probarás en la página siguiente.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 3</p>
+<p>Clasifica cada lenguaje por nivel, paradigma principal y forma de ejecución (búscalo si lo necesitas): <em>C</em>, <em>Java</em>, <em>Python</em>, <em><abbr title="Structured Query Language">SQL</abbr></em>, <em>C#</em>, <em>ensamblador</em>.</p>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 3</summary>
+<table>
+<thead>
+<tr>
+<th>Lenguaje</th>
+<th>Nivel</th>
+<th>Paradigma principal</th>
+<th>Cómo se ejecuta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C</td>
+<td>Alto (con características de bajo nivel)</td>
+<td>Imperativo / estructurado</td>
+<td>Compilado</td>
+</tr>
+<tr>
+<td>Java</td>
+<td>Alto</td>
+<td>Orientado a objetos</td>
+<td>Máquina virtual (<abbr title="Java Virtual Machine">JVM</abbr>)</td>
+</tr>
+<tr>
+<td>Python</td>
+<td>Alto</td>
+<td>Orientado a objetos, también imperativo y funcional</td>
+<td>Interpretado</td>
+</tr>
+<tr>
+<td><abbr title="Structured Query Language">SQL</abbr></td>
+<td>Alto</td>
+<td>Declarativo</td>
+<td>Interpretado por la base de datos</td>
+</tr>
+<tr>
+<td>C#</td>
+<td>Alto</td>
+<td>Orientado a objetos</td>
+<td>Máquina virtual (<abbr title="Common Language Runtime">CLR</abbr> de .NET)</td>
+</tr>
+<tr>
+<td>Ensamblador</td>
+<td>Bajo</td>
+<td>Imperativo</td>
+<td>Lo traduce a código máquina un <em>ensamblador</em> (<em>assembler</em>)</td>
+</tr>
+</tbody>
+</table>
+</details>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 4</p>
+<ol>
+<li>Tienes un programa escrito en C y compilado en Windows. Una amiga con macOS quiere usarlo. ¿Qué tienes que hacer? ¿Y si el programa estuviera escrito en Java? ¿Y en Python?</li>
+<li>Indica si cada fichero es código fuente, código objeto, bytecode o código ejecutable: <code>main.o</code>, <code>App.java</code>, <code>App.class</code>, <code>game.exe</code>, <code>script.py</code>, <code>utils.obj</code>.</li>
+<li>¿Por qué Java suele ser más rápido que Python, pero tarda más en arrancar que C?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 4</summary>
+<ol>
+<li><strong>C</strong>: volver a compilar el código fuente en macOS (o con un compilador que genere ejecutables para macOS) y darle el nuevo ejecutable. <strong>Java</strong>: darle los ficheros <code>.class</code> (o <code>.jar</code>); solo necesita tener instalada una <abbr title="Java Virtual Machine">JVM</abbr>. <strong>Python</strong>: darle los ficheros <code>.py</code>; necesita el intérprete de Python.</li>
+<li><code>main.o</code>: código objeto. <code>App.java</code>: código fuente. <code>App.class</code>: bytecode. <code>game.exe</code>: código ejecutable. <code>script.py</code>: código fuente. <code>utils.obj</code>: código objeto (los compiladores de Windows usan <code>.obj</code>).</li>
+<li>Java se ha compilado antes a bytecode, y el <abbr title="Just-In-Time compiler">JIT</abbr> compila a código máquina las partes más usadas. Python traduce el código fuente mientras se ejecuta. Pero la <abbr title="Java Virtual Machine">JVM</abbr> tiene que arrancar y cargar las clases antes de ejecutar, mientras que un ejecutable de C se ejecuta directamente en la <abbr title="Central Processing Unit">CPU</abbr>.</li>
+</ol>
+</details>
+<h2 id="5-popular-languages">5. Lenguajes populares<a class="headerlink" href="#5-popular-languages" title="Permanent link">¶</a></h2>
+<p>Hay varias clasificaciones que miden lo populares que son los lenguajes de programación, cada una con un método distinto:</p>
+<ul>
+<li><a href="https://www.tiobe.com/tiobe-index/">Índice TIOBE</a>: se basa en las búsquedas en buscadores web.</li>
+<li><a href="https://pypl.github.io/PYPL.html"><abbr title="PopularitY of Programming Language index">PYPL</abbr></a>: se basa en la frecuencia con que se buscan en Google tutoriales de cada lenguaje.</li>
+<li><a href="https://spectrum.ieee.org/top-programming-languages-2025"><abbr title="Institute of Electrical and Electronics Engineers">IEEE</abbr> Spectrum Top Programming Languages</a>: combina varias fuentes, incluidas las ofertas de empleo.</li>
+<li><a href="https://redmonk.com/sogrady/2026/04/14/language-rankings-1-26/">RedMonk</a>: cruza datos de GitHub (código) y de Stack Overflow (preguntas).</li>
+<li><a href="https://survey.stackoverflow.co/">Encuesta de desarrolladores de Stack Overflow</a>: lo que los desarrolladores usan y quieren usar.</li>
+</ul>
+<div class="admonition question">
+<p class="admonition-title">Ejercicio 5</p>
+<ol>
+<li>Compara los 10 primeros de dos de las clasificaciones anteriores. ¿Qué lenguajes aparecen en las dos? ¿Hay alguna diferencia grande? ¿A qué podría deberse?</li>
+<li>Usa un editor en línea como <a href="https://ideone.com/">Ideone</a> u <a href="https://onecompiler.com/">OneCompiler</a> para escribir y ejecutar un programa que escriba <code>Hello</code> en Java, C, Python, JavaScript y <abbr title="PHP: Hypertext Preprocessor">PHP</abbr>. ¿Cuáles han necesitado menos código?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Solución: Ejercicio 5</summary>
+<ol>
+<li>La respuesta depende de las clasificaciones actuales. Python, Java, JavaScript, C, C++ y C# suelen estar entre los 10 primeros de todas. Las diferencias se deben al método: TIOBE y <abbr title="PopularitY of Programming Language index">PYPL</abbr> miden búsquedas y RedMonk mide código y preguntas, así que los lenguajes con muchos usuarios con experiencia (que buscan menos) o con mucho código pero pocas preguntas pueden subir o bajar.</li>
+<li>Python, JavaScript y <abbr title="PHP: Hypertext Preprocessor">PHP</abbr> necesitan una línea. C necesita una función <code>main</code> y un <code>#include</code>. Java necesita una clase y un método <code>main</code> (aunque Java 25 permite una forma más corta, mira la página siguiente).</li>
+</ol>
+</details>
+<h2 id="6-references">6. Referencias<a class="headerlink" href="#6-references" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://docs.oracle.com/javase/specs/jvms/se25/html/jvms-1.html">The Java Virtual Machine Specification, capítulo 1: Introduction</a> (Oracle).</li>
+<li><a href="https://www.ibm.com/think/topics/compiler">What is a compiler?</a> (IBM).</li>
+<li><a href="https://es.wikipedia.org/wiki/Paradigma_de_programaci%C3%B3n">Paradigma de programación</a> (Wikipedia en castellano).</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie">
+        
+          
+          <a href="index.html" class="md-footer__link md-footer__link--prev" aria-label="Anterior: UD01. Programas, lenguajes y compiladores">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                UD01. Programas, lenguajes y compiladores
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="2.first.steps.java.c.python.html" class="md-footer__link md-footer__link--next" aria-label="Siguiente: 2. Primeros pasos con Java, C y Python">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Siguiente
+              </span>
+              <div class="md-ellipsis">
+                2. Primeros pasos con Java, C y Python
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2026-2027 Francisco Pérez
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.top", "navigation.tracking", "toc.integrate", "toc.follow", "navigation.footer", "content.tooltips", "navigation.indexes", "content.code.annotate", "announce.dismiss", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+        <script src="../../js/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
