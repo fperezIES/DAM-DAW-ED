@@ -2007,7 +2007,7 @@
 </table>
 <div class="admonition tip">
 <p class="admonition-title">How to read multiplicities</p>
-<p>Read each end from the <strong>opposite</strong> class: <em>one Customer places </em><em>0..*</em><em> orders</em>; <em>one Order is placed by </em><em>1</em><em> customer</em>. Always check both directions with a sentence.</p>
+<p>Read each end from the <strong>opposite</strong> class: <em>one Customer places <strong>0..*</strong> orders</em>; <em>one Order is placed by <strong>1</strong> customer</em>. Always check both directions with a sentence.</p>
 </div>
 <p>An association can have an <strong>arrow</strong> that shows its <strong>navigability</strong>: from which class you can reach the other. <code>Order --&gt; Product</code> means an order knows its products, but a product does not know the orders it is in. Without arrows, the navigability is not specified (or goes in both directions).</p>
 <h3 id="32-aggregation-and-composition">3.2. Aggregation and composition<a class="headerlink" href="#32-aggregation-and-composition" title="Permanent link">¶</a></h3>
@@ -2046,7 +2046,7 @@
 <p>A <code>Car</code> has brand, model, wheels, <code>start()</code> and <code>stop()</code> because it <strong>is a</strong> <code>Vehicle</code>, and it also stores whether it is convertible. You do not repeat the inherited elements in the subclasses.</p>
 <div class="admonition tip">
 <p class="admonition-title">The <em>is a</em> test</p>
-<p>Use inheritance only if the sentence <em>"a subclass </em><em>is a</em><em> superclass"</em> makes sense: <em>a car is a vehicle</em> ✅. <em>An engine is a vehicle</em> ❌: a car <strong>has</strong> an engine, which is an association or composition.</p>
+<p>Use inheritance only if the sentence <em>"a subclass <strong>is a</strong> superclass"</em> makes sense: <em>a car is a vehicle</em> ✅. <em>An engine is a vehicle</em> ❌: a car <strong>has</strong> an engine, which is an association or composition.</p>
 </div>
 <h3 id="34-dependency">3.4. Dependency<a class="headerlink" href="#34-dependency" title="Permanent link">¶</a></h3>
 <p>A <strong>dependency</strong> is the weakest relationship: a class <strong>uses</strong> another class temporarily, for example as a parameter of a method or to create an object, but does not keep it as an attribute. It is drawn as a <strong>dashed arrow</strong> pointing to the class that is used.</p>
@@ -2211,7 +2211,7 @@
 </ol>
 <div class="admonition example">
 <p class="admonition-title">Applying the method</p>
-<p><em>A </em><em>school</em><em> has several </em><em>classrooms</em><em>. Each classroom has a </em><em>number</em><em> and a </em><em>capacity</em><em>. </em><em>Teachers</em><em> </em><em>teach</em><em> </em><em>subjects</em><em>; each subject has a </em><em>name</em><em> and a number of </em><em>hours</em><em> and is taught by one teacher.</em></p>
+<p><em>A <strong>school</strong> has several <strong>classrooms</strong>. Each classroom has a <strong>number</strong> and a <strong>capacity</strong>. <strong>Teachers</strong> <strong>teach</strong> <strong>subjects</strong>; each subject has a <strong>name</strong> and a number of <strong>hours</strong> and is taught by one teacher.</em></p>
 <ul>
 <li>Classes: <code>School</code>, <code>Classroom</code>, <code>Teacher</code>, <code>Subject</code>. Attributes: <code>number</code>, <code>capacity</code> (of classroom), <code>name</code>, <code>hours</code> (of subject).</li>
 <li><em>A school has classrooms</em>: composition <code>School "1" *-- "1..*" Classroom</code>.</li>
@@ -2221,12 +2221,12 @@
 <div class="admonition question">
 <p class="admonition-title">Exercise 4</p>
 <p>Draw the class diagram of this description:</p>
-<p><em>We want to represent ships. For every ship we store its </em><em>name</em><em>, the number of </em><em>anchors</em><em>, the </em><em>material</em><em> of the hull (wood, metal, fibreglass…) and its </em><em>length</em><em> in metres. There are four types of ships:</em></p>
+<p><em>We want to represent ships. For every ship we store its <strong>name</strong>, the number of <strong>anchors</strong>, the <strong>material</strong> of the hull (wood, metal, fibreglass…) and its <strong>length</strong> in metres. There are four types of ships:</em></p>
 <ul>
-<li><strong><em>Container ships</em>*, with their capacity in </strong><abbr title="Twenty-foot Equivalent Unit">TEU</abbr>*<em> (number of containers).</em></li>
-<li><strong><em>Bulk carriers</em>*, with the number of loading </strong>hatches*<em>.</em></li>
-<li><strong><em>Tankers</em>*, with whether they have a </strong>double hull<strong> and their </strong>capacity*<em> in tons.</em></li>
-<li><strong><em>Fishing boats</em>*, with the </strong>type of fishing*<em> (commercial, artisanal or sport).</em></li>
+<li><em><strong>Container ships</strong>, with their capacity in <strong><abbr title="Twenty-foot Equivalent Unit">TEU</abbr></strong> (number of containers).</em></li>
+<li><em><strong>Bulk carriers</strong>, with the number of loading <strong>hatches</strong>.</em></li>
+<li><em><strong>Tankers</strong>, with whether they have a <strong>double hull</strong> and their <strong>capacity</strong> in tons.</em></li>
+<li><em><strong>Fishing boats</strong>, with the <strong>type of fishing</strong> (commercial, artisanal or sport).</em></li>
 </ul>
 </div>
 <details class="success">
@@ -2259,12 +2259,12 @@
 <div class="admonition question">
 <p class="admonition-title">Exercise 5</p>
 <p>Draw the class diagram of the characters of a video game:</p>
-<p><em>Every </em><em>Character</em><em> has an </em><em>age</em><em>, a </em><em>height</em><em> and a </em><em>life level</em><em>. A character can be:</em></p>
+<p><em>Every <strong>Character</strong> has an <strong>age</strong>, a <strong>height</strong> and a <strong>life level</strong>. A character can be:</em></p>
 <ul>
-<li><em>A </em><em>Soldier</em><em>, who carries a </em><em>weapon</em><em> (sword, bow…). There are two types of soldiers: </em><em>Archers</em><em>, with a </em><em>damage</em><em> level, and </em><em>Knights</em><em>, with a </em><em>damage</em><em> level and the life level of their </em><em>horse</em><em>.</em></li>
-<li><em>A </em><em>Citizen</em><em>, who has a </em><em>tool</em><em> (hammer, hoe…). There are two types of citizens: </em><em>Farmers</em><em>, with a </em><em>job</em><em> (sow, harvest…) and a </em><em>work level</em><em>, and </em><em>Miners</em><em>, with a </em><em>job</em><em> (dig, extract…) and a </em><em>fatigue level</em><em>.</em></li>
+<li><em>A <strong>Soldier</strong>, who carries a <strong>weapon</strong> (sword, bow…). There are two types of soldiers: <strong>Archers</strong>, with a <strong>damage</strong> level, and <strong>Knights</strong>, with a <strong>damage</strong> level and the life level of their <strong>horse</strong>.</em></li>
+<li><em>A <strong>Citizen</strong>, who has a <strong>tool</strong> (hammer, hoe…). There are two types of citizens: <strong>Farmers</strong>, with a <strong>job</strong> (sow, harvest…) and a <strong>work level</strong>, and <strong>Miners</strong>, with a <strong>job</strong> (dig, extract…) and a <strong>fatigue level</strong>.</em></li>
 </ul>
-<p><em>All characters can </em><em>move</em><em>. Soldiers can </em><em>attack</em><em> and citizens can </em><em>work</em><em>.</em></p>
+<p><em>All characters can <strong>move</strong>. Soldiers can <strong>attack</strong> and citizens can <strong>work</strong>.</em></p>
 </div>
 <details class="success">
 <summary>Solution: Exercise 5</summary>
@@ -2306,7 +2306,7 @@
 <div class="admonition question">
 <p class="admonition-title">Exercise 6</p>
 <p>Draw the class diagram of the cultural organisation:</p>
-<p><em>The organisation lends </em><em>books</em><em> and music </em><em>discs</em><em>. For every item it stores an </em><em>id</em><em>, a </em><em>title</em><em> and an </em><em>author</em><em>. For books it also stores the </em><em>number of pages</em><em>, and for discs the </em><em>record company</em><em>. For each </em><em>member</em><em> it stores the </em><em>ID number</em><em> (<abbr title="Documento Nacional de Identidad (Spanish national identity card)">DNI</abbr>) and the </em><em>name</em><em>. Members borrow items, up to 5 at the same time. For each </em><em>loan</em><em> it stores the </em><em>start date</em><em> and the </em><em>return date</em><em>.</em></p>
+<p><em>The organisation lends <strong>books</strong> and music <strong>discs</strong>. For every item it stores an <strong>id</strong>, a <strong>title</strong> and an <strong>author</strong>. For books it also stores the <strong>number of pages</strong>, and for discs the <strong>record company</strong>. For each <strong>member</strong> it stores the <strong>ID number</strong> (<abbr title="Documento Nacional de Identidad (Spanish national identity card)">DNI</abbr>) and the <strong>name</strong>. Members borrow items, up to 5 at the same time. For each <strong>loan</strong> it stores the <strong>start date</strong> and the <strong>return date</strong>.</em></p>
 </div>
 <details class="success">
 <summary>Solution: Exercise 6</summary>

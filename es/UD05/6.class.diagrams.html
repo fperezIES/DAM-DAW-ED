@@ -2158,7 +2158,7 @@
 </table>
 <div class="admonition tip">
 <p class="admonition-title">Cómo leer las multiplicidades</p>
-<p>Lee cada extremo desde la clase <strong>contraria</strong>: <em>un Customer hace (places) </em><em>0..*</em><em> pedidos</em>; <em>un Order lo hace </em><em>1</em><em> cliente</em>. Comprueba siempre los dos sentidos con una frase.</p>
+<p>Lee cada extremo desde la clase <strong>contraria</strong>: <em>un Customer hace (places) <strong>0..*</strong> pedidos</em>; <em>un Order lo hace <strong>1</strong> cliente</em>. Comprueba siempre los dos sentidos con una frase.</p>
 </div>
 <p>Una asociación puede tener una <strong>flecha</strong> que indica su <strong>navegabilidad</strong>: desde qué clase se puede llegar a la otra. <code>Order --&gt; Product</code> significa que un pedido conoce sus productos, pero un producto no conoce los pedidos en los que está. Sin flechas, la navegabilidad no está especificada (o va en los dos sentidos).</p>
 <h3 id="32-aggregation-and-composition">3.2. Agregación y composición<a class="headerlink" href="#32-aggregation-and-composition" title="Permanent link">¶</a></h3>
@@ -2197,7 +2197,7 @@
 <p>Un <code>Car</code> (coche) tiene marca, modelo, ruedas, <code>start()</code> y <code>stop()</code> porque <strong>es un</strong> <code>Vehicle</code> (vehículo), y además guarda si es descapotable. Los elementos heredados no se repiten en las subclases.</p>
 <div class="admonition tip">
 <p class="admonition-title">La prueba del <em>es un</em></p>
-<p>Usa la herencia solo si la frase <em>«una subclase </em><em>es una</em><em> superclase»</em> tiene sentido: <em>un coche es un vehículo</em> ✅. <em>Un motor es un vehículo</em> ❌: un coche <strong>tiene</strong> un motor, que es una asociación o una composición.</p>
+<p>Usa la herencia solo si la frase <em>«una subclase <strong>es una</strong> superclase»</em> tiene sentido: <em>un coche es un vehículo</em> ✅. <em>Un motor es un vehículo</em> ❌: un coche <strong>tiene</strong> un motor, que es una asociación o una composición.</p>
 </div>
 <h3 id="34-dependency">3.4. Dependencia<a class="headerlink" href="#34-dependency" title="Permanent link">¶</a></h3>
 <p>Una <strong>dependencia</strong> es la relación más débil: una clase <strong>usa</strong> otra clase de forma temporal, por ejemplo como parámetro de un método o para crear un objeto, pero no la guarda como atributo. Se dibuja como una <strong>flecha discontinua</strong> que apunta a la clase que se usa.</p>
@@ -2362,7 +2362,7 @@
 </ol>
 <div class="admonition example">
 <p class="admonition-title">Aplicar el método</p>
-<p><em>Un </em><em>centro educativo</em><em> (School) tiene varias </em><em>aulas</em><em> (Classroom). Cada aula tiene un </em><em>número</em><em> y una </em><em>capacidad</em><em>. Los </em><em>profesores</em><em> (Teacher) </em><em>imparten</em><em> </em><em>asignaturas</em><em> (Subject); cada asignatura tiene un </em><em>nombre</em><em> y un número de </em><em>horas</em><em> y la imparte un profesor.</em></p>
+<p><em>Un <strong>centro educativo</strong> (School) tiene varias <strong>aulas</strong> (Classroom). Cada aula tiene un <strong>número</strong> y una <strong>capacidad</strong>. Los <strong>profesores</strong> (Teacher) <strong>imparten</strong> <strong>asignaturas</strong> (Subject); cada asignatura tiene un <strong>nombre</strong> y un número de <strong>horas</strong> y la imparte un profesor.</em></p>
 <ul>
 <li>Clases: <code>School</code>, <code>Classroom</code>, <code>Teacher</code>, <code>Subject</code>. Atributos: <code>number</code>, <code>capacity</code> (del aula), <code>name</code>, <code>hours</code> (de la asignatura).</li>
 <li><em>Un centro tiene aulas</em>: composición <code>School "1" *-- "1..*" Classroom</code>.</li>
@@ -2372,12 +2372,12 @@
 <div class="admonition question">
 <p class="admonition-title">Ejercicio 4</p>
 <p>Dibuja el diagrama de clases de esta descripción:</p>
-<p><em>Queremos representar barcos (Ship). De cada barco guardamos su </em><em>nombre</em><em> (name), el número de </em><em>anclas</em><em> (anchors), el </em><em>material</em><em> del casco (madera, metal, fibra de vidrio…) y su </em><em>eslora</em><em> (length) en metros. Hay cuatro tipos de barcos:</em></p>
+<p><em>Queremos representar barcos (Ship). De cada barco guardamos su <strong>nombre</strong> (name), el número de <strong>anclas</strong> (anchors), el <strong>material</strong> del casco (madera, metal, fibra de vidrio…) y su <strong>eslora</strong> (length) en metros. Hay cuatro tipos de barcos:</em></p>
 <ul>
-<li><strong><em>Portacontenedores</em>* (ContainerShip), con su capacidad en </strong><abbr title="Twenty-foot Equivalent Unit">TEU</abbr>*<em> (número de contenedores).</em></li>
-<li><strong><em>Graneleros</em>* (BulkCarrier), con el número de </strong>escotillas*<em> de carga (hatches).</em></li>
-<li><strong><em>Petroleros</em>* (Tanker), con si tienen </strong>doble casco<strong> (doubleHull) y su </strong>capacidad*<em> en toneladas.</em></li>
-<li><strong><em>Pesqueros</em>* (FishingBoat), con el </strong>tipo de pesca*<em> (comercial, artesanal o deportiva).</em></li>
+<li><em><strong>Portacontenedores</strong> (ContainerShip), con su capacidad en <strong><abbr title="Twenty-foot Equivalent Unit">TEU</abbr></strong> (número de contenedores).</em></li>
+<li><em><strong>Graneleros</strong> (BulkCarrier), con el número de <strong>escotillas</strong> de carga (hatches).</em></li>
+<li><em><strong>Petroleros</strong> (Tanker), con si tienen <strong>doble casco</strong> (doubleHull) y su <strong>capacidad</strong> en toneladas.</em></li>
+<li><em><strong>Pesqueros</strong> (FishingBoat), con el <strong>tipo de pesca</strong> (comercial, artesanal o deportiva).</em></li>
 </ul>
 </div>
 <details class="success">
@@ -2410,12 +2410,12 @@
 <div class="admonition question">
 <p class="admonition-title">Ejercicio 5</p>
 <p>Dibuja el diagrama de clases de los personajes de un videojuego:</p>
-<p><em>Todo </em><em>personaje</em><em> (Character) tiene una </em><em>edad</em><em> (age), una </em><em>altura</em><em> (height) y un </em><em>nivel de vida</em><em> (lifeLevel). Un personaje puede ser:</em></p>
+<p><em>Todo <strong>personaje</strong> (Character) tiene una <strong>edad</strong> (age), una <strong>altura</strong> (height) y un <strong>nivel de vida</strong> (lifeLevel). Un personaje puede ser:</em></p>
 <ul>
-<li><em>Un </em><em>soldado</em><em> (Soldier), que lleva un </em><em>arma</em><em> (weapon: espada, arco…). Hay dos tipos de soldados: los </em><em>arqueros</em><em> (Archer), con un nivel de </em><em>daño</em><em> (damage), y los </em><em>caballeros</em><em> (Knight), con un nivel de </em><em>daño</em><em> y el nivel de vida de su </em><em>caballo</em><em>.</em></li>
-<li><em>Un </em><em>ciudadano</em><em> (Citizen), que tiene una </em><em>herramienta</em><em> (tool: martillo, azada…). Hay dos tipos de ciudadanos: los </em><em>granjeros</em><em> (Farmer), con un </em><em>trabajo</em><em> (job: sembrar, cosechar…) y un </em><em>nivel de trabajo</em><em>, y los </em><em>mineros</em><em> (Miner), con un </em><em>trabajo</em><em> (cavar, extraer…) y un </em><em>nivel de cansancio</em><em>.</em></li>
+<li><em>Un <strong>soldado</strong> (Soldier), que lleva un <strong>arma</strong> (weapon: espada, arco…). Hay dos tipos de soldados: los <strong>arqueros</strong> (Archer), con un nivel de <strong>daño</strong> (damage), y los <strong>caballeros</strong> (Knight), con un nivel de <strong>daño</strong> y el nivel de vida de su <strong>caballo</strong>.</em></li>
+<li><em>Un <strong>ciudadano</strong> (Citizen), que tiene una <strong>herramienta</strong> (tool: martillo, azada…). Hay dos tipos de ciudadanos: los <strong>granjeros</strong> (Farmer), con un <strong>trabajo</strong> (job: sembrar, cosechar…) y un <strong>nivel de trabajo</strong>, y los <strong>mineros</strong> (Miner), con un <strong>trabajo</strong> (cavar, extraer…) y un <strong>nivel de cansancio</strong>.</em></li>
 </ul>
-<p><em>Todos los personajes pueden </em><em>moverse</em><em> (move). Los soldados pueden </em><em>atacar</em><em> (attack) y los ciudadanos pueden </em><em>trabajar</em><em> (work).</em></p>
+<p><em>Todos los personajes pueden <strong>moverse</strong> (move). Los soldados pueden <strong>atacar</strong> (attack) y los ciudadanos pueden <strong>trabajar</strong> (work).</em></p>
 </div>
 <details class="success">
 <summary>Solución: Ejercicio 5</summary>
@@ -2457,7 +2457,7 @@
 <div class="admonition question">
 <p class="admonition-title">Ejercicio 6</p>
 <p>Dibuja el diagrama de clases de la asociación cultural:</p>
-<p><em>La asociación presta </em><em>libros</em><em> (Book) y </em><em>discos</em><em> de música (Disc). De cada artículo (Item) guarda un </em><em>identificador</em><em> (id), un </em><em>título</em><em> y un </em><em>autor</em><em>. De los libros guarda además el </em><em>número de páginas</em><em>, y de los discos la </em><em>discográfica</em><em> (recordCompany). De cada </em><em>socio</em><em> (Member) guarda el </em><em><abbr title="Documento Nacional de Identidad (Spanish national identity card)">DNI</abbr></em><em> y el </em><em>nombre</em><em>. Los socios toman prestados artículos, hasta 5 a la vez. De cada </em><em>préstamo</em><em> (Loan) guarda la </em><em>fecha de inicio</em><em> y la </em><em>fecha de devolución</em><em>.</em></p>
+<p><em>La asociación presta <strong>libros</strong> (Book) y <strong>discos</strong> de música (Disc). De cada artículo (Item) guarda un <strong>identificador</strong> (id), un <strong>título</strong> y un <strong>autor</strong>. De los libros guarda además el <strong>número de páginas</strong>, y de los discos la <strong>discográfica</strong> (recordCompany). De cada <strong>socio</strong> (Member) guarda el <strong><abbr title="Documento Nacional de Identidad (Spanish national identity card)">DNI</abbr></strong> y el <strong>nombre</strong>. Los socios toman prestados artículos, hasta 5 a la vez. De cada <strong>préstamo</strong> (Loan) guarda la <strong>fecha de inicio</strong> y la <strong>fecha de devolución</strong>.</em></p>
 </div>
 <details class="success">
 <summary>Solución: Ejercicio 6</summary>
