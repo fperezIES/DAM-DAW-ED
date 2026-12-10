@@ -351,6 +351,117 @@ body.reveal-viewport {
   grid-auto-flow: row;
 }
 
+/* Varias filas de tarjetas en una rejilla: todas las filas con la misma altura */
+.md-typeset .cards.grid-3,
+.md-typeset .cards.grid-4 {
+  grid-auto-rows: 1fr;
+}
+
+/* Columnas con la misma altura: una columna con una sola caja (aviso, tarjetas, código) la estira
+   hasta la altura de la fila. <div class="cols middle" markdown> centra en vertical y no estira */
+.md-typeset .cols {
+  align-items: stretch;
+}
+
+.md-typeset .cols.middle {
+  align-items: center;
+}
+
+.md-typeset .cols:not(.middle) > div:has(> :only-child:is(.admonition, details, .cards, .highlight)) {
+  display: flex;
+  flex-direction: column;
+}
+
+.md-typeset .cols:not(.middle) > div > :only-child:is(.admonition, details, .cards, .highlight) {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.md-typeset .cols:not(.middle) > div > .highlight:only-child,
+.md-typeset .cols:not(.middle) > div > .highlight:only-child > pre {
+  display: flex;
+  flex-direction: column;
+}
+
+.md-typeset .cols:not(.middle) > div > .highlight:only-child > pre {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.md-typeset .cols:not(.middle) > div > .highlight:only-child > pre > code {
+  flex: 1;
+}
+
+/* Bloques seguidos (dos filas de tarjetas, columnas y lo de debajo, diagrama y tarjetas...): nunca pegados.
+   Solo entre hermanos directos de la diapositiva o de .vfill (los márgenes se solapan: al menos 16 px);
+   dentro de una columna, añadirlo con style="margin-top: 16px;" */
+.reveal .slides section > :is(.cards, .cols, .mermaid, .vfill),
+.reveal .md-typeset .vfill > :is(.cards, .cols, .mermaid) {
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+.reveal .slides section > :is(.cards, .cols, .mermaid, .vfill):last-child,
+.reveal .md-typeset .vfill > :last-child {
+  margin-bottom: 0;
+}
+
+/* Figura que ocupa todo el alto libre: <div class="vfill" markdown> con la figura
+   (![...](img/x.svg){ .grow }) y, debajo, el texto o las tarjetas. La figura crece hasta llenar
+   lo que dejan las demás. La altura supone un título ### de una línea con el tamaño normal;
+   con otro, ajustarla con style="height: ...px". */
+.reveal .md-typeset .vfill {
+  display: flex;
+  flex-direction: column;
+  height: 548px;
+}
+
+.reveal .md-typeset .vfill > * {
+  flex: none;
+}
+
+.reveal .md-typeset .vfill > :first-child {
+  margin-top: 0;
+}
+
+.reveal .md-typeset .vfill > p:has(> img.grow),
+.reveal .md-typeset .vfill > .grow {
+  flex: 1 1 0;
+  min-height: 0;
+  margin: 0 0 16px;
+}
+
+.reveal .md-typeset .vfill img.grow {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: contain;
+}
+
+.reveal .md-typeset .vfill > .grow .mermaid,
+.reveal .md-typeset .vfill > .grow.mermaid {
+  --mermaid-max-height: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+/* Explicación bajo una figura: { .caption } en la línea siguiente al párrafo (tamaño legible) */
+.reveal .md-typeset p.caption {
+  margin: -0.3em 0 0.6em;
+  font-size: 0.8em;
+  text-align: center;
+  color: var(--md-default-fg-color--light);
+}
+
+/* Diapositiva de solo texto con poco contenido: ### Title { .grande } agranda el texto, no el título */
+.reveal .slides section.md-typeset.grande {
+  font-size: 32px;
+}
+
+.reveal .slides section.md-typeset.grande h3 {
+  font-size: calc(28px * 1.4);
+}
+
 /* Color de una tarjeta: <div class="uml-class" markdown> (diagramas de UD05), good / bad (ejemplos) */
 .md-typeset .uml-usecase { --card-color: #0277BD; }
 .md-typeset .uml-activity { --card-color: #2E7D32; }

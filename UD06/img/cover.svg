@@ -19,7 +19,7 @@
 <path d="M -3 -10 C -6 -14, 1 -16, -2 -21" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
 <path d="M 4 -10 C 1 -14, 8 -16, 5 -21" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
 </g>
-<text x="175" y="82" text-anchor="middle" font-size="12" fill="#FFFFFF" font-weight="bold">Java</text>
+<text x="175" y="82" text-anchor="middle" font-size="14" fill="#FFFFFF" font-weight="bold">Java</text>
 <path d="M 95 58 L 135 58" fill="none" stroke="#757575" stroke-width="3" marker-end="url(#arr)"/>
 <rect x="255" y="34" width="148" height="48" rx="24" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
 <g transform="translate(279 58) scale(0.62)">
@@ -27,7 +27,7 @@
 <rect x="-17.0" y="-15.0" width="34" height="9.9" rx="2" fill="#0277BD"/>
 <line x1="-17.0" y1="4.800000000000001" x2="17.0" y2="4.800000000000001" stroke="#0277BD" stroke-width="1.8"/>
 </g>
-<text x="301" y="63" text-anchor="start" font-size="13" fill="#0277BD" font-weight="bold">Abstraction</text>
+<text x="301" y="63" text-anchor="start" font-size="14" fill="#0277BD" font-weight="bold">Abstraction</text>
 <rect x="415" y="34" width="148" height="48" rx="24" fill="#FFFFFF" stroke="#C62828" stroke-width="2"/>
 <g transform="translate(439 58) scale(0.62)">
 <path d="M -8 -2 L -8 -8 A 8 8 0 0 1 8 -8 L 8 -2" stroke="#C62828" stroke-width="3.5" fill="none"/>
@@ -35,7 +35,7 @@
 <circle cx="0" cy="5" r="2.6" fill="#FFFFFF"/>
 <line x1="0" y1="6" x2="0" y2="11" stroke="#FFFFFF" stroke-width="2.2"/>
 </g>
-<text x="461" y="63" text-anchor="start" font-size="13" fill="#C62828" font-weight="bold">Encapsulation</text>
+<text x="461" y="63" text-anchor="start" font-size="14" fill="#C62828" font-weight="bold">Encapsulation</text>
 <rect x="575" y="34" width="148" height="48" rx="24" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
 <g transform="translate(599 58) scale(0.62)">
 <rect x="-24.0" y="-17.0" width="22" height="20" rx="2" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2.5"/>
@@ -46,7 +46,7 @@
 <line x1="2.0" y1="12.200000000000001" x2="24.0" y2="12.200000000000001" stroke="#2E7D32" stroke-width="1.8"/>
 <line x1="-2" y1="-7" x2="13" y2="-1" stroke="#2E7D32" stroke-width="2.2"/>
 </g>
-<text x="621" y="63" text-anchor="start" font-size="13" fill="#2E7D32" font-weight="bold">Inheritance</text>
+<text x="621" y="63" text-anchor="start" font-size="14" fill="#2E7D32" font-weight="bold">Inheritance</text>
 <rect x="735" y="34" width="148" height="48" rx="24" fill="#FFFFFF" stroke="#6A1B9A" stroke-width="2"/>
 <g transform="translate(759 58) scale(0.62)">
 <path d="M -14 -2 A 14 14 0 0 1 11 -9" stroke="#6A1B9A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
@@ -54,19 +54,19 @@
 <path d="M 14 2 A 14 14 0 0 1 -11 9" stroke="#6A1B9A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
 <path d="M -6 15 L -16 12 L -10 3 z" fill="#6A1B9A"/>
 </g>
-<text x="781" y="63" text-anchor="start" font-size="13" fill="#6A1B9A" font-weight="bold">Polymorphism</text>
+<text x="781" y="63" text-anchor="start" font-size="14" fill="#6A1B9A" font-weight="bold">Polymorphism</text>
 <rect x="30" y="125" width="180" height="140" rx="3" fill="#FFFFFF" stroke="#0277BD" stroke-width="2.5"/>
 <rect x="30" y="125" width="180" height="32" rx="3" fill="#E1F5FE" stroke="#0277BD" stroke-width="2.5"/>
 <text x="120" y="147" text-anchor="middle" font-size="15" fill="#212121" font-weight="bold">Court</text>
-<text x="42" y="180" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">- name: String</text>
-<text x="42" y="200" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">- price: double</text>
+<text x="42" y="180" text-anchor="start" font-size="14" fill="#212121" font-family="Roboto Mono, Consolas, monospace">- name: String</text>
+<text x="42" y="200" text-anchor="start" font-size="14" fill="#212121" font-family="Roboto Mono, Consolas, monospace">- price: double</text>
 <line x1="30" y1="212" x2="210" y2="212" stroke="#0277BD" stroke-width="2"/>
-<text x="42" y="235" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">+ book(slot)</text>
-<text x="42" y="255" text-anchor="start" font-size="12.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">+ getPrice()</text>
+<text x="42" y="235" text-anchor="start" font-size="14" fill="#212121" font-family="Roboto Mono, Consolas, monospace">+ book(slot)</text>
+<text x="42" y="255" text-anchor="start" font-size="14" fill="#212121" font-family="Roboto Mono, Consolas, monospace">+ getPrice()</text>
 <text x="120" y="292" text-anchor="middle" font-size="14" fill="#0277BD" font-weight="bold">Class diagram</text>
 <rect x="265" y="125" width="275" height="140" rx="8" fill="#FFFFFF" stroke="#EF6C00" stroke-width="2"/>
 <path d="M 265 149 L 265 133 Q 265 125 273 125 L 532 125 Q 540 125 540 133 L 540 149 z" fill="#FFF3E0"/>
-<text x="277" y="142" text-anchor="start" font-size="12" fill="#EF6C00" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">Court.java</text>
+<text x="277" y="142" text-anchor="start" font-size="14" fill="#EF6C00" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">Court.java</text>
 <text x="277" y="169.0" font-family="Roboto Mono, Consolas, monospace" font-size="12" xml:space="preserve"><tspan fill="#0D47A1">public class </tspan><tspan fill="#6A1B9A">Court</tspan><tspan fill="#212121"> {</tspan></text>
 <text x="277" y="186.5" font-family="Roboto Mono, Consolas, monospace" font-size="12" xml:space="preserve"><tspan fill="#0D47A1">  private </tspan><tspan fill="#6A1B9A">String</tspan><tspan fill="#212121"> name;</tspan></text>
 <text x="277" y="204.0" font-family="Roboto Mono, Consolas, monospace" font-size="12" xml:space="preserve"><tspan fill="#0D47A1">  private double </tspan><tspan fill="#212121">price;</tspan></text>
@@ -79,7 +79,7 @@
 <path d="M -16 -8 L 0 0 L 16 -8 M 0 0 L 0 18" stroke="#FFFFFF" stroke-width="2" fill="none"/>
 <path d="M -8 -12 L 8 -4" stroke="#FFFFFF" stroke-width="2"/>
 </g>
-<text x="640" y="255" text-anchor="middle" font-size="12" fill="#616161" font-family="Roboto Mono, Consolas, monospace">pom.xml</text>
+<text x="640" y="255" text-anchor="middle" font-size="14" fill="#616161" font-family="Roboto Mono, Consolas, monospace">pom.xml</text>
 <text x="640" y="292" text-anchor="middle" font-size="14" fill="#6A1B9A" font-weight="bold">Maven</text>
 <path d="M 745 140 L 815 140 L 840 165 L 840 245 L 745 245 z" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M 815 140 L 815 165 L 840 165" fill="none" stroke="#2E7D32" stroke-width="2"/>
@@ -92,9 +92,9 @@
 </g>
 <text x="792" y="292" text-anchor="middle" font-size="14" fill="#2E7D32" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">court-app.jar</text>
 <path d="M 215 175 L 260 175" fill="none" stroke="#0277BD" stroke-width="3" marker-end="url(#arrB)"/>
-<text x="237" y="165" text-anchor="middle" font-size="12" fill="#0277BD" font-weight="bold">code</text>
+<text x="237" y="165" text-anchor="middle" font-size="14" fill="#0277BD" font-weight="bold">code</text>
 <path d="M 545 195 L 595 195" fill="none" stroke="#757575" stroke-width="3" marker-end="url(#arr)"/>
 <path d="M 688 195 L 738 195" fill="none" stroke="#757575" stroke-width="3" marker-end="url(#arr)"/>
 <path d="M 300 270 C 290 312, 225 312, 214 272" fill="none" stroke="#EF6C00" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrO)"/>
-<text x="257" y="326" text-anchor="middle" font-size="12.5" fill="#EF6C00" font-style="italic">reverse engineering</text>
+<text x="257" y="326" text-anchor="middle" font-size="14" fill="#EF6C00" font-style="italic">reverse engineering</text>
 </svg>
