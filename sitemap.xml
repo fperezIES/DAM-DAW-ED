@@ -316,6 +316,62 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD06/Assignments/6.T1.bike.sharing.html"/>
     </url>
     <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/UD07/index.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/index.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/index.html"/>
+    </url>
+    <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/UD07/1.debugging.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/1.debugging.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/1.debugging.html"/>
+    </url>
+    <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/UD07/2.testing.fundamentals.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/2.testing.fundamentals.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/2.testing.fundamentals.html"/>
+    </url>
+    <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/UD07/3.unit.testing.junit.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/3.unit.testing.junit.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/3.unit.testing.junit.html"/>
+    </url>
+    <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/UD07/4.tdd.and.bug.reports.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/4.tdd.and.bug.reports.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/4.tdd.and.bug.reports.html"/>
+    </url>
+    <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/UD07/5.continuous.integration.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/5.continuous.integration.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/5.continuous.integration.html"/>
+    </url>
+    <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/UD07/slides.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/slides.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/slides.html"/>
+    </url>
+    <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/UD07/Assignments/7.T1.bug.hunt.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/Assignments/7.T1.bug.hunt.html"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/Assignments/7.T1.bug.hunt.html"/>
+    </url>
+    <url>
         <loc>https://fperezies.github.io/DAM-DAW-ED/es/index.html</loc>
         <lastmod>2026-12-11</lastmod>
         <changefreq>daily</changefreq>
@@ -629,5 +685,61 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD06/Assignments/6.T1.bike.sharing.html"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD06/Assignments/6.T1.bike.sharing.html"/>
+    </url>
+    <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/es/UD07/index.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/index.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/index.html"/>
+    </url>
+    <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/es/UD07/1.debugging.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/1.debugging.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/1.debugging.html"/>
+    </url>
+    <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/es/UD07/2.testing.fundamentals.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/2.testing.fundamentals.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/2.testing.fundamentals.html"/>
+    </url>
+    <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/es/UD07/3.unit.testing.junit.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/3.unit.testing.junit.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/3.unit.testing.junit.html"/>
+    </url>
+    <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/es/UD07/4.tdd.and.bug.reports.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/4.tdd.and.bug.reports.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/4.tdd.and.bug.reports.html"/>
+    </url>
+    <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/es/UD07/5.continuous.integration.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/5.continuous.integration.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/5.continuous.integration.html"/>
+    </url>
+    <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/es/UD07/slides.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/slides.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/slides.html"/>
+    </url>
+    <url>
+        <loc>https://fperezies.github.io/DAM-DAW-ED/es/UD07/Assignments/7.T1.bug.hunt.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fperezies.github.io/DAM-DAW-ED/es/UD07/Assignments/7.T1.bug.hunt.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fperezies.github.io/DAM-DAW-ED/UD07/Assignments/7.T1.bug.hunt.html"/>
     </url>
 </urlset>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="Step over, step into and step out from a call to isAvailable" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Step over, step into and step out from a call to isAvailable</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="400" rx="12" fill="#FFFFFF"/>
+<rect x="30" y="40" width="400" height="230" rx="10" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="50" y="70" text-anchor="start" font-size="16" fill="#0277BD" font-weight="bold">BookingService.book()</text>
+<text x="55.0" y="110" text-anchor="start" font-size="13.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">if (!court.isOpen()) { … }</text>
+<rect x="42" y="120" width="376" height="28" rx="4" fill="#BBDEFB" stroke="none"/>
+<text x="55.0" y="140" text-anchor="start" font-size="13.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">if (!isAvailable(court, slot)) {</text>
+<text x="87.4" y="170" text-anchor="start" font-size="13.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">throw new IllegalStateException(…);</text>
+<text x="55.0" y="200" text-anchor="start" font-size="13.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">}</text>
+<text x="55.0" y="230" text-anchor="start" font-size="13.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">double price = pricing.calculatePrice(…);</text>
+<rect x="490" y="40" width="380" height="170" rx="10" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="510" y="70" text-anchor="start" font-size="16" fill="#2E7D32" font-weight="bold">BookingService.isAvailable()</text>
+<text x="515.0" y="110" text-anchor="start" font-size="13.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">for (Booking b : bookings) {</text>
+<text x="547.4" y="136" text-anchor="start" font-size="13.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">if (b.isActive() &amp;&amp; … ) {</text>
+<text x="579.8" y="162" text-anchor="start" font-size="13.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">return false;</text>
+<text x="515.0" y="188" text-anchor="start" font-size="13.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">…</text>
+<path d="M 418 135 C 450 135, 460 104, 505 104" fill="none" stroke="#2E7D32" stroke-width="2.5" marker-end="url(#arrG)"/>
+<text x="460" y="30" text-anchor="middle" font-size="13.5" fill="#2E7D32" font-weight="bold">Step into (F7)</text>
+<path d="M 680 210 C 680 300, 560 320, 440 300 L 400 280" fill="none" stroke="#EF6C00" stroke-width="2.5" marker-end="url(#arrO)"/>
+<text x="690" y="260" text-anchor="start" font-size="13.5" fill="#EF6C00" font-weight="bold">Step out (Shift+F8)</text>
+<text x="690" y="280" text-anchor="start" font-size="12.5" fill="#616161" font-style="italic">finishes isAvailable() and goes back</text>
+<text x="690" y="298" text-anchor="start" font-size="12.5" fill="#616161" font-style="italic">to book(), which uses its result</text>
+<path d="M 40 135 C 10 135, 10 226, 40 226" fill="none" stroke="#6A1B9A" stroke-width="2.5" marker-end="url(#arrP)"/>
+<text x="30" y="375" text-anchor="start" font-size="13.5" fill="#6A1B9A" font-weight="bold">Step over (F8) runs the whole call to isAvailable() and stops on the next line that runs in book()</text>
+</svg>

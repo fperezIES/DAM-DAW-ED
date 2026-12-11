@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" role="img" aria-label="A user report becomes a bug found with the debugger, an issue, and a test that goes from red to green with the fix" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>A user report becomes a bug found with the debugger, an issue, and a test that goes from red to green with the fix</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="640" height="260" rx="12" fill="#FFFFFF"/>
+<path d="M 22 40 L 126 40 Q 134 40 134 48 L 134 104 Q 134 112 126 112 L 62 112 L 46 128 L 48 112 L 22 112 Q 14 112 14 104 L 14 48 Q 14 40 22 40 z" fill="#FFEBEE" stroke="#C62828" stroke-width="2"/>
+<text x="74" y="66" text-anchor="middle" font-size="12.5" fill="#212121" font-style="italic">“The app says</text>
+<text x="74" y="84" text-anchor="middle" font-size="12.5" fill="#212121" font-style="italic">I have no</text>
+<text x="74" y="102" text-anchor="middle" font-size="12.5" fill="#212121" font-style="italic">open trip!”</text>
+<circle cx="74" cy="160" r="8" fill="#C62828"/>
+<path d="M 59 184 A 15 14 0 0 1 89 184 z" fill="#C62828"/>
+<text x="74" y="246" text-anchor="middle" font-size="15" fill="#C62828" font-weight="bold">User report</text>
+<path d="M 142 120 L 162 120" fill="none" stroke="#757575" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="168" y="40" width="188" height="150" rx="8" fill="#FFFFFF" stroke="#0277BD" stroke-width="2"/>
+<path d="M 168 64 L 168 48 Q 168 40 176 40 L 348 40 Q 356 40 356 48 L 356 64 z" fill="#E1F5FE"/>
+<text x="178" y="57" text-anchor="start" font-size="12" fill="#0277BD" font-weight="bold" font-family="Roboto Mono, Consolas, monospace">BikeService.java</text>
+<text x="194.0" y="86" text-anchor="start" font-size="11.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">trip = getOpenTrip();</text>
+<rect x="170" y="93" width="184" height="21" fill="#BBDEFB"/>
+<circle cx="180" cy="103.5" r="6" fill="#C62828"/>
+<text x="194.0" y="108" text-anchor="start" font-size="11.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">r = endTrip(end);</text>
+<text x="194.0" y="130" text-anchor="start" font-size="11.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">if (!hasFreeDock())</text>
+<text x="207.8" y="152" text-anchor="start" font-size="11.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">throw …;</text>
+<text x="194.0" y="174" text-anchor="start" font-size="11.5" fill="#212121" font-family="Roboto Mono, Consolas, monospace">park(bike);</text>
+<path d="M 333 182.4 L 341 186 M 363 182.4 L 355 186" stroke="#C62828" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+<line x1="332" y1="190" x2="364" y2="194" stroke="#C62828" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M 333 201.6 L 341 198 M 363 201.6 L 355 198" stroke="#C62828" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+<ellipse cx="348" cy="194" rx="9" ry="12" fill="#C62828"/>
+<circle cx="348" cy="180" r="5.5" fill="#C62828"/>
+<path d="M 345 176 L 340 169 M 351 176 L 356 169" stroke="#C62828" stroke-width="2" stroke-linecap="round" fill="none"/>
+<line x1="348" y1="184" x2="348" y2="205" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="262" y="246" text-anchor="middle" font-size="15" fill="#0277BD" font-weight="bold">Debugger</text>
+<path d="M 364 120 L 384 120" fill="none" stroke="#757575" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="390" y="40" width="110" height="150" rx="10" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<circle cx="445" cy="74" r="14" fill="none" stroke="#2E7D32" stroke-width="3.5"/>
+<circle cx="445" cy="74" r="4.5" fill="#2E7D32"/>
+<text x="445" y="114" text-anchor="middle" font-size="16" fill="#6A1B9A" font-weight="bold">#1</text>
+<text x="445" y="136" text-anchor="middle" font-size="12" fill="#212121">Trip closed</text>
+<text x="445" y="153" text-anchor="middle" font-size="12" fill="#212121">at a full</text>
+<text x="445" y="170" text-anchor="middle" font-size="12" fill="#212121">station</text>
+<text x="445" y="246" text-anchor="middle" font-size="15" fill="#6A1B9A" font-weight="bold">Issue</text>
+<path d="M 508 120 L 528 120" fill="none" stroke="#757575" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="563" y="48" width="26" height="32" rx="4" fill="#FFFFFF" stroke="#C62828" stroke-width="3"/>
+<line x1="569" y1="56" x2="583" y2="56" stroke="#C62828" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="569" y1="63" x2="583" y2="63" stroke="#C62828" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="569" y1="70" x2="583" y2="70" stroke="#C62828" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="588" cy="76" r="9" fill="#C62828" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M 584.5 72.5 L 591.5 79.5 M 591.5 72.5 L 584.5 79.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 582 92 L 582 112" fill="none" stroke="#757575" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="563" y="122" width="26" height="32" rx="4" fill="#FFFFFF" stroke="#2E7D32" stroke-width="3"/>
+<line x1="569" y1="130" x2="583" y2="130" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="569" y1="137" x2="583" y2="137" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="569" y1="144" x2="583" y2="144" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="588" cy="150" r="9" fill="#2E7D32" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M 584 150 L 587 153 L 592 147" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="538" y="176" width="44" height="20" rx="3" fill="#555555"/>
+<rect x="582" y="176" width="52" height="20" rx="3" fill="#2E7D32"/>
+<rect x="578" y="176" width="8" height="20" fill="#555555"/>
+<text x="560" y="190" text-anchor="middle" font-size="11.5" fill="#FFFFFF">build</text>
+<text x="608" y="190" text-anchor="middle" font-size="11.5" fill="#FFFFFF">passing</text>
+<text x="583" y="246" text-anchor="middle" font-size="15" fill="#2E7D32" font-weight="bold">Test + fix</text>
+</svg>
