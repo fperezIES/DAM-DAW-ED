@@ -1983,6 +1983,10 @@
 </span></code></pre></div>
 <div class="language-java highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">padel1</span><span class="p">);</span><span class="w">   </span><span class="c1">// Padel 1 (Padel)</span>
 </span></code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">¿Qué es <code>1b6d3586</code>?</p>
+<p>El <code>toString()</code> por defecto de <code>Object</code> devuelve el nombre de la clase, <code>@</code> y el <strong><code>hashCode()</code> del objeto en hexadecimal</strong> (verás <code>hashCode</code> en el apartado siguiente). <strong>No es una dirección de memoria</strong>, aunque mucha gente lo cree: el recolector de basura mueve los objetos en memoria, pero el <code>hashCode</code> de un objeto no cambia nunca. Solo sirve para distinguir objetos, y dos objetos pueden incluso tener el mismo.</p>
+</div>
 <h3 id="12-equals-and-hashcode">1.2. <code>equals</code> y <code>hashCode</code><a class="headerlink" href="#12-equals-and-hashcode" title="Permanent link">¶</a></h3>
 <p>Viste en la página 1 que <code>==</code> compara <strong>referencias</strong>, y en el ejercicio 1 de la página 4 que dos variables pueden apuntar al mismo objeto. Para decidir cuándo dos objetos <strong>distintos</strong> representan <strong>la misma cosa</strong>, sobrescribe <code>equals</code>. Por ejemplo, dos objetos <code>Court</code> con el mismo nombre son la misma pista:</p>
 <div class="language-java highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nd">@Override</span>
@@ -2261,7 +2265,7 @@
 </ul>
 </details>
 <h2 id="4-static-members-and-constants">4. Miembros estáticos y constantes<a class="headerlink" href="#4-static-members-and-constants" title="Permanent link">¶</a></h2>
-<p>Un miembro <strong>estático</strong> pertenece a la <strong>clase</strong>, no a cada objeto. En un diagrama de clases aparece <strong>subrayado</strong>; en Mermaid se escribe con <code>$</code> al final. Funciona exactamente igual que en C#:</p>
+<p>Un miembro <strong>estático</strong> pertenece a la <strong>clase</strong>, no a cada objeto. En un diagrama de clases aparece <strong>subrayado</strong>; en PlantUML se escribe con <code>{static}</code> delante (<code>{static} -created: int</code>). Funciona exactamente igual que en C#:</p>
 <div class="language-java highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Citizen</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">User</span><span class="w"> </span><span class="p">{</span><span class="w">                       </span><span class="c1">// extends: página 6</span>
 </span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">RESIDENT_DISCOUNT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.20</span><span class="p">;</span><span class="w"> </span><span class="c1">// constante: static + final</span>
 </span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">created</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w">                        </span><span class="c1">// la comparten todos los objetos</span>
@@ -2564,7 +2568,7 @@
 <li><a href="https://dev.java/learn/classes-objects/">Classes and objects</a> (dev.java).</li>
 <li><a href="https://dev.java/learn/classes-objects/enums/">Enums</a> (dev.java).</li>
 <li><a href="https://dev.java/learn/records/">Records</a> (dev.java).</li>
-<li><a href="https://mermaid.js.org/syntax/classDiagram.html">Class diagrams in Mermaid</a>.</li>
+<li><a href="https://plantuml.com/class-diagram">Class diagrams in PlantUML</a> (PlantUML).</li>
 </ul>
 
 
