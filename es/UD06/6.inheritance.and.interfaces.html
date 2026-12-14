@@ -2272,7 +2272,7 @@
     class Staff {
         +getDiscount() double
     }</code></pre>
-<p>En <abbr title="Unified Modeling Language">UML</abbr>, las clases y los métodos abstractos se escriben en <em>cursiva</em> o con el estereotipo <code>&lt;&lt;abstract&gt;&gt;</code>. Mermaid marca los métodos abstractos con <code>*</code>.</p>
+<p>En <abbr title="Unified Modeling Language">UML</abbr>, las clases y los métodos abstractos se escriben en <em>cursiva</em> o con el estereotipo <code>&lt;&lt;abstract&gt;&gt;</code>. En PlantUML se escribe <code>abstract class User</code> y <code>{abstract}</code> delante del método (<code>{abstract} +getDiscount(): double</code>).</p>
 </div>
 <div class="tabbed-block">
 <div class="language-java highlight"><span class="filename">User.java</span><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">abstract</span><span class="w"> </span><span class="kd">class</span> <span class="nc">User</span><span class="w"> </span><span class="p">{</span>
@@ -2552,7 +2552,7 @@
 <li>Elige <strong>Java Classes</strong>.</li>
 <li>Usa los botones de la barra de herramientas para mostrar <strong>Fields</strong>, <strong>Methods</strong> y <strong>Properties</strong>, y para cambiar el nivel de visibilidad que se muestra.</li>
 <li>Botón derecho sobre una clase &gt; <strong>Show Implementations</strong>, <strong>Show Parents</strong>… para añadir las clases relacionadas.</li>
-<li>Usa el botón <strong>Export Diagram</strong> de la barra de herramientas (↗). <em>Export to Image…</em> lo guarda como imagen. <em>Export to File</em> y <em>Copy to Clipboard</em> también lo dan como texto <strong>PlantUML</strong> o <strong>Mermaid</strong>, que puedes editar y guardar junto con el código en Git.</li>
+<li>Usa el botón <strong>Export Diagram</strong> de la barra de herramientas (↗). <em>Export to Image…</em> lo guarda como imagen. <em>Export to File</em> y <em>Copy to Clipboard</em> también lo dan como texto <strong>PlantUML</strong>, que puedes editar y guardar junto con el código en Git.</li>
 </ol>
 <figure>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../UD06/img/intellij-class-diagram.png" data-desc-position="bottom"><img alt="Diagrama de clases del paquete model generado por IntelliJ IDEA" src="../../UD06/img/intellij-class-diagram.png"></a></p>
@@ -2562,7 +2562,7 @@
 </figure>
 <div class="admonition note">
 <p class="admonition-title">Sin las funciones de pago</p>
-<p>Si no puedes usar los diagramas de IntelliJ, escribe tú el diagrama en Mermaid o PlantUML mientras lees el código (UD05). Usa la ventana <strong>Structure</strong> (<span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-7">7</kbd></span>, <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-7">7</kbd></span> en macOS) para ver los atributos y los métodos de cada clase, y <em>Go to Implementation</em> (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-b">B</kbd></span>) para encontrar las subclases.</p>
+<p>Si no puedes usar los diagramas de IntelliJ, escribe tú el diagrama en PlantUML mientras lees el código (UD05). Usa la ventana <strong>Structure</strong> (<span class="keys"><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-7">7</kbd></span>, <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-7">7</kbd></span> en macOS) para ver los atributos y los métodos de cada clase, y <em>Go to Implementation</em> (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-b">B</kbd></span>) para encontrar las subclases.</p>
 </div>
 <h3 id="52-comparing-the-design-and-the-code">5.2. Comparar el diseño y el código<a class="headerlink" href="#52-comparing-the-design-and-the-code" title="Permanent link">¶</a></h3>
 <p>El diagrama generado a partir del código <strong>nunca es idéntico</strong> al diagrama del diseño, y es normal:</p>

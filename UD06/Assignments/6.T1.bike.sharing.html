@@ -1677,7 +1677,7 @@
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>│   ├── 5-run.md               ← part 5
 </span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>│   ├── 6-reverse-engineering.md ← part 6
 </span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>│   ├── 7-ai-review.md         ← part 7
-</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>│   └── diagrams/design.mmd    ← the design, in Mermaid (part 6)
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>│   └── diagrams/design.puml   ← the design, in PlantUML (part 6)
 </span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>├── README.md                  ← your name and your variant
 </span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>└── self-assessment.md
 </span></code></pre></div>
@@ -1818,7 +1818,7 @@
 </tr>
 </tbody>
 </table>
-<p>The class diagram is split in two parts here to read it better. The complete diagram is in <code>answers/diagrams/design.mmd</code>.</p>
+<p>The class diagram is split in two parts here to read it better. The complete diagram is in <code>answers/diagrams/design.puml</code>.</p>
 <p><strong>Bikes and stations</strong></p>
 <pre class="mermaid"><code>classDiagram
     direction TB
@@ -2235,10 +2235,14 @@
 <p>Why does Town Hall have 3 bikes available and not 4? Why does Ana get <code>E-01</code> and Leo <code>M-01</code>? If your result is different, check the rules of <code>Station</code>.</p>
 <h3 id="36-part-6-reverse-engineering-15-points">3.6. Part 6: Reverse engineering (1.5 points)<a class="headerlink" href="#36-part-6-reverse-engineering-15-points" title="Permanent link">¶</a></h3>
 <p>Now compare your code with the design, as in <a href="../6.inheritance.and.interfaces.html#5-reverse-engineering">page 6, section 5</a>.</p>
+<div class="admonition note">
+<p class="admonition-title"><code>design.mmd</code> or <code>design.puml</code></p>
+<p>The first version of the project gave the design in Mermaid (<code>design.mmd</code>). If your project has that file, you can keep working with it and deliver <code>code.mmd</code> and <code>design-v2.mmd</code>: both formats are accepted. The rest of this part uses the PlantUML names.</p>
+</div>
 <ol>
-<li>Generate the class diagram of the package <code>com.example.bikesharing</code> (with its subpackages) in IntelliJ IDEA, showing fields and methods. Export it as an image (<code>answers/diagrams/code.png</code>) and as Mermaid or PlantUML text (<code>answers/diagrams/code.mmd</code> or <code>code.puml</code>). If you cannot use the diagrams of IntelliJ, write the text yourself as explained in the notes.</li>
+<li>Generate the class diagram of the package <code>com.example.bikesharing</code> (with its subpackages) in IntelliJ IDEA, showing fields and methods. Export it as an image (<code>answers/diagrams/code.png</code>) and as PlantUML text (<code>answers/diagrams/code.puml</code>). If you cannot use the diagrams of IntelliJ, write the text yourself as explained in the notes.</li>
 <li>
-<p>In <code>answers/6-reverse-engineering.md</code>, write a table with at least <strong>five differences</strong> between the design (<code>design.mmd</code>) and the code:</p>
+<p>In <code>answers/6-reverse-engineering.md</code>, write a table with at least <strong>five differences</strong> between the design (<code>design.puml</code>) and the code:</p>
 <table>
 <thead>
 <tr>
@@ -2264,7 +2268,7 @@
 </div>
 </li>
 <li>
-<p>Copy <code>design.mmd</code> to <code>answers/diagrams/design-v2.mmd</code> and update it with the <strong>real</strong> differences that you decided to keep in the code. This is how the design stays up to date during a project.</p>
+<p>Copy <code>design.puml</code> to <code>answers/diagrams/design-v2.puml</code> and update it with the <strong>real</strong> differences that you decided to keep in the code. This is how the design stays up to date during a project.</p>
 </li>
 </ol>
 <h3 id="37-part-7-review-of-ai-generated-code-05-points">3.7. Part 7: Review of <abbr title="Artificial Intelligence">AI</abbr>-generated code (0.5 points)<a class="headerlink" href="#37-part-7-review-of-ai-generated-code-05-points" title="Permanent link">¶</a></h3>
@@ -2336,7 +2340,7 @@
 </ul>
 <p>In a real project, the design is updated <strong>before</strong> the code:</p>
 <ol>
-<li>Add both features to <code>answers/diagrams/design-v2.mmd</code> and commit (<code>Design: student plan and bikes to charge</code>).</li>
+<li>Add both features to <code>answers/diagrams/design-v2.puml</code> and commit (<code>Design: student plan and bikes to charge</code>).</li>
 <li>Implement them, without changing the behaviour of the rest: all the tests must still pass.</li>
 <li>Add to <code>Main</code> a subscriber with the student plan and a call to <code>findBikesToCharge()</code> in Town Hall, and add the new output to <code>answers/5-run.md</code>.</li>
 </ol>
@@ -2434,7 +2438,7 @@
 </tr>
 <tr>
 <td></td>
-<td><code>design-v2.mmd</code> includes the real differences</td>
+<td><code>design-v2.puml</code> includes the real differences</td>
 <td style="text-align: center;">0.5</td>
 </tr>
 <tr>
@@ -2459,7 +2463,7 @@
 </tr>
 <tr>
 <td><em>Optional</em></td>
-<td><code>design-v2.mmd</code> updated and committed <strong>before</strong> the code of the new features</td>
+<td><code>design-v2.puml</code> updated and committed <strong>before</strong> the code of the new features</td>
 <td style="text-align: center;"><em>+0.5</em></td>
 </tr>
 <tr>
@@ -2488,7 +2492,7 @@
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> All the provided tests are in <code>src/test/java</code>, unchanged, and <code>./mvnw package</code> ends with <code>BUILD SUCCESS</code>.</li>
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> No public method that is not in the design, or it is explained in part 6.</li>
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> The code is formatted (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-l">L</kbd></span>, <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-l">L</kbd></span> on macOS, in each file) and has no warnings of IntelliJ that you can fix.</li>
-<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> <code>answers/</code> has the four files and <code>diagrams/</code> has <code>code.png</code>, <code>code.mmd</code> (or <code>.puml</code>) and <code>design-v2.mmd</code>.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> <code>answers/</code> has the four files and <code>diagrams/</code> has <code>code.png</code>, <code>code.puml</code> and <code>design-v2.puml</code> (or <code>code.mmd</code> and <code>design-v2.mmd</code>).</li>
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> At least 8 commits on 3 different days (<code>git log --oneline</code>), all pushed to GitHub.</li>
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> The repository is <strong>private</strong> and the teacher is a collaborator.</li>
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> Submit the <strong><abbr title="Uniform Resource Locator">URL</abbr> of the repository</strong> in Aules before the deadline. The teacher grades the last commit pushed before the deadline.</li>

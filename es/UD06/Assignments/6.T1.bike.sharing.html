@@ -1827,7 +1827,7 @@
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>│   ├── 5-run.md               ← parte 5
 </span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>│   ├── 6-reverse-engineering.md ← parte 6
 </span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>│   ├── 7-ai-review.md         ← parte 7
-</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>│   └── diagrams/design.mmd    ← el diseño, en Mermaid (parte 6)
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>│   └── diagrams/design.puml   ← el diseño, en PlantUML (parte 6)
 </span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>├── README.md                  ← tu nombre y tu variante
 </span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>└── self-assessment.md
 </span></code></pre></div>
@@ -1968,7 +1968,7 @@
 </tr>
 </tbody>
 </table>
-<p>Aquí el diagrama de clases se divide en dos partes para leerlo mejor. El diagrama completo está en <code>answers/diagrams/design.mmd</code>.</p>
+<p>Aquí el diagrama de clases se divide en dos partes para leerlo mejor. El diagrama completo está en <code>answers/diagrams/design.puml</code>.</p>
 <p><strong>Bicicletas y estaciones</strong></p>
 <pre class="mermaid"><code>classDiagram
     direction TB
@@ -2385,10 +2385,14 @@
 <p>¿Por qué Town Hall tiene 3 bicicletas disponibles y no 4? ¿Por qué Ana recibe <code>E-01</code> y Leo <code>M-01</code>? Si tu resultado es distinto, revisa las reglas de <code>Station</code>.</p>
 <h3 id="36-part-6-reverse-engineering-15-points">3.6. Parte 6: Ingeniería inversa (1,5 puntos)<a class="headerlink" href="#36-part-6-reverse-engineering-15-points" title="Permanent link">¶</a></h3>
 <p>Ahora compara tu código con el diseño, como en la <a href="../6.inheritance.and.interfaces.html#5-reverse-engineering">página 6, apartado 5</a>.</p>
+<div class="admonition note">
+<p class="admonition-title"><code>design.mmd</code> o <code>design.puml</code></p>
+<p>La primera versión del proyecto daba el diseño en Mermaid (<code>design.mmd</code>). Si tu proyecto tiene ese fichero, puedes seguir trabajando con él y entregar <code>code.mmd</code> y <code>design-v2.mmd</code>: se aceptan los dos formatos. El resto de esta parte usa los nombres de PlantUML.</p>
+</div>
 <ol>
-<li>Genera en IntelliJ IDEA el diagrama de clases del paquete <code>com.example.bikesharing</code> (con sus subpaquetes), mostrando los atributos y los métodos. Expórtalo como imagen (<code>answers/diagrams/code.png</code>) y como texto Mermaid o PlantUML (<code>answers/diagrams/code.mmd</code> o <code>code.puml</code>). Si no puedes usar los diagramas de IntelliJ, escribe tú el texto como se explica en los apuntes.</li>
+<li>Genera en IntelliJ IDEA el diagrama de clases del paquete <code>com.example.bikesharing</code> (con sus subpaquetes), mostrando los atributos y los métodos. Expórtalo como imagen (<code>answers/diagrams/code.png</code>) y como texto PlantUML (<code>answers/diagrams/code.puml</code>). Si no puedes usar los diagramas de IntelliJ, escribe tú el texto como se explica en los apuntes.</li>
 <li>
-<p>En <code>answers/6-reverse-engineering.md</code>, escribe una tabla con al menos <strong>cinco diferencias</strong> entre el diseño (<code>design.mmd</code>) y el código:</p>
+<p>En <code>answers/6-reverse-engineering.md</code>, escribe una tabla con al menos <strong>cinco diferencias</strong> entre el diseño (<code>design.puml</code>) y el código:</p>
 <table>
 <thead>
 <tr>
@@ -2414,7 +2418,7 @@
 </div>
 </li>
 <li>
-<p>Copia <code>design.mmd</code> en <code>answers/diagrams/design-v2.mmd</code> y actualízalo con las diferencias <strong>reales</strong> que has decidido mantener en el código. Así se mantiene al día el diseño durante un proyecto.</p>
+<p>Copia <code>design.puml</code> en <code>answers/diagrams/design-v2.puml</code> y actualízalo con las diferencias <strong>reales</strong> que has decidido mantener en el código. Así se mantiene al día el diseño durante un proyecto.</p>
 </li>
 </ol>
 <h3 id="37-part-7-review-of-ai-generated-code-05-points">3.7. Parte 7: Revisión de un código generado por IA (0,5 puntos)<a class="headerlink" href="#37-part-7-review-of-ai-generated-code-05-points" title="Permanent link">¶</a></h3>
@@ -2486,7 +2490,7 @@
 </ul>
 <p>En un proyecto real, el diseño se actualiza <strong>antes</strong> que el código:</p>
 <ol>
-<li>Añade las dos funcionalidades a <code>answers/diagrams/design-v2.mmd</code> y haz un <em>commit</em> (<code>Design: student plan and bikes to charge</code>).</li>
+<li>Añade las dos funcionalidades a <code>answers/diagrams/design-v2.puml</code> y haz un <em>commit</em> (<code>Design: student plan and bikes to charge</code>).</li>
 <li>Impleméntalas, sin cambiar el comportamiento del resto: todas las pruebas deben seguir pasando.</li>
 <li>Añade a <code>Main</code> un abonado con el plan para estudiantes y una llamada a <code>findBikesToCharge()</code> en Town Hall, y añade la nueva salida a <code>answers/5-run.md</code>.</li>
 </ol>
@@ -2584,7 +2588,7 @@
 </tr>
 <tr>
 <td></td>
-<td><code>design-v2.mmd</code> incluye las diferencias reales</td>
+<td><code>design-v2.puml</code> incluye las diferencias reales</td>
 <td style="text-align: center;">0,5</td>
 </tr>
 <tr>
@@ -2609,7 +2613,7 @@
 </tr>
 <tr>
 <td><em>Opcional</em></td>
-<td><code>design-v2.mmd</code> actualizado y con <em>commit</em> <strong>antes</strong> del código de las funcionalidades nuevas</td>
+<td><code>design-v2.puml</code> actualizado y con <em>commit</em> <strong>antes</strong> del código de las funcionalidades nuevas</td>
 <td style="text-align: center;"><em>+0,5</em></td>
 </tr>
 <tr>
@@ -2638,7 +2642,7 @@
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> Todas las pruebas proporcionadas están en <code>src/test/java</code>, sin cambios, y <code>./mvnw package</code> termina con <code>BUILD SUCCESS</code>.</li>
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> No hay ningún método público que no esté en el diseño, o está explicado en la parte 6.</li>
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> El código está formateado (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-l">L</kbd></span>, <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-option">Option</kbd><span>+</span><kbd class="key-l">L</kbd></span> en macOS, en cada fichero) y no tiene avisos de IntelliJ que puedas corregir.</li>
-<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> <code>answers/</code> tiene los cuatro ficheros y <code>diagrams/</code> tiene <code>code.png</code>, <code>code.mmd</code> (o <code>.puml</code>) y <code>design-v2.mmd</code>.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> <code>answers/</code> tiene los cuatro ficheros y <code>diagrams/</code> tiene <code>code.png</code>, <code>code.puml</code> y <code>design-v2.puml</code> (o <code>code.mmd</code> y <code>design-v2.mmd</code>).</li>
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> Al menos 8 <em>commits</em> en 3 días distintos (<code>git log --oneline</code>), todos subidos a GitHub.</li>
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> El repositorio es <strong>privado</strong> y el profesor es colaborador.</li>
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m0 2v14H5V5z"></path></svg></span> Entrega en Aules la <strong><abbr title="Uniform Resource Locator">URL</abbr> del repositorio</strong> antes de la fecha límite. El profesor corrige el último <em>commit</em> subido antes de la fecha límite.</li>
