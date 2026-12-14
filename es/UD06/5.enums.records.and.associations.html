@@ -2282,6 +2282,10 @@
 </span><span id="__span-14-14"><a id="__codelineno-14-14" name="__codelineno-14-14" href="#__codelineno-14-14"></a>
 </span><span id="__span-14-15"><a id="__codelineno-14-15" name="__codelineno-14-15" href="#__codelineno-14-15"></a><span class="kt">int</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Citizen</span><span class="p">.</span><span class="na">getCreated</span><span class="p">();</span>
 </span></code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">Inicialización estática</p>
+<p>Los atributos estáticos se inicializan <strong>una sola vez</strong>, cuando se usa la clase por primera vez. Lo normal es dar el valor en la declaración, como arriba. Java también tiene un bloque <code>static { ... }</code>, el equivalente al constructor estático de C#, pero rara vez lo necesitarás: para colecciones constantes usa <code>List.of(...)</code> o <code>Map.of(...)</code> en la declaración.</p>
+</div>
 <p>Usa <code>static</code> para las <strong>constantes</strong> (<code>static final</code>) y para los <strong>métodos de utilidad</strong> que no necesitan ningún objeto, como <code>Math.max</code> o <code>Integer.parseInt</code>. Si te encuentras escribiendo muchos métodos y atributos estáticos en tus propias clases, probablemente estás programando de forma procedimental: el trabajo lo deberían hacer los objetos.</p>
 <h2 id="5-associations-in-code">5. Asociaciones en el código<a class="headerlink" href="#5-associations-in-code" title="Permanent link">¶</a></h2>
 <p>Una <strong>asociación</strong> de un diagrama se convierte en un <strong>atributo que referencia a otro objeto</strong>. Qué clase recibe el atributo depende de la <strong>navegabilidad</strong> (la flecha): la clase del principio de la flecha conoce a la clase del final.</p>

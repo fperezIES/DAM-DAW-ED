@@ -2132,6 +2132,10 @@
 </span><span id="__span-14-14"><a id="__codelineno-14-14" name="__codelineno-14-14" href="#__codelineno-14-14"></a>
 </span><span id="__span-14-15"><a id="__codelineno-14-15" name="__codelineno-14-15" href="#__codelineno-14-15"></a><span class="kt">int</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Citizen</span><span class="p">.</span><span class="na">getCreated</span><span class="p">();</span>
 </span></code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">Static initialization</p>
+<p>Static attributes are initialized <strong>once</strong>, when the class is used for the first time. Usually the value goes in the declaration, as above. Java also has a <code>static { ... }</code> block, the equivalent of a static constructor in C#, but you will rarely need it: for constant collections use <code>List.of(...)</code> or <code>Map.of(...)</code> in the declaration.</p>
+</div>
 <p>Use <code>static</code> for <strong>constants</strong> (<code>static final</code>) and for <strong>utility methods</strong> that do not need any object, like <code>Math.max</code> or <code>Integer.parseInt</code>. If you find yourself writing many static methods and attributes in your own classes, you are probably programming in a procedural way: objects should do the work.</p>
 <h2 id="5-associations-in-code">5. Associations in code<a class="headerlink" href="#5-associations-in-code" title="Permanent link">¶</a></h2>
 <p>An <strong>association</strong> in a diagram becomes an <strong>attribute that references another object</strong>. Which class gets the attribute depends on the <strong>navigability</strong> (the arrow): the class at the start of the arrow knows the class at the end.</p>
