@@ -2204,7 +2204,7 @@
 </figcaption>
 </figure>
 <h3 id="51-multiplicity-lists">5.1. Multiplicity <code>*</code>: lists<a class="headerlink" href="#51-multiplicity-lists" title="Permanent link">¶</a></h3>
-<p>When an object is related to <strong>many</strong> objects (<code>0..*</code> or <code>1..*</code>), the attribute is a <strong>list</strong>: something like an array that grows when you add elements. In Java you declare it with the type <code>List</code>, between <code>&lt; &gt;</code> the type of its elements, and you create it with <code>new ArrayList&lt;&gt;()</code> (page 6 explains why there are two names). Both need an import from <code>java.util</code>. You will study collections in UD08; for now you only need this:</p>
+<p>When an object is related to <strong>many</strong> objects (<code>0..*</code> or <code>1..*</code>), the attribute is a <strong>list</strong>: something like an array that grows when you add elements. In Java you declare it with the type <code>List</code>, between <code>&lt; &gt;</code> the type of its elements, and you create it with <code>new ArrayList&lt;&gt;()</code> (page 6 explains why there are two names). Both need an import from <code>java.util</code>. You will study collections in UD08; for now you only need this (all its methods are in the <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html">documentation of <code>List</code></a>):</p>
 <div class="language-java highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="kd">private</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">List</span><span class="o">&lt;</span><span class="n">Booking</span><span class="o">&gt;</span><span class="w"> </span><span class="n">bookings</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ArrayList</span><span class="o">&lt;&gt;</span><span class="p">();</span><span class="w"> </span><span class="c1">// empty list</span>
 </span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>
 </span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a><span class="n">bookings</span><span class="p">.</span><span class="na">add</span><span class="p">(</span><span class="n">booking</span><span class="p">);</span><span class="w">                   </span><span class="c1">// add</span>
@@ -2445,6 +2445,7 @@
 <li><a href="https://dev.java/learn/classes-objects/">Classes and objects</a> (dev.java).</li>
 <li><a href="https://dev.java/learn/classes-objects/enums/">Enums</a> (dev.java).</li>
 <li><a href="https://dev.java/learn/records/">Records</a> (dev.java).</li>
+<li><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html">Interface <code>List</code></a> (Java <abbr title="Standard Edition">SE</abbr> 25 <abbr title="Application Programming Interface">API</abbr> documentation, Oracle).</li>
 <li><a href="https://plantuml.com/class-diagram">Class diagrams in PlantUML</a> (PlantUML).</li>
 </ul>
 
