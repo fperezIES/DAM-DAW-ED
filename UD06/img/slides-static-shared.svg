@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-label="The static attribute created exists only once, in the class Citizen: the objects ana and leo have their own name but share the same created" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>The static attribute created exists only once, in the class Citizen: the objects ana and leo have their own name but share the same created</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="900" height="380" rx="12" fill="#FFFFFF"/>
+<text x="185" y="32" text-anchor="middle" font-size="17" fill="#0277BD" font-weight="bold">In the class: one copy</text>
+<rect x="30" y="50" width="310" height="200" rx="6" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="185" y="82" text-anchor="middle" font-size="20" fill="#0277BD" font-weight="bold">Citizen</text>
+<line x1="30" y1="98" x2="340" y2="98" stroke="#0277BD" stroke-width="1.5"/>
+<rect x="50" y="116" width="270" height="44" rx="6" fill="#FFFFFF" stroke="#0277BD" stroke-width="2.5"/>
+<text x="185" y="145" text-anchor="middle" font-size="19" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" text-decoration="underline">created = 2</text>
+<text x="185" y="196" text-anchor="middle" font-size="15" fill="#212121" font-family="Roboto Mono, Consolas, monospace" text-decoration="underline">RESIDENT_DISCOUNT = 0.20</text>
+<text x="185" y="230" text-anchor="middle" font-size="14" fill="#616161" font-style="italic">static: underlined</text>
+<text x="700" y="32" text-anchor="middle" font-size="17" fill="#6A1B9A" font-weight="bold">In each object: its own values</text>
+<rect x="560" y="50" width="290" height="90" rx="4" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="705" y="76" text-anchor="middle" font-size="16" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" text-decoration="underline">ana : Citizen</text>
+<text x="580" y="102" text-anchor="start" font-size="15" fill="#212121" font-family="Roboto Mono, Consolas, monospace">name = "Ana García"</text>
+<text x="580" y="126" text-anchor="start" font-size="15" fill="#212121" font-family="Roboto Mono, Consolas, monospace">resident = true</text>
+<path d="M557,95 C460,95 430,138 323,138" fill="none" stroke="#0277BD" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrB)"/>
+<rect x="560" y="160" width="290" height="90" rx="4" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="2"/>
+<text x="705" y="186" text-anchor="middle" font-size="16" fill="#212121" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" text-decoration="underline">leo : Citizen</text>
+<text x="580" y="212" text-anchor="start" font-size="15" fill="#212121" font-family="Roboto Mono, Consolas, monospace">name = "Leo Martín"</text>
+<text x="580" y="236" text-anchor="start" font-size="15" fill="#212121" font-family="Roboto Mono, Consolas, monospace">resident = false</text>
+<path d="M557,205 C460,205 430,138 323,138" fill="none" stroke="#0277BD" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrB)"/>
+<text x="445" y="92" text-anchor="middle" font-size="15" fill="#0277BD" font-style="italic">shares</text>
+<rect x="30" y="285" width="840" height="70" rx="10" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="450" y="315" text-anchor="middle" font-size="17" fill="#212121">new Citizen(...) runs created++ on that single copy:</text>
+<text x="450" y="342" text-anchor="middle" font-size="17" fill="#EF6C00" font-weight="bold">every object, and the class itself, sees the same value.</text>
+</svg>
