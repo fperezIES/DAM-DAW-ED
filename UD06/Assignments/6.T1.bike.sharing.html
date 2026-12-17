@@ -1670,16 +1670,17 @@
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>├── mvnw, mvnw.cmd, .mvn/      ← Maven Wrapper: you do not need to install Maven
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>├── src/main/java/com/example/bikesharing/
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>│   └── app/Main.java          ← part 5
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>├── src/test/java/             ← empty: copy the provided tests here (section 1.3)
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>├── provided-tests/            ← tests of the teacher, ready to copy
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>├── answers/
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>│   ├── 1-diagram-questions.md ← part 1
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>│   ├── 5-run.md               ← part 5
-</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>│   ├── 6-reverse-engineering.md ← part 6
-</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>│   ├── 7-ai-review.md         ← part 7
-</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>│   └── diagrams/design.puml   ← the design, in PlantUML (part 6)
-</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>├── README.md                  ← your name and your variant
-</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>└── self-assessment.md
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>├── src/test/java/com/example/bikesharing/
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>│   └── model/                 ← empty: paste the provided tests here (section 1.3)
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>├── provided-tests/            ← tests of the teacher, ready to copy
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>├── answers/
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>│   ├── 1-diagram-questions.md ← part 1
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>│   ├── 5-run.md               ← part 5
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>│   ├── 6-reverse-engineering.md ← part 6
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>│   ├── 7-ai-review.md         ← part 7
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>│   └── diagrams/design.puml   ← the design, in PlantUML (part 6)
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>├── README.md                  ← your name and your variant
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>└── self-assessment.md
 </span></code></pre></div>
 <ol>
 <li>Unzip it and rename the folder with your surname and name: <code>6.T1-garcia-ana</code>.</li>
@@ -1761,6 +1762,16 @@
 </tr>
 </tbody>
 </table>
+<p>The package <code>com.example.bikesharing.model</code> already exists in <code>src/test/java</code>, so you do not need to create any folder. In IntelliJ:</p>
+<ol>
+<li>In <code>provided-tests/com/example/bikesharing/model/</code>, select the files of the group and copy them (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-c">C</kbd></span>).</li>
+<li>Click the package <code>com.example.bikesharing.model</code> inside <code>src/test/java</code> and paste them (<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-v">V</kbd></span>).</li>
+<li>In part 4, also copy the folders <code>fare/</code> and <code>service/</code> and paste them on the package <code>com.example.bikesharing</code> of <code>src/test/java</code>.</li>
+</ol>
+<div class="admonition warning">
+<p class="admonition-title">Each test in its package</p>
+<p>The first line of each test, <code>package com.example.bikesharing.model;</code>, must match its folder. If you paste a test in another place, it does not compile: move the file, do not change that line. The file <code>.gitkeep</code> only keeps the empty folder in Git; you can leave it.</p>
+</div>
 <div class="admonition note">
 <p class="admonition-title">What is <code>TestBike</code>?</p>
 <p>In part 2 the types of bikes of the design (<code>MechanicalBike</code>, <code>ElectricBike</code>) do not exist yet, so the tests of that part use their own simple bike, <code>TestBike</code>. It is a helper class, not a test, and it keeps working when you change <code>Bike</code> in part 3. You do not need to understand its code now: it uses inheritance (page 6).</p>
