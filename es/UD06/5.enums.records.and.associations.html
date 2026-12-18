@@ -1509,6 +1509,8 @@
       
         
       
+        
+      
     
     
     
@@ -1556,6 +1558,34 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="0.programming.basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    0. Fundamentos de programación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
               
@@ -2009,7 +2039,7 @@
 <li><code>instanceof</code> comprueba el tipo y, si coincide, crea la variable <code>other</code> de tipo <code>Court</code>. Es lo mismo que <code>o is Court other</code> en C#.</li>
 <li><strong>Regla</strong>: si sobrescribes <code>equals</code>, tienes que sobrescribir <code>hashCode</code>, con los mismos atributos. Las colecciones como <code>HashSet</code> y <code>HashMap</code> lo necesitan (UD08).</li>
 </ol>
-<p><code>hashCode</code> devuelve un <code>int</code> que resume el objeto, como <code>GetHashCode</code> en C#. <code>HashSet</code> y <code>HashMap</code> (UD08) lo usan para encontrar objetos deprisa: reparten los objetos en grupos según su <code>hashCode</code>, van directamente al grupo del objeto que buscan y solo dentro de ese grupo comparan con <code>equals</code>. Por eso los dos métodos tienen que <strong>estar de acuerdo</strong>: si <code>a.equals(b)</code> es <code>true</code>, entonces <code>a.hashCode() == b.hashCode()</code> también tiene que ser <code>true</code>. Lo contrario no hace falta: dos objetos distintos pueden compartir <code>hashCode</code>.</p>
+<p><code>hashCode</code> devuelve un <code>int</code> que resume el objeto, como <code>GetHashCode</code> en C#. <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/HashSet.html"><code>HashSet</code></a> y <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/HashMap.html"><code>HashMap</code></a> (UD08) lo usan para encontrar objetos deprisa: reparten los objetos en grupos según su <code>hashCode</code>, van directamente al grupo del objeto que buscan y solo dentro de ese grupo comparan con <code>equals</code>. Por eso los dos métodos tienen que <strong>estar de acuerdo</strong>: si <code>a.equals(b)</code> es <code>true</code>, entonces <code>a.hashCode() == b.hashCode()</code> también tiene que ser <code>true</code>. Lo contrario no hace falta: dos objetos distintos pueden compartir <code>hashCode</code>.</p>
 <div class="admonition warning">
 <p class="admonition-title"><code>equals</code> sin <code>hashCode</code>: el conjunto no encuentra la pista</p>
 <p>Si <code>Court</code> sobrescribe <code>equals</code> pero no <code>hashCode</code>, cada objeto conserva el <code>hashCode</code> de <code>Object</code>, distinto para cada uno. El conjunto busca en el grupo equivocado y nunca llega a llamar a <code>equals</code>:</p>
@@ -2193,6 +2223,42 @@
 </span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">slot</span><span class="p">.</span><span class="na">start</span><span class="p">());</span><span class="w">   </span><span class="c1">// 18:00</span>
 </span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">slot</span><span class="p">);</span><span class="w">           </span><span class="c1">// TimeSlot[date=2027-01-20, start=18:00, end=19:30]</span>
 </span></code></pre></div>
+<div class="admonition tip">
+<p class="admonition-title">Fechas y horas en Java</p>
+<p>Los ejemplos de esta página usan algunas clases del paquete <strong><code>java.time</code></strong>, que todavía no has estudiado. Solo necesitas unos pocos métodos; el resto están en la documentación de la <abbr title="Application Programming Interface">API</abbr> de cada clase:</p>
+<table>
+<thead>
+<tr>
+<th>Clase</th>
+<th>Qué representa</th>
+<th>Métodos que se usan en esta página</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html"><code>LocalDate</code></a></td>
+<td>Una fecha sin hora: <code>2027-01-20</code></td>
+<td><code>LocalDate.of(2027, 1, 20)</code>, <code>plusDays(15)</code>, <code>isAfter(other)</code>, <code>isBefore(other)</code></td>
+</tr>
+<tr>
+<td><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html"><code>LocalTime</code></a></td>
+<td>Una hora sin fecha: <code>18:00</code></td>
+<td><code>LocalTime.of(18, 0)</code>, <code>isAfter(other)</code></td>
+</tr>
+<tr>
+<td><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/Duration.html"><code>Duration</code></a></td>
+<td>Una cantidad de tiempo entre dos horas</td>
+<td><code>Duration.between(start, end).toMinutes()</code></td>
+</tr>
+<tr>
+<td><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/temporal/ChronoUnit.html"><code>ChronoUnit</code></a></td>
+<td>Unidades de tiempo (días, horas…), en <code>java.time.temporal</code></td>
+<td><code>ChronoUnit.DAYS.between(start, end)</code></td>
+</tr>
+</tbody>
+</table>
+<p>Cada clase necesita su <em>import</em>: <code>import java.time.LocalDate;</code>. El <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/package-summary.html">resumen del paquete <code>java.time</code></a> muestra todas sus clases.</p>
+</div>
 <p>En un diagrama de clases, puedes marcar un <em>record</em> con el estereotipo <code>&lt;&lt;record&gt;&gt;</code>.</p>
 <div class="admonition note">
 <p class="admonition-title">¿Clase o <em>record</em>?</p>
@@ -2611,6 +2677,7 @@
 <li><a href="https://dev.java/learn/classes-objects/enums/">Enums</a> (dev.java).</li>
 <li><a href="https://dev.java/learn/records/">Records</a> (dev.java).</li>
 <li><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html">Interfaz <code>List</code></a> (documentación de la <abbr title="Application Programming Interface">API</abbr> de Java <abbr title="Standard Edition">SE</abbr> 25, Oracle).</li>
+<li><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/package-summary.html">Paquete <code>java.time</code></a> (documentación de la <abbr title="Application Programming Interface">API</abbr> de Java <abbr title="Standard Edition">SE</abbr> 25, Oracle): <code>LocalDate</code>, <code>LocalTime</code>, <code>Duration</code>…</li>
 <li><a href="https://plantuml.com/class-diagram">Class diagrams in PlantUML</a> (PlantUML).</li>
 </ul>
 

@@ -1387,6 +1387,8 @@
       
         
       
+        
+      
     
     
     
@@ -1434,6 +1436,34 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="0.programming.basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    0. Programming basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
               
@@ -1859,7 +1889,7 @@
 <li><code>instanceof</code> checks the type and, if it matches, creates the variable <code>other</code> of type <code>Court</code>. It is the same as <code>o is Court other</code> in C#.</li>
 <li><strong>Rule</strong>: if you override <code>equals</code>, you must override <code>hashCode</code>, using the same attributes. Collections such as <code>HashSet</code> and <code>HashMap</code> need it (UD08).</li>
 </ol>
-<p><code>hashCode</code> returns an <code>int</code> that summarizes the object, like <code>GetHashCode</code> in C#. <code>HashSet</code> and <code>HashMap</code> (UD08) use it to find objects fast: they split the objects into groups by their <code>hashCode</code>, go straight to the group of the object they look for, and only inside that group compare with <code>equals</code>. That is why both methods must <strong>agree</strong>: if <code>a.equals(b)</code> is <code>true</code>, then <code>a.hashCode() == b.hashCode()</code> must be <code>true</code> too. The opposite is not needed: two different objects can share a <code>hashCode</code>.</p>
+<p><code>hashCode</code> returns an <code>int</code> that summarizes the object, like <code>GetHashCode</code> in C#. <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/HashSet.html"><code>HashSet</code></a> and <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/HashMap.html"><code>HashMap</code></a> (UD08) use it to find objects fast: they split the objects into groups by their <code>hashCode</code>, go straight to the group of the object they look for, and only inside that group compare with <code>equals</code>. That is why both methods must <strong>agree</strong>: if <code>a.equals(b)</code> is <code>true</code>, then <code>a.hashCode() == b.hashCode()</code> must be <code>true</code> too. The opposite is not needed: two different objects can share a <code>hashCode</code>.</p>
 <div class="admonition warning">
 <p class="admonition-title"><code>equals</code> without <code>hashCode</code>: the set does not find the court</p>
 <p>If <code>Court</code> overrides <code>equals</code> but not <code>hashCode</code>, each object keeps the <code>hashCode</code> of <code>Object</code>, different for each one. The set looks in the wrong group and never calls <code>equals</code>:</p>
@@ -2043,6 +2073,42 @@
 </span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">slot</span><span class="p">.</span><span class="na">start</span><span class="p">());</span><span class="w">   </span><span class="c1">// 18:00</span>
 </span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">slot</span><span class="p">);</span><span class="w">           </span><span class="c1">// TimeSlot[date=2027-01-20, start=18:00, end=19:30]</span>
 </span></code></pre></div>
+<div class="admonition tip">
+<p class="admonition-title">Dates and times in Java</p>
+<p>The examples on this page use some classes of the package <strong><code>java.time</code></strong>, which you have not studied yet. You only need a few methods; the rest are in the <abbr title="Application Programming Interface">API</abbr> documentation of each class:</p>
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>What it represents</th>
+<th>Methods used on this page</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html"><code>LocalDate</code></a></td>
+<td>A date without time: <code>2027-01-20</code></td>
+<td><code>LocalDate.of(2027, 1, 20)</code>, <code>plusDays(15)</code>, <code>isAfter(other)</code>, <code>isBefore(other)</code></td>
+</tr>
+<tr>
+<td><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html"><code>LocalTime</code></a></td>
+<td>A time without date: <code>18:00</code></td>
+<td><code>LocalTime.of(18, 0)</code>, <code>isAfter(other)</code></td>
+</tr>
+<tr>
+<td><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/Duration.html"><code>Duration</code></a></td>
+<td>An amount of time between two times</td>
+<td><code>Duration.between(start, end).toMinutes()</code></td>
+</tr>
+<tr>
+<td><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/temporal/ChronoUnit.html"><code>ChronoUnit</code></a></td>
+<td>Units of time (days, hours…), in <code>java.time.temporal</code></td>
+<td><code>ChronoUnit.DAYS.between(start, end)</code></td>
+</tr>
+</tbody>
+</table>
+<p>Each class needs its <code>import</code>: <code>import java.time.LocalDate;</code>. The <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/package-summary.html">summary of the package <code>java.time</code></a> lists all its classes.</p>
+</div>
 <p>In a class diagram, you can mark a record with the stereotype <code>&lt;&lt;record&gt;&gt;</code>.</p>
 <div class="admonition note">
 <p class="admonition-title">Class or record?</p>
@@ -2461,6 +2527,7 @@
 <li><a href="https://dev.java/learn/classes-objects/enums/">Enums</a> (dev.java).</li>
 <li><a href="https://dev.java/learn/records/">Records</a> (dev.java).</li>
 <li><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html">Interface <code>List</code></a> (Java <abbr title="Standard Edition">SE</abbr> 25 <abbr title="Application Programming Interface">API</abbr> documentation, Oracle).</li>
+<li><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/package-summary.html">Package <code>java.time</code></a> (Java <abbr title="Standard Edition">SE</abbr> 25 <abbr title="Application Programming Interface">API</abbr> documentation, Oracle): <code>LocalDate</code>, <code>LocalTime</code>, <code>Duration</code>…</li>
 <li><a href="https://plantuml.com/class-diagram">Class diagrams in PlantUML</a> (PlantUML).</li>
 </ul>
 

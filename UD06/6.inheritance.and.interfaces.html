@@ -1385,6 +1385,8 @@
       
         
       
+        
+      
     
     
     
@@ -1432,6 +1434,34 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="0.programming.basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    0. Programming basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
               
@@ -2333,10 +2363,13 @@
 </span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a><span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="nf">calculatePrice</span><span class="p">(</span><span class="n">User</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">Court</span><span class="w"> </span><span class="n">court</span><span class="p">,</span><span class="w"> </span><span class="n">TimeSlot</span><span class="w"> </span><span class="n">slot</span><span class="p">);</span>
 </span><span id="__span-19-3"><a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a>
 </span><span id="__span-19-4"><a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a><span class="w">    </span><span class="k">default</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="nf">describe</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-19-5"><a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="s">"Pricing policy "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">getClass</span><span class="p">().</span><span class="na">getSimpleName</span><span class="p">();</span>
+</span><span id="__span-19-5"><a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="s">"Pricing policy "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">getClass</span><span class="p">().</span><span class="na">getSimpleName</span><span class="p">();</span><span class="w">   </span><span class="c1">// (1)!</span>
 </span><span id="__span-19-6"><a id="__codelineno-19-6" name="__codelineno-19-6" href="#__codelineno-19-6"></a><span class="w">    </span><span class="p">}</span>
 </span><span id="__span-19-7"><a id="__codelineno-19-7" name="__codelineno-19-7" href="#__codelineno-19-7"></a><span class="p">}</span>
 </span></code></pre></div>
+<ol>
+<li><code>getClass()</code> is a method of <code>Object</code>, so every object has it: it returns the real class of the object, and <code>getSimpleName()</code> its name without the package (<code>"StandardPricing"</code>). See the documentation of <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html#getClass()"><code>Object</code></a> and <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Class.html#getSimpleName()"><code>Class</code></a>.</li>
+</ol>
 <h3 id="44-interfaces-of-the-java-library">4.4. Interfaces of the Java library<a class="headerlink" href="#44-interfaces-of-the-java-library" title="Permanent link">¶</a></h3>
 <p>The Java library uses interfaces everywhere. You already used one in page 5: <code>List</code> is an interface, and <code>ArrayList</code> is a class that implements it. That is why you wrote:</p>
 <div class="language-java highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="n">List</span><span class="o">&lt;</span><span class="n">Booking</span><span class="o">&gt;</span><span class="w"> </span><span class="n">bookings</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ArrayList</span><span class="o">&lt;&gt;</span><span class="p">();</span><span class="w">      </span><span class="c1">// declared type: the interface</span>

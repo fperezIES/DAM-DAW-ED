@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" width="700" height="420" role="img" aria-label="Parts of a function: return type, name and parameters in the header, and a body that ends with return" font-family="Roboto, Helvetica, Arial, sans-serif">
+<title>Parts of a function: return type, name and parameters in the header, and a body that ends with return</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#757575"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0277BD"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EF6C00"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker></defs>
+<rect x="0" y="0" width="700" height="420" rx="12" fill="#FFFFFF"/>
+<text x="40" y="100" font-family="Roboto Mono, Consolas, monospace" font-size="17" xml:space="preserve"><tspan fill="#0D47A1">static </tspan><tspan fill="#6A1B9A">double</tspan><tspan fill="#212121"> </tspan><tspan fill="#212121">calculatePrice</tspan><tspan fill="#212121">(</tspan><tspan fill="#6A1B9A">int</tspan><tspan fill="#212121"> hours, </tspan><tspan fill="#6A1B9A">boolean</tspan><tspan fill="#212121"> resident</tspan><tspan fill="#212121">) {</tspan></text>
+<text x="40" y="134" font-family="Roboto Mono, Consolas, monospace" font-size="17" xml:space="preserve"><tspan fill="#212121">    </tspan><tspan fill="#6A1B9A">double</tspan><tspan fill="#212121"> price = hours * 12.0;</tspan></text>
+<text x="40" y="164" font-family="Roboto Mono, Consolas, monospace" font-size="17" xml:space="preserve"><tspan fill="#0D47A1">    </tspan><tspan fill="#0D47A1">if</tspan><tspan fill="#212121"> (resident) {</tspan></text>
+<text x="40" y="194" font-family="Roboto Mono, Consolas, monospace" font-size="17" xml:space="preserve"><tspan fill="#212121">        price = price * 0.75;</tspan></text>
+<text x="40" y="224" font-family="Roboto Mono, Consolas, monospace" font-size="17" xml:space="preserve"><tspan fill="#212121">    }</tspan></text>
+<text x="40" y="254" font-family="Roboto Mono, Consolas, monospace" font-size="17" xml:space="preserve"><tspan fill="#212121">    </tspan><tspan fill="#0D47A1">return</tspan><tspan fill="#212121"> price;</tspan></text>
+<text x="40" y="284" font-family="Roboto Mono, Consolas, monospace" font-size="17" xml:space="preserve"><tspan fill="#212121">}</tspan></text>
+<path d="M 42.0 78 L 42.0 70 L 99.19999999999999 70 L 99.19999999999999 78" fill="none" stroke="#616161" stroke-width="2"/>
+<text x="70.6" y="60" text-anchor="middle" font-size="15" fill="#616161" font-weight="bold">static</text>
+<path d="M 113.39999999999999 78 L 113.39999999999999 70 L 170.6 70 L 170.6 78" fill="none" stroke="#EF6C00" stroke-width="2"/>
+<text x="142.0" y="60" text-anchor="middle" font-size="15" fill="#EF6C00" font-weight="bold">return type</text>
+<path d="M 184.79999999999998 78 L 184.79999999999998 70 L 323.59999999999997 70 L 323.59999999999997 78" fill="none" stroke="#0277BD" stroke-width="2"/>
+<text x="254.2" y="42" text-anchor="middle" font-size="15" fill="#0277BD" font-weight="bold">name</text>
+<text x="254.2" y="60" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">a verb</text>
+<path d="M 337.79999999999995 78 L 337.79999999999995 70 L 609.1999999999999 70 L 609.1999999999999 78" fill="none" stroke="#2E7D32" stroke-width="2"/>
+<text x="473.49999999999994" y="42" text-anchor="middle" font-size="15" fill="#2E7D32" font-weight="bold">parameters</text>
+<text x="473.49999999999994" y="60" text-anchor="middle" font-size="12" fill="#616161" font-style="italic">the data it receives</text>
+<path d="M 386.79999999999995 116 L 396.79999999999995 116 L 396.79999999999995 282 L 386.79999999999995 282" fill="none" stroke="#6A1B9A" stroke-width="2"/>
+<text x="410.79999999999995" y="194" text-anchor="start" font-size="15" fill="#6A1B9A" font-weight="bold">body</text>
+<text x="410.79999999999995" y="214" text-anchor="start" font-size="12" fill="#616161" font-style="italic">the instructions between { }</text>
+<rect x="80.8" y="320" width="420" height="56" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="96.8" y="343" text-anchor="start" font-size="14" fill="#212121">return sends the value back to the caller</text>
+<text x="96.8" y="363" text-anchor="start" font-size="14" fill="#212121">and ends the function. Its type is the return type.</text>
+<path d="M111.39999999999999,318 L111.39999999999999,260" fill="none" stroke="#EF6C00" stroke-width="2.5" marker-end="url(#arrO)"/>
+<text x="350" y="404" text-anchor="middle" font-size="12.5" fill="#616161" font-style="italic">static: for now, every function is static. Page 4 explains why.</text>
+</svg>

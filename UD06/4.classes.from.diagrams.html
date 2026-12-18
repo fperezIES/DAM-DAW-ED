@@ -1387,6 +1387,8 @@
       
         
       
+        
+      
     
     
     
@@ -1434,6 +1436,34 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix="">
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="0.programming.basics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    0. Programming basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
               
@@ -2225,7 +2255,7 @@
 </span><span id="__span-14-9"><a id="__codelineno-14-9" name="__codelineno-14-9" href="#__codelineno-14-9"></a><span class="p">}</span>
 </span></code></pre></div>
 <ol>
-<li><code>Objects.requireNonNull</code> (from <code>java.util</code>) throws a <code>NullPointerException</code> with that message if <code>sport</code> is <code>null</code>, and returns <code>sport</code> otherwise.</li>
+<li><code>Objects.requireNonNull</code> (from <code>java.util</code>) throws a <code>NullPointerException</code> with that message if <code>sport</code> is <code>null</code>, and returns <code>sport</code> otherwise (<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Objects.html">documentation of <code>Objects</code></a>).</li>
 </ol>
 <p>This is called <strong>failing fast</strong>: the error appears at the exact moment and place where the wrong value arrives, not much later in a different part of the program, where it is hard to find.</p>
 <div class="admonition question">
@@ -2247,7 +2277,7 @@
     }</code></pre>
 <p>Rules:</p>
 <ul>
-<li>The <abbr title="International Standard Book Number">ISBN</abbr> and the title are required and cannot change. The year must be between 1450 and the current year (<code>Year.now().getValue()</code>, from <code>java.time</code>).</li>
+<li>The <abbr title="International Standard Book Number">ISBN</abbr> and the title are required and cannot change. The year must be between 1450 and the current year (<code>Year.now().getValue()</code>, from <code>java.time</code>: see the <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/Year.html">documentation of <code>Year</code></a>).</li>
 <li>A new book is available.</li>
 <li><code>lend()</code> marks the book as not available. If it is already lent, it throws an <code>IllegalStateException</code>. <code>giveBack()</code> is the opposite.</li>
 </ul>
